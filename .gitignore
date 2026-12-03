@@ -1,6 +1,7 @@
 # Byte-compiled / virtual environments
 __pycache__/
 *.py[cod]
+*.egg-info/
 .venv/
 .venv_cosy3/
 venv/
