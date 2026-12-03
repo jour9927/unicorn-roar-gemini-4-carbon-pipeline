@@ -130,6 +130,7 @@ if [[ "${SYNC_ASSETS}" -eq 1 ]]; then
     rsync -az -e "${RSYNC_SSH}" "${REPO_ROOT}/assets/broll_video_cache/" "b850:${B850_REPO}/assets/broll_video_cache/"
   fi
   if [[ -f "${REPO_ROOT}/config/runtime_endpoints.json" ]]; then
-    rsync -az --chmod=600 -e "${RSYNC_SSH}" "${REPO_ROOT}/config/runtime_endpoints.json" "b850:${B850_REPO}/config/runtime_endpoints.json"
+    rsync -az -e "${RSYNC_SSH}" "${REPO_ROOT}/config/runtime_endpoints.json" "b850:${B850_REPO}/config/runtime_endpoints.json"
+    ssh -F "${SSH_CFG}" -o BatchMode=yes b850 "chmod 600 '${B850_REPO}/config/runtime_endpoints.json'"
   fi
 fi
