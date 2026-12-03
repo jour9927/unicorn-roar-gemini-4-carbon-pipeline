@@ -24,18 +24,27 @@ done
 
 cd "${REPO_ROOT}"
 
-# Atomic lockfile to prevent overlapping sync runs
+# Atomic lockfile to prevent overlapping sync runs (explicit --push waits for active --auto lock)
 LOCK_DIR="${REPO_ROOT}/.sync.lock"
-if ! mkdir "${LOCK_DIR}" 2>/dev/null; then
+WAIT_SECS=0
+while ! mkdir "${LOCK_DIR}" 2>/dev/null; do
   if [[ -f "${LOCK_DIR}/pid" ]]; then
     OLD_PID="$(cat "${LOCK_DIR}/pid" 2>/dev/null || true)"
     if [[ -n "${OLD_PID}" ]] && kill -0 "${OLD_PID}" 2>/dev/null; then
-      exit 0
+      if [[ "${MODE}" == "auto" ]]; then
+        exit 0
+      fi
+      if [[ "${WAIT_SECS}" -ge 30 ]]; then
+        echo "[hub-sync] Timed out waiting for active sync (pid=${OLD_PID})" >&2
+        exit 1
+      fi
+      sleep 1
+      WAIT_SECS=$((WAIT_SECS + 1))
+      continue
     fi
   fi
   rm -rf "${LOCK_DIR}"
-  mkdir "${LOCK_DIR}"
-fi
+done
 echo "$$" > "${LOCK_DIR}/pid"
 trap 'rm -rf "${LOCK_DIR}"' EXIT
 
