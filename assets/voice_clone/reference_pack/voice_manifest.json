@@ -5,28 +5,28 @@
     {
       "role": "hook_question",
       "file": "anchor_hook_question.wav",
-      "duration": 5.42,
+      "duration": 5.102,
       "text_zhtw": "現在重點已經不是漲價了，而是你花一百多元買到了這份鯛魚，它真的是鯛魚嗎？",
-      "text": "现在重点已经不是涨价了，而是你花一百多元买到了这份鲷鱼，它真的是鲷鱼吗？"
+      "text": "现在重点已经不是涨价了，而是你花一百多元买到了这份鲷鱼，它真的是鲷鱼吗。"
     },
     {
       "role": "narrative_explain",
       "file": "anchor_narrative_explain.wav",
-      "duration": 9.46,
+      "duration": 9.182,
       "text_zhtw": "你會這樣懷疑是合理的，既然要講真的假的，那就得先確定兩件事，你所在的市場法規如何定義全麥，以及你面前的產品它究竟是怎麼做的。",
       "text": "你会这样怀疑是合理的，既然要讲真的假的，那就得先确定两件事，你所在的市场法规如何定义全麦，以及你面前的产品它究竟是怎么做的。"
     },
     {
       "role": "satire_punch",
       "file": "anchor_satire_punch.wav",
-      "duration": 8.67,
+      "duration": 8.594,
       "text_zhtw": "可是你看新聞的留言，都只在討論漲價，你以為漲價你都只能默默接受？不，這次你可以去檢舉啊，不是說檢舉他漲價喔。",
       "text": "可是你看新闻的留言，都只在讨论涨价，你以为涨价你都只能默默接受？不，这次你可以去检举啊，不是说检举他涨价喔。"
     },
     {
       "role": "short_energetic",
       "file": "anchor_short_energetic.wav",
-      "duration": 9.444,
+      "duration": 9.338,
       "text_zhtw": "如果是以前跟你說假全麥，通常你會想到超商的三明治，紅白夾心吐司，白色就是正常的白麵包，精緻麵粉，偏紅色的就是全麥。",
       "text": "如果是以前跟你说假全麦，通常你会想到超商的三明治，红白夹心吐司，白色就是正常的白面包，精致面粉，偏红色的就是全麦。"
     }

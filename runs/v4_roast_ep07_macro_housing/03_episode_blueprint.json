@@ -1,0 +1,1355 @@
+{
+  "topic": "怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問？沒完工也算政績、發租金補貼反而幫房東護盤？",
+  "pillar": "macro_housing_policy",
+  "long_cjk_chars": 4112,
+  "short_cjk_chars": 701,
+  "long_video": {
+    "title": "沒完工也算社宅政績？發租金補貼到底幫誰護盤？8大提問拆解選務社宅數字怎麼算的？ 社會住宅 租金補貼 查核中心",
+    "seo_tags": [
+      "社會住宅",
+      "社宅政策",
+      "租金補貼",
+      "查核中心",
+      "房東護盤",
+      "獨角獸那麼叫"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你沒聽錯！八年直接興辦社宅新增目標竟從13萬戶砍到3萬戶，一口氣縮減約77%，結果回頭一看，國土署卻宣稱實質照顧逾百萬戶租屋家庭！你先別急著生氣啊，臺灣這套百萬數字魔術到底是怎麼變出來的？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "原規劃13萬戶下修至3萬戶，等同縮減約77%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a high-density urban apartment building facade in Taiwan at dusk, clean architectural geometry, moody cinematic lighting, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "我只是把時間線排出來而已，怎麼越排越怪？2026年8月民團才痛批13萬戶砍剩3萬，裡頭還有2.5萬戶是蔡政府延續；國土署隨即搬出12萬6千多戶反擊，結果約8萬戶居然還在決標興建中！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "13萬變3萬！民團批社宅政見「跳票再腰斬」：還要地方一起背鍋",
+        "document_paragraphs": [
+          "13萬變3萬！民團批社宅政見「跳票再腰斬」：還要地方一起背鍋"
+        ],
+        "red_underline_quote": "13萬變3萬！民團批社宅政見「跳票再腰斬」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a construction site crane and concrete residential tower framework under overcast sky, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "更誇張的是有人搬住宅法第19條硬拗包租代管就是社宅，回答我！沒多蓋半間房就把民間舊屋算社宅，再拿逾91.9萬戶租補湊進百萬戶大帳，河馬難道是馬嗎？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "國土署：包租代管社宅依法就是社宅",
+        "document_paragraphs": [],
+        "red_underline_quote": "時代力量質疑，包租代管不等於社會住宅",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "百萬戶大帳宣稱 vs 真實社宅結構",
+          "left_title": "官方定義與加總",
+          "left_points": [
+            "住宅法第19條：包租代管依法就是社宅",
+            "包租代管 11.6萬戶 + 租補逾 91.9萬戶"
+          ],
+          "right_title": "實體房源真相",
+          "right_points": [
+            "包租代管為民間既有房屋轉介",
+            "租金補貼為現金補助，未新增任何新房"
+          ],
+          "delta_badge": "91.9萬戶未增半間房"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of brass apartment keys resting on a stack of unmarked rental contract papers on a wooden desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "難怪臺灣事實查核中心得專程出題，教你用8大關鍵提問拆解社宅政策數字！更諷刺的是，當政府拿300億元擴大租金補貼跟包租代管衝高數字，扶植8年件數暴增70倍的二房東，現在官方竟然反而怕它太大？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？",
+        "document_paragraphs": [
+          "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？"
+        ],
+        "red_underline_quote": "政府養大的「二房東」出事了！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of crisp currency banknotes next to a metal calculator on a dark slate table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "每次數字被抓包，公關套路就搬出青年勇敢追夢跟照顧弱勢當無敵星星，把弱勢推出來擋！問題是新房沒蓋出來，300億元補貼卻灑下去，這是在幫租屋族還是幫房東護盤？誰掌握定義權就掌握割韭菜的權力！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫",
+        "document_paragraphs": [],
+        "red_underline_quote": "兩大居住政策明顯減輕青年、年輕家庭居住負擔",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿豪-taipei",
+            "time": "3小時前",
+            "text": "沒多蓋幾間直接把補貼跟二房東算進去，這數學老師教得真好",
+            "likes": 482
+          },
+          {
+            "user": "@無殼小資女",
+            "time": "5小時前",
+            "text": "房東聽說房客申請租補直接漲房租，300億到底補貼到誰身上",
+            "likes": 735
+          },
+          {
+            "user": "@板橋租屋族",
+            "time": "8小時前",
+            "text": "13萬變3萬還敢喊百萬戶，原來未完工跟補貼都能算政績",
+            "likes": 619
+          },
+          {
+            "user": "@老實人看財報",
+            "time": "1天前",
+            "text": "把民間舊屋改名就叫社宅，那我自家透天要不要也算一條捷運",
+            "likes": 394
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of a dimly lit small rented room desk with a laptop silhouette and window blinds casting shadows, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把大帳拆開算：直接興辦12萬6千多戶裡約8萬戶還在決標興建，新增目標更從13萬戶砍剩3萬戶；撐起百萬戶門面的，是11.6萬戶包租代管與逾91.9萬戶租金補貼。現在就拿8大關鍵提問逐條對帳！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+        "document_paragraphs": [],
+        "red_underline_quote": "怎麼解讀選務的社宅政策數字？",
+        "kinetic_lines": [
+          {
+            "text": "直接興辦 126,656戶 - 興建決標約 80,000戶 = 已完工少數",
+            "highlight": "興建決標約 80,000戶",
+            "highlight_color": "red"
+          },
+          {
+            "text": "包租代管 116,390戶 + 租金補貼 >919,000戶 = 百萬戶主力",
+            "highlight": ">919,000戶",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of white chalk architectural grid lines on a matte dark blackboard surface, clean minimal composition, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "再看時間與權責帳：中央七萬多戶、地方五萬多戶，總統上任後新指示的49處也僅1萬4,517戶；更誇張的是未來三年指望靠都更分回與容積獎勵再湊約1萬戶，連統一登記平臺都要拖到117年才上線！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [
+          "針對民間團體質疑社會住宅供給不足，內政部國土管理署今（8/7）日表示，政府推動社會住宅政策方向沒有改變，截至今年7月底，直接興辦社會住宅已達12萬6,656戶，包租代管突破11.6萬戶、租金補貼核定逾91.9萬戶；未來除持續推動直接興建、包租代管及租金補貼外，也將透過都市更新分回、容積獎勵等多元方式增加社宅供給，預估未來3年可再釋出約1萬戶，並優先作為婚育宅，支援青年與育兒家庭居住需求。",
+          "社會住宅推動聯盟、OURs都市改革組織、臺灣勞工陣線等民間團體上午召開記者會，批評行政院最新版「百萬戶租屋家庭支援計畫」，將直接興辦社宅八年新增目標，由原規劃13萬戶下修至3萬戶，等同縮減約77%，且當中有2.5萬戶為蔡政府任內規劃延續，痛批賴政府「政見跳票」。",
+          "內政部國土管理署回應，政府推動社會住宅的整體計畫沒有改變，截至今年7月底， 直接興辦部分已達12萬6,656戶，包括中央7萬359戶、地方5萬6,297戶，中央預計在117年前與地方再合計興辦共1.8萬戶 ，未來也將增加多元取得方式，包括透過都市更新分回及容積獎勵取得社會住宅，優先強化婚育宅的供給與運用。",
+          "國土署強調，直接興辦社會住宅達12萬6,656戶，包括 總統賴清德上任後，指示興辦49處、共1萬4,517戶，已決標及興建中約8萬戶社會住宅將持續興建 ；包租代管達11萬6,390戶、租金補貼核定逾91.9萬戶，實質照顧逾百萬戶租屋家庭。"
+        ],
+        "red_underline_quote": "透過都市更新分回及容積獎勵取得社會住宅",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of rolled architectural blueprints and a brass scale ruler on an unbranded drafting table, moody studio lighting, no text, no letters",
+        "wikimedia_query": "blueprint"
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "官方一面闢謠租補沒縮水、喊著照顧百萬家庭目標不變，外面攻略卻整天在拆房東節稅跟常見漏洞！新房沒蓋夠，65歲以上長者更只佔約9.3%，把民間租約貼牌算政績，這到底算哪門子居住正義？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看",
+        "document_paragraphs": [
+          "2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看"
+        ],
+        "red_underline_quote": "婚育加碼、房東節稅重點與常見漏洞",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an aging apartment mailbox bank and worn metal key fob in warm late afternoon shadow, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "housing"
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "好吧認真來說，為什麼沒蓋新房也能算達標？因為住宅法第19條把新建跟民間代管媒合全部塞進同一套「興辦」定義裡！產權明明留在民間私人手裡，國土署卻能照章回嗆，包租代管依法就是社宅，這點完全合規。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "國土署：包租代管社宅依法就是社宅",
+        "document_paragraphs": [
+          "將 Yahoo 設為首選來源，在 Google 上檢視更多我們的精彩報導 加入首選來源（另開新視窗） (記者張廷玉臺北報導)時代力量質疑，包租代管不等於社會住宅。內政部國土署今天說，住宅法第19條明 ..."
+        ],
+        "red_underline_quote": "時代力量質疑，包租代管不等於社會住宅",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of legal statute pages and magnifying glass on dark desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "contract"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "再把直接興辦12萬6,656戶開啟算算數：扣掉還在決標興建的約8萬戶，真正蓋好能住的不到4.7萬戶！連2年內新增招租都只有3.7萬戶，統一登記平臺更要等到117年上線，根本先把工地算成政績！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "已決標及興建中約8萬戶社會住宅將持續興建",
+        "kinetic_lines": [
+          {
+            "text": "直接興辦 126,656 戶 － 已決標興建中 80,000 戶 ＝ 46,656 戶",
+            "highlight": "46,656 戶",
+            "highlight_color": "red"
+          },
+          {
+            "text": "2年內新增招租 ＝ 3.7 萬戶 ｜ 全國統一登記平臺 ＝ 117年上線",
+            "highlight": "117年上線",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unfinished apartment construction site at dusk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "satire_punch",
+        "narration": "再看300億元擴大租金補貼專案，從113年核定54萬戶一路飆破91.9萬戶，兩年多暴增逾七成！房子蓋太慢怎麼辦？撒錢把租客全灌進政績不就破百萬了？一旦停止發放補助，這套百萬神話當場蒸發歸零！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "「300億元中央擴大租金補貼專案」問與答",
+        "document_paragraphs": [
+          "「300億元中央擴大租金補貼專案」問與答"
+        ],
+        "red_underline_quote": "「300億元中央擴大租金補貼專案」問與答",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of banknotes and house keys on a wooden table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "更致命的是法條保障：社宅依法至少保留40%提供經濟或社會弱勢，連民團都開記者會替受暴婦幼發聲。問題是當直接興建從13萬戶砍剩3萬戶，改靠民間屋源三軌並進，民間房東根本沒有這40%的法定義務！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "弱勢家庭租屋難怎麼解？國土署揭社宅、包租代管與租補三軌並進",
+        "document_paragraphs": [
+          "民團11日召開記者會，關切受暴婦幼租屋需求。內政部國土署表示，目前政府透過直接興辦社會住宅、包租代管及租金補貼三軌協助弱勢家庭，其中社會住宅依法至少保留40%提供經濟或社會弱勢 ..."
+        ],
+        "red_underline_quote": "社會住宅依法至少保留40%提供經濟或社會弱勢",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial scene of an empty apartment hallway with dramatic window shadows, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "難怪臺灣事實查核中心要列8大關鍵提問教你驗數字！攤開國土署青年資料：18到39歲合計33萬戶佔約五成，裡頭28.4萬靠租補、4.5萬靠代管，回答我！這33萬戶裡到底有幾戶是政府自己蓋的社宅？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+        "document_paragraphs": [],
+        "red_underline_quote": "怎麼解讀選務的社宅政策數字？",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "官方「照顧青年33萬戶」帳面 vs 組成拆解",
+          "left_title": "官方宣傳敘事",
+          "left_points": [
+            "18~39歲青年合計 33 萬戶",
+            "讓青年繼續勇敢追夢"
+          ],
+          "right_title": "實際組成拆解",
+          "right_points": [
+            "28.4 萬戶是租金補貼現金",
+            "4.5 萬戶是民間包租代管"
+          ],
+          "delta_badge": "純民間屋源"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a young person reviewing bills and housing documents at a small desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的是，政府養大二房東8年讓件數暴增70倍，現在反而怕它太大！中央把13萬戶目標砍剩3萬，被批還要地方一起背鍋，回頭卻把民間代管灌成政績；原來只要掌握定義權，就能把民間租約當成蓋房神話！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？",
+        "document_paragraphs": [
+          "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？"
+        ],
+        "red_underline_quote": "政府養大的「二房東」出事了！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of dense urban residential buildings and narrow streets in Taiwan, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "housing"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "先講好，我不站隊也不針對任何政黨！連柯文哲說只租不售社宅總量21,528戶大部分是他蓋的，一樣得進查核中心逐條拆帳。不管誰執政，只要定義能混算，這些300億補助到底幫了誰、又把房租推去哪裡？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "【社宅】柯文哲說「到今年8月只租不售的社會住宅總量是21,528戶，大部分是我蓋的」？",
+        "document_paragraphs": [],
+        "red_underline_quote": "只租不售的社會住宅總量是21,528戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial view of city apartment rooftops at twilight with warm interior lights turning on, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "cityscape"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "再算這筆狠帳：新版3萬戶扣掉2.5萬戶延續案，真正新增規劃只剩5千戶！中央一面排117年前跟地方合辦1.8萬戶，一面靠都更與容積獎勵湊1萬戶婚育宅，難怪被批跳票再腰斬、還要地方一起背鍋！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "且當中有2.5萬戶為蔡政府任內規劃延續",
+        "kinetic_lines": [
+          {
+            "text": "新版目標 30,000 戶 － 延續案 25,000 戶 ＝ 實質新增 5,000 戶",
+            "highlight": "5,000 戶",
+            "highlight_color": "red"
+          },
+          {
+            "text": "117年前中央地方合辦 18,000 戶 ｜ 都更容積婚育宅 10,000 戶",
+            "highlight": "10,000 戶",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of architectural blueprints and calculator on a dark wooden desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "再看弱勢實況：長者租補4.7萬戶加代管1.4萬戶，合計6.1萬戶只佔9.3%！官方忙著闢謠租補沒縮水，攻略卻狂拆婚育加碼、房東節稅與常見漏洞。這筆帳算下來，到底誰在挑房客、誰又穩拿節稅紅利？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫",
+        "document_paragraphs": [],
+        "red_underline_quote": "65歲以上長者，租金補貼共4.7萬戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@幫爸媽找房的苦主",
+            "time": "4小時前",
+            "text": "長輩去民間租屋根本一問就被拒，65歲以上才佔9.3%一點都不意外",
+            "likes": 672
+          },
+          {
+            "user": "@臺中看房十年",
+            "time": "11小時前",
+            "text": "每次補助攻略都在講房東節稅重點跟漏洞，到底誰才是政策最大贏家",
+            "likes": 495
+          },
+          {
+            "user": "@高雄租屋阿伯",
+            "time": "1天前",
+            "text": "包租代管高齡只媒合到1.4萬戶，沒政府自建社宅誰要租給老人家",
+            "likes": 388
+          },
+          {
+            "user": "@政經算盤手",
+            "time": "2天前",
+            "text": "一面闢謠租補沒縮水，一面不敢提長者比例低到可憐，數字會說話",
+            "likes": 304
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of an elderly person looking out an apartment window in soft twilight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "window"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "真蓋新社宅要找地發包又等工期，難怪八年新增目標從13萬戶砍剩3萬戶、縮減約77%，民團還批要地方一起背鍋；反觀改抓民間現成租約貼牌就不一樣了，不用打地基就能灌出政績，誰不愛這條低成本捷徑？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "由原規劃13萬戶下修至3萬戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an unfinished concrete apartment construction site with cranes under overcast sky, architectural documentary style, no text, no letters",
+        "wikimedia_query": "construction site"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "這盤帳的上游靠政策餵單，中游全交給民間二房東衝件；從106年到113年5月媒合11.1萬戶，截至今年7月底已突破11.6萬戶，扶植8年讓件數暴增70倍，把業者養大之後才怕它太大不覺得太晚嗎？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？",
+        "document_paragraphs": [
+          "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？"
+        ],
+        "red_underline_quote": "政府養大的「二房東」出事了！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of dense urban apartment building facades with keys and rental folders on an office desk, cool natural light, no text, no letters",
+        "wikimedia_query": "apartment building"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "來算看這套成本結構有多精明：直接蓋新房從13萬戶砍剩3萬戶，剩下的改靠都市更新分回跟容積獎勵未來3年擠出約1萬戶，中央加地方117年前再合辦1.8萬戶，真正大頭全靠發租補撐破91.9萬戶！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "也將透過都市更新分回、容積獎勵等多元方式",
+        "kinetic_lines": [
+          {
+            "text": "直接興建新增：130,000戶 → 30,000戶 (-77%)",
+            "highlight": "-77%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "都更分回 + 容積獎勵 (未來3年) = 約 10,000戶 | 中央地方117年前 = 18,000戶",
+            "highlight": "約 10,000戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "租金補貼核定戶數 = 逾 919,000戶 (佔百萬戶最大宗)",
+            "highlight": "逾 919,000戶",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of architectural blueprints, calculator, and Taiwanese currency notes on a dark slate table, dramatic side lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "這就像連鎖便當店把排骨縮水約77%，改塞幾包廉價醬料進去，再拍胸脯宣佈總重量突破百萬份一樣極度荒謬！把民間現成私人租約灌進政績，難道發張租金折價券就能把老舊公寓變成公有標準社宅嗎？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "闢謠租補大幅縮水 內政部：照顧百萬租屋家庭目標不變",
+        "document_paragraphs": [],
+        "red_underline_quote": "內政部：照顧百萬租屋家庭目標不變",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "官方百萬戶包裝 vs 供應鏈真實結構",
+          "left_title": "官方對外政績口徑",
+          "left_points": [
+            "實質照顧逾百萬戶租屋家庭目標不變",
+            "直接興辦、包租代管、租補三軌並進"
+          ],
+          "right_title": "供應鏈與成本真相",
+          "right_points": [
+            "八年新增直接興建下修至3萬戶",
+            "逾91.9萬戶租補仰賴民間既有舊屋"
+          ],
+          "delta_badge": "新建縮減約 77%"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of an old Taiwanese apartment staircase next to a stack of paper vouchers on a table, stark documentary contrast, no text, no letters",
+        "wikimedia_query": "taipei housing"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "當時代力量質疑包租代管不等於社宅，國土署端出住宅法第19條一句依法就是社宅直接封口，回頭再強調三軌協助弱勢家庭與40%法定保留比例；制度合法歸合法，但把受暴婦幼當成政策無敵星星妥當嗎？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "國土署：包租代管社宅依法就是社宅",
+        "document_paragraphs": [
+          "將 Yahoo 設為首選來源，在 Google 上檢視更多我們的精彩報導 加入首選來源（另開新視窗） (記者張廷玉臺北報導)時代力量質疑，包租代管不等於社會住宅。內政部國土署今天說，住宅法第19條明 ..."
+        ],
+        "red_underline_quote": "時代力量質疑，包租代管不等於社會住宅",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of open legal code books and official government folders on a mahogany desk, shallow depth of field, no text, no letters",
+        "wikimedia_query": "law book"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "再拆300億元擴大租金補貼的利益閉環，一邊推婚育加碼一邊給房東節稅誘因，連攻略都在拆解常見漏洞！不知道是政策設計原本如此，還是拿公帑幫房東護盤順便衝破91.9萬戶，這算盤幫誰？回答我！",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看",
+        "document_paragraphs": [
+          "2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看"
+        ],
+        "red_underline_quote": "婚育加碼、房東節稅重點與常見漏洞",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a signed residential rental contract, pen, and tax calculation documents on a wooden table, moody editorial lighting, no text, no letters",
+        "wikimedia_query": "rental contract"
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航說目標沒變只是改多元供給的人！中央一面喊照顧百萬租屋家庭目標不變，全國統一登記平臺卻要117年才上線，新房都還沒蓋齊就先把地方政府拉來背鍋嗎？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "13萬變3萬！民團批社宅政見「跳票再腰斬」：還要地方一起背鍋",
+        "document_paragraphs": [],
+        "red_underline_quote": "民團批社宅政見「跳票再腰斬」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic street scene of crowded Taiwanese residential buildings and scooters under twilight sky, documentary photography, no text, no letters",
+        "wikimedia_query": "taiwan street"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，我不站隊也不針對誰，不管哪個政黨上臺只要掌握定義權，就能把民間存量包裝成政績，連21,528戶都得進查核中心拆帳！記住8大關鍵提問跟破解假公文撇步，別再被這套默契牽著鼻子當韭菜割！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+        "document_paragraphs": [],
+        "red_underline_quote": "怎麼解讀選務的社宅政策數字？",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a magnifying glass resting on statistical charts and public policy reports on a dark desk, sharp contrast, no text, no letters",
+        "wikimedia_query": "magnifying glass"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "攤開這筆65.1萬戶舊帳就懂了，只要把補貼跟代管拼進同一張成績單，就能高喊讓青年勇敢追夢、給長輩安心處所；可問題是供給沒變多、房東照樣握著定價權，光靠撒錢真的能讓租金自己往下掉嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫",
+        "document_paragraphs": [
+          "▲國土署表示，包租代管＋租金補貼已達65.1萬戶，將持續邁向百萬戶計畫前進。（圖／記者陳韋帆攝影）",
+          "內政部包租代管、租金補貼合計達65.1萬戶，內政部國土署今(28)日特別發布新聞指出，租金補貼112年7月~113年5月，核定54萬戶，包租代管106年~113年5月，媒合11.1萬戶，共計65.1萬戶，未來在總統賴清德指示的「百萬租屋家庭支援計畫」政策目標下，將持續推動相關居住政策，以提供適宜的居住選項供民眾選擇。",
+          "根據國土署資料，18~39歲青年族群部分，租金補貼共28.4萬戶、社宅包租代管4.5萬戶，共33萬戶，佔比約5成；65歲以上長者，租金補貼共4.7萬戶、社宅包租代管共1.4萬戶，共6.1萬戶，佔比約9.3%。",
+          "國土署表示，資料顯示，兩大居住政策明顯減輕青年、年輕家庭居住負擔，能繼續勇敢追夢並讓生活有更多不同選擇；同時也照顧到老年人租屋，從減輕長者租金負擔到租屋協助皆有考量，就是要讓長輩能有一個安心居住處所。"
+        ],
+        "red_underline_quote": "能繼續勇敢追夢並讓生活有更多不同選擇",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a young Taiwanese renter checking rental bills on a wooden desk inside a modest apartment, natural window light, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "業界默契就是這樣：扛中央7萬359戶、地方5萬6,297戶的興建成本太沉重，不如靠發補貼跟代管衝量來得快！難怪連選舉查證筆記都要教人破解假公文，因為帳面只要能混算，這盤生意就永遠穩賺不賠。",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "2024選舉查證筆記第三集：解讀社宅政績數字的關鍵知識 教你破解假公文小撇步",
+        "document_paragraphs": [],
+        "red_underline_quote": "解讀社宅政績數字的關鍵知識",
+        "kinetic_lines": [
+          {
+            "text": "中央 70,359戶 + 地方 56,297戶 = 126,656戶",
+            "highlight": "126,656戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "包租代管 116,390戶 + 租補逾 919,000戶 = 破百萬戶",
+            "highlight": "破百萬戶",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked housing policy dossiers, red marker pen, and dark ledger on a studio desk, dramatic rim light, no text, no letters",
+        "wikimedia_query": "accounting"
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "看看美國FDA、日本JAS與景品表示法、還有歐盟的標示鐵律，別國嚴禁正面大字寫滿漢全席、背面小字才寫食材還在路上！怎麼換成社宅政策，正面喊出12萬6,656戶，背面卻藏著約8萬戶還在已決標及興建中？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "已決標及興建中約8萬戶社會住宅將持續興建",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a person holding a magnifying glass over tiny fine print on the back of a white contract sheet on a dark desk, dramatic side lighting, clean unbranded paper, no readable letters",
+        "wikimedia_query": "magnifying glass contract"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "照歐盟或南韓的消費透明邏輯，主原料比例被大砍就得老實重標，誰準你繼續用舊招牌糊弄？反觀最新版百萬戶租屋家庭支援計畫，把直接興辦八年新增目標從13萬戶砍到3萬戶、縮減約77%，正面卻依然高喊政策方向沒變？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "原規劃13萬戶下修至3萬戶，等同縮減約77%",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "正面政策招牌 vs 實際下修規格",
+          "left_title": "正面大字宣稱",
+          "left_points": [
+            "百萬戶租屋家庭支援計畫",
+            "推動社會住宅政策方向沒改變"
+          ],
+          "right_title": "背面條目實況",
+          "right_points": [
+            "直接興辦目標 13萬戶下修至 3萬戶",
+            "其中 2.5萬戶屬前任規劃延續"
+          ],
+          "delta_badge": "新增大砍約 77%"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic studio shot of a clean dark architectural blueprint next to a red marker pen on a concrete table, minimalist editorial composition, no text, no logos",
+        "wikimedia_query": "architectural blueprint"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "在日本景品表示法下，把外包代訂充當自有產能叫不當表示，早就被直接開罰了！但在臺灣卻反過來，時代力量質疑包租代管不等於社宅，國土署直接搬出住宅法第19條說依法就是社宅，用條文就把11.6萬戶直接算進去。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "國土署：包租代管社宅依法就是社宅",
+        "document_paragraphs": [
+          "將 Yahoo 設為首選來源，在 Google 上檢視更多我們的精彩報導 加入首選來源（另開新視窗） (記者張廷玉臺北報導)時代力量質疑，包租代管不等於社會住宅。內政部國土署今天說，住宅法第19條明 ..."
+        ],
+        "red_underline_quote": "時代力量質疑，包租代管不等於社會住宅",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a thick legal statute book lying open under warm desk lamp light beside reading glasses, shallow depth of field, no readable text",
+        "wikimedia_query": "law book"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "如果比照國際財報與FDA成分表把數字拆開看，實質照顧逾百萬戶是怎麼湊的？12萬6,656戶直接興辦，加上11萬6,390戶包租代管，再灌進逾91.9萬戶租金補貼！但回到實際招租，2年內新增招租卻只有3.7萬戶。",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "2年內新增招租3.7萬戶社宅內政部全國統一登記平臺117年上線",
+        "document_paragraphs": [],
+        "red_underline_quote": "新增招租3.7萬戶社宅內政部全國統一登記",
+        "kinetic_lines": [
+          {
+            "text": "12萬6,656戶(興辦) + 11萬6,390戶(代管) + 逾91.9萬戶(補貼)",
+            "highlight": "逾91.9萬戶(補貼)",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "總宣稱：逾百萬戶 vs 2年內新增招租：3.7萬戶",
+            "highlight": "3.7萬戶",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a dark matte calculator and glowing tablet grid on an office desk, moody analytical lighting, no readable numbers or brands",
+        "wikimedia_query": "calculator finance"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "別國監管是在市場失衡前先畫紅線開罰，我們卻扶植8年一路餵到件數暴增70倍，才驚覺為何現在反而怕它太大？就像餐廳不蓋廚房卻狂發折價券，不知道是真要補供給，還是養肥中間商，這得交給主管機關查核！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？",
+        "document_paragraphs": [
+          "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？"
+        ],
+        "red_underline_quote": "件數暴增70倍，為何現在反而怕它太大",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of densely packed apartment balconies in a Taiwanese city skyline at dusk, overcast sky, realistic documentary photography, no text",
+        "wikimedia_query": "apartment building"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航說數字依法有據的人！別國政府把完工數與補貼數分欄標清楚，臺灣卻要人民靠查核中心學8大關鍵提問、還要教你破解假公文，連全國統一登記平臺都要等到117年才上線，誰在跟你公開透明？",
+        "trigger_meme": true,
+        "citation_id": "S5",
+        "document_heading": "【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+        "document_paragraphs": [],
+        "red_underline_quote": "查核中心帶你掌握8大關鍵提問",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a person sitting late at night comparing multiple paper documents beside a laptop screen in dim light, over-the-shoulder angle, no readable text",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "當美日歐盟用罰則盯緊每一分標示含量，我們連社宅依法保留40%弱勢名額、婚育宅與容積獎勵，都得靠民間自己拿計算機對帳！闢謠稿喊得再響，留言區早就炸鍋了，畢竟誰掌握定義權，誰就掌握割韭菜的權力！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "弱勢家庭租屋難怎麼解？國土署揭社宅、包租代管與租補三軌並進",
+        "document_paragraphs": [],
+        "red_underline_quote": "社會住宅依法至少保留40%提供經濟或社會弱勢",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a glowing smartphone screen showing blurred comment threads held in hand inside a dimly lit room, shallow depth of field, no readable text",
+        "wikimedia_query": "smartphone night"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "照美日歐盟的消費法規，發折價券不能混充蓋新房！反觀青年租屋帳面，18到39歲租金補貼共28.4萬戶、社宅包租代管4.5萬戶，合算33萬戶佔比約5成，卻還得讓民眾自己盯緊申請資格與常見漏洞？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫",
+        "document_paragraphs": [],
+        "red_underline_quote": "社宅包租代管4.5萬戶，共33萬戶",
+        "kinetic_lines": [
+          {
+            "text": "18~39歲：租補 28.4萬戶 + 代管 4.5萬戶 = 33萬戶",
+            "highlight": "33萬戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "青年佔整體比例 = 約5成（全數計入支援戶數）",
+            "highlight": "約5成",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a young person reviewing apartment keys and a blank rental folder on a wooden desk beside a cup of coffee, natural window light, no readable text",
+        "wikimedia_query": "apartment keys"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "別國標示出包是主管機關扛責開罰，這裡卻得靠民間團體開記者會追真相？一邊亮出指示興辦49處、共1萬4,517戶，一邊卻被批要地方一起背鍋！難道受暴婦幼與租客住得進新聞稿裡嗎？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [
+          "針對民間團體質疑社會住宅供給不足，內政部國土管理署今（8/7）日表示，政府推動社會住宅政策方向沒有改變，截至今年7月底，直接興辦社會住宅已達12萬6,656戶，包租代管突破11.6萬戶、租金補貼核定逾91.9萬戶；未來除持續推動直接興建、包租代管及租金補貼外，也將透過都市更新分回、容積獎勵等多元方式增加社宅供給，預估未來3年可再釋出約1萬戶，並優先作為婚育宅，支援青年與育兒家庭居住需求。",
+          "社會住宅推動聯盟、OURs都市改革組織、臺灣勞工陣線等民間團體上午召開記者會，批評行政院最新版「百萬戶租屋家庭支援計畫」，將直接興辦社宅八年新增目標，由原規劃13萬戶下修至3萬戶，等同縮減約77%，且當中有2.5萬戶為蔡政府任內規劃延續，痛批賴政府「政見跳票」。",
+          "內政部國土管理署回應，政府推動社會住宅的整體計畫沒有改變，截至今年7月底， 直接興辦部分已達12萬6,656戶，包括中央7萬359戶、地方5萬6,297戶，中央預計在117年前與地方再合計興辦共1.8萬戶 ，未來也將增加多元取得方式，包括透過都市更新分回及容積獎勵取得社會住宅，優先強化婚育宅的供給與運用。",
+          "國土署強調，直接興辦社會住宅達12萬6,656戶，包括 總統賴清德上任後，指示興辦49處、共1萬4,517戶，已決標及興建中約8萬戶社會住宅將持續興建 ；包租代管達11萬6,390戶、租金補貼核定逾91.9萬戶，實質照顧逾百萬戶租屋家庭。"
+        ],
+        "red_underline_quote": "指示興辦49處、共1萬4,517戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of microphones and blank press folders arranged on a dark conference table before a briefing, moody documentary lighting, no text, no logos",
+        "wikimedia_query": "press conference"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航說「大家都知道包租代管只是政策統稱」的人，回答我！豬肉能為了好賣就標成牛肉嗎？河馬是馬嗎？鯨魚是魚嗎？把市場既有空屋改個名就叫社宅，這不是行銷創意，是直接把名詞定義當成遮羞布！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of raw pork cuts beside an unbranded butcher price tag on a clean marble counter, dramatic studio lighting, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "先說清楚，我不站隊也不針對任何個人，我們只看公開資料本身。雖然住宅法第19條把包租代管寫進體系，又端出300億元擴大租金補貼專案，但不知道是法條當初設計就留了模糊空間，還是執行端把簡化口徑當常態，這得交給主管機關認定！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "「300億元中央擴大租金補貼專案」問與答",
+        "document_paragraphs": [
+          "「300億元中央擴大租金補貼專案」問與答"
+        ],
+        "red_underline_quote": "「300億元中央擴大租金補貼專案」問與答",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "我只是把時間線與數字排出來，怎麼越排越怪？八年新增目標從13萬戶下修到3萬戶，縮減約77%，其中2.5萬戶還是前任規劃延續；一邊喊2年內新增招租3.7萬戶，統一登記平臺卻117年才上線，到底算新蓋還是舊案續命？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "原規劃新增 13萬戶 -> 下修 3萬戶 (縮減約 77%)",
+            "highlight": "縮減約 77%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "3萬戶中 2.5萬戶 = 前任規劃延續",
+            "highlight": "2.5萬戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "2年內新增招租 3.7萬戶 / 平臺 117年上線",
+            "highlight": "117年上線",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "又有人說，管太嚴誰還願意下來做？但看看65歲以上長者帳本，租金補貼4.7萬戶、包租代管卻只有1.4萬戶！當帳面把現成媒合算成同等政績，扶植8年讓二房東件數暴增70倍，老實扛約8萬戶興建成本的人不就成了冤大頭？這不就是劣幣驅逐良幣嗎！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "老實蓋房供給 vs 衝量捷徑代價",
+          "left_title": "直接興辦硬核供給",
+          "left_points": [
+            "已決標及興建中約 8 萬戶，工期長成本高",
+            "依法保留 40% 弱勢名額，地方還被批背鍋"
+          ],
+          "right_title": "包租代管與補貼衝量",
+          "right_points": [
+            "扶植 8 年二房東件數暴增 70 倍，反而怕太大",
+            "65 歲以上長者補貼 4.7 萬戶，代管僅 1.4 萬戶"
+          ],
+          "delta_badge": "件數暴增 70 倍"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "嘴上喊照顧百萬租屋家庭目標不變，還主打婚育加碼與房東節稅，常見漏洞卻照樣攤在陽光下！資訊不對稱讓補貼變相護盤，老實守規矩的房東反而吃虧；不知道是制度沒堵住漏洞，還是隻顧著衝帳面數字，這得交給主管機關查核！",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看",
+        "document_paragraphs": [
+          "2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看"
+        ],
+        "red_underline_quote": "婚育加碼、房東節稅重點與常見漏洞",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "也難怪整排留言區直接炸鍋，13萬變3萬被批跳票再腰斬，還要地方一起背鍋！別再一出事就把弱勢跟婚育家庭推出來當無敵星星！記住這句話：當市場容許劣幣驅逐良幣，誰掌握定義權，誰就掌握把政績數字隨便搓圓捏扁的權力！",
+        "trigger_meme": true,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "再把未來帳本攤開對照一遍：中央預計117年前與地方合計興辦1.8萬戶，都更分回與容積獎勵預估未來3年再釋出約1萬戶，優先作為婚育宅。當短期衝量天天搶光新聞版面，苦等完工的正規供給自然被邊緣化，誰還願意老實蓋房？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "117年前中央 + 地方合計興辦 = 1.8萬戶",
+            "highlight": "1.8萬戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "都更分回 + 容積獎勵 (未來3年) = 約1萬戶 (婚育宅)",
+            "highlight": "約1萬戶",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "看看另一份帳本更清楚：從106年起包租代管媒合11.1萬戶，加上單期補貼核定54萬戶，65歲以上長者佔比卻約9.3%、共6.1萬戶。官方一再闢謠強調照顧百萬租屋家庭目標不變，到底是補足剛性供給，還是隻看帳面美化，這得留給大家自己對帳！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫",
+        "document_paragraphs": [
+          "▲國土署表示，包租代管＋租金補貼已達65.1萬戶，將持續邁向百萬戶計畫前進。（圖／記者陳韋帆攝影）",
+          "內政部包租代管、租金補貼合計達65.1萬戶，內政部國土署今(28)日特別發布新聞指出，租金補貼112年7月~113年5月，核定54萬戶，包租代管106年~113年5月，媒合11.1萬戶，共計65.1萬戶，未來在總統賴清德指示的「百萬租屋家庭支援計畫」政策目標下，將持續推動相關居住政策，以提供適宜的居住選項供民眾選擇。",
+          "根據國土署資料，18~39歲青年族群部分，租金補貼共28.4萬戶、社宅包租代管4.5萬戶，共33萬戶，佔比約5成；65歲以上長者，租金補貼共4.7萬戶、社宅包租代管共1.4萬戶，共6.1萬戶，佔比約9.3%。",
+          "國土署表示，資料顯示，兩大居住政策明顯減輕青年、年輕家庭居住負擔，能繼續勇敢追夢並讓生活有更多不同選擇；同時也照顧到老年人租屋，從減輕長者租金負擔到租屋協助皆有考量，就是要讓長輩能有一個安心居住處所。"
+        ],
+        "red_underline_quote": "112年7月~113年5月，核定54萬戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "下次看到百萬戶政績懶人包，別急著按讚，先像檢查成分表一樣看關鍵字！標榜「直接興辦」要確認是不是「已決標及興建中」，寫著「只租不售」與「包租代管」，更要分清誰才是真正蓋出來的新房！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "直接興辦社會住宅已達12萬6,656戶",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "社宅政策包裝 vs 成分拆解對照",
+          "left_title": "表面宣稱關鍵字",
+          "left_points": [
+            "實質照顧逾百萬戶租屋家庭",
+            "直接興辦達12萬6,656戶"
+          ],
+          "right_title": "成分表拆解真相",
+          "right_points": [
+            "含已決標及興建中約8萬戶",
+            "包租代管依法計入但非新建"
+          ],
+          "delta_badge": "先拆關鍵字再對帳"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a magnifying glass resting over printed statistical tables and architectural floor plans on a clean wooden desk, unbranded, no text, no letters",
+        "wikimedia_query": "magnifying glass"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "攤開國土署數字自己驗算：直接興辦12萬6,656戶，扣掉已決標及興建中約8萬戶；對照包租代管11萬6,390戶與租金補貼逾91.9萬戶，誰是蓋新房、誰是發錢補貼，一眼看穿。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "已決標及興建中約8萬戶社會住宅",
+        "kinetic_lines": [
+          {
+            "text": "直接興辦 126,656戶 - 決標興建中 ~80,000戶",
+            "highlight": "~80,000戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "包租代管 116,390戶 + 租金補貼 >919,000戶",
+            "highlight": ">919,000戶",
+            "highlight_color": "red"
+          },
+          {
+            "text": "新增目標: 130,000戶 → 30,000戶 (-77%)",
+            "highlight": "-77%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a dark matte calculator next to rolled residential blueprints on a minimalist desk, dramatic studio lighting, unbranded, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "遇到選務數字或網傳公文怎麼查？先上臺灣事實查核中心對照8大關鍵提問與破解假公文撇步，再到內政部不動產資訊平臺看300億元補貼問答，並緊盯全國統一登記平臺117年上線進度。",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "2024選舉查證筆記第三集：解讀社宅政績數字的關鍵知識 教你破解假公文小撇步",
+        "document_paragraphs": [
+          "2024選舉查證筆記第三集：解讀社宅政績數字的關鍵知識 教你破解假公文小撇步"
+        ],
+        "red_underline_quote": "解讀社宅政績數字的關鍵知識",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic over-the-shoulder shot of hands typing on a laptop checking public housing statistics on a clean monitor in a quiet home office, no readable text, no logos",
+        "wikimedia_query": "laptop office"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "租屋族申請補助更要懂得自保！包租代管扶植8年、件數暴增70倍，現在反而怕它太大；申請前務必核對申請資格、婚育加碼與房東節稅重點，看清常見漏洞，才不會莫名成了政策試錯的犧牲品。",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "「300億元中央擴大租金補貼專案」問與答",
+        "document_paragraphs": [
+          "「300億元中央擴大租金補貼專案」問與答"
+        ],
+        "red_underline_quote": "300億元中央擴大租金補貼專案",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a brass apartment key resting on an unsigned lease agreement and a pen on a clean table, shallow depth of field, unbranded, no text, no letters",
+        "wikimedia_query": "apartment key"
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我不站隊也不針對誰，只問一個最現實的問題：當制度允許用發錢補貼與現有租約衝高帳面，卻把直接興辦八年新增目標下修至3萬戶，究竟是想解決居住問題，還是隻想解決統計數字？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶",
+        "document_paragraphs": [],
+        "red_underline_quote": "由原規劃13萬戶下修至3萬戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic wide shot of unfinished concrete apartment buildings with tower cranes against an overcast twilight sky in Taiwan, cinematic moody lighting, no text, no logos",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "記住這件事：誰掌握定義權，誰就掌握把跳票寫成達標的權力！如果人民每次想看清房子到底蓋了幾間，都得自己查法條、拆新聞、拿計算機對帳，那這張漂亮的成績單，究竟是寫給租屋族看，還是寫給自己看的？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+        "document_paragraphs": [],
+        "red_underline_quote": "怎麼解讀選務的社宅政策數字",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic wide aerial view of dense urban apartment rooftops at dusk with scattered warm window lights and a lone street below, contemplative cinematic atmosphere, no text, no logos",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "L51",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "別以為只有單一陣營在玩文字算術！從總統大選公共議題查核那句只租不售21,528戶大部分是我蓋的，到時代力量質疑包租代管不等於社宅，每一任都搶著把民間舊屋媒合通通算成自己的成績！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "【社宅】柯文哲說「到今年8月只租不售的社會住宅總量是21,528戶，大部分是我蓋的」？",
+        "document_paragraphs": [
+          "【社宅】柯文哲說「到今年8月只租不售的社會住宅總量是21,528戶，大部分是我蓋的」？"
+        ],
+        "red_underline_quote": "只租不售的社會住宅總量是21,528戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked newsprint clippings and a red marker pen on a dark slate desk, moody overhead lighting, unbranded, no readable text, no letters",
+        "wikimedia_query": "newspaper"
+      },
+      {
+        "scene_id": "L52",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "當社會住宅推動聯盟、OURs都市改革組織與臺灣勞工陣線都要聯手拆帳，當106年起媒合加上單期補貼共65.1萬戶都能寫進政績報喜，下次再看見滿版居住正義支票時，你還敢不先查清成分就直接買單嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫",
+        "document_paragraphs": [],
+        "red_underline_quote": "包租代管、租金補貼合計達65.1萬戶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic cinematic wide shot of dense Taiwanese apartment buildings glowing softly at night under a deep indigo sky, quiet empty street below, no text, no logos",
+        "wikimedia_query": "cityscape"
+      }
+    ]
+  },
+  "short_video": {
+    "title": "沒完工也算社宅政績？發租金補貼竟幫房東護盤？ #社會住宅 #租金補貼 #獨角獸那麼叫",
+    "top_hook_line1": "沒完工也算社宅政績？",
+    "top_hook_line2": "租金補貼竟幫房東護盤！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "13萬",
+      "3萬",
+      "定義權"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些說租金補貼跟包租代管都算社宅政績的人，回答我！我不站隊也不針對個人，但臺灣事實查核中心早點出社宅數字有8大關鍵提問，你把沒完工的、還有別人租的房子全算進去，這到底是在蓋房還是在算總帳？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "city-skyline"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "我只是把公開數字排排站，怎麼越排越怪？社會住宅推動聯盟等民團指出，新版計畫把直接興辦八年新增目標從13萬戶下修到3萬戶，縮減約77%；國土署回應已興辦12萬6,656戶，其中已決標及興建中約8萬戶。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "原規劃13萬戶下修至3萬戶，等同縮減約77%",
+        "kinetic_lines": [
+          {
+            "text": "新版計畫把直接興辦八年新增目標從13萬戶下修到3萬",
+            "highlight": "13萬戶",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "縮減約77%",
+            "highlight": "77%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "國土署回應已興辦12萬6,656戶",
+            "highlight": "12萬",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "算數拿出來看才刺激！民團點出這3萬戶裡有2.5萬戶是蔡政府任內延續，等於算下來新規劃只剩五千戶；而且跨黨派都愛衝數字，過去柯文哲喊的21,528戶總量一樣被查核中心盯上，你告訴我，沒蓋好就先算政績合理嗎？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "時代力量質疑包租代管不等於社宅，國土署就搬出住宅法第19條說依法就是社宅！哈囉？豬肉能為了好賣改叫牛肉嗎？你把房東原本就有的房子拿來媒合，再加上逾91.9萬戶租金補貼，湊出百萬戶，誰掌握定義權就掌握數字嗎？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "時代力量質疑包租代管不等於社宅",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "國土署就搬出住宅法第19條說依法就是",
+            "highlight": "",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "難怪留言區直接炸鍋！你們每次只要被問到直接蓋太慢，就把青年、長者跟依法至少保留40%的弱勢家庭推出來當擋箭牌！別忘了300億元租金補貼還搭配房東節稅優惠，你發補貼給租客，到底是在減輕負擔還是幫房東護盤？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "更諷刺的是，住展雜誌揭露政府扶植8年的包租代管，件數暴增70倍養出超大二房東，現在反而怕它太大！你一邊把直接興辦砍掉，一邊靠補助與代管撐帳面，在租屋族苦等不到社宅時，到底是誰拿這套制度去吃香喝辣？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？",
+        "document_paragraphs": [
+          "二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？"
+        ],
+        "red_underline_quote": "扶植8年、件數暴增70倍",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S07",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把責任分工攤開看才精彩！民團痛批政見腰斬還要地方背鍋，畢竟現有數字裡地方就扛了5萬6,297戶，中央預計117年前還要拉著地方合辦1.8萬戶，連全國統一登記平臺都要拖到117年才上線，你們畫的大餅到底誰要吃？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "社宅政見「跳票再腰斬」：還要地方一起背鍋",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S08",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "你們一邊發新聞闢謠喊目標不變，一邊靠都更分回跟容積獎勵說未來三年再擠出約1萬戶婚育宅，連受暴婦幼的租屋需求都還在等解方，卻急著把百萬戶數字湊滿！別忘了房東節稅跟常見漏洞就擺在那裡，我就喜歡把這塊遮羞布撕下來放到檯面上講！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@netizen_tw_1",
+            "time": "1 小時前",
+            "text": "你們一邊發新聞闢謠喊目標不變",
+            "likes": 420
+          },
+          {
+            "user": "@netizen_tw_2",
+            "time": "2 小時前",
+            "text": "一邊靠都更分回跟容積獎勵說未來三年再擠出約1萬戶婚育宅",
+            "likes": 347
+          },
+          {
+            "user": "@netizen_tw_3",
+            "time": "3 小時前",
+            "text": "連受暴婦幼的租屋需求都還在等解方",
+            "likes": 274
+          },
+          {
+            "user": "@netizen_tw_4",
+            "time": "4 小時前",
+            "text": "卻急著把百萬戶數字湊滿",
+            "likes": 201
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      }
+    ]
+  },
+  "long_description": "沒完工也算社宅政績？發租金補貼到底幫誰護盤？8大提問拆解選務社宅數字怎麼算的？ 社會住宅 租金補貼 查核中心\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問？沒完工也算政績、發租金補貼反而幫房東護盤？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「假」、「縮水」、「護航」、「割韭菜」、「糊弄」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片討論之社會住宅興辦進度（含新建、規劃中與包租代管）、租金補貼、房價所得比、匯率購買力及吉尼係數（Gini），分別引用內政部、中央銀行、主計總處、財政部及《經濟學人》、OECD、IMF 等公開資料；不同機構之抽樣母體、稅務資料範圍與推估模型各有差異，應依原始發布口徑理解。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] Yahoo奇摩新聞（2026-08-07）：社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶 accessed:20261130\n  https://tw.news.yahoo.com/%E7%A4%BE%E5%AE%85%E8%93%8B%E4%B8%8D%E5%A4%A0-%E5%9C%8B%E5%9C%9F%E7%BD%B2-%E5%B7%B2%E8%88%88%E8%BE%A612-6%E8%90%AC%E6%88%B6-%E6%9C%AA%E4%BE%86%E4%B8%89%E5%B9%B4%E5%86%8D%E9%87%8B1%E8%90%AC%E6%88%B6-110911319.html\n• [S2] 三立新聞網（2024-06-28）：「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫 accessed:20261130\n  https://www.setn.com/news/1491091\n• [S3] 好房網News（2026-08-12）：弱勢家庭租屋難怎麼解？國土署揭社宅、包租代管與租補三軌並進 accessed:20261130\n  https://news.housefun.com.tw/news/article/552280487984.html\n• [S4] Yahoo奇摩新聞（2026-08-11）：國土署：包租代管社宅依法就是社宅 accessed:20261130\n  https://tw.news.yahoo.com/%E5%9C%8B%E5%9C%9F%E7%BD%B2-%E5%8C%85%E7%A7%9F%E4%BB%A3%E7%AE%A1%E7%A4%BE%E5%AE%85%E4%BE%9D%E6%B3%95%E5%B0%B1%E6%98%AF%E7%A4%BE%E5%AE%85-192537316.html\n• [S5] 臺灣事實查核中心（2023-09-28）：【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問 accessed:20261130\n  https://tfc-taiwan.org.tw\n• [S6] 臺灣事實查核中心（2023-11-14）：2024選舉查證筆記第三集：解讀社宅政績數字的關鍵知識 教你破解假公文小撇步 accessed:20261130\n  https://tfc-taiwan.org.tw\n• [S7] 臺灣事實查核中心（2025-01-22）：2024總統大選：公共議題查核 accessed:20261130\n  https://tfc-taiwan.org.tw\n• [S8] 臺灣事實查核中心（2024-01-02）：【社宅】柯文哲說「到今年8月只租不售的社會住宅總量是21,528戶，大部分是我蓋的」？ accessed:20261130\n  https://tfc-taiwan.org.tw\n• [S9] 住展雜誌（2026-11-25）：二房東大生意1／政府養大的「二房東」出事了！扶植8年、件數暴增70倍，為何現在反而怕它太大？ accessed:20261130\n  https://www.myhousing.com.tw\n• [S10] 自由時報（2026-08-08）：13萬變3萬！民團批社宅政見「跳票再腰斬」：還要地方一起背鍋 accessed:20261130\n  https://estate.ltn.com.tw\n• [S11] 蕃新聞（2026-08-17）：闢謠租補大幅縮水 內政部：照顧百萬租屋家庭目標不變 accessed:20261130\n  https://n.yam.com\n• [S12] 內政部不動產資訊平臺（2026-02-06）：「300億元中央擴大租金補貼專案」問與答 accessed:20261130\n  https://pip.moi.gov.tw\n• [S13] udn房地產（2026-03-12）：2年內新增招租3.7萬戶社宅內政部全國統一登記平臺117年上線| 房產新訊 accessed:20261130\n  https://house.udn.com\n• [S14] 未來城市＠天下（2026-06-22）：2026租屋補助全攻略：申請資格、婚育加碼、房東節稅重點與常見漏洞一次看 accessed:20261130\n  https://futurecity.cw.com.tw\n\n#社會住宅 #社宅政策 #租金補貼 #查核中心 #房東護盤 #獨角獸那麼叫\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《沒完工也算社宅政績？發租金補貼到底幫誰護盤？8大提問拆解選務社宅數字怎麼算的？ 社會住宅 租金補貼 查核中心》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] Yahoo奇摩新聞（2026-08-07）：社宅蓋不夠？國土署：已興辦12.6萬戶 未來三年再釋1萬戶 accessed:20261130\n  https://tw.news.yahoo.com/%E7%A4%BE%E5%AE%85%E8%93%8B%E4%B8%8D%E5%A4%A0-%E5%9C%8B%E5%9C%9F%E7%BD%B2-%E5%B7%B2%E8%88%88%E8%BE%A612-6%E8%90%AC%E6%88%B6-%E6%9C%AA%E4%BE%86%E4%B8%89%E5%B9%B4%E5%86%8D%E9%87%8B1%E8%90%AC%E6%88%B6-110911319.html\n• [S2] 三立新聞網（2024-06-28）：「租金補貼＋包租代管」核定逾65萬戶 國土署邁向賴清德百萬戶計畫 accessed:20261130\n  https://www.setn.com/news/1491091\n• [S3] 好房網News（2026-08-12）：弱勢家庭租屋難怎麼解？國土署揭社宅、包租代管與租補三軌並進 accessed:20261130\n  https://news.housefun.com.tw/news/article/552280487984.html\n• [S4] Yahoo奇摩新聞（2026-08-11）：國土署：包租代管社宅依法就是社宅 accessed:20261130\n  https://tw.news.yahoo.com/%E5%9C%8B%E5%9C%9F%E7%BD%B2-%E5%8C%85%E7%A7%9F%E4%BB%A3%E7%AE%A1%E7%A4%BE%E5%AE%85%E4%BE%9D%E6%B3%95%E5%B0%B1%E6%98%AF%E7%A4%BE%E5%AE%85-192537316.html\n• [S5] 臺灣事實查核中心（2023-09-28）：【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問 accessed:20261130\n  https://tfc-taiwan.org.tw\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

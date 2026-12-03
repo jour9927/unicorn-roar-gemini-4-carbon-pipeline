@@ -10,7 +10,12 @@ from typing import Any
 from rich.console import Console
 
 from unicorn_roar.composer.video_composer import compose_long_and_short_videos
-from unicorn_roar.config import RUNS_DIR
+from unicorn_roar.config import (
+    RUNS_DIR,
+    get_brand_runs_dir,
+    load_channel_profile,
+    set_active_brand,
+)
 from unicorn_roar.discovery.topic_radar import discover_and_select_topic
 from unicorn_roar.discovery.web_crawler import build_research_dossier
 from unicorn_roar.scriptwriter.generator import generate_episode_blueprint
@@ -55,13 +60,19 @@ def run_unattended_episode(
     manual_topic: str | None = None,
     scale_factor: float = 1.0,
     run_id: str | None = None,
+    brand: str = "unicorn_roar",
 ) -> dict[str, Any]:
     """Execute the full unattended 6-Act pipeline (~12-15m Long + ~2m Short)."""
+    bid = set_active_brand(brand)
+    profile = load_channel_profile(bid)
+    ch_name = profile["channel"]["name"]
+    ch_handle = profile["channel"]["handle"]
+
     rid = run_id or dt.datetime.now().strftime("ep_%Y%m%d_%H%M%S")
-    run_dir = RUNS_DIR / rid
+    run_dir = get_brand_runs_dir(bid) / rid
     run_dir.mkdir(parents=True, exist_ok=True)
 
-    console.rule(f"[bold yellow]獨角獸那麼叫 無人值守六幕長篇雙軌產線｜Run {rid}")
+    console.rule(f"[bold yellow]{ch_name} ({ch_handle}) 無人值守六幕長篇雙軌產線｜Run {rid}")
 
     # Phase 1: Autonomous Topic Radar
     console.print("[cyan][1/6] 自動巡檢公開議題與篩選最佳主題...")
@@ -135,6 +146,9 @@ def run_unattended_episode(
 
     summary = {
         "ok": True,
+        "brand": bid,
+        "channel_name": ch_name,
+        "channel_handle": ch_handle,
         "run_id": rid,
         "run_dir": str(run_dir),
         "selected_topic": winner.model_dump(),

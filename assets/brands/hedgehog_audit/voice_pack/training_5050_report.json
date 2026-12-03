@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "engine": "Fun-CosyVoice3-0.5B-2512 + HiFT 24kHz Harmonic Vocoder + Weight-Space 50/50 Flow Merge",
+  "fusion_ratio": {
+    "zhou_zhenyu_iPU0cse9sSE": 0.5,
+    "liu_birong_-a8gYaC-oVc": 0.5
+  },
+  "zero_htdemucs": true,
+  "zero_phase_vocoder": true,
+  "utterances_per_speaker": 50,
+  "flow_steps_per_speaker": 160,
+  "trainable_flow_params": 426144,
+  "zhou_flow_loss": [
+    0.5517,
+    0.5704
+  ],
+  "liu_flow_loss": [
+    0.5272,
+    0.5229
+  ],
+  "slerp_5050_cos_sim_zhou": 0.85,
+  "slerp_5050_cos_sim_liu": 0.85,
+  "calibrated_prompt_alpha": 0.5,
+  "calibrated_prompt_sim_zhou": 0.6443,
+  "calibrated_prompt_sim_liu": 0.6359,
+  "anchors_audit": [
+    {
+      "role": "hook_question",
+      "sr": 24000,
+      "duration_sec": 7.548,
+      "hnr_db": 3.05,
+      "centroid_hz": 1685.8,
+      "rolloff85_hz": 3032.6,
+      "sim_zhou": 0.6876,
+      "sim_liu": 0.6691
+    },
+    {
+      "role": "narrative_explain",
+      "sr": 24000,
+      "duration_sec": 8.04,
+      "hnr_db": 2.54,
+      "centroid_hz": 1397.1,
+      "rolloff85_hz": 2518.6,
+      "sim_zhou": 0.6461,
+      "sim_liu": 0.5786
+    },
+    {
+      "role": "satire_punch",
+      "sr": 24000,
+      "duration_sec": 10.032,
+      "hnr_db": 2.76,
+      "centroid_hz": 1791.2,
+      "rolloff85_hz": 3187.0,
+      "sim_zhou": 0.7271,
+      "sim_liu": 0.7049
+    },
+    {
+      "role": "short_energetic",
+      "sr": 24000,
+      "duration_sec": 9.156,
+      "hnr_db": 2.21,
+      "centroid_hz": 1694.9,
+      "rolloff85_hz": 3102.9,
+      "sim_zhou": 0.6361,
+      "sim_liu": 0.7188
+    }
+  ],
+  "smoke_test_44k_audit": {
+    "sr": 44100,
+    "duration_sec": 8.238,
+    "hnr_db": 2.92,
+    "centroid_hz": 1716.2,
+    "rolloff85_hz": 3056.6
+  },
+  "spk2info_file": "hedgehog_cosy3_spk2info.pt",
+  "flow_delta_file": "cosy3_flow_5050_delta.pt"
+}

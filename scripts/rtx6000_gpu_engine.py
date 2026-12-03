@@ -48,7 +48,7 @@ _SUB_ATOMIC_RE = re.compile(
     r"|CXS\s*33-1981"
     r"|QR\s*Code"
     r"|Omega-?3"
-    r"|(?:民國)?\d+(?:[.,~～\-/]\d+)*(?:\s*[%％]|年\d+月\d+日|年\d+月|月\d+日|年代|年|月|日|號|公升|毫升|公斤|公克|萬元|億元|千萬|百萬|萬|元|件|類|倍|份|成|歲|度|條|個|種|罐|瓶|家|款)?"
+    r"|(?:民國|第\s*)?\d[\d,]*(?:萬\d[\d,]*)?(?:[.~～\-/]\d+)*(?:\s*[%％]|年\d+月\d+日|年\d+月|月\d+日|年代|年|月|日|號|公升|毫升|公斤|公克|萬元|億元|千萬|百萬|萬戶|萬|元|件|類|倍|份|成|歲|度|條|項|款|個|種|罐|瓶|家|處|戶)?"
     r"|[A-Za-z][A-Za-z0-9\-._]*"
     r"|" + "|".join(re.escape(w) for w in sorted(_SUB_PROTECTED_COMPOUNDS, key=len, reverse=True)),
     re.IGNORECASE,
@@ -166,19 +166,66 @@ def _split_sub_recursive(clause: str, soft_max_vw: float, out: list[str]) -> Non
         _split_sub_recursive(rs, soft_max_vw, out)
 
 
-def split_subtitle_phrases(text: str, max_chars: int = 15) -> list[str]:
-    """Split Traditional Chinese narration at exact lexical/numeric boundaries (zero mid-word or mid-number cuts)."""
+def split_subtitle_phrases(
+    text: str,
+    max_chars: int = 18,
+    preserve_tone_punct: bool = True,
+    join_short_pairs: bool = True,
+) -> list[str]:
+    """Split Traditional Chinese narration into @unicorn-roar authentic subtitle cues (8,721-cue VTT laws)."""
     text = _to_zhtw(text)
     cleaned = re.sub(r"[「」『』《》【】]", "", text).strip()
-    raw_clauses = re.split(r"[，,。！？!?；;：:\n]+", cleaned)
-    soft_max_vw = float(max_chars) + 2.5
-    phrases: list[str] = []
-    for rc in raw_clauses:
-        rc = rc.strip(" —…")
+    cleaned = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "\u0007", cleaned)
+    tokens = [t.replace("\u0007", ",") for t in re.split(r"([，,。！？!?；;：:\n]+)", cleaned)]
+    soft_max_vw = float(max_chars) + 2.2
+
+    raw_items: list[tuple[str, str]] = []
+    i = 0
+    while i < len(tokens):
+        rc = tokens[i].strip(" —…")
+        sep = tokens[i + 1] if (i + 1) < len(tokens) else ""
+        i += 2
         if not rc:
             continue
-        _split_sub_recursive(rc, soft_max_vw, phrases)
-    return phrases or [cleaned[:max_chars]]
+        end_mark = ""
+        if preserve_tone_punct:
+            if "？" in sep or "?" in sep:
+                end_mark = "?"
+            elif "！" in sep or "!" in sep:
+                end_mark = "!"
+        sub_out: list[str] = []
+        _split_sub_recursive(rc, soft_max_vw, sub_out)
+        for idx_s, s_piece in enumerate(sub_out):
+            mark = end_mark if idx_s == len(sub_out) - 1 else ""
+            raw_items.append((s_piece + mark, sep))
+
+    if not raw_items:
+        return [cleaned[:max_chars]] if cleaned else []
+
+    if not join_short_pairs or max_chars <= 15:
+        return [x[0] for x in raw_items]
+
+    merged: list[str] = []
+    k = 0
+    pair_cap_vw = float(max_chars) + 1.8
+    while k < len(raw_items):
+        cur_txt, cur_sep = raw_items[k]
+        is_comma_like = not any(ch in cur_sep for ch in "。！？!?\n")
+        if (
+            is_comma_like
+            and not cur_txt.endswith(("?", "!"))
+            and (k + 1) < len(raw_items)
+            and _visual_cjk_width(cur_txt) <= 10.5
+        ):
+            nxt_txt, _ = raw_items[k + 1]
+            combined = f"{cur_txt} {nxt_txt}"
+            if _visual_cjk_width(combined) <= pair_cap_vw and _visual_cjk_width(nxt_txt) <= 11.5:
+                merged.append(combined)
+                k += 2
+                continue
+        merged.append(cur_txt)
+        k += 1
+    return merged
 
 
 def split_into_tts_clauses(text: str, target_max: int = 34) -> list[tuple[str, str]]:
@@ -303,11 +350,12 @@ def align_phrases_to_audio(
     rms = np.sqrt(np.mean(trimmed**2, axis=1) + 1e-12)
 
     def _spoken_wt(p: str) -> float:
-        norm = _normalize_for_tw_tts(p)
+        norm = _normalize_for_cosy_tts(p, use_pinyin_hotfix=False)
         sp = re.sub(r"[\s，,。！？!?；;：:、]", "", norm)
         eng = re.findall(r"[A-Za-z]+", sp)
+        eng_syl = sum(float(len(w)) if (w.isupper() and len(w) <= 5) else 1.4 for w in eng)
         cjk = re.sub(r"[A-Za-z]+", "", sp)
-        return max(1.5, float(len(cjk)) + 1.4 * len(eng))
+        return max(1.5, float(len(cjk)) + eng_syl)
 
     weights = np.array([_spoken_wt(p) for p in phrases], dtype=np.float64)
     cum_ratios = np.cumsum(weights) / np.sum(weights)
@@ -332,32 +380,33 @@ def align_phrases_to_audio(
     ]
 
 
-def _normalize_for_tw_tts(text: str) -> str:
-    """Self-contained Taiwan Mandarin TTS normalizer (digits/years/% -> Chinese words, `著->着`, `調合->調和`)."""
+def _normalize_shared_tts_core(text: str, extra_lexicon: list[tuple[str, str]]) -> str:
     import cn2an
-    from opencc import OpenCC
 
-    cc_tw2s = OpenCC("tw2s")
     zhu_words = (
         "顯著", "著名", "著作", "著稱", "著手", "著重", "著陸", "著落",
         "執著", "附著", "衣著", "著想", "著迷", "著急", "著火", "著涼",
     )
-    lexicon = [
-        ("調合油", "調和油"), ("調合", "調和"), ("過分", "過份"), ("垃圾", "樂色"),
-        ("角色", "腳色"), ("曝光", "鋪光"), ("CP值", "西批值"), ("QR Code", "Q R 扣"),
-        ("Omega-3", "歐米茄三"), ("Omega3", "歐米茄三"), ("omega-3", "歐米茄三"),
+    shared_lexicon = [
+        ("調合油", "調和油"), ("調合", "調和"), ("過分", "過份"), ("CP值", "C P值"),
+        ("Look at my eyes", ""), ("look at my eyes", ""),
+        ("Threads", "脆"), ("Omega-3", "歐米茄三"), ("Omega3", "歐米茄三"), ("omega-3", "歐米茄三"),
         ("CXS 33-1981標準", "三十三號標準"), ("CXS 33-1981規範", "三十三號規範"),
         ("CXS 33-1981", "三十三號規範"), ("CXS", "國際標準"),
         ("聯合國Codex", "聯合國食品法典"), ("國際Codex", "國際食品法典"),
         ("Codex標準", "國際法典標準"), ("Codex分級", "國際法典分級"),
         ("Codex規範", "國際法典規範"), ("Codex", "國際食品法典"),
         ("Yahoo奇摩", "雅虎奇摩"), ("Yahoo", "雅虎"),
-        ("UDN", "聯合新聞網"), ("TVBS", "T V B S "), ("CNA", "中央社"),
-        ("OECD", "經合組織"), ("IOC", "國際橄欖油理事會"), ("FDA", "食藥署"),
+        ("UDN", "聯合新聞網"), ("CNA", "中央社"),
+        ("OECD", "經合組織"), ("IMF", "國際貨幣基金"), ("WTO", "世貿組織"), ("PPP", "購買力平價"),
+        ("Gini係數", "吉尼係數"), ("Gini", "吉尼"), ("OURs都市改革組織", "都市改革組織"), ("OURs", "都市改革組織"),
+        ("日本JAS", "日本農林標準"), ("JAS", "日本農林標準"), ("IOC", "國際橄欖油理事會"), ("FDA", "食藥署"),
         ("100%", "百分之百"),
     ]
     out = re.sub(r"[（(][A-Za-z0-9\s,\-\./&]+[)）]", "", text.strip())
-    for src, dst in lexicon:
+    for src, dst in shared_lexicon:
+        out = out.replace(src, dst)
+    for src, dst in extra_lexicon:
         out = out.replace(src, dst)
 
     phs: dict[str, str] = {}
@@ -397,15 +446,127 @@ def _normalize_for_tw_tts(text: str) -> str:
     out = re.sub(r"[「」『』《》【】]", "", out)
     out = re.sub(r"[—…]+", "，", out)
     out = re.sub(r"[，,、；;：:]{2,}", "，", out)
+    return out
+
+
+def _normalize_for_cosy_tts(
+    text: str,
+    use_pinyin_hotfix: bool = True,
+    preserve_clause_comma: bool = False,
+) -> str:
+    """CosyVoice3 Qwen-BPE & native `[pinyin]` normalizer (zero F5 spaced acronyms or fake homophone chars)."""
+    from opencc import OpenCC
+
+    cc_tw2s = OpenCC("tw2s")
+    cosy_lexicon = [
+        ("C P值", "CP值"),
+        ("QR Code", "QR扣"),
+        ("硬拗", "硬凹"),
+        ("拗不過", "凹不過"),
+        ("強拗", "強凹"),
+    ]
+    pinyin_hotfixes = [
+        ("垃圾", "[l][è][s][è]"),
+        ("角色", "[j][iǎo]色"),
+        ("曝光", "[p][ù]光"),
+    ]
+    out = _normalize_shared_tts_core(text, cosy_lexicon)
+    pin_phs: dict[str, str] = {}
+    if use_pinyin_hotfix:
+        for idx, (src_w, dst_pin) in enumerate(pinyin_hotfixes):
+            if src_w in out:
+                ph = f"__CPIN{idx}__"
+                pin_phs[ph] = dst_pin
+                out = out.replace(src_w, ph)
+    out = cc_tw2s.convert(out)
+    out = (
+        out.replace("还是隻", "还是只")
+        .replace("隻是", "只是")
+        .replace("隻有", "只有")
+        .replace("隻能", "只能")
+        .replace("什幺", "什么")
+        .replace("怎幺", "怎么")
+        .replace("那幺", "那么")
+        .replace("这幺", "这么")
+    )
+    for ph, dst_pin in pin_phs.items():
+        out = out.replace(ph, dst_pin)
+    out = re.sub(r"\s+", " ", out).strip()
+    out = out.replace("?", "？").replace("!", "！")
+    if preserve_clause_comma:
+        if out and out[-1] not in "。！？，；":
+            out += "。"
+        return out
+    out = out.rstrip("，,、；;：:")
+    if out and out[-1] not in "。！？":
+        out += "。"
+    return out
+
+
+def _normalize_for_tw_tts(text: str) -> str:
+    """Legacy F5-TTS normalizer (`rjieba` + `pypinyin` workarounds)."""
+    from opencc import OpenCC
+
+    cc_tw2s = OpenCC("tw2s")
+    f5_lexicon = [
+        ("硬拗", "硬凹"), ("拗不過", "凹不過"), ("強拗", "強凹"),
+        ("垃圾", "樂色"), ("角色", "腳色"), ("曝光", "鋪光"),
+        ("CP值", "西批值"), ("C P值", "西批值"), ("QR Code", "Q R 扣"),
+        ("TVBS", "T V B S "), ("KPI", " K P I "), ("SOP", " S O P "),
+        ("GDP", " G D P "), ("CPI", " C P I "), ("CNS", " C N S "), ("APP", " A P P "),
+    ]
+    out = _normalize_shared_tts_core(text, f5_lexicon)
     out = cc_tw2s.convert(out)
     out = re.sub(r"\s+", " ", out).strip()
+    out = out.rstrip("，,、；;：:")
     if out and out[-1] not in "。！？!?":
         out += "。"
     return out
 
 
+def split_into_cosy_sentences(raw_zhtw: str) -> list[str]:
+    """Split narration for `Fun-CosyVoice3` ONLY on true sentence-ending punctuation (`。！？；`).
+
+    - NEVER chops standard (<110 char) sentences mid-clause at commas `，` and NEVER turns commas into periods!
+    - Preserves CosyVoice3's natural internal comma pitch-suspension & cross-clause prosody.
+    """
+    raw_zhtw = _to_zhtw(raw_zhtw).strip()
+    parts = [p.strip() for p in re.split(r"(?<=[。！？!?；;])", raw_zhtw) if p.strip()]
+    if not parts:
+        return [raw_zhtw] if raw_zhtw else []
+
+    merged: list[str] = []
+    buf = ""
+    for p in parts:
+        cand = buf + p
+        if len(cand) >= 14 or len(cand) > 85:
+            merged.append(cand)
+            buf = ""
+        else:
+            buf = cand
+    if buf:
+        if merged and len(merged[-1]) + len(buf) <= 88:
+            merged[-1] += buf
+        else:
+            merged.append(buf)
+
+    out: list[str] = []
+    for sent in merged:
+        # Only split extreme >110-char run-ons at a midpoint comma, keeping the trailing `，` intact!
+        if len(sent) > 110 and "，" in sent:
+            commas = [m.start() for m in re.finditer("，", sent)]
+            mid = len(sent) // 2
+            best_c = min(commas, key=lambda pos: abs(pos - mid))
+            if 24 <= best_c <= len(sent) - 24:
+                out.append(sent[: best_c + 1])
+                out.append(sent[best_c + 1 :].strip())
+                continue
+        out.append(sent)
+    return out
+
+
 def split_into_full_sentences(raw_zhtw: str) -> list[str]:
-    """Split scene text ONLY on full sentence endings (`。！？!?`) when >= 22 chars for continuous natural prosody!"""
+    """Split scene narration into 22-58 char spoken sentences so F5-TTS duration predictor never collapses short words."""
     raw_zhtw = _to_zhtw(raw_zhtw).strip()
     parts = re.split(r"(?<=[。！？!?])", raw_zhtw)
     merged: list[str] = []
@@ -421,35 +582,78 @@ def split_into_full_sentences(raw_zhtw: str) -> list[str]:
         else:
             buf = cand
     if buf:
-        if merged and len(buf) < 12:
+        if merged and len(buf) < 16:
             merged[-1] += buf
         else:
             merged.append(buf)
-    return merged or [raw_zhtw]
+
+    balanced: list[str] = []
+    for sent in (merged or [raw_zhtw]):
+        if len(sent) > 58 and "，" in sent:
+            commas = [m.start() for m in re.finditer("，", sent)]
+            mid = len(sent) // 2
+            best_c = min(commas, key=lambda pos: abs(pos - mid))
+            if 18 <= best_c <= len(sent) - 18:
+                balanced.append(sent[: best_c + 1])
+                balanced.append(sent[best_c + 1 :].strip())
+                continue
+        balanced.append(sent)
+    return balanced
 
 
-def _trim_edge_silence_only(wav: np.ndarray, sr: int) -> np.ndarray:
-    """Trim ONLY leading/trailing dead air (< -42 dBFS), NEVER chopping natural consonants inside sentences!"""
+def _trim_edge_silence_only(wav: np.ndarray, sr: int, strip_onset_bleed: bool = True) -> np.ndarray:
+    """Trim leading/trailing dead air AND strip any F5-TTS reference-boundary onset filler blip (`呃`)."""
     if wav.ndim > 1:
         wav = wav.mean(axis=1)
     w = wav.astype(np.float32)
-    win = int(0.015 * sr)
+    win = int(0.012 * sr)
     n_w = len(w) // win
-    if n_w < 6:
+    if n_w < 8:
         return w
     rms = np.sqrt(np.mean(w[: n_w * win].reshape(n_w, win) ** 2, axis=1) + 1e-12)
-    thresh = max(0.0028, float(np.percentile(rms, 75)) * 0.038)
+    p75 = float(np.percentile(rms, 75))
+    thresh = max(0.0028, p75 * 0.042)
     act = np.where(rms > thresh)[0]
     if len(act) == 0:
         return w
-    s0 = max(0, (int(act[0]) - 2) * win)
+
+    first_idx = int(act[0])
+    # Detect & strip short (<96ms = 8 frames) reference vowel-bleed island followed by >=36ms dip at start
+    if strip_onset_bleed and n_w > first_idx + 14:
+        j = first_idx
+        while j < min(n_w, first_idx + 9) and rms[j] > thresh * 1.15:
+            j += 1
+        island_wins = j - first_idx
+        if 1 <= island_wins <= 7:
+            dip_slice = rms[j : min(n_w, j + 5)]
+            rest_slice = rms[min(n_w - 1, j + 3) : min(n_w, j + 20)]
+            if len(dip_slice) >= 3 and len(rest_slice) >= 4:
+                if float(np.min(dip_slice)) < p75 * 0.14 and float(np.max(rest_slice)) > p75 * 0.45:
+                    next_act = np.where(rms[j + 2 :] > thresh * 1.25)[0]
+                    if len(next_act) > 0:
+                        first_idx = j + 2 + int(next_act[0])
+
+    s0 = max(0, (first_idx - 1) * win)
     s1 = min(len(w), (int(act[-1]) + 3) * win)
-    return w[s0:s1]
+    trimmed = w[s0:s1].copy()
+    fade_in = min(int(0.008 * sr), len(trimmed) // 8)
+    fade_out = min(int(0.012 * sr), len(trimmed) // 8)
+    if fade_in > 4:
+        trimmed[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
+    if fade_out > 4:
+        trimmed[-fade_out:] *= np.linspace(1.0, 0.0, fade_out, dtype=np.float32)
+    return trimmed
 
 
-def master_narration_audio(wav: np.ndarray, sr: int, target_lufs: float = -12.9) -> np.ndarray:
-    """Master natural unchopped cloned voice to `-13.0 LUFS` broadcast loudness."""
-    wav = _trim_edge_silence_only(wav, sr)
+def master_narration_audio(
+    wav: np.ndarray,
+    sr: int,
+    target_lufs: float = -13.0,
+    trim_edges: bool = True,
+) -> np.ndarray:
+    """Master natural unchopped cloned voice to `-13.0 LUFS` broadcast loudness without shifting timestamps."""
+    if trim_edges:
+        wav = _trim_edge_silence_only(wav, sr)
     try:
         import pyloudnorm as pyln
 
@@ -460,12 +664,12 @@ def master_narration_audio(wav: np.ndarray, sr: int, target_lufs: float = -12.9)
             wav = wav * float(10.0 ** (gain_db / 20.0))
     except Exception:
         rms = float(np.sqrt(np.mean(wav**2)) + 1e-9)
-        wav = wav * (0.22 / rms)
+        wav = wav * (0.215 / rms)
 
     abs_w = np.abs(wav)
-    knee = 0.78
+    knee = 0.86
     over = np.maximum(0.0, abs_w - knee)
-    compressed = np.where(abs_w > knee, knee + 0.15 * np.tanh(over / 0.15), abs_w)
+    compressed = np.where(abs_w > knee, knee + 0.12 * np.tanh(over / 0.12), abs_w)
     wav = np.sign(wav) * compressed
     return wav.astype(np.float32)
 
@@ -707,10 +911,92 @@ def task_llm_generate(req_path: Path, out_path: Path) -> None:
     torch.cuda.empty_cache()
 
 
+def _try_load_cosy3_hybrid_engine(pack_dir: Path, device: str, manifest: dict | None = None):
+    """Load Fun-CosyVoice3-0.5B-2512 + 50:50 Flow adapter + 4-role SLERP spk2info when available."""
+    import os as _os
+    import sys as _sys
+    import torch
+    import torchaudio as _ta
+
+    spk_pt = pack_dir / "hedgehog_cosy3_spk2info.pt"
+    if not spk_pt.exists():
+        return None
+    cosy_repo = Path(_os.environ.get("COSYVOICE_REPO", "cosyvoice_repo"))
+    cosy_model_dir = Path(_os.environ.get("COSYVOICE_MODEL_DIR", "Fun-CosyVoice3-0.5B-2512"))
+    repo_root = Path(__file__).resolve().parents[1]
+    if not cosy_repo.is_absolute() and not cosy_repo.exists():
+        cosy_repo = repo_root / cosy_repo
+    if not cosy_model_dir.is_absolute() and not cosy_model_dir.exists():
+        cosy_model_dir = repo_root / cosy_model_dir
+    if not (cosy_repo / "cosyvoice/cli/cosyvoice.py").exists() or not (cosy_model_dir / "hift.pt").exists():
+        return None
+
+    def _safe_load(uri, frame_offset=0, num_frames=-1, normalize=True, channels_first=True, format=None, buffer_size=4096, backend=None):
+        frames = num_frames if (num_frames is not None and num_frames > 0) else -1
+        data, sr_v = sf.read(str(uri), start=frame_offset, frames=frames, dtype="float32", always_2d=True)
+        arr = data.T.copy() if channels_first else data.copy()
+        return torch.from_numpy(arr), int(sr_v)
+
+    _ta.load = _safe_load
+    for p_add in (str(cosy_repo), str(cosy_repo / "third_party/Matcha-TTS")):
+        if p_add not in _sys.path:
+            _sys.path.insert(0, p_add)
+    from cosyvoice.cli.cosyvoice import AutoModel
+
+    cosy = AutoModel(model_dir=str(cosy_model_dir), fp16=False)
+    rl_pt = cosy_model_dir / "llm.rl.pt"
+    if rl_pt.exists():
+        target_dev = cosy.frontend.device if hasattr(cosy, "frontend") else device
+        cosy.model.llm.load_state_dict(torch.load(str(rl_pt), map_location=target_dev, weights_only=False), strict=True)
+        cosy.model.llm.eval()
+    orig_dec_fwd = cosy.model.flow.decoder.forward
+
+    def _hi_res_dec_fwd(mu, mask, n_timesteps=10, temperature=1.0, spks=None, cond=None, streaming=False):
+        return orig_dec_fwd(mu=mu, mask=mask, n_timesteps=16, temperature=1.0, spks=spks, cond=cond, streaming=streaming)
+
+    cosy.model.flow.decoder.forward = _hi_res_dec_fwd
+
+    flow_delta = pack_dir / "cosy3_flow_5050_delta.pt"
+    if flow_delta.exists():
+        d_sd = torch.load(str(flow_delta), map_location="cpu", weights_only=False)
+        with torch.no_grad():
+            for name, p in cosy.model.flow.named_parameters():
+                if name in d_sd:
+                    p.add_(d_sd[name].to(device=p.device, dtype=p.dtype))
+    cosy.model.flow.eval()
+
+    spk_blob = torch.load(str(spk_pt), map_location=cosy.frontend.device, weights_only=False)
+    is_cosy3 = bool(spk_blob.get("is_cosy3", (cosy_model_dir / "cosyvoice3.yaml").exists()))
+    for spk_key, raw_dict in spk_blob.items():
+        if isinstance(raw_dict, dict) and spk_key.startswith("hedgehog_5050"):
+            cosy.frontend.spk2info[spk_key] = {
+                k: (v.to(cosy.frontend.device) if hasattr(v, "to") else v)
+                for k, v in raw_dict.items()
+            }
+
+    # Backfill role-conditioned `hedgehog_5050:{role}` entries from clean studio anchors if missing in older spk2info
+    base_info = cosy.frontend.spk2info.get("hedgehog_5050")
+    if base_info is not None and manifest and manifest.get("anchors"):
+        e_llm = base_info["llm_embedding"]
+        e_flow = base_info["flow_embedding"]
+        for anc in manifest["anchors"]:
+            role_name = anc.get("role", "")
+            role_key = f"hedgehog_5050:{role_name}"
+            anc_wav = pack_dir / anc.get("file", "")
+            if role_name and role_key not in cosy.frontend.spk2info and anc_wav.exists():
+                raw_anc_txt = anc.get("text_zhtw") or anc.get("text") or ""
+                norm_anc = _normalize_for_cosy_tts(raw_anc_txt, use_pinyin_hotfix=False)
+                p_txt = f"You are a helpful assistant.<|endofprompt|>{norm_anc}" if is_cosy3 else norm_anc
+                cosy.add_zero_shot_spk(p_txt, str(anc_wav), role_key)
+                cosy.frontend.spk2info[role_key]["llm_embedding"] = e_llm
+                cosy.frontend.spk2info[role_key]["flow_embedding"] = e_flow
+
+    return cosy
+
+
 def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
     import os
     import torch
-    from f5_tts.api import F5TTS
 
     os.environ["PYTHONHASHSEED"] = "2026"
     req = json.loads(req_path.read_text(encoding="utf-8"))
@@ -719,8 +1005,37 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
     anchors_by_role = {a["role"]: a for a in manifest["anchors"]}
     default_anchor = manifest["anchors"][0]
 
-    device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
-    tts = F5TTS(model="F5TTS_v1_Base", device=device)
+    requires_cosy3 = (pack_dir / "hedgehog_cosy3_spk2info.pt").exists() and not bool(req.get("allow_f5_fallback", False))
+    if torch.cuda.is_available():
+        free_gib = torch.cuda.mem_get_info(0)[0] / (1024**3)
+        min_vram = 3.2 if requires_cosy3 else 2.2
+        if free_gib >= min_vram:
+            device = "cuda"
+        else:
+            print(
+                f"[VRAM GUARD] {free_gib:.2f} GiB free on CUDA (< {min_vram:.1f} GiB needed); "
+                f"falling back to CPU to protect sibling GPU sessions.",
+                flush=True,
+            )
+            os.environ["CUDA_VISIBLE_DEVICES"] = ""
+            device = "cpu"
+    elif torch.backends.mps.is_available():
+        device = "mps"
+    else:
+        device = "cpu"
+    cosy = _try_load_cosy3_hybrid_engine(pack_dir, device, manifest=manifest)
+    if cosy is None and requires_cosy3:
+        raise RuntimeError(
+            f"CosyVoice3 voice pack detected at {pack_dir}, but Fun-CosyVoice3 runtime is unavailable on device={device}. "
+            f"Refusing to silently degrade to vanilla F5-TTS!"
+        )
+
+    active_engine = "cosyvoice3_5050" if cosy is not None else "f5_tts"
+    tts = None
+    if cosy is None:
+        from f5_tts.api import F5TTS
+
+        tts = F5TTS(model="F5TTS_v1_Base", device=device)
     os.environ["PYTHONHASHSEED"] = "2026"
 
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -732,52 +1047,112 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
         meta_json_path = out_dir / f"{seg_id}.meta.json"
         if final_wav_path.exists() and meta_json_path.exists():
             try:
-                results.append(json.loads(meta_json_path.read_text(encoding="utf-8")))
-                continue
+                cached_meta = json.loads(meta_json_path.read_text(encoding="utf-8"))
+                if cached_meta.get("engine") == active_engine:
+                    results.append(cached_meta)
+                    continue
             except Exception:
                 pass
 
         raw_text = _to_zhtw(item["text"].strip())
         role = item.get("voice_style", "narrative_explain")
-        speed = float(item.get("speed", 1.01))
-        max_chars = int(item.get("max_chars_per_line", 15))
+        speed = float(item.get("speed", 0.96))
+        max_chars = int(item.get("max_chars_per_line", 18))
+        is_short = bool(item.get("is_short", False))
         anchor = anchors_by_role.get(role, default_anchor)
+        # Never use rising-question `hook_question` style on purely declarative sentences
+        if anchor["role"] == "hook_question" and "？" not in raw_text and "?" not in raw_text:
+            fallback_role = "satire_punch" if ("！" in raw_text or "!" in raw_text) else "narrative_explain"
+            anchor = anchors_by_role.get(fallback_role, default_anchor)
+        effective_role = anchor["role"]
+        ref_txt_clean = anchor["text"].strip()
 
-        sentences_zhtw = split_into_full_sentences(raw_text)
+        sentences_zhtw = (
+            split_into_cosy_sentences(raw_text)
+            if cosy is not None
+            else split_into_full_sentences(raw_text)
+        )
         sent_wavs: list[np.ndarray] = []
         subs: list[dict] = []
         cursor_sec = 0.0
         sr = 24000
-        nfe = 32 if device == "cuda" else 18
+        nfe = 32 if device == "cuda" else 16
 
         for c_i, sent_zhtw in enumerate(sentences_zhtw):
-            norm_tts_txt = _normalize_for_tw_tts(sent_zhtw)
-            raw_wav_path = out_dir / f"{seg_id}_s{c_i}_raw.wav"
-            wav_c, sr_c, _ = tts.infer(
-                ref_file=str(pack_dir / anchor["file"]),
-                ref_text=anchor["text"],
-                gen_text=norm_tts_txt,
-                file_wave=str(raw_wav_path),
-                nfe_step=nfe,
-                cfg_strength=2.0,
-                sway_sampling_coef=-1.0,
-                speed=1.0,
-                cross_fade_duration=0.12,
-                seed=2026 + idx * 10 + c_i,
-                remove_silence=False,
-            )
-            os.environ["PYTHONHASHSEED"] = "2026"
-            raw_wav_path.unlink(missing_ok=True)
-            sr = int(sr_c)
-            trimmed_c = _trim_edge_silence_only(np.asarray(wav_c, dtype=np.float32), sr)
+            if cosy is not None:
+                is_comma_clause = sent_zhtw.endswith(("，", ","))
+                norm_tts_txt = _normalize_for_cosy_tts(
+                    sent_zhtw,
+                    use_pinyin_hotfix=True,
+                    preserve_clause_comma=is_comma_clause,
+                )
+                torch.manual_seed(2026 + idx * 10 + c_i)
+                # Native 1.0x frame rate on Long (zero mel-interpolation); crisp 1.03x on Shorts
+                cosy_speed = float(item["cosy_speed"]) if "cosy_speed" in item else (1.03 if is_short else 1.0)
+                spk_key = f"hedgehog_5050:{effective_role}"
+                if spk_key not in cosy.frontend.spk2info:
+                    spk_key = "hedgehog_5050"
+                pieces = [
+                    ch["tts_speech"].squeeze().detach().cpu().numpy()
+                    for ch in cosy.inference_zero_shot(
+                        norm_tts_txt,
+                        "",
+                        "",
+                        zero_shot_spk_id=spk_key,
+                        stream=False,
+                        speed=cosy_speed,
+                        text_frontend=False,
+                    )
+                ]
+                wav_c = np.concatenate(pieces) if len(pieces) > 1 else pieces[0]
+                sr = int(cosy.sample_rate)
+                cut_c = tight_cut_breaths(np.asarray(wav_c, dtype=np.float32), sr)
+                trimmed_c = _trim_edge_silence_only(cut_c, sr, strip_onset_bleed=False)
+            else:
+                norm_tts_txt = _normalize_for_tw_tts(sent_zhtw)
+                raw_wav_path = out_dir / f"{seg_id}_s{c_i}_raw.wav"
+                wav_c, sr_c, _ = tts.infer(
+                    ref_file=str(pack_dir / anchor["file"]),
+                    ref_text=ref_txt_clean,
+                    gen_text=norm_tts_txt,
+                    file_wave=str(raw_wav_path),
+                    nfe_step=nfe,
+                    cfg_strength=2.0,
+                    sway_sampling_coef=-1.0,
+                    speed=speed,
+                    cross_fade_duration=0.12,
+                    seed=2026 + idx * 10 + c_i,
+                    remove_silence=False,
+                )
+                os.environ["PYTHONHASHSEED"] = "2026"
+                raw_wav_path.unlink(missing_ok=True)
+                sr = int(sr_c)
+                trimmed_c = _trim_edge_silence_only(np.asarray(wav_c, dtype=np.float32), sr, strip_onset_bleed=True)
 
-            gap_sec = 0.14 if c_i < len(sentences_zhtw) - 1 else 0.04
+            # Punctuation-aware natural human breathing matching @unicorn-roar 43-video pause distribution!
+            if c_i < len(sentences_zhtw) - 1:
+                if sent_zhtw.endswith(("？", "?", "！", "!")):
+                    gap_sec = 0.14 if is_short else 0.22
+                elif sent_zhtw.endswith(("，", ",", "；", ";")):
+                    gap_sec = 0.08 if is_short else 0.11
+                else:
+                    gap_sec = 0.11 if is_short else 0.16
+            else:
+                gap_sec = 0.04
+
             full_c = np.concatenate([trimmed_c, np.zeros(int(gap_sec * sr), dtype=np.float32)])
             c_dur = len(full_c) / float(sr)
 
-            # Display original clean zh-TW text (with crisp digits like 100%, 580公升) on screen!
-            c_phrases = split_subtitle_phrases(sent_zhtw, max_chars=max_chars)
-            c_subs = align_phrases_to_audio(full_c, sr, c_phrases)
+            # Align clean zh-TW subtitle phrases strictly onto `trimmed_c` speech samples, then extend final cue across gap!
+            c_phrases = split_subtitle_phrases(
+                sent_zhtw,
+                max_chars=max_chars,
+                preserve_tone_punct=True,
+                join_short_pairs=not is_short,
+            )
+            c_subs = align_phrases_to_audio(trimmed_c, sr, c_phrases)
+            if c_subs:
+                c_subs[-1]["end"] = round(c_dur, 3)
             for s_item in c_subs:
                 subs.append(
                     {
@@ -790,9 +1165,9 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
             cursor_sec += c_dur
 
         combined_wav = np.concatenate(sent_wavs) if sent_wavs else np.zeros(sr, dtype=np.float32)
-        mastered = master_narration_audio(combined_wav, sr, target_lufs=-12.9)
+        # `master_narration_audio` locks integrated `-13.0 LUFS` linearly without AGC pumping or timestamp shift!
+        mastered = master_narration_audio(combined_wav, sr, target_lufs=-13.0, trim_edges=False)
 
-        # Ensure 0.000s visual gap between consecutive subtitle cues so pills never flicker!
         total_dur = round(len(mastered) / float(sr), 3)
         for s_idx in range(len(subs) - 1):
             subs[s_idx]["end"] = subs[s_idx + 1]["start"]
@@ -801,8 +1176,26 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
 
         tmp_24k = out_dir / f"{seg_id}_24k.wav"
         sf.write(str(tmp_24k), mastered, sr, subtype="PCM_16")
+        if cosy is not None:
+            # Clean CosyVoice3 HiFT 24k->44.1k broadcast chain: linear -13 LUFS + natural 50:50 baritone studio condenser presence shelf
+            af_filter = "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=0.8,equalizer=f=2800:t=q:w=0.9:g=3.2,treble=g=4.5:f=3800,alimiter=limit=0.891:level=false"
+        else:
+            # Legacy F5-TTS + Demucs vocal presence EQ (~1605Hz centroid)
+            af_filter = "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=1.1,treble=g=2.1:f=3800,loudnorm=I=-13.0:TP=-1.5:LRA=4.2"
         subprocess.run(
-            ["ffmpeg", "-y", "-i", str(tmp_24k), "-ar", "44100", "-ac", "2", str(final_wav_path)],
+            [
+                "ffmpeg",
+                "-y",
+                "-i",
+                str(tmp_24k),
+                "-af",
+                af_filter,
+                "-ar",
+                "44100",
+                "-ac",
+                "2",
+                str(final_wav_path),
+            ],
             check=True,
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
@@ -811,16 +1204,17 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
 
         seg_meta = {
             "id": seg_id,
+            "engine": active_engine,
             "file": final_wav_path.name,
             "duration": total_dur,
-            "voice_style": anchor["role"],
+            "voice_style": effective_role,
             "subtitles": subs,
         }
         meta_json_path.write_text(json.dumps(seg_meta, ensure_ascii=False, indent=2), encoding="utf-8")
         results.append(seg_meta)
         if idx % 5 == 0 or idx == total:
             print(
-                f"[TTS {idx}/{total}] {seg_id} dur={total_dur}s sents={len(sentences_zhtw)} cues={len(subs)}",
+                f"[TTS:{active_engine} {idx}/{total}] {seg_id} style={effective_role} dur={total_dur}s sents={len(sentences_zhtw)} cues={len(subs)}",
                 flush=True,
             )
 
@@ -828,10 +1222,19 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
     if not res_out_file.is_absolute():
         res_out_file = out_dir / res_out_file
     res_out_file.write_text(
-        json.dumps({"ok": True, "device": device, "segments": results}, ensure_ascii=False, indent=2),
+        json.dumps(
+            {
+                "ok": True,
+                "device": device,
+                "engine": active_engine,
+                "segments": results,
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
         encoding="utf-8",
     )
-    del tts
+    del tts, cosy
     gc.collect()
     if torch.cuda.is_available():
         torch.cuda.empty_cache()
@@ -844,14 +1247,20 @@ def task_generate_images(req_path: Path, out_dir: Path) -> None:
 
     req = json.loads(req_path.read_text(encoding="utf-8"))
     base_id = "stabilityai/stable-diffusion-xl-base-1.0"
+    if not torch.cuda.is_available():
+        raise RuntimeError("CUDA unavailable for local SDXL image generation.")
     free_gib = torch.cuda.mem_get_info(0)[0] / (1024**3)
+    if free_gib < 2.2:
+        raise RuntimeError(f"Insufficient free CUDA VRAM ({free_gib:.2f} GiB < 2.2 GiB) for safe SDXL offload.")
     pipe = StableDiffusionXLPipeline.from_pretrained(
         base_id, torch_dtype=torch.float16, variant="fp16"
     )
     if free_gib >= 9.0:
         pipe = pipe.to("cuda")
-    else:
+    elif free_gib >= 5.0:
         pipe.enable_model_cpu_offload()
+    else:
+        pipe.enable_sequential_cpu_offload()
     pipe.scheduler = EulerDiscreteScheduler.from_config(pipe.scheduler.config)
     if hasattr(pipe, "vae") and hasattr(pipe.vae, "enable_slicing"):
         pipe.vae.enable_slicing()

@@ -164,3 +164,537 @@ def test_linguistic_subtitle_segmenter_no_broken_words() -> None:
         assert not cue.startswith("026")
         assert not cue.startswith("760")
         assert not cue.endswith("Code")
+
+
+def test_v4_five_pillar_topic_radar_and_local_run_dedup(tmp_path: Path) -> None:
+    import json
+    from unicorn_roar.discovery import topic_radar as tr
+
+    assert len(tr.ALL_PILLARS) == 5
+    assert "macro_housing_policy" in tr.ALL_PILLARS
+
+    existing = tr._load_existing_channel_titles()
+    assert len(existing) >= 250
+
+    # Simulate a local run directory where olive oil (`橄欖油/調合油`) was already produced
+    ep_dir = tmp_path / "ep_prev_olive"
+    ep_dir.mkdir(parents=True)
+    (ep_dir / "03_episode_blueprint.json").write_text(
+        json.dumps(
+            {
+                "topic": "瓶身寫義大利橄欖油，翻過來竟是調合油？特級初榨跟精煉果渣油價差數倍，食藥署品名規範到底在護誰？",
+                "long_video": {"title": "瓶身寫義大利橄欖油，翻過來竟是調合油？"},
+                "short_video": {"title": "加一點橄欖油就能叫橄欖調合油？"},
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    local_topics = tr._load_local_produced_topics(runs_dir=tmp_path)
+    assert any("橄欖油" in t for t in local_topics)
+
+    # Monkeypatch network calls for deterministic fast unit test of dedup & 5-pillar ranking
+    orig_gnews = tr.crawl_google_news_tw
+    orig_yahoo = tr.crawl_yahoo_tw_news_fulltext
+    try:
+        tr.crawl_google_news_tw = lambda q, max_items=5: [
+            {"title": f"{q[:12]} 引發標示與制度爭議 食藥署回應", "excerpt": "食藥署 主計總處 內政部 標示 法規"}
+        ]
+        tr.crawl_yahoo_tw_news_fulltext = lambda q, max_items=4: []
+
+        winner_food, cands_food = tr.discover_and_select_topic(
+            pillar_filter="food_labeling",
+            runs_dir=tmp_path,
+        )
+        assert len(cands_food) >= 6
+        # Previously produced olive oil seed must be heavily penalized and NOT win #1 again
+        assert "義大利橄欖油" not in winner_food.proposed_title
+
+        winner_macro, cands_macro = tr.discover_and_select_topic(
+            pillar_filter="macro_housing_policy",
+            runs_dir=tmp_path,
+        )
+        assert winner_macro.pillar == "macro_housing_policy"
+        assert len(cands_macro) >= 4
+    finally:
+        tr.crawl_google_news_tw = orig_gnews
+        tr.crawl_yahoo_tw_news_fulltext = orig_yahoo
+
+
+def test_spoken_legal_guardrails_and_distilled_shield_gems() -> None:
+    from unicorn_roar.discovery.web_crawler import ResearchDossier
+    from unicorn_roar.scriptwriter.generator import enforce_spoken_legal_guardrails
+
+    pb = load_distilled_playbook()
+    shield_gems = pb["rhetorical_gems"].get("法律避險與雙假設留白", [])
+    assert len(shield_gems) >= 10
+    macro_exs = retrieve_act_exemplars(pb, "macro_housing_policy", SIX_ACT_SCHEMA[0]["act_id"])
+    assert len(macro_exs) == 2
+
+    # Case 1: No judicial indictment in dossier -> strip unhedged criminal/fraud accusations
+    civil_dossier = ResearchDossier(
+        topic="手搖飲厚乳標示爭議",
+        category="food_labeling",
+        crawled_at="2026-11-30T00:00:00",
+        search_queries=["手搖飲 乳品 標示"],
+        citations=[
+            SourceCitation(
+                source_id="S1",
+                publisher="中央社 CNA",
+                title="連鎖手搖飲乳品標示新制上路 須揭露乳源種類",
+                url="https://www.cna.com.tw/example",
+                published_date="2026-11-01",
+                accessed_date="20261130",
+                excerpt="食藥署公告現場調製飲料應標示鮮乳或奶精。",
+                paragraphs=["食藥署公告現場調製飲料應明確標示使用鮮乳、保久乳或奶精粉。"],
+            )
+        ],
+    )
+    raw_risky = "這家飲料店根本是詐騙集團，蓄意詐欺消費者，絕對是違法犯罪的惡意詐騙！"
+    safe_nar = enforce_spoken_legal_guardrails(raw_risky, civil_dossier)
+    assert "詐騙集團" not in safe_nar
+    assert "蓄意詐欺" not in safe_nar
+    assert "絕對是違法犯罪" not in safe_nar
+    assert "惡意詐騙" not in safe_nar
+    assert "主管機關" in safe_nar
+
+
+def test_episode_custom_legal_shield_and_description() -> None:
+    from unicorn_roar.discovery.web_crawler import ResearchDossier
+    from unicorn_roar.scriptwriter.generator import (
+        CommentItem,
+        EpisodeBlueprint,
+        LongVideoSpec,
+        ShortVideoSpec,
+        format_youtube_descriptions,
+    )
+
+    dossier = ResearchDossier(
+        topic="房子還沒蓋好、連包租代管都算進政績達標？拆解台灣「社會住宅達成數」的統計話術",
+        category="macro_housing_policy",
+        crawled_at="2026-11-30T00:00:00",
+        search_queries=["社會住宅 包租代管 內政部"],
+        citations=[
+            SourceCitation(
+                source_id="S1",
+                publisher="內政部國土管理署",
+                title="社會住宅興辦進度統計表",
+                url="https://pip.moi.gov.tw/example",
+                published_date="2026-11-15",
+                accessed_date="20261130",
+                excerpt="直接興建含規劃中、興建中與已完工及包租代管合計數。",
+                paragraphs=["社會住宅興辦進度包含既有、新完工、興建中、已決標待開工及包租代管媒合戶數。"],
+            )
+        ],
+    )
+    bp = EpisodeBlueprint(
+        topic=dossier.topic,
+        pillar="macro_housing_policy",
+        long_cjk_chars=4100,
+        short_cjk_chars=650,
+        long_video=LongVideoSpec(
+            title="還沒開工就算社宅達標？拆解台灣病與統計灌水背後的居住真相！",
+            seo_tags=["社會住宅", "包租代管", "房價", "獨角獸那麼叫"],
+            scenes=[
+                SceneSpec(
+                    scene_id="L01",
+                    scene_mode="kinetic_black",
+                    narration="官方喊社宅達標，難道把規劃中跟包租代管一起灌水就能解決高房價與台灣病嗎？",
+                    kinetic_lines=[KineticLine(text="已完工占比 < 35%", highlight="35%", highlight_color="red")],
+                ),
+                SceneSpec(
+                    scene_id="L02",
+                    scene_mode="netizen_comments",
+                    narration="翻開新聞底下的留言，租屋族看到這種統計話術全都氣炸了！",
+                    comments=[CommentItem(user="@taipei_renter", time="1天前", text="連還沒動工都算達標XD", likes=410)],
+                ),
+            ],
+        ),
+        short_video=ShortVideoSpec(
+            title="還沒完工就算社宅達標？ #社會住宅 #房價 #獨角獸那麼叫",
+            top_hook_line1="還沒開工就算社宅達標？",
+            top_hook_line2="看懂統計灌水真相！",
+            hook_line2_color="red",
+            scenes=[],
+        ),
+    )
+    long_desc, short_desc = format_youtube_descriptions(bp, dossier)
+    assert "【內容性質、用語定義、資料口徑與評論範圍說明】" in long_desc
+    assert "「灌水」" in long_desc
+    assert "「台灣病」" in long_desc
+    assert "內政部" in long_desc and "中央銀行" in long_desc
+    assert "相關價差不代表全數為特定業者之淨利" in long_desc
+    assert "個別網友留言僅代表該留言者個人觀點" in long_desc
+    assert "不作任何政黨選邊" in long_desc
+    assert "accessed:20261130" in long_desc
+    assert "【評論範圍與來源說明】" in short_desc
+
+
+def test_reference_aligned_roast_and_voice_style_routing() -> None:
+    from unicorn_roar.discovery.web_crawler import ResearchDossier
+    from unicorn_roar.scriptwriter.generator import _sanitize_scene_list, _strip_ai_cliches
+
+    pb = load_distilled_playbook()
+    roast_gems = pb["rhetorical_gems"].get("毒舌開嗆與撕破遮羞布", [])
+    assert len(roast_gems) >= 12
+    joined_roasts = " ".join(roast_gems)
+    assert "韭菜" in joined_roasts
+    assert any(k in joined_roasts for k in ("無敵星星", "呆丸難波灣", "掌握定義權", "反手一巴掌"))
+
+    # Newscaster fluff & weak marketer Short CTA stripping
+    cleaned_line = _strip_ai_cliches("根據自由健康網與UDN的報導，這套標準拖了十年。馬上點下方關聯正片看完整拆解！")
+    assert "根據自由健康網" not in cleaned_line
+    assert "點下方關聯正片" not in cleaned_line
+    assert "遮羞布" in cleaned_line
+
+    # Verify voice_style routing fixes the old 55/57 flat `narrative_explain` bug
+    dossier = ResearchDossier(
+        topic="測試冷面毒舌聲紋分流",
+        category="food_labeling",
+        crawled_at="2026-11-30T00:00:00",
+        search_queries=["測試"],
+        citations=[
+            SourceCitation(
+                source_id="S1",
+                publisher="食藥署",
+                title="標示規定公告",
+                url="https://www.fda.gov.tw/test",
+                published_date="2026-11-01",
+                accessed_date="20261130",
+                excerpt="規定內容節錄。",
+                paragraphs=["完整規定內容段落說明。"],
+            )
+        ],
+    )
+    lazy_llm_scenes = [
+        {"scene_mode": "ai_scene", "voice_style": "narrative_explain", "narration": "蒲燒鯛魚漲5元你生氣嗎？你先別急著生氣啊，它真的是鯛魚嗎？"},
+        {"scene_mode": "official_gov_doc", "voice_style": "narrative_explain", "narration": "好吧認真來說，食藥署公告明確規定原汁含有率達百分之十以上即可標示果蔬汁。"},
+        {"scene_mode": "netizen_comments", "voice_style": "narrative_explain", "narration": "翻開新聞底下的留言，消費者發現自己當了盤子直接炸鍋了。"},
+        {"scene_mode": "product_comparison", "voice_style": "narrative_explain", "narration": "你們這些護航說大家都知道那是行銷名稱的人，回答我！誰在跟你行銷名稱！"},
+        {"scene_mode": "kinetic_black", "voice_style": "narrative_explain", "narration": "那問題來了，為什麼同樣走完加工流程，美國只加8元、台灣卻要加28元？"},
+    ]
+    routed = _sanitize_scene_list(lazy_llm_scenes, "L", dossier, is_short=False)
+    styles = [s["voice_style"] for s in routed]
+    assert styles[0] == "hook_question"
+    assert styles[1] == "narrative_explain"
+    assert styles[2] == "satire_punch"
+    assert styles[3] == "satire_punch"
+    assert styles[4] == "hook_question"
+
+
+def test_v5_full_reference_alignment_and_zero_clutter(tmp_path: Path) -> None:
+    from unicorn_roar.composer.video_composer import _group_subs_into_visual_blocks
+    from unicorn_roar.visuals.chrome_cards import (
+        _build_moj_or_gov_html,
+        _build_tall_youtube_comments_html,
+    )
+    from unicorn_roar.visuals.video_broll import PILLAR_VIDEO_SLUGS, _is_safe_editorial_slug
+    from unicorn_roar.voice.subtitle_segmenter import split_subtitle_phrases
+    from unicorn_roar.voice.tw_pronunciation import normalize_text_for_taiwan_tts
+
+    # 1. Verify 5-pillar B-roll & forbidden romance/irrelevant slug guard
+    assert "macro_housing_policy" in PILLAR_VIDEO_SLUGS
+    assert _is_safe_editorial_slug("apartment")
+    assert not _is_safe_editorial_slug("bedroom")
+    assert not _is_safe_editorial_slug("romantic-couple")
+
+    # 2. Verify zero cross-topic olive oil comments or food-safety law leaks on housing topics
+    housing_cite = SourceCitation(
+        source_id="S1",
+        publisher="內政部國土管理署",
+        title="包租代管社會住宅依法就是社宅 住宅法第19條明定",
+        url="https://www.nlma.gov.tw/example",
+        published_date="2026-08-11",
+        accessed_date="20261201",
+        excerpt="住宅法第19條明定政府可以承租民間住宅並透過轉租及代為管理方式提供租賃服務。",
+        paragraphs=["有關民間團體表示包租代管不等於社會住宅一事，內政部國土管理署表示住宅法第19條明定政府可承租民間住宅。"],
+    )
+    gov_html = _build_moj_or_gov_html(
+        housing_cite.title,
+        housing_cite.paragraphs,
+        "住宅法第19條明定",
+        housing_cite,
+        1920,
+        1080,
+    )
+    assert "食品安全衛生管理法" not in gov_html
+    assert "住宅法" in gov_html and "第 19 條" in gov_html
+
+    cmt_html = _build_tall_youtube_comments_html(
+        [{"user": "@taipei_renter", "time": "1天前", "text": "還沒開工也算進達成數真的太狂", "likes": 320}],
+        1920,
+        1980,
+    )
+    assert "橄欖油" not in cmt_html and "芥花油" not in cmt_html
+
+    # 3. Verify 8,721-cue VTT subtitle pairing (` ` space join + `?`/`!` retention)
+    cues = split_subtitle_phrases("蒲燒鯛魚漲5元，你生氣嗎？油價漲，塑膠漲，那不是鯛魚！", max_chars=18)
+    assert any("?" in c for c in cues)
+    assert any("!" in c for c in cues)
+    assert any(" " in c for c in cues)
+
+    # 4. Verify Taiwan Mandarin `硬拗 -> 硬凹` & `Look at my eyes` removal
+    norm = normalize_text_for_taiwan_tts("有人搬住宅法第19條硬拗，回答我！Look at my eyes！人均GDP創新高！")
+    assert "硬凹" in norm
+    assert "look" not in norm.lower()
+    assert "G D P" in norm
+
+    # 5. Verify visual shot block grouper prevents <1.0s jarring flashes and >4.5s freezes
+    mock_subs = [
+        {"start": 0.0, "end": 0.9, "text": "你沒聽錯!"},
+        {"start": 0.9, "end": 2.4, "text": "直接興辦社宅目標"},
+        {"start": 2.4, "end": 4.8, "text": "竟從13萬戶砍到3萬戶"},
+        {"start": 4.8, "end": 7.1, "text": "一口氣縮減約77%"},
+    ]
+    blocks = _group_subs_into_visual_blocks(mock_subs, reserve_second_cue_for_meme=False)
+    assert len(blocks) == 3
+    assert all(1.5 <= sum(x["end"] - x["start"] for x in b) <= 4.9 for b in blocks)
+
+    # 6. Verify semantic Yellow/Red key-number subtitle spans & thousands-comma protection
+    from unicorn_roar.composer.video_composer import segment_subtitle_color_spans
+
+    spans_1 = segment_subtitle_color_spans("2026年8月民團才痛批13萬戶砍剩3萬")
+    by_txt = dict(spans_1)
+    assert "2026年8月民團才痛批" in by_txt and by_txt["2026年8月民團才痛批"] == "white"
+    assert by_txt.get("13萬戶") == "yellow"
+    assert by_txt.get("3萬") == "red"
+
+    spans_2 = segment_subtitle_color_spans("第19條硬拗包租代管就是社宅")
+    assert all(c == "white" for _, c in spans_2)
+
+    comma_cues = split_subtitle_phrases("總統上任後新指示的49處也僅1萬4,517戶！", max_chars=18)
+    assert any("1萬4,517戶" in c for c in comma_cues)
+
+
+def test_multi_brand_hedgehog_audit_isolation_and_overlay(tmp_path: Path) -> None:
+    import json
+    from PIL import Image
+    from unicorn_roar.composer.video_composer import (
+        _load_scaled_corner_watermark,
+        _stamp_corner_logo,
+    )
+    from unicorn_roar.config import (
+        DEFAULT_BRAND,
+        get_brand_runs_dir,
+        get_corner_watermark_spec,
+        get_voice_pack_dir,
+        load_channel_profile,
+        resolve_brand_id,
+        set_active_brand,
+    )
+    from unicorn_roar.discovery import topic_radar as tr
+    from unicorn_roar.scriptwriter.generator import (
+        BASE_SYSTEM_PROMPT,
+        _build_brand_system_prompt,
+        _rebrand_text_if_needed,
+    )
+
+    try:
+        # 1. Verify Brand 1 (`unicorn_roar`) remains 100% untouched default
+        set_active_brand(DEFAULT_BRAND)
+        p1 = load_channel_profile()
+        assert p1["channel"]["name"] == "獨角獸那麼叫"
+        assert p1["channel"]["handle"] == "@unicorn-roar"
+        assert get_voice_pack_dir().name == "reference_pack"
+        assert get_brand_runs_dir().name == "runs"
+        assert get_corner_watermark_spec() is None
+        assert _build_brand_system_prompt("獨角獸那麼叫", "@unicorn-roar") == BASE_SYSTEM_PROMPT
+
+        # 2. Verify Brand 2 (`hedgehog_audit` / aliases) config, assets & voice pack
+        assert resolve_brand_id("brand2") == "hedgehog_audit"
+        assert resolve_brand_id("刺蝟不買單") == "hedgehog_audit"
+        set_active_brand("hedgehog_audit")
+        p2 = load_channel_profile()
+        assert p2["channel"]["name"] == "刺蝟不買單"
+        assert p2["channel"]["handle"] == "@hedgehog-audit"
+        assert get_brand_runs_dir().name == "hedgehog_audit"
+
+        vp2 = get_voice_pack_dir()
+        manifest2 = json.loads((vp2 / "voice_manifest.json").read_text(encoding="utf-8"))
+        roles2 = {a["role"] for a in manifest2["anchors"]}
+        assert roles2 == {"hook_question", "narrative_explain", "satire_punch", "short_energetic"}
+        for a in manifest2["anchors"]:
+            assert (vp2 / a["file"]).exists() and (vp2 / a["file"]).stat().st_size > 80_000
+        assert (vp2 / "clean_pluck_loop_bgm.wav").exists()
+        assert not (vp2 / "hybrid_5050_dit_delta.pt").exists()
+        assert (vp2 / "hedgehog_cosy3_spk2info.pt").exists() and (vp2 / "hedgehog_cosy3_spk2info.pt").stat().st_size > 10_000
+        assert (vp2 / "cosy3_flow_5050_delta.pt").exists() and (vp2 / "cosy3_flow_5050_delta.pt").stat().st_size > 50_000
+        assert (vp2 / "prompt_hybrid_5050_24k.wav").exists()
+        rep5050 = json.loads((vp2 / "training_5050_report.json").read_text(encoding="utf-8"))
+        assert rep5050["fusion_ratio"] == {"zhou_zhenyu_iPU0cse9sSE": 0.5, "liu_birong_-a8gYaC-oVc": 0.5}
+        assert rep5050["zero_htdemucs"] is True
+        assert rep5050["zero_phase_vocoder"] is True
+        assert rep5050["smoke_test_44k_audit"]["hnr_db"] >= 2.2
+        assert 1550.0 <= rep5050["smoke_test_44k_audit"]["centroid_hz"] <= 2600.0
+
+        # 3. Verify Brand 2 visual assets & corner watermark overlay on Long (1920x1080) & Short (1080x1920)
+        wm_spec = get_corner_watermark_spec()
+        assert wm_spec is not None
+        av_im = Image.open(vp2.parent / "logo_avatar_800x800.png")
+        bn_im = Image.open(vp2.parent / "youtube_banner_2560x1440.png")
+        assert av_im.size == (800, 800)
+        assert bn_im.size == (2560, 1440)
+
+        long_wm = _load_scaled_corner_watermark(wm_spec, is_short=False)
+        short_wm = _load_scaled_corner_watermark(wm_spec, is_short=True)
+        assert long_wm is not None and short_wm is not None
+        test_canvas = Image.new("RGBA", (1920, 1080), (255, 255, 255, 255))
+        _stamp_corner_logo(test_canvas, long_wm)
+        # Top-right region should now differ from pure white
+        crop_tr = test_canvas.crop((1800, 20, 1895, 110))
+        assert crop_tr.getextrema() != ((255, 255), (255, 255), (255, 255), (255, 255))
+
+        # 4. Verify Scriptwriter brand substitution & zero Brand-1 leak
+        sys2 = _build_brand_system_prompt("刺蝟不買單", "@hedgehog-audit")
+        assert "刺蝟不買單 (@hedgehog-audit)" in sys2
+        assert "獨角獸那麼叫" not in sys2
+        assert (
+            _rebrand_text_if_needed("翻開真相 #獨角獸那麼叫 @unicorn-roar", "刺蝟不買單", "@hedgehog-audit")
+            == "翻開真相 #刺蝟不買單 @hedgehog-audit"
+        )
+
+        # 5. Verify Cross-Brand Topic Deduplication (Brand 1 root `runs/ep_a` + Brand 2 `runs/hedgehog_audit/ep_b`)
+        b1_ep = tmp_path / "ep_b1"
+        b2_ep = tmp_path / "hedgehog_audit" / "ep_b2"
+        b1_ep.mkdir(parents=True)
+        b2_ep.mkdir(parents=True)
+        (b1_ep / "03_episode_blueprint.json").write_text(
+            json.dumps({"topic": "第一品牌已做過之鮮乳標示議題"}, ensure_ascii=False), encoding="utf-8"
+        )
+        (b2_ep / "03_episode_blueprint.json").write_text(
+            json.dumps({"topic": "第二品牌已做過之服務費定價議題"}, ensure_ascii=False), encoding="utf-8"
+        )
+        all_topics = tr._load_local_produced_topics(runs_dir=tmp_path)
+        assert any("鮮乳標示" in t for t in all_topics)
+        assert any("服務費定價" in t for t in all_topics)
+    finally:
+        set_active_brand(DEFAULT_BRAND)
+
+
+def test_cosy_vs_f5_rule_decoupling() -> None:
+    import importlib.util
+    import torch
+    from unicorn_roar.config import get_voice_pack_dir
+    from unicorn_roar.voice.tw_pronunciation import (
+        normalize_text_for_cosy,
+        normalize_text_for_taiwan_tts,
+    )
+
+    sample = (
+        "先別急著生氣，當垃圾標示被曝光、官方扮演這角色還拿人均GDP跟CPI硬拗，"
+        "2026年不法獲利3,760萬元，它真的合規嗎？"
+    )
+    cosy_norm = normalize_text_for_cosy(sample, use_pinyin_hotfix=True)
+    f5_norm = normalize_text_for_taiwan_tts(sample)
+
+    # CosyVoice3 uses native `[pinyin]` tokens & intact BPE acronyms (zero F5 spaced letters / homophone chars)
+    assert "[l][è][s][è]" in cosy_norm and "乐色" not in cosy_norm
+    assert "[j][iǎo]色" in cosy_norm and "脚色" not in cosy_norm
+    assert "[p][ù]光" in cosy_norm and "铺光" not in cosy_norm
+    assert "GDP" in cosy_norm and "G D P" not in cosy_norm
+    assert "CPI" in cosy_norm and "C P I" not in cosy_norm
+    assert "二零二六年" in cosy_norm and "三千七百六十万元" in cosy_norm
+    assert cosy_norm.endswith("？")
+
+    # Legacy F5 path retains spaced-letter & homophone workarounds for Brand 1 compatibility
+    assert "G D P" in f5_norm and "乐色" in f5_norm and "铺光" in f5_norm
+
+    # CosyVoice3 sentence splitter preserves mid-sentence commas instead of chopping & turning commas into periods
+    spec = importlib.util.spec_from_file_location(
+        "rtx_eng_cosy", Path(__file__).resolve().parents[1] / "scripts/rtx6000_gpu_engine.py"
+    )
+    mod = importlib.util.module_from_spec(spec)
+    assert spec and spec.loader
+    spec.loader.exec_module(mod)
+
+    long_comma_sent = (
+        "我們不看公關口號，也不替任何人站隊，直接把主管機關公告的法規條文，"
+        "還有原始統計細項一筆一筆攤開來核對，看看這中間到底差了多少倍？"
+    )
+    cosy_sents = mod.split_into_cosy_sentences(long_comma_sent)
+    f5_sents = mod.split_into_full_sentences(long_comma_sent)
+    assert len(cosy_sents) == 1 and cosy_sents[0].endswith("？")
+    assert len(f5_sents) >= 2
+
+    # Verify Brand 2 spk2info contains all 4 role-conditioned 50:50 speaker entries
+    vp2 = get_voice_pack_dir("hedgehog_audit")
+    spk_blob = torch.load(str(vp2 / "hedgehog_cosy3_spk2info.pt"), map_location="cpu", weights_only=False)
+    for role_k in (
+        "hedgehog_5050",
+        "hedgehog_5050:hook_question",
+        "hedgehog_5050:narrative_explain",
+        "hedgehog_5050:satire_punch",
+        "hedgehog_5050:short_energetic",
+    ):
+        assert role_k in spk_blob
+
+
+def test_b850_primary_controller_routing_and_env(tmp_path: Path) -> None:
+    import os
+    from unicorn_roar.config import (
+        get_compute_priority,
+        is_b850_host,
+        load_channel_profile,
+        load_project_env,
+    )
+    from unicorn_roar.scriptwriter.generator import _should_route_agy_to_b850
+
+    for bid in ("unicorn_roar", "hedgehog_audit"):
+        cc = load_channel_profile(bid)["compute_cluster"]
+        assert cc["primary_controller"] == "b850"
+        assert cc["primary_gpu"] == "b850_rtx_5070_ti"
+        assert cc["git_push_mirror"] == "alan_hub"
+        assert cc["tailscale_nodes"]["b850"]["upload_enabled"] is True
+        assert cc["tailscale_nodes"]["alan_hub"]["role"] == "git_push_sync_only"
+
+    old_prio = os.environ.pop("UNICORN_COMPUTE_PRIORITY", None)
+    old_b850 = os.environ.pop("UNICORN_IS_B850", None)
+    old_f_agy = os.environ.pop("UNICORN_FORCE_LOCAL_AGY", None)
+    try:
+        assert get_compute_priority() == "b850_first"
+        os.environ["UNICORN_IS_B850"] = "1"
+        assert is_b850_host() is True
+        assert _should_route_agy_to_b850() is False
+        os.environ["UNICORN_IS_B850"] = "0"
+        assert is_b850_host() is False
+        assert _should_route_agy_to_b850() is True
+        os.environ["UNICORN_FORCE_LOCAL_AGY"] = "1"
+        assert _should_route_agy_to_b850() is False
+    finally:
+        for k, v in (
+            ("UNICORN_COMPUTE_PRIORITY", old_prio),
+            ("UNICORN_IS_B850", old_b850),
+            ("UNICORN_FORCE_LOCAL_AGY", old_f_agy),
+        ):
+            if v is None:
+                os.environ.pop(k, None)
+            else:
+                os.environ[k] = v
+
+    sample_env = tmp_path / "sample.env"
+    sample_env.write_text('export UNICORN_TEST_VAR="hello_b850"\n', encoding="utf-8")
+    os.environ.pop("UNICORN_TEST_VAR", None)
+    try:
+        loaded = load_project_env(extra_paths=[sample_env])
+        assert loaded.get("UNICORN_TEST_VAR") == "hello_b850"
+        assert os.environ.get("UNICORN_TEST_VAR") == "hello_b850"
+        assert str(Path.home() / ".local" / "bin") in os.environ.get("PATH", "").split(os.pathsep)
+    finally:
+        os.environ.pop("UNICORN_TEST_VAR", None)
+
+
+def test_cross_platform_chrome_and_video_encoder() -> None:
+    from unicorn_roar.composer.video_composer import _video_encoder_args
+    from unicorn_roar.visuals.chrome_cards import _resolve_chrome_executable
+
+    chrome = _resolve_chrome_executable()
+    assert chrome is None or Path(chrome).is_file()
+    enc = _video_encoder_args()
+    assert "-c:v" in enc
+    codec = enc[enc.index("-c:v") + 1]
+    assert codec in ("h264_videotoolbox", "h264_nvenc", "libx264")
+
+
+
+
+

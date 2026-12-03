@@ -107,16 +107,36 @@ _DOMAIN_PUBLISHER_MAP = {
     "tw.news.yahoo.com": "Yahoo奇摩新聞",
     "cna.com.tw": "中央社 CNA",
     "udn.com": "聯合新聞網",
+    "money.udn.com": "經濟日報",
     "health.udn.com": "元氣網／聯合報",
     "ltn.com.tw": "自由時報",
+    "ec.ltn.com.tw": "自由財經",
     "health.ltn.com.tw": "自由健康網",
     "pts.org.tw": "公視新聞",
     "news.pts.org.tw": "公視新聞",
     "fda.gov.tw": "衛生福利部食藥署",
     "mohw.gov.tw": "衛生福利部",
     "moa.gov.tw": "農業部",
+    "fa.gov.tw": "農業部漁業署",
     "law.moj.gov.tw": "全國法規資料庫",
+    "dgbas.gov.tw": "行政院主計總處",
+    "mol.gov.tw": "勞動部",
+    "moi.gov.tw": "內政部",
+    "nlma.gov.tw": "內政部國土管理署",
+    "cbc.gov.tw": "中央銀行",
+    "mof.gov.tw": "財政部",
+    "moea.gov.tw": "經濟部",
+    "ftc.gov.tw": "公平交易委員會",
+    "audit.gov.tw": "審計部",
+    "ndc.gov.tw": "國家發展委員會",
     "foodnext.net": "食力 foodNEXT",
+    "newsmarket.com.tw": "上下游 News&Market",
+    "cw.com.tw": "天下雜誌",
+    "twreporter.org": "報導者 The Reporter",
+    "ettoday.net": "ETtoday新聞雲",
+    "health.ettoday.net": "ETtoday健康雲",
+    "tvbs.com.tw": "TVBS新聞網",
+    "health.tvbs.com.tw": "TVBS健康2.0",
 }
 
 
@@ -231,9 +251,18 @@ def crawl_duckduckgo_gov_and_news(query: str, max_items: int = 4) -> list[dict]:
                     "fda.gov.tw": "衛生福利部食品藥物管理署",
                     "mohw.gov.tw": "衛生福利部",
                     "moa.gov.tw": "農業部",
+                    "fa.gov.tw": "農業部漁業署",
                     "coa.gov.tw": "農業部",
                     "law.moj.gov.tw": "法務部全國法規資料庫",
                     "dgbas.gov.tw": "行政院主計總處",
+                    "mol.gov.tw": "勞動部",
+                    "moi.gov.tw": "內政部",
+                    "nlma.gov.tw": "內政部國土管理署",
+                    "cbc.gov.tw": "中央銀行",
+                    "mof.gov.tw": "財政部",
+                    "moea.gov.tw": "經濟部",
+                    "audit.gov.tw": "審計部",
+                    "ndc.gov.tw": "國家發展委員會",
                     "ftc.gov.tw": "公平交易委員會",
                     "ey.gov.tw": "行政院消費者保護會",
                     "cna.com.tw": "中央社 CNA",
@@ -242,6 +271,10 @@ def crawl_duckduckgo_gov_and_news(query: str, max_items: int = 4) -> list[dict]:
                     "ltn.com.tw": "自由時報",
                     "foodnext.net": "食力 foodNEXT",
                     "newsmarket.com.tw": "上下游 News&Market",
+                    "cw.com.tw": "天下雜誌",
+                    "twreporter.org": "報導者 The Reporter",
+                    "ettoday.net": "ETtoday新聞雲",
+                    "tvbs.com.tw": "TVBS新聞網",
                 }
                 publisher = next((v for k, v in pub_map.items() if k in dom), dom or "台灣公開資訊")
                 cat = "gov_regulator" if ".gov.tw" in dom else "public_news"
@@ -408,9 +441,20 @@ def build_research_dossier(
     if not core_terms:
         core_terms = re.findall(r"[\u4e00-\u9fffA-Za-z0-9]{2,6}", topic)[:3]
 
+    pillar_gov_map = {
+        "food_labeling": ("食藥署 農業部 消基會 食品安全衛生管理法 標示規定", "歐盟 日本JAS 美國FDA Codex 國際標準 標示"),
+        "consumer_pricing": ("公平會 消保處 消基會 主計總處 財報 毛利率", "日本 景品表示法 南韓 法國 強制標示 國際比較"),
+        "wage_labor_stats": ("主計總處 勞動部 薪資中位數 實質經常性薪資 統計", "OECD 南韓 日本 最低工資 勞動分配率 比較"),
+        "industry_policy": ("農業部 經濟部 財政部 審計部 關稅 補貼 統計", "紐西蘭 美國 日本 歐盟 關稅 價格 國際比較"),
+        "macro_housing_policy": ("內政部 國土管理署 中央銀行 主計總處 財政部 審計部 統計", "經濟學人 OECD IMF 新加坡 南韓 房價 匯率 比較"),
+    }
+    gov_suffix, intl_suffix = pillar_gov_map.get(
+        category,
+        ("食藥署 主計總處 公平會 內政部 消基會 法規 統計", "OECD 歐盟 日本 美國 國際標準 比較"),
+    )
     if core_terms:
-        gov_q = f"{core_terms[0]} 食藥署 農業部 主計總處 消基會 法規 標示"
-        intl_q = f"{core_terms[0]} 歐盟 日本 美國 國際標準 分級 標示"
+        gov_q = f"{core_terms[0]} {gov_suffix}"
+        intl_q = f"{core_terms[0]} {intl_suffix}"
         for q in (gov_q, intl_q):
             if q not in queries:
                 queries.append(q)

@@ -2,13 +2,19 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv_cosy3/
 venv/
 .pytest_cache/
 .ruff_cache/
 
-# OS / Editor
+# Local B850M CosyVoice3 runtime & weights (provisioned on B850M)
+cosyvoice_repo/
+Fun-CosyVoice3-0.5B-2512/
+
+# OS / Editor / Sync locks
 .DS_Store
 *.swp
+.sync.lock
 
 # Secrets & transient runtime endpoints
 .env
@@ -19,6 +25,7 @@ reference_channel/downloads/
 reference_channel/forensics/
 reference_channel/*_meta.json
 assets/voice_clone/raw_segments/
+assets/brands/*/training_corpus/raw/
 assets/broll_video_cache/*.mp4
 assets/meme_pack/*.mp4
 assets/meme_pack/*.wav

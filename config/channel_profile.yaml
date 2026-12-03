@@ -67,13 +67,19 @@ disclaimers:
     All content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.
 
 compute_cluster:
-  primary_gpu: "colab_rtx_pro_6000"
+  primary_controller: "b850"
+  primary_gpu: "b850_rtx_5070_ti"
+  secondary_gpu_fallback: "colab_rtx_pro_6000"
+  git_push_mirror: "alan_hub"
   tailscale_nodes:
     b850:
       host: "100.100.230.119"
       ssh_alias: "b850"
+      role: "primary_controller_all_workloads"
       gpu: "NVIDIA GeForce RTX 5070 Ti"
-      repo_dir: "~/unicorn-roar-gemini4carbon"
+      repo_dir: "/home/alan-eagle/unicorn-roar-gemini4carbon"
+      agy_cli: "/home/alan-eagle/.local/bin/agy"
+      upload_enabled: true
     alan_fw:
       host: "100.78.161.123"
       ssh_alias: "alan-fw"
@@ -81,6 +87,8 @@ compute_cluster:
     alan_hub:
       host: "100.119.215.91"
       ssh_alias: "alan-hub"
+      role: "git_push_sync_only"
+      repo_dir: "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫"
       accelerator: "Apple M3 Pro 36GB MPS"
     alan_mba:
       host: "100.102.171.50"

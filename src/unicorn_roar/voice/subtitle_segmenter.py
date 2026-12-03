@@ -16,7 +16,7 @@ import numpy as np
 from opencc import OpenCC
 import rjieba
 
-from unicorn_roar.voice.tw_pronunciation import normalize_text_for_taiwan_tts
+from unicorn_roar.voice.tw_pronunciation import normalize_text_for_cosy
 
 _CC_T2S = OpenCC("t2s")
 _CC_S2TWP = OpenCC("s2twp")
@@ -36,7 +36,7 @@ _ATOMIC_RE = re.compile(
     r"|CXS\s*33-1981"
     r"|QR\s*Code"
     r"|Omega-?3"
-    r"|(?:民國)?\d+(?:[.,~～\-/]\d+)*(?:\s*[%％]|年\d+月\d+日|年\d+月|月\d+日|年代|年|月|日|號|公升|毫升|公斤|公克|萬元|億元|千萬|百萬|萬|元|件|類|倍|份|成|歲|度|條|個|種|罐|瓶|家|款)?"
+    r"|(?:民國|第\s*)?\d[\d,]*(?:萬\d[\d,]*)?(?:[.~～\-/]\d+)*(?:\s*[%％]|年\d+月\d+日|年\d+月|月\d+日|年代|年|月|日|號|公升|毫升|公斤|公克|萬元|億元|千萬|百萬|萬戶|萬|元|件|類|倍|份|成|歲|度|條|項|款|個|種|罐|瓶|家|處|戶)?"
     r"|[A-Za-z][A-Za-z0-9\-._]*"
     r"|" + "|".join(re.escape(w) for w in sorted(_PROTECTED_COMPOUNDS, key=len, reverse=True)),
     re.IGNORECASE,
@@ -166,29 +166,86 @@ def _split_clause_recursive(clause: str, soft_max_vw: float, out: list[str]) -> 
         _split_clause_recursive(right_str, soft_max_vw, out)
 
 
-def split_subtitle_phrases(text: str, max_chars: int = 15) -> list[str]:
-    """Split Traditional Chinese narration into crisp, word-intact subtitle cues."""
+def split_subtitle_phrases(
+    text: str,
+    max_chars: int = 18,
+    preserve_tone_punct: bool = True,
+    join_short_pairs: bool = True,
+) -> list[str]:
+    """Split Traditional Chinese narration into @unicorn-roar authentic subtitle cues.
+
+    Empirical laws across 8,721 creator `.zh.vtt` cues (26 videos):
+    - Median 13 chars, p90 21 chars
+    - 24.5% join two short sibling clauses on one line with a single space (` `)
+    - 8.9% retain trailing `?` or `!` (`你生氣嗎?`, `那不是鯛魚!`, `不!`), 98.8% omit `，` and `。`
+    """
     zhtw = _CC_S2TWP.convert(text)
     cleaned = re.sub(r"[「」『』《》【】]", "", zhtw).strip()
-    raw_clauses = re.split(r"[，,。！？!?；;：:\n]+", cleaned)
-    soft_max_vw = float(max_chars) + 2.5
-    phrases: list[str] = []
-    for rc in raw_clauses:
-        rc = rc.strip(" —…")
+    # Protect thousands-separator commas inside numbers (`1萬4,517戶`, `21,528戶`) BEFORE splitting clauses on `,`!
+    cleaned = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "\u0007", cleaned)
+    tokens = [t.replace("\u0007", ",") for t in re.split(r"([，,。！？!?；;：:\n]+)", cleaned)]
+    soft_max_vw = float(max_chars) + 2.2
+
+    raw_items: list[tuple[str, str]] = []
+    i = 0
+    while i < len(tokens):
+        rc = tokens[i].strip(" —…")
+        sep = tokens[i + 1] if (i + 1) < len(tokens) else ""
+        i += 2
         if not rc:
             continue
-        _split_clause_recursive(rc, soft_max_vw, phrases)
-    return phrases or [cleaned[:max_chars]]
+        end_mark = ""
+        if preserve_tone_punct:
+            if "？" in sep or "?" in sep:
+                end_mark = "?"
+            elif "！" in sep or "!" in sep:
+                end_mark = "!"
+        sub_out: list[str] = []
+        _split_clause_recursive(rc, soft_max_vw, sub_out)
+        for idx_s, s_piece in enumerate(sub_out):
+            mark = end_mark if idx_s == len(sub_out) - 1 else ""
+            raw_items.append((s_piece + mark, sep))
+
+    if not raw_items:
+        return [cleaned[:max_chars]] if cleaned else []
+
+    if not join_short_pairs or max_chars <= 15:
+        return [x[0] for x in raw_items]
+
+    # Pair adjacent short clauses (separated by comma/semicolon, NOT sentence-final 。！？) with a single space ` `
+    # matching @unicorn-roar's signature 24.5% space-joined two-beat subtitle lines!
+    merged: list[str] = []
+    k = 0
+    pair_cap_vw = float(max_chars) + 1.8
+    while k < len(raw_items):
+        cur_txt, cur_sep = raw_items[k]
+        is_comma_like = not any(ch in cur_sep for ch in "。！？!?\n")
+        if (
+            is_comma_like
+            and not cur_txt.endswith(("?", "!"))
+            and (k + 1) < len(raw_items)
+            and visual_cjk_width(cur_txt) <= 10.5
+        ):
+            nxt_txt, _ = raw_items[k + 1]
+            combined = f"{cur_txt} {nxt_txt}"
+            if visual_cjk_width(combined) <= pair_cap_vw and visual_cjk_width(nxt_txt) <= 11.5:
+                merged.append(combined)
+                k += 2
+                continue
+        merged.append(cur_txt)
+        k += 1
+    return merged
 
 
 def spoken_syllable_weight(phrase: str) -> float:
     """Count actual spoken syllables via Taiwan TTS normalizer so numbers (`3760` -> 6 syllables) align accurately."""
-    norm = normalize_text_for_taiwan_tts(phrase)
+    norm = normalize_text_for_cosy(phrase, use_pinyin_hotfix=False)
     spoken = re.sub(r"[\s，,。！？!?；;：:、]", "", norm)
-    # Count each English word as ~1.4 syllables and each CJK char as 1.0 syllable
+    # Uppercase acronyms (`GDP`, `CPI`, `TVBS`) are spoken letter-by-letter; normal English words average ~1.4 syllables
     eng_words = re.findall(r"[A-Za-z]+", spoken)
+    eng_syllables = sum(float(len(w)) if (w.isupper() and len(w) <= 5) else 1.4 for w in eng_words)
     cjk_only = re.sub(r"[A-Za-z]+", "", spoken)
-    return max(1.5, float(len(cjk_only)) + 1.4 * len(eng_words))
+    return max(1.5, float(len(cjk_only)) + eng_syllables)
 
 
 def align_phrases_to_audio(

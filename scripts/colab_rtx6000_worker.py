@@ -332,10 +332,16 @@ def bootstrap() -> None:
 
     cf_log = WORK / "tunnel.log"
     cf_log.write_text("")
+    empty_cf = WORK / "empty_cf.yml"
+    empty_cf.write_text("")
+    cf_env = dict(os.environ)
+    cf_env["HOME"] = str(WORK)
     subprocess.Popen(
         [
             str(cf_bin),
             "tunnel",
+            "--config",
+            str(empty_cf),
             "--protocol",
             "http2",
             "--no-autoupdate",
@@ -346,6 +352,7 @@ def bootstrap() -> None:
         stdin=subprocess.DEVNULL,
         stdout=cf_log.open("w"),
         stderr=subprocess.STDOUT,
+        env=cf_env,
         start_new_session=True,
     )
 

@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "run_id": "v4_roast_ep07_macro_housing",
+  "run_dir": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/v4_roast_ep07_macro_housing",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "macro_housing_policy",
+    "proposed_title": "怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問？沒完工也算政績、發租金補貼反而幫房東護盤？",
+    "short_hook_question": "怎麼解讀選務的社宅政策數字？查核中心？背後的制度真相 回答我！",
+    "core_contradiction": "從近期台灣公開新聞事件「怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問」切入，交叉比對官方統計、法規條文與市場實況背後的結構性落差",
+    "search_queries": [
+      "怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+      "八年20萬戶 20萬 內政部 台灣 法規 統計 回應",
+      "內政部 國土管理署 社會住宅 興辦進度 包租代管 租金補貼 房價所得比"
+    ],
+    "seed_headlines": [
+      "【議題觀察室】怎麼解讀選務的社宅政策數字？查核中心帶你掌握8大關鍵提問",
+      "社宅、包租代管達成率不到15％ 國民、民眾黨齊轟：蔡政府居住正義跳票",
+      "政府蓋社會住宅為何困難重重？蔡英文「八年20萬戶」的政見目標，實際達成多少？",
+      "租金補貼恐大幅縮水？內政部：照顧百萬租屋家庭目標不變"
+    ],
+    "anchor_entities": [
+      "八年20萬戶",
+      "20萬",
+      "內政部"
+    ],
+    "is_live_event": true,
+    "score": 87.18
+  },
+  "citations_count": 14,
+  "long_cjk_chars": 4112,
+  "short_cjk_chars": 701,
+  "long_scene_count": 52,
+  "short_scene_count": 8,
+  "long_title": "沒完工也算社宅政績？發租金補貼到底幫誰護盤？8大提問拆解選務社宅數字怎麼算的？ 社會住宅 租金補貼 查核中心",
+  "short_title": "沒完工也算社宅政績？發租金補貼竟幫房東護盤？ #社會住宅 #租金補貼 #獨角獸那麼叫",
+  "outputs": {
+    "long_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/v4_roast_ep07_macro_housing/output/long_episode_1080p.mp4",
+    "long_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/v4_roast_ep07_macro_housing/output/long_episode.zh-TW.srt",
+    "long_duration_sec": 763.21,
+    "short_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/v4_roast_ep07_macro_housing/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/v4_roast_ep07_macro_housing/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 116.49
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 763.21,
+      "duration_min": 12.72,
+      "size_mb": 539.15
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 116.49,
+      "duration_min": 1.94,
+      "size_mb": 90.62
+    }
+  }
+}

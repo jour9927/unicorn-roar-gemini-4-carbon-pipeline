@@ -41,11 +41,15 @@
 
 ---
 
-## 快速上手（本機優先，斷線零遺失）
+## 快速上手（B850M 主控優先｜Alan Hub 僅保留 git push 與常駐同步）
 
-### 1. 無人值守全自動產出（自動選題 → 爬蟲附來源 → 32B 產稿 → 本人克隆配音剪氣口 → Chrome/SDXL 產圖 → 長短雙成片）
+- **主控節點 `b850` (`100.100.230.119`, RTX 5070 Ti)**：承擔全部重活（PyTorch F5-TTS / Fun-CosyVoice3 配音、SDXL 產圖、NVENC/FFmpeg 合成）、全部輕活（選題雷達、爬蟲、`agy` CLI Gemini 4 Hydrogen 產稿、Playwright Chrome 證據擷取）與成片上傳（Telegram 憑證已遷移至 `b850`，免重授權）。
+- **本機 `alan-hub` (`macOS`)**：僅保留 GitHub `git push` 權限並透過常駐背景同步與 `b850` 即時保持一致；從 `alan-hub` 執行產線指令、`./scripts/b850_agy.sh` 或上傳指令均會自動轉派至 `b850`。
+
+### 1. 無人值守全自動產出（預設在 B850M 主控執行：選題 → 爬蟲 → B850M `agy` CLI 產稿 → 配音 → 產圖 → 雙成片 → 上傳）
 ```bash
-./.venv/bin/unicorn-roar run
+# 在 B850M 或 Alan Hub 執行皆會由 B850M 主控完成
+./.venv/bin/unicorn-roar run --upload --sync-hub
 ```
 
 ### 2. 指定不同類型主題或自訂題目（重複使用產線生成各類影片）

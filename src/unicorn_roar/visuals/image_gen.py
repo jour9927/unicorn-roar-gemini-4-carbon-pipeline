@@ -10,7 +10,12 @@ from typing import Any
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-from unicorn_roar.config import REPO_ROOT, get_runtime_endpoint_path
+from unicorn_roar.config import (
+    REPO_ROOT,
+    get_compute_priority,
+    get_runtime_endpoint_path,
+    is_b850_host,
+)
 from unicorn_roar.discovery.web_crawler import SourceCitation
 from unicorn_roar.remote.rtx6000_client import (
     RTX6000WorkerClient,
@@ -126,16 +131,61 @@ def generate_episode_ai_images(
     if not sdxl_requests:
         return out_map
 
-    ep = RemoteWorkerEndpoint.from_file(get_runtime_endpoint_path())
+    import subprocess
+
+    priority = get_compute_priority()
+    local_req = run_dir / "temp" / "img_req.json"
+    local_req.parent.mkdir(parents=True, exist_ok=True)
+    local_req.write_text(
+        json.dumps({"images": sdxl_requests}, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    # Priority 1: B850M local CUDA SDXL (adaptive VRAM offload protects sibling GPU sessions)
+    if priority in ("b850_first", "local_only") and is_b850_host():
+        try:
+            free_out = subprocess.check_output(
+                ["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"],
+                text=True,
+                stderr=subprocess.DEVNULL,
+                timeout=5,
+            ).strip()
+            free_gib = float(free_out.splitlines()[0].strip()) / 1024.0
+        except Exception:
+            free_gib = 0.0
+        if free_gib >= 2.2:
+            try:
+                print(
+                    f"[B850M-PRIMARY] Running local 24-step SDXL on B850M (free CUDA VRAM={free_gib:.2f} GiB)...",
+                    flush=True,
+                )
+                subprocess.run(
+                    [
+                        sys.executable,
+                        str(REPO_ROOT / "scripts/rtx6000_gpu_engine.py"),
+                        "--task",
+                        "generate_images",
+                        "--req",
+                        str(local_req),
+                        "--out",
+                        str(visuals_dir),
+                    ],
+                    check=True,
+                )
+                res_json = visuals_dir / "image_results.json"
+                if res_json.exists():
+                    res = json.loads(res_json.read_text(encoding="utf-8"))
+                    for item in res["images"]:
+                        out_map[item["id"]] = visuals_dir / item["file"]
+                    return out_map
+            except Exception as local_exc:
+                print(f"[WARN] B850M local SDXL unavailable ({local_exc}); checking secondary fallback.", file=sys.stderr)
+
+    # Priority 2: Secondary Colab RTX PRO 6000 burst worker (optional fallback when B850M VRAM is crowded)
+    ep = None if priority == "local_only" else RemoteWorkerEndpoint.from_file(get_runtime_endpoint_path())
     if ep is not None:
         try:
             client = RTX6000WorkerClient(ep)
-            local_req = run_dir / "temp" / "img_req.json"
-            local_req.parent.mkdir(parents=True, exist_ok=True)
-            local_req.write_text(
-                json.dumps({"images": sdxl_requests}, ensure_ascii=False, indent=2),
-                encoding="utf-8",
-            )
             remote_job_dir = f"runs/{run_dir.name}/images"
             client.upload_file(REPO_ROOT / "scripts/rtx6000_gpu_engine.py", "scripts/rtx6000_gpu_engine.py")
             client.upload_file(local_req, f"{remote_job_dir}/img_req.json")
@@ -157,11 +207,39 @@ def generate_episode_ai_images(
             client.exec_sync(f"rm -rf {remote_job_dir}")
             return out_map
         except Exception as exc:
-            print(f"[WARN] RTX PRO 6000 SDXL unavailable ({exc}); using studio backdrop.", file=sys.stderr)
+            print(f"[WARN] Secondary RTX PRO 6000 SDXL unavailable ({exc}); using HD B-roll frames.", file=sys.stderr)
 
-    for req in sdxl_requests:
+    # Fallback when remote SDXL is offline: extract REAL 1080p documentary frames from topical HD B-roll
+    # (NEVER generate muddy blank gradient rectangles that look like broken missing images!)
+    from unicorn_roar.visuals.video_broll import fetch_episode_video_broll_pool
+
+    fallback_clips = fetch_episode_video_broll_pool(blueprint.pillar, target_count=max(12, len(sdxl_requests)))
+    for r_idx, req in enumerate(sdxl_requests):
         p = visuals_dir / f"{req['id']}.png"
-        _fallback_editorial_canvas(req["width"], req["height"], req["seed"]).save(p)
+        extracted_ok = False
+        if fallback_clips:
+            src_clip = fallback_clips[r_idx % len(fallback_clips)]
+            ss_t = round(0.8 + (r_idx % 5) * 1.1, 2)
+            cp = subprocess.run(
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-ss",
+                    str(ss_t),
+                    "-i",
+                    str(src_clip),
+                    "-frames:v",
+                    "1",
+                    "-vf",
+                    f"scale={req['width']}:{req['height']}:force_original_aspect_ratio=increase,crop={req['width']}:{req['height']}",
+                    str(p),
+                ],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            extracted_ok = cp.returncode == 0 and p.exists() and p.stat().st_size > 15_000
+        if not extracted_ok:
+            _fallback_editorial_canvas(req["width"], req["height"], req["seed"]).save(p)
         out_map[req["id"]] = p
     return out_map
 

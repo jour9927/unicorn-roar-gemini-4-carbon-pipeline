@@ -98,7 +98,9 @@ CONNECTOR_PATTERNS = [
     ("反差開場 / 翻轉", r"(你沒聽錯|你先別急著生氣|難道是|結果呢|神奇的就來了|重點已經不是|卻變成)"),
     ("切入硬核法規 / 算術", r"(認真來說|問題來了|我們來看|根據.{2,10}規定|標準是|換句話說|算一下)"),
     ("冷幽默吐槽 / 類比", r"(好樣的|寫給誰看|回答我|行銷可以這樣嗎|混成一鍋粥|貫破地板|當成盤子|約定俗成)"),
+    ("毒舌開嗆與撕破遮羞布", r"(割.{0,4}韭菜|無敵星星|接盤俠|回收桶|呆丸難波灣|一派胡言|反手一巴掌|時間線排出來|掌握定義權|機器.{0,6}怕熱|耍流氓|智商稅)"),
     ("預判護航與反詰", r"(有人會說|護航|推給|難道.{2,15}嗎|為什麼.{2,18}卻)"),
+    ("法律避險與雙假設留白", r"(不知道是.{2,28}還是|人家搞不好|我不評論|不站隊|交給主管機關|並不是說|這裡不針對|在.{2,10}上是專業的|不得而知)"),
 ]
 
 
@@ -129,12 +131,16 @@ def parse_vtt_to_segments(vtt_path: Path) -> list[dict[str, Any]]:
 
 
 def classify_episode_pillar(title: str) -> str:
-    if any(k in title for k in ("薪", "缺工", "社宅", "無人化", "生小孩", "台灣病")):
+    if any(k in title for k in ("社宅", "社會住宅", "台灣病", "房價", "房租", "匯率", "Gini", "貧富", "普發", "超徵", "GDP")):
+        return "macro_housing_policy"
+    if any(k in title for k in ("薪", "缺工", "無人化", "生小孩", "生育", "護理", "外勞", "移工")):
         return "wage_labor_stats"
-    if any(k in title for k in ("多收", "15元", "盤", "最貴", "降價", "零關稅")):
-        return "consumer_pricing"
-    if any(k in title for k in ("石斑", "公帑", "補血", "溫體", "收購")):
+    if any(k in title for k in ("石斑", "公帑", "補血", "溫體", "收購", "生生喝", "免費領")):
         return "industry_policy"
+    if any(k in title for k in ("標成", "標示", "吳郭魚", "全麥", "原產地", "鮪魚", "松阪豬", "巴沙魚", "殺菌")):
+        return "food_labeling"
+    if any(k in title for k in ("多收", "15元", "盤", "最貴", "降價", "零關稅", "買一送一", "漲價")):
+        return "consumer_pricing"
     return "food_labeling"
 
 
@@ -157,14 +163,18 @@ def extract_rhetorical_gems(episodes: list[dict[str, Any]]) -> dict[str, list[st
     gems: dict[str, list[str]] = {label: [] for label, _ in CONNECTOR_PATTERNS}
     for ep in episodes:
         lines = [s["text"].strip() for s in ep.get("segments", []) if s.get("text")]
+        ep_counts: dict[str, int] = {label: 0 for label, _ in CONNECTOR_PATTERNS}
         for i, ln in enumerate(lines):
             window = "，".join(lines[max(0, i - 1) : min(len(lines), i + 3)])
             if not (22 <= len(window) <= 115):
                 continue
             for label, pat in CONNECTOR_PATTERNS:
+                if ep_counts[label] >= 2:
+                    continue
                 if re.search(pat, ln) and window not in gems[label]:
-                    if len(gems[label]) < 14:
+                    if len(gems[label]) < 16:
                         gems[label].append(window)
+                        ep_counts[label] += 1
     return gems
 
 
@@ -184,10 +194,19 @@ def retrieve_act_exemplars(
     max_chars_each: int = 420,
 ) -> list[dict[str, str]]:
     """Retrieve real distilled @unicorn-roar passages for a specific Act & Pillar."""
+    neighbor_map = {
+        "macro_housing_policy": ["wage_labor_stats", "industry_policy"],
+        "wage_labor_stats": ["macro_housing_policy", "industry_policy"],
+        "consumer_pricing": ["industry_policy", "food_labeling"],
+        "industry_policy": ["consumer_pricing", "macro_housing_policy"],
+        "food_labeling": ["consumer_pricing", "industry_policy"],
+    }
     all_eps = playbook.get("long_exemplars", [])
     same_pillar = [e for e in all_eps if e.get("pillar") == pillar]
-    other_pillar = [e for e in all_eps if e.get("pillar") != pillar]
-    ordered = same_pillar + other_pillar
+    neighbors = neighbor_map.get(pillar, [])
+    near_pillar = [e for e in all_eps if e.get("pillar") in neighbors]
+    rest_pillar = [e for e in all_eps if e.get("pillar") != pillar and e.get("pillar") not in neighbors]
+    ordered = same_pillar + near_pillar + rest_pillar
     out = []
     for ep in ordered:
         passage = (ep.get("acts", {}).get(act_id) or "").strip()

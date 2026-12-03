@@ -21,90 +21,46 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
+FORBIDDEN_BROLL_TOKENS: frozenset[str] = frozenset(
+    {
+        "bedroom", "bed", "sleep", "couple", "romance", "romantic", "kiss", "love",
+        "wedding", "bride", "party", "club", "dance", "dancing", "beach", "bikini",
+        "swim", "fashion", "makeup", "beauty", "yoga", "gym", "fitness", "concert",
+        "gaming", "christmas", "halloween", "vacation", "spa", "massage",
+    }
+)
+
 PILLAR_VIDEO_SLUGS: dict[str, list[str]] = {
     "food_labeling": [
-        "olive-oil",
-        "cooking-oil",
-        "supermarket",
-        "grocery-store",
-        "cooking",
-        "salad",
-        "kitchen",
-        "food-factory",
-        "laboratory",
-        "bottles",
-        "shopping-cart",
-        "chef",
-        "vegetables",
-        "market",
-        "food",
-        "restaurant",
-        "bakery",
-        "frying",
-        "dinner",
-        "warehouse",
-        "cashier",
-        "shopping",
-        "packaging",
-        "farmer",
-        "nutrition",
-        "coffee",
+        "olive-oil", "cooking-oil", "supermarket", "grocery-store", "cooking",
+        "salad", "kitchen", "food-factory", "laboratory", "bottles",
+        "shopping-cart", "chef", "vegetables", "market", "food",
+        "restaurant", "bakery", "frying", "warehouse", "cashier",
+        "shopping", "packaging", "farmer", "nutrition",
     ],
     "consumer_pricing": [
-        "supermarket",
-        "coffee-shop",
-        "cashier",
-        "money",
-        "shopping",
-        "restaurant",
-        "bakery",
-        "receipt",
-        "credit-card",
-        "cafe",
-        "market",
-        "grocery-store",
-        "food",
-        "kitchen",
-        "street",
-        "store",
-        "customer",
-        "delivery",
+        "supermarket", "coffee-shop", "cashier", "money", "shopping",
+        "restaurant", "bakery", "receipt", "credit-card", "cafe",
+        "market", "grocery-store", "food", "kitchen", "street",
+        "store", "customer", "delivery", "calculator", "coins",
     ],
     "wage_labor_stats": [
-        "office",
-        "money",
-        "working",
-        "factory",
-        "computer",
-        "city-traffic",
-        "calculator",
-        "business-meeting",
-        "commute",
-        "semiconductor",
-        "finance",
-        "building",
-        "typing",
-        "subway",
-        "crowd",
-        "chart",
+        "office", "money", "working", "factory", "computer",
+        "city-traffic", "calculator", "business-meeting", "commute", "semiconductor",
+        "finance", "building", "typing", "subway", "crowd",
+        "chart", "desk", " skyscraper", "street", "industry",
     ],
     "industry_policy": [
-        "cargo-ship",
-        "factory",
-        "city-skyline",
-        "money",
-        "office",
-        "traffic",
-        "construction",
-        "port",
-        "technology",
-        "stock-market",
-        "energy",
-        "warehouse",
-        "engineer",
-        "industry",
-        "containers",
-        "highway",
+        "cargo-ship", "factory", "city-skyline", "money", "office",
+        "traffic", "construction", "port", "technology", "stock-market",
+        "energy", "warehouse", "engineer", "industry", "containers",
+        "highway", "agriculture", "supermarket", "calculator",
+    ],
+    "macro_housing_policy": [
+        "city-skyline", "construction", "building", "skyscraper", "city",
+        "street", "urban", "money", "calculator", "office",
+        "contract", "finance", "highway", "subway", "neighborhood",
+        "window", "traffic", "crowd", "business-meeting", "chart",
     ],
 }
 
@@ -178,20 +134,35 @@ def _download_mixkit_hd_mp4(vid_id: str, client: httpx.Client, out_dir: Path) ->
     return None
 
 
+def _is_safe_editorial_slug(slug: str) -> bool:
+    parts = [p for p in slug.lower().split("-") if p]
+    if not parts or len(slug) < 3:
+        return False
+    return not any(p in FORBIDDEN_BROLL_TOKENS for p in parts)
+
+
 def fetch_episode_video_broll_pool(
     pillar: str,
     extra_keywords: list[str] | None = None,
     target_count: int = 20,
 ) -> list[Path]:
-    """Fetch a diverse pool of 20+ real commercial HD live-action `.mp4` B-roll clips."""
+    """Fetch a diverse, strictly topic-relevant pool of commercial HD live-action `.mp4` B-roll clips."""
     cache_dir = get_broll_cache_dir()
-    slugs: list[str] = []
+    slug_index_path = cache_dir / "_slug_map.json"
+    try:
+        slug_map: dict[str, list[str]] = json.loads(slug_index_path.read_text(encoding="utf-8")) if slug_index_path.exists() else {}
+    except Exception:
+        slug_map = {}
+
+    # Always prioritize pillar core slugs FIRST so episode opening & primary deck match the exact pillar!
+    pillar_defaults = [s.strip() for s in PILLAR_VIDEO_SLUGS.get(pillar, PILLAR_VIDEO_SLUGS["consumer_pricing"]) if _is_safe_editorial_slug(s.strip())]
+    slugs: list[str] = list(pillar_defaults[:10])
     if extra_keywords:
         for kw in extra_keywords:
             s = re.sub(r"[^a-z0-9]+", "-", kw.lower()).strip("-")
-            if len(s) >= 3 and s not in slugs:
+            if _is_safe_editorial_slug(s) and s not in slugs:
                 slugs.append(s)
-    for default_s in PILLAR_VIDEO_SLUGS.get(pillar, PILLAR_VIDEO_SLUGS["food_labeling"]):
+    for default_s in pillar_defaults[10:]:
         if default_s not in slugs:
             slugs.append(default_s)
 
@@ -203,17 +174,19 @@ def fetch_episode_video_broll_pool(
         follow_redirects=True,
         headers={"User-Agent": USER_AGENT},
     ) as client:
-        # Interleave up to 4 videos per slug across up to 28 slugs for 65+ distinct clips!
-        per_slug_ids: list[list[str]] = []
+        per_slug_ids: list[tuple[str, list[str]]] = []
         for s in slugs[:28]:
             ids = _discover_mixkit_video_ids(s, client, max_ids=6)
             if ids:
-                per_slug_ids.append(ids)
+                slug_map[s] = ids
+                per_slug_ids.append((s, ids))
+            elif s in slug_map:
+                per_slug_ids.append((s, slug_map[s]))
 
         for round_idx in range(6):
-            for id_list in per_slug_ids:
+            for s, id_list in per_slug_ids:
                 if len(collected) >= target_count:
-                    return collected
+                    break
                 if round_idx < len(id_list):
                     vid_id = id_list[round_idx]
                     if vid_id in seen_ids:
@@ -222,12 +195,21 @@ def fetch_episode_video_broll_pool(
                     dl = _download_mixkit_hd_mp4(vid_id, client, cache_dir)
                     if dl is not None:
                         collected.append(dl)
+            if len(collected) >= target_count:
+                break
 
-    # Supplement from any other cached MP4s if needed
-    if len(collected) < target_count:
-        for existing in sorted(cache_dir.glob("mixkit_*.mp4")):
-            if existing not in collected and existing.stat().st_size > 150_000:
-                collected.append(existing)
+    try:
+        slug_index_path.write_text(json.dumps(slug_map, ensure_ascii=False, indent=2), encoding="utf-8")
+    except Exception:
+        pass
+
+    # Supplement ONLY from cached clips belonging to this pillar's allowed slugs (NEVER pull olive-oil into housing!)
+    allowed_vid_ids = {vid for s in slugs for vid in slug_map.get(s, [])}
+    if len(collected) < target_count and allowed_vid_ids:
+        for vid in sorted(allowed_vid_ids):
+            cand = cache_dir / f"mixkit_{vid}.mp4"
+            if cand.exists() and cand not in collected and cand.stat().st_size > 150_000:
+                collected.append(cand)
             if len(collected) >= target_count:
                 break
     return collected
