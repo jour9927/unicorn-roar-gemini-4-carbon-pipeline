@@ -21,6 +21,9 @@ dependencies = [
     "soundfile>=0.12.1",
     "opencc-python-reimplemented>=0.1.7",
     "rich>=13.7.0",
+    "cn2an>=0.5.22",
+    "pyloudnorm>=0.1.1",
+    "rjieba>=0.2.0",
 ]
 
 [project.scripts]
