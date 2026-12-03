@@ -25,9 +25,15 @@ for arg in "$@"; do
   FWD_ARGS+=" $(printf '%q' "${arg}")"
 done
 
-SSH_TTY_FLAG=()
-if [[ -t 0 && -t 1 ]]; then
-  SSH_TTY_FLAG=(-t)
+SSH_TTY_FLAG=(-q)
+IS_HEADLESS=0
+for arg in "$@"; do
+  case "${arg}" in
+    -p|--print|--prompt|--output-format) IS_HEADLESS=1 ;;
+  esac
+done
+if [[ "${IS_HEADLESS}" -eq 0 && -t 0 && -t 1 ]]; then
+  SSH_TTY_FLAG=(-q -t)
 fi
 
 exec ssh -F "${REPO_ROOT}/config/ssh_tailscale_mesh.conf" "${SSH_TTY_FLAG[@]}" b850 \
