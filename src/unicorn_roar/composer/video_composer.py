@@ -115,6 +115,9 @@ def _video_encoder_args() -> list[str]:
 
 
 def _compose_max_workers() -> int:
+    override = os.environ.get("UNICORN_COMPOSE_WORKERS", "").strip()
+    if override.isdigit() and int(override) >= 1:
+        return int(override)
     # Keep concurrent NVENC sessions gentle on consumer RTX 5070 Ti shared with sibling jobs
     return 4 if _nvenc_available() else 6
 

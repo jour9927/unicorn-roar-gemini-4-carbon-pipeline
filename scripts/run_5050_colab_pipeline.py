@@ -126,15 +126,15 @@ def run_remote_5050_training(steps: int = 240, max_utts: int = 48) -> dict:
         f"test -s {remote_job_root}/raw/zhou.wav && test -s {remote_job_root}/raw/liu.wav && echo CACHED || echo NEED"
     )
     if "CACHED" not in chk.get("stdout", ""):
-        print("[Corpus] Encoding 128kbps Opus lecture cores (~8MB each) & uploading in 1.8MB chunks...", flush=True)
-        tmp_z = raw_dir / "_upload_zhou_core.ogg"
-        tmp_l = raw_dir / "_upload_liu_core.ogg"
+        print("[Corpus] Encoding 22-min 128kbps Opus lecture cores & uploading in 1.8MB chunks...", flush=True)
+        tmp_z = raw_dir / "_upload_zhou_22m.ogg"
+        tmp_l = raw_dir / "_upload_liu_22m.ogg"
         for src_w, dst_o in ((zhou_local, tmp_z), (liu_local, tmp_l)):
             if not dst_o.exists():
                 subprocess.run(
                     [
                         "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-                        "-ss", "55", "-t", "900", "-i", str(src_w),
+                        "-ss", "45", "-t", "1320", "-i", str(src_w),
                         "-ar", "24000", "-ac", "1", "-c:a", "libopus", "-b:a", "128k", str(dst_o),
                     ],
                     check=True,
@@ -144,7 +144,7 @@ def run_remote_5050_training(steps: int = 240, max_utts: int = 48) -> dict:
         client.exec_sync(
             f"ffmpeg -y -hide_banner -loglevel error -i {remote_job_root}/raw/zhou.ogg -ar 44100 -ac 1 {remote_job_root}/raw/zhou.wav && "
             f"ffmpeg -y -hide_banner -loglevel error -i {remote_job_root}/raw/liu.ogg -ar 44100 -ac 1 {remote_job_root}/raw/liu.wav",
-            timeout=90.0,
+            timeout=120.0,
         )
 
     jid = f"train_5050_{int(time.time())}"
@@ -190,6 +190,7 @@ def run_remote_5050_training(steps: int = 240, max_utts: int = 48) -> dict:
         "voice_manifest.json",
         "training_5050_report.json",
         "hedgehog_cosy3_spk2info.pt",
+        "cosy3_llm_tw5050_lora.pt",
         "cosy3_flow_5050_delta.pt",
         "prompt_hybrid_5050_24k.wav",
         "anchor_hook_question.wav",
@@ -210,8 +211,8 @@ def run_remote_5050_training(steps: int = 240, max_utts: int = 48) -> dict:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--steps", type=int, default=160)
-    p.add_argument("--max-utts", type=int, default=50)
+    p.add_argument("--steps", type=int, default=180)
+    p.add_argument("--max-utts", type=int, default=90)
     args = p.parse_args()
     rep = run_remote_5050_training(steps=args.steps, max_utts=args.max_utts)
     print(json.dumps(rep, ensure_ascii=False, indent=2))

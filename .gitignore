@@ -33,6 +33,7 @@ assets/meme_pack/*.wav
 assets/voice_clone/checkpoints/*.pt
 assets/voice_clone/checkpoints/*.safetensors
 assets/voice_clone/checkpoints/*.ckpt
+assets/brands/*/voice_pack/cosy3_llm_tw5050_lora.pt
 runs/*/temp/
 runs/*/frames/
 runs/*/audio/
@@ -41,4 +42,9 @@ runs/*/qa_frames/
 runs/*/qa_v2_final/
 runs/*/qa_v3_1fps/
 runs/*/output/*.mp4
+runs/*/*/temp/
+runs/*/*/frames/
+runs/*/*/audio/
+runs/*/*/visuals/
+runs/*/*/output/*.mp4
 logs/

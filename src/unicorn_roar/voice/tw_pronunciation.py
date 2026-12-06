@@ -82,19 +82,130 @@ _F5_ONLY_LEXICON: list[tuple[str, str]] = [
     ("APP", " A P P "),
 ]
 
-# CosyVoice3 native lexicon (clean BPE acronyms + exact CosyVoice3Tokenizer `[pinyin]` hotfix tags)
+# CosyVoice3 native lexicon (clean BPE acronyms + Taiwan lexical replacements + verified `[initial][final]` tokens)
 _COSY_PLAIN_LEXICON: list[tuple[str, str]] = [
     ("C P值", "CP值"),
     ("QR Code", "QR扣"),
     ("硬拗", "硬凹"),
     ("拗不過", "凹不過"),
     ("強拗", "強凹"),
+    ("視頻", "影片"),
+    ("軟件", "軟體"),
+    ("信息", "資訊"),
 ]
 
+# Every `[initial]` and `[final]` below is 100% verified in `CosyVoice3Tokenizer.special_tokens`:
+# 1. Cross-strait heteronyms (`教育部國語讀音` vs Mainland Putonghua)
+# 2. Anti-Beijing neutral-tone swallowing (`防北京話輕聲吞音` — enforces full Taiwanese second-syllable tone)
 _COSY_PINYIN_HOTFIXES: list[tuple[str, str]] = [
+    # Core Taiwan Mandarin signature pronunciations
     ("垃圾", "[l][è][s][è]"),
     ("角色", "[j][iǎo]色"),
     ("曝光", "[p][ù]光"),
+    ("因為", "因[w][éi]"),
+    ("企業", "[q][ì]業"),
+    ("綜合", "[z][òng]合"),
+    ("法國", "[f][à]國"),
+    ("亞洲", "[y][ǎ]洲"),
+    ("發酵", "發[x][iào]"),
+    ("混淆", "混[y][áo]"),
+    ("年撒", "年[s][ǎ]"),
+    ("撒錢", "[s][ǎ]錢"),
+    ("撒幣", "[s][ǎ]幣"),
+    ("大撒", "大[s][ǎ]"),
+    ("撒三百", "[s][ǎ]三百"),
+    # `微` = wéi (2nd tone in Taiwan, NOT wēi)
+    ("微調", "[w][éi]調"),
+    ("微小", "[w][éi]小"),
+    ("微弱", "[w][éi]弱"),
+    ("微妙", "[w][éi]妙"),
+    ("微幅", "[w][éi]幅"),
+    ("微薄", "[w][éi]薄"),
+    ("微量", "[w][éi]量"),
+    # `危` = wéi (2nd tone in Taiwan, NOT wēi)
+    ("危機", "[w][éi]機"),
+    ("危險", "[w][éi]險"),
+    ("危害", "[w][éi]害"),
+    ("危及", "[w][éi]及"),
+    # `期` = qí (2nd tone in Taiwan, NOT qī)
+    ("星期", "星[q][í]"),
+    ("長期", "長[q][í]"),
+    ("短期", "短[q][í]"),
+    ("近期", "近[q][í]"),
+    ("期間", "[q][í]間"),
+    ("期待", "[q][í]待"),
+    ("期限", "[q][í]限"),
+    ("到期", "到[q][í]"),
+    ("預期", "預[q][í]"),
+    ("同期", "同[q][í]"),
+    ("空窗期", "空窗[q][í]"),
+    ("分期", "分[q][í]"),
+    ("定期", "定[q][í]"),
+    ("初期", "初[q][í]"),
+    ("後期", "後[q][í]"),
+    ("過期", "過[q][í]"),
+    ("時期", "時[q][í]"),
+    ("日期", "日[q][í]"),
+    # `究` = jiù (4th tone in Taiwan, NOT jiū)
+    ("研究", "研[j][iù]"),
+    ("追究", "追[j][iù]"),
+    ("終究", "終[j][iù]"),
+    ("講究", "講[j][iù]"),
+    ("究竟", "[j][iù]竟"),
+    # `績` = jī (1st tone in Taiwan, NOT jì)
+    ("成績", "成[j][ī]"),
+    ("績效", "[j][ī]效"),
+    ("業績", "業[j][ī]"),
+    ("政績", "政[j][ī]"),
+    ("戰績", "戰[j][ī]"),
+    ("功績", "功[j][ī]"),
+    # `擊` = jí (2nd tone in Taiwan, NOT jī)
+    ("攻擊", "攻[j][í]"),
+    ("打擊", "打[j][í]"),
+    ("衝擊", "衝[j][í]"),
+    ("目擊", "目[j][í]"),
+    ("突擊", "突[j][í]"),
+    ("點擊", "點[j][í]"),
+    # `暫` = zhàn, `潛` = qiǎn, `液` = yì, `攜` = xī, `載` = zǎi, `偽` = wèi
+    ("暫時", "[zh][àn]時"),
+    ("暫停", "[zh][àn]停"),
+    ("暫緩", "[zh][àn]緩"),
+    ("短暫", "短[zh][àn]"),
+    ("潛在", "[q][iǎn]在"),
+    ("潛力", "[q][iǎn]力"),
+    ("潛規則", "[q][iǎn]規則"),
+    ("液體", "[y][ì]體"),
+    ("汁液", "汁[y][ì]"),
+    ("血液", "血[y][ì]"),
+    ("溶液", "溶[y][ì]"),
+    ("攜帶", "[x][ī]帶"),
+    ("攜手", "[x][ī]手"),
+    ("下載", "下[z][ǎi]"),
+    ("刊載", "刊[z][ǎi]"),
+    ("記載", "記[z][ǎi]"),
+    ("虛偽", "虛[w][èi]"),
+    ("偽造", "[w][èi]造"),
+    # Anti-Beijing neutral-tone swallowing (`防輕聲吞音`: full Taiwanese second-syllable tones)
+    ("我們", "我[m][én]"),
+    ("漂亮", "漂[l][iàng]"),
+    ("知道", "知[d][ào]"),
+    ("東西", "東[x][ī]"),
+    ("事情", "事[q][íng]"),
+    ("地方", "地[f][āng]"),
+    ("關係", "關[x][ì]"),
+    ("消息", "消[x][í]"),
+    ("休息", "休[x][í]"),
+    ("便宜", "[p][ián][y][í]"),
+    ("清楚", "清[ch][ǔ]"),
+    ("告訴", "告[s][ù]"),
+    ("明白", "明[b][ái]"),
+    ("喜歡", "喜[h][uān]"),
+    ("認識", "認[sh][ì]"),
+    ("麻煩", "麻[f][án]"),
+    ("客氣", "客[q][ì]"),
+    ("過去", "過[q][ù]"),
+    ("仔細", "仔[x][ì]"),
+    ("先生", "先[sh][ēng]"),
 ]
 
 
@@ -145,14 +256,26 @@ def _normalize_shared_mandarin_core(text: str, extra_lexicon: list[tuple[str, st
         out = out.replace(ph, zw)
 
     # 4. Normalize symbols, currencies, ranges, fractions, years, and percentages BEFORE general numbers
+    out = out.replace("〇", "零")
     out = out.replace("NT$", "新台幣").replace("US$", "美金").replace("$", "元")
     out = out.replace("±", "正負").replace("≠", "不等於").replace("≥", "大於等於").replace("≤", "小於等於")
+
+    # Chinese-numeral percentages (e.g. `九點三六％`, `一％到三％`, `一到三％`)
+    _cn_num = r"[零一二三四五六七八九十百千萬兩點]+"
+    out = re.sub(rf"({_cn_num})\s*[%％]\s*[~～\-－至到]\s*({_cn_num})\s*[%％]", r"百分之\1到百分之\2", out)
+    out = re.sub(rf"({_cn_num})\s*[~～\-－至到]\s*({_cn_num})\s*[%％]", r"百分之\1到\2", out)
+    out = re.sub(rf"({_cn_num})\s*[%％]", r"百分之\1", out)
 
     out = re.sub(r"(\d+(?:\.\d+)?)\s*[~～\-－至到]\s*(\d+(?:\.\d+)?)\s*[%％]", _percent_range_to_cn, out)
     out = re.sub(r"(\d+(?:\.\d+)?)\s*[%％]", _percent_to_cn, out)
     out = re.sub(r"(?<!\d)([1-9])\s*/\s*([2-9]|10|100)(?!\d)", _fraction_to_cn, out)
     out = re.sub(r"(\d+(?:\.\d+)?)\s*[~～\-－]\s*(\d+(?:\.\d+)?)", r"\1到\2", out)
     out = re.sub(r"(?<!\d)(19\d{2}|20\d{2})年", _year_to_digits_cn, out)
+    out = re.sub(
+        r"(?<!\d)(19\d{2}|20[0-3]\d)(?!\d|[年萬千百億元人件戶度倍%％.])",
+        lambda m: m.group(1).translate(str.maketrans("0123456789", "零一二三四五六七八九")),
+        out,
+    )
     out = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", out)
 
     # 5. Convert remaining Arabic numbers so durations (`17年 -> 十七年`) and Minguo years (`102年 -> 一百零二年`) read naturally
@@ -177,40 +300,51 @@ def normalize_text_for_cosy(
     text: str,
     use_pinyin_hotfix: bool = True,
     preserve_clause_comma: bool = False,
+    keep_traditional: bool = False,
 ) -> str:
     """Normalize Taiwan Traditional Chinese script specifically for `Fun-CosyVoice3` Qwen-BPE + HiFT.
 
     - Keeps acronyms intact (`GDP`, `KPI`, `CPI`, `TVBS`) without F5's spaced-letter fragmentation.
     - Uses CosyVoice3's native `[pinyin]` special tokens for Taiwan Mandarin heteronyms (`垃圾 -> [l][è][s][è]`,
       `角色 -> [j][iǎo]色`, `曝光 -> [p][ù]光`) instead of semantically corrupt homophone characters (`乐色/铺光`).
+    - When `keep_traditional=True` (native zh-TW Taiwanese LoRA + instruct2), preserves 100% Traditional Chinese
+      tokens instead of forcing OpenCC `tw2s` Simplified Chinese.
     - Preserves `?`/`！` intonation marks (never flattens `?`/`!` into `。`).
     """
     out = _normalize_shared_mandarin_core(text, _COSY_PLAIN_LEXICON)
 
-    # Protect Taiwan heteronym targets with ASCII placeholders before OpenCC `tw2s`
-    hotfix_phs: dict[str, str] = {}
-    if use_pinyin_hotfix:
-        for idx, (src_w, pin_dst) in enumerate(_COSY_PINYIN_HOTFIXES):
-            if src_w in out:
-                ph = f"__CPIN{idx}__"
-                hotfix_phs[ph] = pin_dst
-                out = out.replace(src_w, ph)
+    if keep_traditional:
+        out = out.replace("点", "點").replace("亿", "億").replace("万", "萬")
+        if use_pinyin_hotfix:
+            for src_w, pin_dst in sorted(_COSY_PINYIN_HOTFIXES, key=lambda kv: len(kv[0]), reverse=True):
+                if src_w in out:
+                    out = out.replace(src_w, pin_dst)
+    else:
+        # Protect Taiwan heteronym targets with ASCII placeholders before OpenCC `tw2s`,
+        # converting any remaining CJK characters inside `pin_dst` via `_CC_TW2S` as well.
+        hotfix_phs: dict[str, str] = {}
+        if use_pinyin_hotfix:
+            for idx, (src_w, pin_dst) in enumerate(sorted(_COSY_PINYIN_HOTFIXES, key=lambda kv: len(kv[0]), reverse=True)):
+                if src_w in out:
+                    ph = f"__CPIN{idx}__"
+                    hotfix_phs[ph] = _CC_TW2S.convert(pin_dst)
+                    out = out.replace(src_w, ph)
 
-    out = _CC_TW2S.convert(out)
-    # Fix OpenCC `隻` / `幺` variant conversions (`還是隻 -> 还是只`, `為什幺 -> 为什么`)
-    out = (
-        out.replace("还是隻", "还是只")
-        .replace("隻是", "只是")
-        .replace("隻有", "只有")
-        .replace("隻能", "只能")
-        .replace("什幺", "什么")
-        .replace("怎幺", "怎么")
-        .replace("那幺", "那么")
-        .replace("这幺", "这么")
-    )
+        out = _CC_TW2S.convert(out)
+        # Fix OpenCC `隻` / `幺` variant conversions (`還是隻 -> 还是只`, `為什幺 -> 为什么`)
+        out = (
+            out.replace("还是隻", "还是只")
+            .replace("隻是", "只是")
+            .replace("隻有", "只有")
+            .replace("隻能", "只能")
+            .replace("什幺", "什么")
+            .replace("怎幺", "怎么")
+            .replace("那幺", "那么")
+            .replace("这幺", "这么")
+        )
 
-    for ph, pin_dst in hotfix_phs.items():
-        out = out.replace(ph, pin_dst)
+        for ph, pin_dst in hotfix_phs.items():
+            out = out.replace(ph, pin_dst)
 
     out = re.sub(r"\s+", " ", out).strip()
     out = out.replace("?", "？").replace("!", "！")
@@ -219,6 +353,35 @@ def normalize_text_for_cosy(
             out += "。"
         return out
 
+    out = out.rstrip("，,、；;：:")
+    if out and out[-1] not in "。！？":
+        out += "。"
+    return out
+
+
+def normalize_text_for_breezy(
+    text: str,
+    preserve_clause_comma: bool = False,
+) -> str:
+    """Normalize Taiwan Traditional Chinese script for `MediaTek-Research/BreezyVoice-300M` + `g2pW`."""
+    breezy_lexicon = list(_COSY_PLAIN_LEXICON) + [
+        ("TIWA", "台灣國際勞工協會"),
+        ("Zack", "札克"),
+    ]
+    out = _normalize_shared_mandarin_core(text, breezy_lexicon)
+    out = (
+        out.replace("点", "點")
+        .replace("亿", "億")
+        .replace("万", "萬")
+        .replace("着", "著")
+        .replace("〇", "零")
+    )
+    out = re.sub(r"\s+", " ", out).strip()
+    out = out.replace("?", "？").replace("!", "！")
+    if preserve_clause_comma:
+        if out and out[-1] not in "。！？，；":
+            out += "。"
+        return out
     out = out.rstrip("，,、；;：:")
     if out and out[-1] not in "。！？":
         out += "。"

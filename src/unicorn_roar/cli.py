@@ -79,6 +79,16 @@ def main() -> None:
         help="產片完成後直接於主控節點自動推送至 Telegram（使用主控憑證）",
     )
     run_p.add_argument(
+        "--youtube",
+        action="store_true",
+        help="產片完成後直接於主控節點依品牌每日排程上傳至 YouTube（正片 + Short + zh-TW 字幕）",
+    )
+    run_p.add_argument(
+        "--yt-private-only",
+        action="store_true",
+        help="搭配 --youtube 使用：僅上傳為私人草稿，不自動設定 publishAt 排程時間",
+    )
+    run_p.add_argument(
         "--sync-hub",
         action="store_true",
         help="產片完成後自動同步至 alan-hub 並由 alan-hub 執行 git push",
@@ -116,6 +126,21 @@ def main() -> None:
             ],
             check=True,
         )
+
+    if getattr(args, "youtube", False) or os.environ.get("UNICORN_AUTO_YOUTUBE", "").strip() == "1":
+        yt_cmd = [
+            sys.executable,
+            str(REPO_ROOT / "scripts/youtube_upload.py"),
+            "upload",
+            "--brand",
+            str(summary["brand"]),
+            "--run-dir",
+            str(Path(summary["run_dir"])),
+            "--local",
+        ]
+        if getattr(args, "yt_private_only", False):
+            yt_cmd.append("--private-only")
+        subprocess.run(yt_cmd, check=True)
 
     if getattr(args, "sync_hub", False) and is_b850_host():
         sync_script = REPO_ROOT / "scripts/hub_git_push.sh"

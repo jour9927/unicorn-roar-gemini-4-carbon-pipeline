@@ -84,6 +84,22 @@ disclaimers:
     Our content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.
     All content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.
 
+youtube:
+  expected_handle: "@hedgehog-audit"
+  category_id: "27"
+  default_language: "zh-Hant"
+  default_audio_language: "zh-Hant"
+  made_for_kids: false
+  upload_captions: true
+  schedule:
+    timezone: "Asia/Taipei"
+    interval_days: 1
+    long_hour: 19
+    long_minute: 0
+    short_hour: 21
+    short_minute: 0
+    short_day_offset: 0
+
 compute_cluster:
   primary_controller: "b850"
   primary_gpu: "b850_rtx_5070_ti"

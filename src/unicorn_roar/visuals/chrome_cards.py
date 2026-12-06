@@ -668,20 +668,74 @@ class ChromeEvidenceRenderer:
         self._cmp_call_idx: int = 0
         self._cmt_call_idx: int = 0
 
-    def __enter__(self) -> "ChromeEvidenceRenderer":
-        self._pw = sync_playwright().start()
+    def _launch_browser(self) -> Browser:
+        assert self._pw is not None
         launch_kwargs: dict[str, Any] = {"headless": True}
         chrome_bin = _resolve_chrome_executable()
         if chrome_bin:
             launch_kwargs["executable_path"] = chrome_bin
         if platform.system() == "Linux":
             launch_kwargs["args"] = ["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu"]
-        self._browser = self._pw.chromium.launch(**launch_kwargs)
+        return self._pw.chromium.launch(**launch_kwargs)
+
+    def _restart_browser(self) -> None:
+        if self._browser:
+            try:
+                self._browser.close()
+            except Exception:
+                pass
+            self._browser = None
+        self._browser = self._launch_browser()
+
+    def _render_html_and_screenshot(
+        self,
+        html_doc: str,
+        width: int,
+        height: int,
+        out_png: Path,
+        eval_js: str | None = None,
+    ) -> Any:
+        out_png.parent.mkdir(parents=True, exist_ok=True)
+        last_exc: Exception | None = None
+        for attempt in range(3):
+            if self._browser is None:
+                self._browser = self._launch_browser()
+            page = self._browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=1.0)
+            try:
+                page.set_content(html_doc, wait_until="domcontentloaded")
+                page.screenshot(path=str(out_png))
+                res = page.evaluate(eval_js) if eval_js else None
+                return res
+            except Exception as exc:
+                last_exc = exc
+                try:
+                    page.close()
+                except Exception:
+                    pass
+                if attempt < 2:
+                    self._restart_browser()
+                    continue
+                raise
+            finally:
+                try:
+                    page.close()
+                except Exception:
+                    pass
+        if last_exc is not None:
+            raise last_exc
+        return None
+
+    def __enter__(self) -> "ChromeEvidenceRenderer":
+        self._pw = sync_playwright().start()
+        self._browser = self._launch_browser()
         return self
 
     def __exit__(self, exc_type, exc, tb) -> None:
         if self._browser:
-            self._browser.close()
+            try:
+                self._browser.close()
+            except Exception:
+                pass
         if self._pw:
             self._pw.stop()
 
@@ -843,32 +897,29 @@ class ChromeEvidenceRenderer:
         if live_hit is not None:
             base_im, rects = live_hit
         else:
-            assert self._browser is not None
-            page = self._browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=1.0)
-            try:
-                hero_uri = _img_to_data_uri(hero_image_path)
-                if template_kind in ("official_gov_doc", "gov_web_portal"):
-                    html_doc = _build_moj_or_gov_html(heading, paragraphs, quote, citation, width, height)
-                elif is_black_strip:
-                    html_doc = _build_black_canvas_news_strip_html(heading, paragraphs, quote, citation, width, height)
-                else:
-                    html_doc = _build_fullbleed_news_html(
-                        heading, paragraphs, quote, citation, width, height, hero_data_uri=hero_uri
-                    )
-                page.set_content(html_doc, wait_until="domcontentloaded")
-                raw_png = out_prefix.parent / f"{out_prefix.name}_raw.png"
-                page.screenshot(path=str(raw_png))
-                rects = page.evaluate(
-                    """() => {
-                        const el = document.getElementById('hl-target');
-                        if (!el) return [];
-                        return Array.from(el.getClientRects()).map(r => ({
-                            x: r.x, y: r.y, width: r.width, height: r.height
-                        }));
-                    }"""
+            hero_uri = _img_to_data_uri(hero_image_path)
+            if template_kind in ("official_gov_doc", "gov_web_portal"):
+                html_doc = _build_moj_or_gov_html(heading, paragraphs, quote, citation, width, height)
+            elif is_black_strip:
+                html_doc = _build_black_canvas_news_strip_html(heading, paragraphs, quote, citation, width, height)
+            else:
+                html_doc = _build_fullbleed_news_html(
+                    heading, paragraphs, quote, citation, width, height, hero_data_uri=hero_uri
                 )
-            finally:
-                page.close()
+            raw_png = out_prefix.parent / f"{out_prefix.name}_raw.png"
+            rects = self._render_html_and_screenshot(
+                html_doc,
+                width,
+                height,
+                raw_png,
+                eval_js="""() => {
+                    const el = document.getElementById('hl-target');
+                    if (!el) return [];
+                    return Array.from(el.getClientRects()).map(r => ({
+                        x: r.x, y: r.y, width: r.width, height: r.height
+                    }));
+                }""",
+            )
             base_im = Image.open(raw_png).convert("RGB")
             raw_png.unlink(missing_ok=True)
 
@@ -911,34 +962,27 @@ class ChromeEvidenceRenderer:
         hero_image_path: Path | None = None,
     ) -> list[Path]:
         """Render 2-beat authentic `#FFFFFF` regulatory/statistical comparison table + `#E50914` red callout box."""
-        assert self._browser is not None
-        page = self._browser.new_page(viewport={"width": width, "height": height}, device_scale_factor=1.0)
         wm_sz = 17 if width >= 1200 else 18
         beats: list[Path] = []
         self._cmp_call_idx += 1
-        try:
-            for b_idx, show_red in enumerate([False, True], 1):
-                html_doc = _build_authentic_evidence_table_html(
-                    heading,
-                    left_title,
-                    left_points,
-                    right_title,
-                    right_points,
-                    delta_badge,
-                    width,
-                    height,
-                    show_red_callout=show_red,
-                )
-                page.set_content(html_doc, wait_until="domcontentloaded")
-                bp = out_prefix.parent / f"{out_prefix.name}_cmp{b_idx}.png"
-                bp.parent.mkdir(parents=True, exist_ok=True)
-                page.screenshot(path=str(bp))
-                if citation:
-                    im = _stamp_clean_attribution(Image.open(bp).convert("RGB"), citation, font_size=wm_sz)
-                    im.save(bp)
-                beats.append(bp)
-        finally:
-            page.close()
+        for b_idx, show_red in enumerate([False, True], 1):
+            html_doc = _build_authentic_evidence_table_html(
+                heading,
+                left_title,
+                left_points,
+                right_title,
+                right_points,
+                delta_badge,
+                width,
+                height,
+                show_red_callout=show_red,
+            )
+            bp = out_prefix.parent / f"{out_prefix.name}_cmp{b_idx}.png"
+            self._render_html_and_screenshot(html_doc, width, height, bp)
+            if citation:
+                im = _stamp_clean_attribution(Image.open(bp).convert("RGB"), citation, font_size=wm_sz)
+                im.save(bp)
+            beats.append(bp)
         return beats
 
     def render_scrolling_comment_sheet(
@@ -949,18 +993,11 @@ class ChromeEvidenceRenderer:
         out_path: Path,
     ) -> Path:
         """Render a tall `width x (stage_height + 900)` zoomed `#FFFFFF` YouTube comment sheet for 30fps scrolling."""
-        assert self._browser is not None
         tall_h = stage_height + 900
         seed_off = self._cmt_call_idx
         self._cmt_call_idx += 1
-        page = self._browser.new_page(viewport={"width": width, "height": tall_h}, device_scale_factor=1.0)
-        try:
-            html_doc = _build_tall_youtube_comments_html(comments, width, tall_h, seed_offset=seed_off)
-            page.set_content(html_doc, wait_until="domcontentloaded")
-            out_path.parent.mkdir(parents=True, exist_ok=True)
-            page.screenshot(path=str(out_path))
-        finally:
-            page.close()
+        html_doc = _build_tall_youtube_comments_html(comments, width, tall_h, seed_offset=seed_off)
+        self._render_html_and_screenshot(html_doc, width, tall_h, out_path)
         return out_path
 
     def render_comment_wall_beats(

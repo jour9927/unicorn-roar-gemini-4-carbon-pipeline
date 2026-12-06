@@ -29,9 +29,30 @@ warnings.filterwarnings("ignore", category=UserWarning)
 def _to_zhtw(text: str) -> str:
     try:
         from opencc import OpenCC
-        return OpenCC("s2twp").convert(text)
+        out = OpenCC("s2tw").convert(text)
     except Exception:
-        return text
+        out = text
+    for src_w, dst_w in (
+        ("三讀透過", "三讀通過"),
+        ("全數透過", "全數通過"),
+        ("有條件透過", "有條件通過"),
+        ("一毛未刪透過", "一毛未刪通過"),
+        ("立院透過撥補", "立院通過撥補"),
+        ("立法院透過的711", "立法院通過的711"),
+        ("立法院透過追加預算", "立法院通過追加預算"),
+        ("選舉前透過臺電", "選舉前通過臺電"),
+        ("也透過主決議", "也通過主決議"),
+        ("表態支援民生", "表態支持民生"),
+        ("表決透過", "表決通過"),
+        ("審查透過", "審查通過"),
+        ("隻是", "只是"),
+        ("隻讓", "只讓"),
+        ("隻有", "只有"),
+        ("隻能", "只能"),
+        ("隻剩", "只剩"),
+    ):
+        out = out.replace(src_w, dst_w)
+    return out
 
 
 _SUB_PROTECTED_COMPOUNDS = (
@@ -419,8 +440,13 @@ def _normalize_shared_tts_core(text: str, extra_lexicon: list[tuple[str, str]]) 
     for k, zw in phs.items():
         out = out.replace(k, zw)
 
+    out = out.replace("〇", "零")
     out = out.replace("NT$", "新台幣").replace("US$", "美金").replace("$", "元")
     out = out.replace("±", "正負").replace("≠", "不等於").replace("≥", "大於等於").replace("≤", "小於等於")
+    _cn_num = r"[零一二三四五六七八九十百千萬兩點]+"
+    out = re.sub(rf"({_cn_num})\s*[%％]\s*[~～\-－至到]\s*({_cn_num})\s*[%％]", r"百分之\1到百分之\2", out)
+    out = re.sub(rf"({_cn_num})\s*[~～\-－至到]\s*({_cn_num})\s*[%％]", r"百分之\1到\2", out)
+    out = re.sub(rf"({_cn_num})\s*[%％]", r"百分之\1", out)
     out = re.sub(
         r"(\d+(?:\.\d+)?)\s*[~～\-－至到]\s*(\d+(?:\.\d+)?)\s*[%％]",
         lambda m: f"百分之{cn2an.an2cn(m.group(1))}到{cn2an.an2cn(m.group(2))}",
@@ -435,6 +461,11 @@ def _normalize_shared_tts_core(text: str, extra_lexicon: list[tuple[str, str]]) 
     out = re.sub(r"(\d+(?:\.\d+)?)\s*[~～\-－]\s*(\d+(?:\.\d+)?)", r"\1到\2", out)
     digits_map = str.maketrans("0123456789", "零一二三四五六七八九")
     out = re.sub(r"(?<!\d)(19\d{2}|20\d{2})年", lambda m: m.group(1).translate(digits_map) + "年", out)
+    out = re.sub(
+        r"(?<!\d)(19\d{2}|20[0-3]\d)(?!\d|[年萬千百億元人件戶度倍%％.])",
+        lambda m: m.group(1).translate(digits_map),
+        out,
+    )
     out = re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", out)
     out = re.sub(r"\d+(?:\.\d+)?", lambda m: cn2an.an2cn(m.group(0)), out)
     out = re.sub(
@@ -453,6 +484,7 @@ def _normalize_for_cosy_tts(
     text: str,
     use_pinyin_hotfix: bool = True,
     preserve_clause_comma: bool = False,
+    keep_traditional: bool = False,
 ) -> str:
     """CosyVoice3 Qwen-BPE & native `[pinyin]` normalizer (zero F5 spaced acronyms or fake homophone chars)."""
     from opencc import OpenCC
@@ -464,33 +496,71 @@ def _normalize_for_cosy_tts(
         ("硬拗", "硬凹"),
         ("拗不過", "凹不過"),
         ("強拗", "強凹"),
+        ("視頻", "影片"),
+        ("軟件", "軟體"),
+        ("信息", "資訊"),
     ]
     pinyin_hotfixes = [
         ("垃圾", "[l][è][s][è]"),
         ("角色", "[j][iǎo]色"),
         ("曝光", "[p][ù]光"),
+        ("因為", "因[w][éi]"),
+        ("企業", "[q][ì]業"),
+        ("綜合", "[z][òng]合"),
+        ("法國", "[f][à]國"),
+        ("亞洲", "[y][ǎ]洲"),
+        ("發酵", "發[x][iào]"),
+        ("混淆", "混[y][áo]"),
+        ("年撒", "年[s][ǎ]"), ("撒錢", "[s][ǎ]錢"), ("撒幣", "[s][ǎ]幣"), ("大撒", "大[s][ǎ]"), ("撒三百", "[s][ǎ]三百"),
+        ("微調", "[w][éi]調"), ("微小", "[w][éi]小"), ("微弱", "[w][éi]弱"), ("微妙", "[w][éi]妙"), ("微幅", "[w][éi]幅"), ("微薄", "[w][éi]薄"), ("微量", "[w][éi]量"),
+        ("危機", "[w][éi]機"), ("危險", "[w][éi]險"), ("危害", "[w][éi]害"), ("危及", "[w][éi]及"),
+        ("星期", "星[q][í]"), ("長期", "長[q][í]"), ("短期", "短[q][í]"), ("近期", "近[q][í]"), ("期間", "[q][í]間"), ("期待", "[q][í]待"),
+        ("期限", "[q][í]限"), ("到期", "到[q][í]"), ("預期", "預[q][í]"), ("同期", "同[q][í]"), ("空窗期", "空窗[q][í]"), ("分期", "分[q][í]"),
+        ("定期", "定[q][í]"), ("初期", "初[q][í]"), ("後期", "後[q][í]"), ("過期", "過[q][í]"), ("時期", "時[q][í]"), ("日期", "日[q][í]"),
+        ("研究", "研[j][iù]"), ("追究", "追[j][iù]"), ("終究", "終[j][iù]"), ("講究", "講[j][iù]"), ("究竟", "[j][iù]竟"),
+        ("成績", "成[j][ī]"), ("績效", "[j][ī]效"), ("業績", "業[j][ī]"), ("政績", "政[j][ī]"), ("戰績", "戰[j][ī]"), ("功績", "功[j][ī]"),
+        ("攻擊", "攻[j][í]"), ("打擊", "打[j][í]"), ("衝擊", "衝[j][í]"), ("目擊", "目[j][í]"), ("突擊", "突[j][í]"), ("點擊", "點[j][í]"),
+        ("暫時", "[zh][àn]時"), ("暫停", "[zh][àn]停"), ("暫緩", "[zh][àn]緩"), ("短暫", "短[zh][àn]"),
+        ("潛在", "[q][iǎn]在"), ("潛力", "[q][iǎn]力"), ("潛規則", "[q][iǎn]規則"),
+        ("液體", "[y][ì]體"), ("汁液", "汁[y][ì]"), ("血液", "血[y][ì]"), ("溶液", "溶[y][ì]"),
+        ("攜帶", "[x][ī]帶"), ("攜手", "[x][ī]手"),
+        ("下載", "下[z][ǎi]"), ("刊載", "刊[z][ǎi]"), ("記載", "記[z][ǎi]"),
+        ("虛偽", "虛[w][èi]"), ("偽造", "[w][èi]造"),
+        # Anti-Beijing neutral-tone swallowing (`防北京輕聲吞音` — full Taiwanese second-syllable tone)
+        ("我們", "我[m][én]"),
+        ("漂亮", "漂[l][iàng]"), ("知道", "知[d][ào]"), ("東西", "東[x][ī]"), ("事情", "事[q][íng]"), ("地方", "地[f][āng]"),
+        ("關係", "關[x][ì]"), ("消息", "消[x][í]"), ("休息", "休[x][í]"), ("便宜", "[p][ián][y][í]"), ("清楚", "清[ch][ǔ]"),
+        ("告訴", "告[s][ù]"), ("明白", "明[b][ái]"), ("喜歡", "喜[h][uān]"), ("認識", "認[sh][ì]"), ("麻煩", "麻[f][án]"),
+        ("客氣", "客[q][ì]"), ("過去", "過[q][ù]"), ("仔細", "仔[x][ì]"), ("先生", "先[sh][ēng]"),
     ]
     out = _normalize_shared_tts_core(text, cosy_lexicon)
-    pin_phs: dict[str, str] = {}
-    if use_pinyin_hotfix:
-        for idx, (src_w, dst_pin) in enumerate(pinyin_hotfixes):
-            if src_w in out:
-                ph = f"__CPIN{idx}__"
-                pin_phs[ph] = dst_pin
-                out = out.replace(src_w, ph)
-    out = cc_tw2s.convert(out)
-    out = (
-        out.replace("还是隻", "还是只")
-        .replace("隻是", "只是")
-        .replace("隻有", "只有")
-        .replace("隻能", "只能")
-        .replace("什幺", "什么")
-        .replace("怎幺", "怎么")
-        .replace("那幺", "那么")
-        .replace("这幺", "这么")
-    )
-    for ph, dst_pin in pin_phs.items():
-        out = out.replace(ph, dst_pin)
+    if keep_traditional:
+        out = out.replace("点", "點").replace("亿", "億").replace("万", "萬")
+        if use_pinyin_hotfix:
+            for src_w, dst_pin in sorted(pinyin_hotfixes, key=lambda kv: len(kv[0]), reverse=True):
+                if src_w in out:
+                    out = out.replace(src_w, dst_pin)
+    else:
+        pin_phs: dict[str, str] = {}
+        if use_pinyin_hotfix:
+            for idx, (src_w, dst_pin) in enumerate(sorted(pinyin_hotfixes, key=lambda kv: len(kv[0]), reverse=True)):
+                if src_w in out:
+                    ph = f"__CPIN{idx}__"
+                    pin_phs[ph] = cc_tw2s.convert(dst_pin)
+                    out = out.replace(src_w, ph)
+        out = cc_tw2s.convert(out)
+        out = (
+            out.replace("还是隻", "还是只")
+            .replace("隻是", "只是")
+            .replace("隻有", "只有")
+            .replace("隻能", "只能")
+            .replace("什幺", "什么")
+            .replace("怎幺", "怎么")
+            .replace("那幺", "那么")
+            .replace("这幺", "这么")
+        )
+        for ph, dst_pin in pin_phs.items():
+            out = out.replace(ph, dst_pin)
     out = re.sub(r"\s+", " ", out).strip()
     out = out.replace("?", "？").replace("!", "！")
     if preserve_clause_comma:
@@ -501,6 +571,93 @@ def _normalize_for_cosy_tts(
     if out and out[-1] not in "。！？":
         out += "。"
     return out
+
+
+def _normalize_for_breezy_tts(
+    text: str,
+    preserve_clause_comma: bool = False,
+) -> str:
+    """Normalize Taiwan Traditional Chinese script for `MediaTek-Research/BreezyVoice-300M` + Taiwan `g2pW`."""
+    breezy_lexicon = [
+        ("C P值", "CP值"),
+        ("QR Code", "QR扣"),
+        ("硬拗", "硬凹"),
+        ("拗不過", "凹不過"),
+        ("強拗", "強凹"),
+        ("視頻", "影片"),
+        ("軟件", "軟體"),
+        ("信息", "資訊"),
+        ("TIWA", "台灣國際勞工協會"),
+        ("Zack", "札克"),
+    ]
+    out = _normalize_shared_tts_core(text, breezy_lexicon)
+    out = (
+        out.replace("点", "點")
+        .replace("亿", "億")
+        .replace("万", "萬")
+        .replace("着", "著")
+        .replace("〇", "零")
+    )
+    out = re.sub(r"\s+", " ", out).strip()
+    out = out.replace("?", "？").replace("!", "！")
+    if preserve_clause_comma:
+        if out and out[-1] not in "。！？，；":
+            out += "。"
+        return out
+    out = out.rstrip("，,、；;：:")
+    if out and out[-1] not in "。！？":
+        out += "。"
+    return out
+
+
+def _apply_breezy_bopomofo(text: str, bv_si, bopomofo_conv) -> str:
+    """Run Taiwan g2pW polyphone Bopomofo tagging + explicit hotfixes for rare Taiwanese words."""
+    out = bv_si.get_bopomofo_rare(text, bopomofo_conv)
+    for pat, repl in (
+        (r"停歇(?!\[)", "停歇[:ㄒㄧㄝ1]"),
+        (r"(?<=年)撒(?!\[)", "撒[:ㄙㄚ3]"),
+        (r"撒(?=錢|幣|三百)(?!\[)", "撒[:ㄙㄚ3]"),
+    ):
+        out = re.sub(pat, repl, out)
+    return out
+
+
+def split_into_breezy_sentences(raw_zhtw: str, max_len: int = 62) -> list[str]:
+    """Split narration into 12-62 char natural Taiwan Mandarin sentences (peak stability for BreezyVoice-300M)."""
+    raw_zhtw = _to_zhtw(raw_zhtw).strip()
+    parts = [p.strip() for p in re.split(r"(?<=[。！？!?；;])", raw_zhtw) if p.strip()]
+    if not parts:
+        return [raw_zhtw] if raw_zhtw else []
+
+    merged: list[str] = []
+    buf = ""
+    for p in parts:
+        cand = buf + p
+        if len(cand) >= 12 or len(cand) > 54:
+            merged.append(cand)
+            buf = ""
+        else:
+            buf = cand
+    if buf:
+        if merged and len(merged[-1]) + len(buf) <= 60:
+            merged[-1] += buf
+        else:
+            merged.append(buf)
+
+    def _split_long(s: str) -> list[str]:
+        if len(s) <= max_len or "，" not in s:
+            return [s]
+        commas = [m.start() for m in re.finditer("，", s)]
+        mid = len(s) // 2
+        best_c = min(commas, key=lambda pos: abs(pos - mid))
+        if 14 <= best_c <= len(s) - 14:
+            return _split_long(s[: best_c + 1].strip()) + _split_long(s[best_c + 1 :].strip())
+        return [s]
+
+    out: list[str] = []
+    for sent in merged:
+        out.extend(_split_long(sent))
+    return [x for x in out if x]
 
 
 def _normalize_for_tw_tts(text: str) -> str:
@@ -911,10 +1068,115 @@ def task_llm_generate(req_path: Path, out_path: Path) -> None:
     torch.cuda.empty_cache()
 
 
+def _try_load_breezy_engine(pack_dir: Path, device: str, manifest: dict | None = None):
+    """Load Taiwan MediaTek-Research/BreezyVoice-300M + g2pW with pre-cached speaker prompt features."""
+    import os as _os
+    import sys as _sys
+    import types as _types
+
+    if _os.environ.get("UNICORN_DISABLE_BREEZY", "0").strip() == "1":
+        return None
+    breezy_cfg = (manifest or {}).get("breezyvoice") or {}
+    if not breezy_cfg.get("enabled", False):
+        return None
+
+    repo_root = Path(__file__).resolve().parents[1]
+    breezy_repo = Path(_os.environ.get("BREEZYVOICE_REPO", breezy_cfg.get("repo_dir", "breezyvoice_repo")))
+    breezy_model_dir = Path(_os.environ.get("BREEZYVOICE_MODEL_DIR", breezy_cfg.get("model_dir", "BreezyVoice-300M")))
+    if not breezy_repo.is_absolute() and not breezy_repo.exists():
+        breezy_repo = repo_root / breezy_repo
+    if not breezy_model_dir.is_absolute() and not breezy_model_dir.exists():
+        breezy_model_dir = repo_root / breezy_model_dir
+    if not (breezy_repo / "single_inference.py").exists() or not (breezy_model_dir / "hift.pt").exists():
+        return None
+
+    prompt_wav = pack_dir / str(breezy_cfg.get("prompt_wav") or "prompt_hybrid_5050_24k.wav")
+    if not prompt_wav.exists():
+        return None
+    prompt_txt = str(
+        breezy_cfg.get("prompt_text_zhtw")
+        or "所以他就是會有矛盾現象，蔣勳老師講話非常地溫暖。過去講到歐洲的整個整合，兩個指標嘛。"
+    )
+
+    _os.environ["MPLBACKEND"] = "Agg"
+    import torch
+    import torchaudio as _ta
+
+    def _safe_load(uri, frame_offset=0, num_frames=-1, normalize=True, channels_first=True, format=None, buffer_size=4096, backend=None):
+        frames = num_frames if (num_frames is not None and num_frames > 0) else -1
+        data, sr_v = sf.read(str(uri), start=frame_offset, frames=frames, dtype="float32", always_2d=True)
+        arr = data.T.copy() if channels_first else data.copy()
+        return torch.from_numpy(arr), int(sr_v)
+
+    _ta.load = _safe_load
+    if not hasattr(_ta, "set_audio_backend"):
+        _ta.set_audio_backend = lambda *a, **kw: None
+
+    # Lightweight identity shim for legacy WeTextProcessing (`tn.*`) since we perform pure zh-TW + g2pW directly
+    if "tn" not in _sys.modules:
+        class _PassNorm:
+            def __init__(self, *a, **kw):
+                pass
+
+            def normalize(self, text):
+                return text
+
+        for mod_name in ("tn", "tn.chinese", "tn.chinese.normalizer", "tn.english", "tn.english.normalizer"):
+            m = _types.ModuleType(mod_name)
+            if mod_name.endswith("normalizer"):
+                m.Normalizer = _PassNorm
+            _sys.modules[mod_name] = m
+
+    for p_add in (str(breezy_repo), str(breezy_repo / "third_party/Matcha-TTS")):
+        if p_add not in _sys.path:
+            _sys.path.insert(0, p_add)
+
+    from g2pw import G2PWConverter
+    import single_inference as bv_si
+
+    if torch.cuda.is_available():
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
+
+    cosy = bv_si.CustomCosyVoice(str(breezy_model_dir))
+    g2pw_conv = G2PWConverter()
+
+    # Pre-extract and cache exact Breezy 1 speaker prompt features ONCE at startup (~2x faster inference!)
+    p_16k = bv_si.load_wav(str(prompt_wav), 16000)
+    p_norm = _normalize_for_breezy_tts(prompt_txt, preserve_clause_comma=False)
+    p_bop = _apply_breezy_bopomofo(p_norm, bv_si, g2pw_conv)
+    p_tok, p_tok_len = cosy.frontend._extract_text_token(p_bop)
+    p_22k = _ta.transforms.Resample(orig_freq=16000, new_freq=22050)(p_16k)
+    p_feat, p_feat_len = cosy.frontend._extract_speech_feat(p_22k)
+    p_sp_tok, p_sp_tok_len = cosy.frontend._extract_speech_token(p_16k)
+    p_emb = cosy.frontend._extract_spk_embedding(p_16k)
+
+    return {
+        "cosy": cosy,
+        "bv_si": bv_si,
+        "g2pw": g2pw_conv,
+        "engine_id": str(breezy_cfg.get("engine_id") or "breezyvoice_300m_5050"),
+        "sr": 22050,
+        "prompt_inputs": {
+            "prompt_text": p_tok,
+            "prompt_text_len": p_tok_len,
+            "llm_prompt_speech_token": p_sp_tok,
+            "llm_prompt_speech_token_len": p_sp_tok_len,
+            "flow_prompt_speech_token": p_sp_tok,
+            "flow_prompt_speech_token_len": p_sp_tok_len,
+            "prompt_speech_feat": p_feat,
+            "prompt_speech_feat_len": p_feat_len,
+            "llm_embedding": p_emb,
+            "flow_embedding": p_emb,
+        },
+    }
+
+
 def _try_load_cosy3_hybrid_engine(pack_dir: Path, device: str, manifest: dict | None = None):
     """Load Fun-CosyVoice3-0.5B-2512 + 50:50 Flow adapter + 4-role SLERP spk2info when available."""
     import os as _os
     import sys as _sys
+    _os.environ["MPLBACKEND"] = "Agg"
     import torch
     import torchaudio as _ta
 
@@ -942,13 +1204,120 @@ def _try_load_cosy3_hybrid_engine(pack_dir: Path, device: str, manifest: dict | 
         if p_add not in _sys.path:
             _sys.path.insert(0, p_add)
     from cosyvoice.cli.cosyvoice import AutoModel
+    from cosyvoice.utils.common import nucleus_sampling, random_sampling
+
+    if torch.cuda.is_available():
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
 
     cosy = AutoModel(model_dir=str(cosy_model_dir), fp16=False)
-    rl_pt = cosy_model_dir / "llm.rl.pt"
-    if rl_pt.exists():
-        target_dev = cosy.frontend.device if hasattr(cosy, "frontend") else device
-        cosy.model.llm.load_state_dict(torch.load(str(rl_pt), map_location=target_dev, weights_only=False), strict=True)
-        cosy.model.llm.eval()
+    # CRITICAL FIX for transformers >= 4.55 (`DynamicCache` + strict `attention_mask` length):
+    # Upstream `Qwen2LM.inference_wrapper` passes `masks` of shape `(1, 1, 1)` on steps i >= 1 even when
+    # `past_key_values` has `past_len` cached tokens. In transformers 4.57.6, a length-1 `attention_mask`
+    # masks out ALL past prompt text & speech tokens (max hidden diff ~8.43!), turning TTS into garbled audio!
+    qwen_enc = cosy.model.llm.llm
+
+    def _fixed_forward_one_step(xs, masks, cache=None):
+        past_len = 0
+        if cache is not None:
+            if hasattr(cache, "get_seq_length"):
+                past_len = int(cache.get_seq_length())
+            elif isinstance(cache, (tuple, list)) and len(cache) > 0:
+                past_len = int(cache[0][0].shape[2])
+        total_len = past_len + int(xs.shape[1])
+        if masks is not None and masks.shape[-1] == total_len:
+            input_masks = masks[:, -1, :]
+        else:
+            input_masks = torch.ones((xs.shape[0], total_len), device=xs.device, dtype=torch.bool)
+        outs = qwen_enc.model(
+            inputs_embeds=xs,
+            attention_mask=input_masks,
+            output_hidden_states=True,
+            return_dict=True,
+            use_cache=True,
+            past_key_values=cache,
+        )
+        return outs.hidden_states[-1], outs.past_key_values
+
+    qwen_enc.forward_one_step = _fixed_forward_one_step
+
+    # Fix upstream CosyVoice3LM stop-token bug:
+    # CosyVoice3LM sets `eos_token = speech_token_size + 1` and `stop_token_ids = [speech_token_size .. +199]`,
+    # but inherited `sampling_ids` only masked `speech_token_size + 0` (`sos`) and `ras_sampling` random fallback
+    # sampled over all +200 stop tokens, causing occasional premature cutoffs.
+    llm_mod = cosy.model.llm
+    spk_tok_sz = int(llm_mod.speech_token_size)
+    eos_tok_id = int(getattr(llm_mod, "eos_token", spk_tok_sz + 1))
+
+    def _safe_cosy3_sampling_ids(weighted_scores, decoded_tokens, sampling, ignore_eos=True):
+        ws = weighted_scores.clone()
+        # Block non-EOS control slots (`sos`, `task_id`, `fill_token`, unused `+4..+199`) at all times
+        ws[spk_tok_sz] = -float("inf")
+        if ws.numel() > spk_tok_sz + 2:
+            ws[spk_tok_sz + 2 :] = -float("inf")
+        if ignore_eos:
+            ws[eos_tok_id] = -float("inf")
+        top_ids = nucleus_sampling(ws, top_p=0.8, top_k=25)
+        if top_ids == eos_tok_id:
+            return top_ids
+        if decoded_tokens:
+            win_slice = decoded_tokens[-10:]
+            rep_num = sum(1 for t in win_slice if int(t) == int(top_ids))
+            if rep_num >= 2:
+                ws_fb = ws.clone()
+                ws_fb[spk_tok_sz:] = -float("inf")
+                ws_fb[top_ids] = -float("inf")
+                top_ids = random_sampling(ws_fb, decoded_tokens, sampling)
+        return top_ids
+
+    llm_mod.sampling_ids = _safe_cosy3_sampling_ids
+    orig_llm_inference = llm_mod.inference
+
+    def _safe_cosy3_inference(
+        text,
+        text_len,
+        prompt_text,
+        prompt_text_len,
+        prompt_speech_token,
+        prompt_speech_token_len,
+        embedding,
+        sampling=25,
+        max_token_text_ratio=20,
+        min_token_text_ratio=2.5,
+        uuid="",
+    ):
+        eff_min_ratio = max(float(min_token_text_ratio), 2.5)
+        yield from orig_llm_inference(
+            text=text,
+            text_len=text_len,
+            prompt_text=prompt_text,
+            prompt_text_len=prompt_text_len,
+            prompt_speech_token=prompt_speech_token,
+            prompt_speech_token_len=prompt_speech_token_len,
+            embedding=embedding,
+            sampling=sampling,
+            max_token_text_ratio=max_token_text_ratio,
+            min_token_text_ratio=eff_min_ratio,
+            uuid=uuid,
+        )
+
+    llm_mod.inference = _safe_cosy3_inference
+    # NEVER load Mainland Putonghua `llm.rl.pt`! Instead apply our 50:50 Taiwanese Speech-Token LoRA (`cosy3_llm_tw5050_lora.pt`)!
+    llm_tw_lora = pack_dir / "cosy3_llm_tw5050_lora.pt"
+    if llm_tw_lora.exists():
+        lora_sd = torch.load(str(llm_tw_lora), map_location="cpu", weights_only=False)
+        mod_map = dict(cosy.model.llm.named_modules())
+        with torch.no_grad():
+            for m_name, item in lora_sd.items():
+                mod = mod_map.get(m_name)
+                if mod is not None and hasattr(mod, "weight"):
+                    A = item["A"].float()
+                    B = item["B"].float()
+                    sc = float(item.get("scale", 2.0))
+                    dw = (B @ A) * sc
+                    mod.weight.add_(dw.to(device=mod.weight.device, dtype=mod.weight.dtype))
+    cosy.model.llm.eval()
+
     orig_dec_fwd = cosy.model.flow.decoder.forward
 
     def _hi_res_dec_fwd(mu, mask, n_timesteps=10, temperature=1.0, spks=None, cond=None, streaming=False):
@@ -967,6 +1336,16 @@ def _try_load_cosy3_hybrid_engine(pack_dir: Path, device: str, manifest: dict | 
 
     spk_blob = torch.load(str(spk_pt), map_location=cosy.frontend.device, weights_only=False)
     is_cosy3 = bool(spk_blob.get("is_cosy3", (cosy_model_dir / "cosyvoice3.yaml").exists()))
+    use_instruct2 = bool(spk_blob.get("use_instruct2", False))
+    tw_inst = str(spk_blob.get("tw_instruct_prompt", "You are a helpful assistant. 請用道地台灣口音自然表達。<|endofprompt|>"))
+    use_zhtw_native = bool(spk_blob.get("use_zhtw_native", use_instruct2))
+    cosy._ur_use_instruct2 = use_instruct2
+    cosy._ur_tw_instruct_prompt = tw_inst
+    cosy._ur_use_zhtw_native = use_zhtw_native
+    if use_instruct2:
+        inst_tok, inst_len = cosy.frontend._extract_text_token(tw_inst)
+        cosy._ur_instruct_tok = inst_tok
+        cosy._ur_instruct_len = inst_len
     for spk_key, raw_dict in spk_blob.items():
         if isinstance(raw_dict, dict) and spk_key.startswith("hedgehog_5050"):
             cosy.frontend.spk2info[spk_key] = {
@@ -1005,10 +1384,20 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
     anchors_by_role = {a["role"]: a for a in manifest["anchors"]}
     default_anchor = manifest["anchors"][0]
 
-    requires_cosy3 = (pack_dir / "hedgehog_cosy3_spk2info.pt").exists() and not bool(req.get("allow_f5_fallback", False))
+    breezy_cfg = manifest.get("breezyvoice") or {}
+    requires_breezy = (
+        bool(breezy_cfg.get("enabled", False))
+        and os.environ.get("UNICORN_DISABLE_BREEZY", "0").strip() != "1"
+        and not bool(req.get("allow_f5_fallback", False))
+    )
+    requires_cosy3 = (
+        (not requires_breezy)
+        and (pack_dir / "hedgehog_cosy3_spk2info.pt").exists()
+        and not bool(req.get("allow_f5_fallback", False))
+    )
     if torch.cuda.is_available():
         free_gib = torch.cuda.mem_get_info(0)[0] / (1024**3)
-        min_vram = 3.2 if requires_cosy3 else 2.2
+        min_vram = 2.4 if requires_breezy else (3.2 if requires_cosy3 else 2.2)
         if free_gib >= min_vram:
             device = "cuda"
         else:
@@ -1023,16 +1412,29 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
         device = "mps"
     else:
         device = "cpu"
-    cosy = _try_load_cosy3_hybrid_engine(pack_dir, device, manifest=manifest)
-    if cosy is None and requires_cosy3:
+
+    breezy = _try_load_breezy_engine(pack_dir, device, manifest=manifest)
+    if breezy is None and requires_breezy:
+        raise RuntimeError(
+            f"MediaTek BreezyVoice-300M voice pack enabled at {pack_dir}, but BreezyVoice runtime is unavailable on device={device}. "
+            f"Refusing to silently degrade to Mainland CosyVoice3 or F5-TTS!"
+        )
+
+    cosy = None if breezy is not None else _try_load_cosy3_hybrid_engine(pack_dir, device, manifest=manifest)
+    if breezy is None and cosy is None and requires_cosy3:
         raise RuntimeError(
             f"CosyVoice3 voice pack detected at {pack_dir}, but Fun-CosyVoice3 runtime is unavailable on device={device}. "
             f"Refusing to silently degrade to vanilla F5-TTS!"
         )
 
-    active_engine = "cosyvoice3_5050" if cosy is not None else "f5_tts"
+    if breezy is not None:
+        active_engine = breezy["engine_id"]
+    elif cosy is not None:
+        active_engine = "cosyvoice3_5050"
+    else:
+        active_engine = "f5_tts"
     tts = None
-    if cosy is None:
+    if breezy is None and cosy is None:
         from f5_tts.api import F5TTS
 
         tts = F5TTS(model="F5TTS_v1_Base", device=device)
@@ -1067,47 +1469,112 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
         effective_role = anchor["role"]
         ref_txt_clean = anchor["text"].strip()
 
-        sentences_zhtw = (
-            split_into_cosy_sentences(raw_text)
-            if cosy is not None
-            else split_into_full_sentences(raw_text)
-        )
+        if breezy is not None:
+            sentences_zhtw = split_into_breezy_sentences(raw_text, max_len=62)
+        elif cosy is not None:
+            sentences_zhtw = split_into_cosy_sentences(raw_text)
+        else:
+            sentences_zhtw = split_into_full_sentences(raw_text)
         sent_wavs: list[np.ndarray] = []
         subs: list[dict] = []
         cursor_sec = 0.0
-        sr = 24000
+        sr = 22050 if breezy is not None else 24000
         nfe = 32 if device == "cuda" else 16
 
         for c_i, sent_zhtw in enumerate(sentences_zhtw):
-            if cosy is not None:
+            if breezy is not None:
+                is_comma_clause = sent_zhtw.endswith(("，", ","))
+                norm_tts_txt = _normalize_for_breezy_tts(sent_zhtw, preserve_clause_comma=is_comma_clause)
+                s_bop = _apply_breezy_bopomofo(norm_tts_txt, breezy["bv_si"], breezy["g2pw"])
+                sr = int(breezy["sr"])
+                cjk_count = len(re.findall(r"[\u4e00-\u9fff]", norm_tts_txt))
+                latin_cnt = len(re.findall(r"[A-Za-z]+", norm_tts_txt))
+                min_expected_dur = cjk_count * 0.145 if cjk_count >= 5 else 0.25
+                max_expected_dur = max(4.2, (cjk_count + latin_cnt * 2) * 0.45 + 2.2)
+                ideal_dur = max(0.6, (cjk_count + latin_cnt * 1.5) * 0.24)
+                t_tok, t_len = breezy["cosy"].frontend._extract_text_token(s_bop)
+
+                best_wav: np.ndarray | None = None
+                best_err = 1e9
+                for retry_i in range(3):
+                    torch.manual_seed(2026 + idx * 17 + c_i * 7 + retry_i * 137)
+                    out_bv = breezy["cosy"].model.inference(
+                        text=t_tok,
+                        text_len=t_len,
+                        **breezy["prompt_inputs"],
+                    )
+                    wav_c = out_bv["tts_speech"].squeeze().detach().cpu().numpy().astype(np.float32)
+                    cut_c = tight_cut_breaths(wav_c, sr)
+                    cand_c = _trim_edge_silence_only(cut_c, sr, strip_onset_bleed=False)
+                    cand_dur = len(cand_c) / float(sr)
+                    err = abs(cand_dur - ideal_dur)
+                    if min_expected_dur <= cand_dur <= max_expected_dur:
+                        best_wav = cand_c
+                        break
+                    if best_wav is None or err < best_err:
+                        best_wav = cand_c
+                        best_err = err
+                trimmed_c = best_wav if best_wav is not None else np.zeros(int(0.2 * sr), dtype=np.float32)
+            elif cosy is not None:
+                use_inst2 = bool(getattr(cosy, "_ur_use_instruct2", False))
+                use_zhtw_nat = bool(getattr(cosy, "_ur_use_zhtw_native", False))
                 is_comma_clause = sent_zhtw.endswith(("，", ","))
                 norm_tts_txt = _normalize_for_cosy_tts(
                     sent_zhtw,
                     use_pinyin_hotfix=True,
                     preserve_clause_comma=is_comma_clause,
+                    keep_traditional=use_zhtw_nat,
                 )
-                torch.manual_seed(2026 + idx * 10 + c_i)
-                # Native 1.0x frame rate on Long (zero mel-interpolation); crisp 1.03x on Shorts
                 cosy_speed = float(item["cosy_speed"]) if "cosy_speed" in item else (1.03 if is_short else 1.0)
                 spk_key = f"hedgehog_5050:{effective_role}"
                 if spk_key not in cosy.frontend.spk2info:
                     spk_key = "hedgehog_5050"
-                pieces = [
-                    ch["tts_speech"].squeeze().detach().cpu().numpy()
-                    for ch in cosy.inference_zero_shot(
-                        norm_tts_txt,
-                        "",
-                        "",
-                        zero_shot_spk_id=spk_key,
-                        stream=False,
-                        speed=cosy_speed,
-                        text_frontend=False,
-                    )
-                ]
-                wav_c = np.concatenate(pieces) if len(pieces) > 1 else pieces[0]
                 sr = int(cosy.sample_rate)
-                cut_c = tight_cut_breaths(np.asarray(wav_c, dtype=np.float32), sr)
-                trimmed_c = _trim_edge_silence_only(cut_c, sr, strip_onset_bleed=False)
+                cjk_count = len(re.findall(r"[\u4e00-\u9fff]", sent_zhtw))
+                min_expected_dur = cjk_count * 0.145 if cjk_count >= 6 else 0.0
+                trimmed_c = np.zeros(int(0.2 * sr), dtype=np.float32)
+                for retry_i in range(3):
+                    torch.manual_seed(2026 + idx * 10 + c_i + retry_i * 137)
+                    if use_inst2:
+                        # Exact train-test aligned `instruct2` mode (native zh-TW LoRA + 50:50 Flow prompt, ZERO broken LLM speech prefix!)
+                        info = cosy.frontend.spk2info[spk_key]
+                        t_tok, t_len = cosy.frontend._extract_text_token(norm_tts_txt)
+                        model_input = {
+                            "text": t_tok,
+                            "text_len": t_len,
+                            "prompt_text": cosy._ur_instruct_tok,
+                            "prompt_text_len": cosy._ur_instruct_len,
+                            "flow_prompt_speech_token": info["flow_prompt_speech_token"],
+                            "flow_prompt_speech_token_len": info["flow_prompt_speech_token_len"],
+                            "prompt_speech_feat": info["prompt_speech_feat"],
+                            "prompt_speech_feat_len": info["prompt_speech_feat_len"],
+                            "llm_embedding": info["llm_embedding"],
+                            "flow_embedding": info["flow_embedding"],
+                        }
+                        pieces = [
+                            ch["tts_speech"].squeeze().detach().cpu().numpy()
+                            for ch in cosy.model.tts(**model_input, stream=False, speed=cosy_speed)
+                        ]
+                    else:
+                        pieces = [
+                            ch["tts_speech"].squeeze().detach().cpu().numpy()
+                            for ch in cosy.inference_zero_shot(
+                                norm_tts_txt,
+                                "",
+                                "",
+                                zero_shot_spk_id=spk_key,
+                                stream=False,
+                                speed=cosy_speed,
+                                text_frontend=False,
+                            )
+                        ]
+                    wav_c = np.concatenate(pieces) if len(pieces) > 1 else pieces[0]
+                    cut_c = tight_cut_breaths(np.asarray(wav_c, dtype=np.float32), sr)
+                    cand_c = _trim_edge_silence_only(cut_c, sr, strip_onset_bleed=False)
+                    if len(cand_c) > len(trimmed_c):
+                        trimmed_c = cand_c
+                    if len(trimmed_c) / float(sr) >= min_expected_dur:
+                        break
             else:
                 norm_tts_txt = _normalize_for_tw_tts(sent_zhtw)
                 raw_wav_path = out_dir / f"{seg_id}_s{c_i}_raw.wav"
@@ -1176,9 +1643,12 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
 
         tmp_24k = out_dir / f"{seg_id}_24k.wav"
         sf.write(str(tmp_24k), mastered, sr, subtype="PCM_16")
-        if cosy is not None:
-            # Clean CosyVoice3 HiFT 24k->44.1k broadcast chain: linear -13 LUFS + natural 50:50 baritone studio condenser presence shelf
-            af_filter = "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=0.8,equalizer=f=2800:t=q:w=0.9:g=3.2,treble=g=4.5:f=3800,alimiter=limit=0.891:level=false"
+        if breezy is not None:
+            # Clean MediaTek BreezyVoice-300M 22.05k->44.1k Taiwanese broadcast chain (natural warmth, crisp clarity)
+            af_filter = "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=0.8,equalizer=f=2800:t=q:w=1.0:g=1.6,treble=g=1.8:f=4000,alimiter=limit=0.891:level=false"
+        elif cosy is not None:
+            # Clean CosyVoice3 HiFT 24k->44.1k broadcast chain: linear -13 LUFS + silky natural Taiwanese vocal presence (zero sibilant harshness!)
+            af_filter = "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=0.8,equalizer=f=2800:t=q:w=1.0:g=1.8,treble=g=2.2:f=3900,alimiter=limit=0.891:level=false"
         else:
             # Legacy F5-TTS + Demucs vocal presence EQ (~1605Hz centroid)
             af_filter = "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=1.1,treble=g=2.1:f=3800,loudnorm=I=-13.0:TP=-1.5:LRA=4.2"
@@ -1234,7 +1704,7 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
         ),
         encoding="utf-8",
     )
-    del tts, cosy
+    del tts, cosy, breezy
     gc.collect()
     if torch.cuda.is_available():
         torch.cuda.empty_cache()

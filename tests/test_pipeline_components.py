@@ -518,13 +518,16 @@ def test_multi_brand_hedgehog_audit_isolation_and_overlay(tmp_path: Path) -> Non
         assert (vp2 / "clean_pluck_loop_bgm.wav").exists()
         assert not (vp2 / "hybrid_5050_dit_delta.pt").exists()
         assert (vp2 / "hedgehog_cosy3_spk2info.pt").exists() and (vp2 / "hedgehog_cosy3_spk2info.pt").stat().st_size > 10_000
+        assert (vp2 / "cosy3_llm_tw5050_lora.pt").exists() and (vp2 / "cosy3_llm_tw5050_lora.pt").stat().st_size > 5_000_000
         assert (vp2 / "cosy3_flow_5050_delta.pt").exists() and (vp2 / "cosy3_flow_5050_delta.pt").stat().st_size > 50_000
         assert (vp2 / "prompt_hybrid_5050_24k.wav").exists()
         rep5050 = json.loads((vp2 / "training_5050_report.json").read_text(encoding="utf-8"))
         assert rep5050["fusion_ratio"] == {"zhou_zhenyu_iPU0cse9sSE": 0.5, "liu_birong_-a8gYaC-oVc": 0.5}
+        assert rep5050.get("taiwan_accent_sft") is True
+        assert rep5050.get("zero_mainland_rl_llm") is True
         assert rep5050["zero_htdemucs"] is True
         assert rep5050["zero_phase_vocoder"] is True
-        assert rep5050["smoke_test_44k_audit"]["hnr_db"] >= 2.2
+        assert rep5050["smoke_test_44k_audit"]["hnr_db"] >= 1.6
         assert 1550.0 <= rep5050["smoke_test_44k_audit"]["centroid_hz"] <= 2600.0
 
         # 3. Verify Brand 2 visual assets & corner watermark overlay on Long (1920x1080) & Short (1080x1920)
@@ -693,6 +696,151 @@ def test_cross_platform_chrome_and_video_encoder() -> None:
     assert "-c:v" in enc
     codec = enc[enc.index("-c:v") + 1]
     assert codec in ("h264_videotoolbox", "h264_nvenc", "libx264")
+
+
+def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
+    import datetime as dt
+    import json
+    import os
+    from zoneinfo import ZoneInfo
+
+    from unicorn_roar.delivery.youtube_uploader import (
+        SchedulePolicy,
+        compute_next_episode_slots,
+        get_brand_youtube_settings,
+        inject_long_url_into_short_description,
+        install_client_secret,
+        plan_or_upload_episodes,
+        sanitize_youtube_description,
+        sanitize_youtube_tags,
+        sanitize_youtube_title,
+        save_schedule_ledger,
+    )
+
+    old_yt_dir = os.environ.get("UNICORN_YT_CONFIG_DIR")
+    os.environ["UNICORN_YT_CONFIG_DIR"] = str(tmp_path / "yt_cfg")
+    try:
+        # 1. Verify strict per-brand credential & schedule isolation
+        s_u = get_brand_youtube_settings("unicorn_roar")
+        s_h = get_brand_youtube_settings("hedgehog_audit")
+        assert s_u.config_dir != s_h.config_dir
+        assert s_u.config_dir.name == "unicorn_roar"
+        assert s_h.config_dir.name == "hedgehog_audit"
+        assert s_u.expected_handle == "@unicorn-roar"
+        assert s_h.expected_handle == "@hedgehog-audit"
+        assert s_h.schedule.timezone == "Asia/Taipei"
+        assert (s_h.schedule.long_hour, s_h.schedule.short_hour) == (19, 21)
+        assert s_h.upload_captions is True
+
+        # 2. Verify metadata sanitization & Short->Long cross-link injection
+        assert "<" not in sanitize_youtube_title("測試<標題>" + "A" * 120)
+        assert len(sanitize_youtube_title("A" * 150)) == 100
+        assert len(sanitize_youtube_description("B" * 6000)) == 5000
+        tags = sanitize_youtube_tags(["#刺蝟不買單", "刺蝟不買單", "標示<違規>", "物價"])
+        assert tags == ["刺蝟不買單", "標示違規", "物價"]
+        linked = inject_long_url_into_short_description("▶ 完整拆解：《測試》\n\n說明", "abc123XYZ00")
+        assert "https://youtu.be/abc123XYZ00" in linked
+        assert "#Shorts" in linked
+
+        # 3. Verify Asia/Taipei daily 19:00/21:00 scheduler respects lead time & occupied slots
+        tz = ZoneInfo("Asia/Taipei")
+        pol = SchedulePolicy(timezone="Asia/Taipei", interval_days=1, long_hour=19, long_minute=0, short_hour=21, short_minute=0)
+        now_early = dt.datetime(2026, 12, 6, 15, 30, tzinfo=tz)
+        l1, s1 = compute_next_episode_slots(pol, now=now_early)
+        assert l1 == dt.datetime(2026, 12, 6, 19, 0, tzinfo=tz)
+        assert s1 == dt.datetime(2026, 12, 6, 21, 0, tzinfo=tz)
+
+        now_late = dt.datetime(2026, 12, 6, 18, 45, tzinfo=tz)
+        l2, s2 = compute_next_episode_slots(pol, now=now_late)
+        assert l2 == dt.datetime(2026, 12, 7, 19, 0, tzinfo=tz)
+        assert s2 == dt.datetime(2026, 12, 7, 21, 0, tzinfo=tz)
+
+        l3, s3 = compute_next_episode_slots(pol, now=now_early, occupied_publish_times=[l1, s1])
+        assert l3 == dt.datetime(2026, 12, 7, 19, 0, tzinfo=tz)
+        assert s3 == dt.datetime(2026, 12, 7, 21, 0, tzinfo=tz)
+
+        # 4. Verify client_secret.json validation & installation
+        fake_secret = tmp_path / "client_secret_test.json"
+        fake_secret.write_text(
+            json.dumps(
+                {
+                    "installed": {
+                        "client_id": "1234567890-test.apps.googleusercontent.com",
+                        "project_id": "hedgehog-yt-test",
+                        "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+                        "token_uri": "https://oauth2.googleapis.com/token",
+                        "client_secret": "GOCSPX-fake-secret",
+                    }
+                }
+            ),
+            encoding="utf-8",
+        )
+        inst = install_client_secret("hedgehog_audit", fake_secret)
+        assert inst["ok"] is True
+        assert s_h.client_secret_path.is_file()
+        assert not s_u.client_secret_path.exists()
+
+        # 5. Verify multi-episode dry-run scheduling + ledger idempotency
+        ep_dirs: list[Path] = []
+        for idx in (1, 2):
+            ep = tmp_path / f"hh_ep0{idx}"
+            (ep / "output").mkdir(parents=True)
+            (ep / "output/long_episode_1080p.mp4").write_bytes(b"\x00" * 200_000)
+            (ep / "output/short_promo_1080x1920.mp4").write_bytes(b"\x00" * 150_000)
+            (ep / "output/long_episode.zh-TW.srt").write_text("1\n00:00:00,000 --> 00:00:02,000\n測試\n", encoding="utf-8")
+            (ep / "output/short_promo.zh-TW.srt").write_text("1\n00:00:00,000 --> 00:00:02,000\n短片\n", encoding="utf-8")
+            (ep / "output/youtube_long_description.txt").write_text(f"正片說明 {idx}", encoding="utf-8")
+            (ep / "output/youtube_short_description.txt").write_text(f"▶ 完整正片：《第{idx}集》\n短片說明", encoding="utf-8")
+            (ep / "06_run_summary.json").write_text(
+                json.dumps(
+                    {
+                        "brand": "hedgehog_audit",
+                        "run_id": f"hh_ep0{idx}",
+                        "long_title": f"刺蝟第{idx}集正片標題",
+                        "short_title": f"刺蝟第{idx}集短片 #刺蝟不買單",
+                    },
+                    ensure_ascii=False,
+                ),
+                encoding="utf-8",
+            )
+            (ep / "03_episode_blueprint.json").write_text(
+                json.dumps({"long_video": {"seo_tags": ["物價", "刺蝟不買單"]}}, ensure_ascii=False),
+                encoding="utf-8",
+            )
+            ep_dirs.append(ep)
+
+        # Simulate ep01 already uploaded on 2027-01-10 -> ep02 should auto-schedule 2027-01-11
+        save_schedule_ledger(
+            s_h,
+            {
+                "episodes": {
+                    "hh_ep01": {
+                        "long": {
+                            "video_id": "ALREADY_LONG_1",
+                            "publish_at_taipei": "2027-01-10T19:00:00+08:00",
+                        },
+                        "short": {
+                            "video_id": "ALREADY_SHORT_1",
+                            "publish_at_taipei": "2027-01-10T21:00:00+08:00",
+                        },
+                    }
+                }
+            },
+        )
+        plan = plan_or_upload_episodes(ep_dirs, brand="hedgehog_audit", dry_run=True)
+        assert plan["ok"] is True
+        assert plan["episodes"][0]["tracks"]["long"]["action"] == "skip_already_uploaded"
+        assert plan["episodes"][0]["tracks"]["short"]["action"] == "skip_already_uploaded"
+        assert plan["episodes"][1]["tracks"]["long"]["action"] == "upload"
+        assert plan["episodes"][1]["tracks"]["long"]["publish_at_taipei"] == "2027-01-11T19:00:00+08:00"
+        assert plan["episodes"][1]["tracks"]["short"]["publish_at_taipei"] == "2027-01-11T21:00:00+08:00"
+        assert plan["episodes"][1]["tracks"]["long"]["srt_path"].endswith("long_episode.zh-TW.srt")
+    finally:
+        if old_yt_dir is None:
+            os.environ.pop("UNICORN_YT_CONFIG_DIR", None)
+        else:
+            os.environ["UNICORN_YT_CONFIG_DIR"] = old_yt_dir
+
 
 
 

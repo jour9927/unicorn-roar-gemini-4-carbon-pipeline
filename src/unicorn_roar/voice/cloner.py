@@ -13,6 +13,7 @@ from unicorn_roar.config import (
     DEFAULT_BRAND,
     REPO_ROOT,
     get_active_brand,
+    get_breezy_python_bin,
     get_compute_priority,
     get_cosy3_python_bin,
     get_runtime_endpoint_path,
@@ -75,6 +76,17 @@ def _has_local_cosy3_runtime() -> bool:
     return (cosy_repo / "cosyvoice/cli/cosyvoice.py").exists() and (cosy_model / "hift.pt").exists()
 
 
+def _has_local_breezy_runtime(breezy_cfg: dict[str, Any] | None = None) -> bool:
+    cfg = breezy_cfg or {}
+    breezy_repo = Path(os.environ.get("BREEZYVOICE_REPO", str(REPO_ROOT / cfg.get("repo_dir", "breezyvoice_repo"))))
+    breezy_model = Path(os.environ.get("BREEZYVOICE_MODEL_DIR", str(REPO_ROOT / cfg.get("model_dir", "BreezyVoice-300M"))))
+    if not breezy_repo.is_absolute():
+        breezy_repo = REPO_ROOT / breezy_repo
+    if not breezy_model.is_absolute():
+        breezy_model = REPO_ROOT / breezy_model
+    return (breezy_repo / "single_inference.py").exists() and (breezy_model / "hift.pt").exists()
+
+
 def _probe_local_cuda_free_gib() -> float:
     """Non-intrusive VRAM check via nvidia-smi (zero CUDA context allocation)."""
     try:
@@ -97,29 +109,114 @@ def _run_local_tts_engine(
     local_req_file: Path,
     audio_out_dir: Path,
     requires_cosy3: bool,
+    requires_breezy: bool = False,
 ) -> dict[str, dict[str, Any]]:
-    py_bin = str(get_cosy3_python_bin() or sys.executable) if requires_cosy3 else sys.executable
-    req_data = {
-        "voice_pack_dir": str(local_pack),
-        "allow_f5_fallback": allow_f5_fallback,
-        "segments": segments_req,
-    }
-    local_req_file.write_text(json.dumps(req_data, ensure_ascii=False, indent=2), encoding="utf-8")
-    subprocess.run(
-        [
-            py_bin,
-            str(REPO_ROOT / "scripts/rtx6000_gpu_engine.py"),
-            "--task",
-            "synthesize_voice",
-            "--req",
-            str(local_req_file),
-            "--out",
-            str(audio_out_dir),
-        ],
-        check=True,
+    if requires_breezy:
+        py_bin = str(get_breezy_python_bin() or sys.executable)
+    elif requires_cosy3:
+        py_bin = str(get_cosy3_python_bin() or sys.executable)
+    else:
+        py_bin = sys.executable
+    req_workers = int(os.environ.get("UNICORN_TTS_WORKERS", "1") or "1")
+    free_gib = _probe_local_cuda_free_gib()
+    vram_per_worker = 3.0 if requires_breezy else 4.2
+    max_safe_workers = max(1, int(free_gib // vram_per_worker)) if free_gib > 0 else 1
+    n_workers = max(1, min(req_workers, max_safe_workers, len(segments_req)))
+
+    if n_workers <= 1:
+        req_data = {
+            "voice_pack_dir": str(local_pack),
+            "allow_f5_fallback": allow_f5_fallback,
+            "segments": segments_req,
+        }
+        local_req_file.write_text(json.dumps(req_data, ensure_ascii=False, indent=2), encoding="utf-8")
+        subprocess.run(
+            [
+                py_bin,
+                str(REPO_ROOT / "scripts/rtx6000_gpu_engine.py"),
+                "--task",
+                "synthesize_voice",
+                "--req",
+                str(local_req_file),
+                "--out",
+                str(audio_out_dir),
+            ],
+            check=True,
+        )
+        res_data = json.loads((audio_out_dir / "tts_results.json").read_text(encoding="utf-8"))
+        return {seg["id"]: {**seg, "local_path": str(audio_out_dir / seg["file"])} for seg in res_data["segments"]}
+
+    print(
+        f"[TTS-PARALLEL] Sharding {len(segments_req)} segments across {n_workers} CUDA workers "
+        f"(free VRAM={free_gib:.1f} GiB)...",
+        flush=True,
     )
-    res_data = json.loads((audio_out_dir / "tts_results.json").read_text(encoding="utf-8"))
-    return {seg["id"]: {**seg, "local_path": str(audio_out_dir / seg["file"])} for seg in res_data["segments"]}
+    procs: list[tuple[int, subprocess.Popen, Path]] = []
+    for w_idx in range(n_workers):
+        shard_segs = segments_req[w_idx::n_workers]
+        shard_req = local_req_file.parent / f"tts_req_shard_{w_idx}.json"
+        shard_res_name = f"tts_results_shard_{w_idx}.json"
+        shard_req.write_text(
+            json.dumps(
+                {
+                    "voice_pack_dir": str(local_pack),
+                    "allow_f5_fallback": allow_f5_fallback,
+                    "results_filename": shard_res_name,
+                    "segments": shard_segs,
+                },
+                ensure_ascii=False,
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+        pr = subprocess.Popen(
+            [
+                py_bin,
+                str(REPO_ROOT / "scripts/rtx6000_gpu_engine.py"),
+                "--task",
+                "synthesize_voice",
+                "--req",
+                str(shard_req),
+                "--out",
+                str(audio_out_dir),
+            ]
+        )
+        procs.append((w_idx, pr, audio_out_dir / shard_res_name))
+
+    failed_shards = []
+    for w_idx, pr, _ in procs:
+        rc = pr.wait()
+        if rc != 0:
+            failed_shards.append((w_idx, rc))
+    if failed_shards:
+        raise RuntimeError(f"Parallel TTS shards failed: {failed_shards}")
+
+    merged_by_id: dict[str, dict[str, Any]] = {}
+    engine_name = "cosyvoice3_5050" if requires_cosy3 else "f5_tts"
+    device_name = "cuda"
+    for _, _, shard_res_path in procs:
+        sdata = json.loads(shard_res_path.read_text(encoding="utf-8"))
+        engine_name = sdata.get("engine", engine_name)
+        device_name = sdata.get("device", device_name)
+        for seg in sdata.get("segments", []):
+            merged_by_id[seg["id"]] = seg
+        shard_res_path.unlink(missing_ok=True)
+
+    ordered_segments = [merged_by_id[s["id"]] for s in segments_req if s["id"] in merged_by_id]
+    (audio_out_dir / "tts_results.json").write_text(
+        json.dumps(
+            {
+                "ok": True,
+                "device": device_name,
+                "engine": engine_name,
+                "segments": ordered_segments,
+            },
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    return {seg["id"]: {**seg, "local_path": str(audio_out_dir / seg["file"])} for seg in ordered_segments}
 
 
 def synthesize_episode_narration(
@@ -133,16 +230,24 @@ def synthesize_episode_narration(
     if not (local_pack / "voice_manifest.json").exists():
         raise FileNotFoundError(f"Owner voice reference pack missing at {local_pack}/voice_manifest.json")
 
-    requires_cosy3 = (local_pack / "hedgehog_cosy3_spk2info.pt").exists()
+    manifest = json.loads((local_pack / "voice_manifest.json").read_text(encoding="utf-8"))
+    breezy_cfg = manifest.get("breezyvoice") or {}
+    requires_breezy = bool(breezy_cfg.get("enabled", False)) and os.environ.get("UNICORN_DISABLE_BREEZY", "0").strip() != "1"
+    requires_cosy3 = (not requires_breezy) and (local_pack / "hedgehog_cosy3_spk2info.pt").exists()
     allow_f5_fallback = os.environ.get("UNICORN_ALLOW_F5_FALLBACK", "0").strip() == "1"
-    expected_engine = "cosyvoice3_5050" if requires_cosy3 else "f5_tts"
+    if requires_breezy:
+        expected_engine = str(breezy_cfg.get("engine_id") or "breezyvoice_300m_5050")
+    elif requires_cosy3:
+        expected_engine = "cosyvoice3_5050"
+    else:
+        expected_engine = "f5_tts"
 
     cached_res = run_dir / "audio" / "tts_results.json"
     if cached_res.exists():
         try:
             res_data = json.loads(cached_res.read_text(encoding="utf-8"))
             cached_eng = res_data.get("engine")
-            engine_ok = (not requires_cosy3) or (cached_eng == expected_engine) or allow_f5_fallback
+            engine_ok = (cached_eng == expected_engine) or ((not requires_breezy) and (not requires_cosy3)) or allow_f5_fallback
             if engine_ok:
                 by_id = {}
                 for seg in res_data["segments"]:
@@ -191,11 +296,18 @@ def synthesize_episode_narration(
 
     priority = get_compute_priority()
     on_b850 = is_b850_host()
-    local_cosy_ready = (not requires_cosy3) or _has_local_cosy3_runtime()
-    min_cuda_gib = 3.2 if requires_cosy3 else 2.2
+    if requires_breezy:
+        local_engine_ready = _has_local_breezy_runtime(breezy_cfg)
+        min_cuda_gib = 2.6
+    elif requires_cosy3:
+        local_engine_ready = _has_local_cosy3_runtime()
+        min_cuda_gib = 3.2
+    else:
+        local_engine_ready = True
+        min_cuda_gib = 2.2
 
     # B850M-First Primary Execution: run directly on B850M RTX 5070 Ti (or local CPU if VRAM busy & Colab offline)
-    if priority in ("b850_first", "local_only") and on_b850 and local_cosy_ready:
+    if priority in ("b850_first", "local_only") and on_b850 and local_engine_ready:
         free_gib = _probe_local_cuda_free_gib()
         if priority == "local_only" or free_gib >= min_cuda_gib:
             try:
@@ -205,7 +317,13 @@ def synthesize_episode_narration(
                     flush=True,
                 )
                 return _run_local_tts_engine(
-                    local_pack, allow_f5_fallback, segments_req, local_req_file, audio_out_dir, requires_cosy3
+                    local_pack,
+                    allow_f5_fallback,
+                    segments_req,
+                    local_req_file,
+                    audio_out_dir,
+                    requires_cosy3,
+                    requires_breezy=requires_breezy,
                 )
             except Exception as local_exc:
                 if priority == "local_only":
@@ -278,6 +396,11 @@ def synthesize_episode_narration(
                 else:
                     print(f"[WARN] Secondary RTX PRO 6000 TTS unavailable ({exc}).", file=sys.stderr)
 
+    if requires_breezy and not allow_f5_fallback and not _has_local_breezy_runtime(breezy_cfg):
+        raise RuntimeError(
+            f"Brand '{bid}' requires MediaTek BreezyVoice-300M (`breezyvoice.enabled=true`), remote worker failed ({last_remote_err}), "
+            f"and local BreezyVoice runtime is not installed. Refusing to silently degrade!"
+        )
     if requires_cosy3 and not allow_f5_fallback and not _has_local_cosy3_runtime():
         raise RuntimeError(
             f"Brand '{bid}' requires Fun-CosyVoice3 (`hedgehog_cosy3_spk2info.pt`), remote worker failed ({last_remote_err}), "
@@ -287,5 +410,11 @@ def synthesize_episode_narration(
 
     # Single dedicated PyTorch synthesis process (avoids GPU VRAM contention on B850M 16GB & macOS MPS)
     return _run_local_tts_engine(
-        local_pack, allow_f5_fallback, segments_req, local_req_file, audio_out_dir, requires_cosy3
+        local_pack,
+        allow_f5_fallback,
+        segments_req,
+        local_req_file,
+        audio_out_dir,
+        requires_cosy3,
+        requires_breezy=requires_breezy,
     )

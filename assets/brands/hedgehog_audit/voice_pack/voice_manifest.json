@@ -1,119 +1,161 @@
 {
-  "channel": "刺蝟不買單 (@hedgehog-audit) Studio 50/50 Hybrid Pack (周震宇 × 劉必榮)",
-  "engine": "Fun-CosyVoice3-0.5B-2512 (50:50 SLERP + 50:50 Flow Weight Merge) + F5-TTS Fallback",
+  "channel": "刺蝟不買單 (@hedgehog-audit) 台灣腔 50/50 Hybrid Pack (周震宇 × 劉必榮)",
+  "engine": "MediaTek-Research/BreezyVoice-300M + Taiwan g2pW Bopomofo + 50/50 周震宇×劉必榮 (Breezy 1)",
+  "breezyvoice": {
+    "enabled": true,
+    "engine_id": "breezyvoice_300m_5050",
+    "model_dir": "BreezyVoice-300M",
+    "repo_dir": "breezyvoice_repo",
+    "prompt_wav": "prompt_hybrid_5050_24k.wav",
+    "prompt_text_zhtw": "所以他就是會有矛盾現象，蔣勳老師講話非常地溫暖。過去講到歐洲的整個整合，兩個指標嘛。"
+  },
   "cosy3_spk2info": "hedgehog_cosy3_spk2info.pt",
+  "cosy3_llm_lora": "cosy3_llm_tw5050_lora.pt",
   "cosy3_flow_delta": "cosy3_flow_5050_delta.pt",
   "fusion_training": {
     "ok": true,
-    "engine": "Fun-CosyVoice3-0.5B-2512 + HiFT 24kHz Harmonic Vocoder + Weight-Space 50/50 Flow Merge",
+    "engine": "Fun-CosyVoice3-0.5B-2512 + Native zh-TW Val-Opt 50/50 Speech-LLM LoRA + instruct2 + 50/50 Flow + HiFT 24kHz",
+    "taiwan_accent_sft": true,
+    "zero_mainland_rl_llm": true,
     "fusion_ratio": {
       "zhou_zhenyu_iPU0cse9sSE": 0.5,
       "liu_birong_-a8gYaC-oVc": 0.5
     },
     "zero_htdemucs": true,
     "zero_phase_vocoder": true,
-    "utterances_per_speaker": 50,
-    "flow_steps_per_speaker": 160,
+    "utterances_per_speaker": 134,
+    "llm_lora_file": "cosy3_llm_tw5050_lora.pt",
+    "llm_lora_layers": 169,
+    "llm_lora_params_per_speaker": 13381080,
+    "llm_steps_per_speaker": 180,
+    "zhou_llm_loss": [
+      3.6316,
+      2.2015
+    ],
+    "zhou_llm_acc": 0.4004,
+    "liu_llm_loss": [
+      3.6728,
+      2.2483
+    ],
+    "liu_llm_acc": 0.3961,
+    "flow_steps_per_speaker": 180,
     "trainable_flow_params": 426144,
     "zhou_flow_loss": [
-      0.5517,
-      0.5704
+      0.6647,
+      0.5905
     ],
     "liu_flow_loss": [
-      0.5272,
-      0.5229
+      0.5029,
+      0.5545
     ],
-    "slerp_5050_cos_sim_zhou": 0.85,
-    "slerp_5050_cos_sim_liu": 0.85,
-    "calibrated_prompt_alpha": 0.5,
-    "calibrated_prompt_sim_zhou": 0.6443,
-    "calibrated_prompt_sim_liu": 0.6359,
+    "slerp_5050_cos_sim_zhou": 0.8592,
+    "slerp_5050_cos_sim_liu": 0.8592,
+    "calibrated_prompt_alpha": 0.54,
+    "calibrated_prompt_sim_zhou": 0.6735,
+    "calibrated_prompt_sim_liu": 0.6992,
     "anchors_audit": [
       {
         "role": "hook_question",
         "sr": 24000,
-        "duration_sec": 7.548,
-        "hnr_db": 3.05,
-        "centroid_hz": 1685.8,
-        "rolloff85_hz": 3032.6,
-        "sim_zhou": 0.6876,
-        "sim_liu": 0.6691
+        "duration_sec": 7.044,
+        "hnr_db": 2.64,
+        "centroid_hz": 1679.5,
+        "rolloff85_hz": 3095.7,
+        "sim_zhou": 0.644,
+        "sim_liu": 0.7501
       },
       {
         "role": "narrative_explain",
         "sr": 24000,
-        "duration_sec": 8.04,
-        "hnr_db": 2.54,
-        "centroid_hz": 1397.1,
-        "rolloff85_hz": 2518.6,
-        "sim_zhou": 0.6461,
-        "sim_liu": 0.5786
+        "duration_sec": 8.928,
+        "hnr_db": 2.86,
+        "centroid_hz": 1635.6,
+        "rolloff85_hz": 2957.9,
+        "sim_zhou": 0.7086,
+        "sim_liu": 0.6423
       },
       {
         "role": "satire_punch",
         "sr": 24000,
-        "duration_sec": 10.032,
-        "hnr_db": 2.76,
-        "centroid_hz": 1791.2,
-        "rolloff85_hz": 3187.0,
-        "sim_zhou": 0.7271,
-        "sim_liu": 0.7049
+        "duration_sec": 9.234,
+        "hnr_db": 2.67,
+        "centroid_hz": 1916.9,
+        "rolloff85_hz": 3460.1,
+        "sim_zhou": 0.7461,
+        "sim_liu": 0.692
       },
       {
         "role": "short_energetic",
         "sr": 24000,
-        "duration_sec": 9.156,
-        "hnr_db": 2.21,
-        "centroid_hz": 1694.9,
-        "rolloff85_hz": 3102.9,
-        "sim_zhou": 0.6361,
-        "sim_liu": 0.7188
+        "duration_sec": 8.082,
+        "hnr_db": 2.63,
+        "centroid_hz": 1842.6,
+        "rolloff85_hz": 3405.9,
+        "sim_zhou": 0.6816,
+        "sim_liu": 0.7694
       }
     ],
     "smoke_test_44k_audit": {
       "sr": 44100,
-      "duration_sec": 8.238,
-      "hnr_db": 2.92,
-      "centroid_hz": 1716.2,
-      "rolloff85_hz": 3056.6
+      "duration_sec": 7.8,
+      "hnr_db": 1.7,
+      "centroid_hz": 1737.1,
+      "rolloff85_hz": 3153.3
     },
     "spk2info_file": "hedgehog_cosy3_spk2info.pt",
-    "flow_delta_file": "cosy3_flow_5050_delta.pt"
+    "flow_delta_file": "cosy3_flow_5050_delta.pt",
+    "candidate_profile": "A_valopt_zhtw_5050_instruct2",
+    "use_instruct2": true,
+    "use_zhtw_native": true,
+    "tw_instruct_prompt": "You are a helpful assistant. 請用道地台灣口音自然表達。<|endofprompt|>",
+    "natural_flow_prompt_text_zhtw": "所以他就是會有矛盾現象蔣勳老師講話非常地溫暖。過去講到歐洲的整個整合兩個指標嘛。",
+    "zhou_valopt_step": 60,
+    "zhou_val_loss": [
+      3.6784,
+      3.3285
+    ],
+    "liu_valopt_step": 60,
+    "liu_val_loss": [
+      3.9164,
+      3.4607
+    ],
+    "lora_rank_per_speaker": 32,
+    "lora_merge_scale": 2.0
   },
   "anchors": [
     {
       "role": "hook_question",
       "file": "anchor_hook_question.wav",
-      "duration": 7.548,
-      "hnr_db": 3.05,
-      "centroid_hz": 1685.8,
+      "duration": 7.044,
+      "hnr_db": 2.64,
+      "centroid_hz": 1679.5,
       "text_zhtw": "先別急著滑過去，你有沒有仔細算過，包裝正面寫得這麼漂亮，翻到背面成分表，它真的合規嗎？",
       "text": "先别急着滑过去，你有没有仔细算过，包装正面写得这么漂亮，翻到背面成分表，它真的合规吗？"
     },
     {
       "role": "narrative_explain",
       "file": "anchor_narrative_explain.wav",
-      "duration": 8.04,
-      "hnr_db": 2.54,
-      "centroid_hz": 1397.1,
+      "duration": 8.928,
+      "hnr_db": 2.86,
+      "centroid_hz": 1635.6,
       "text_zhtw": "我們不看公關口號，也不替任何人站隊，直接把主管機關公告的法規條文，還有原始統計細項一筆一筆攤開來核對。",
       "text": "我们不看公关口号，也不替任何人站队，直接把主管机关公告的法规条文，还有原始统计细项一笔一笔摊开来核对。"
     },
     {
       "role": "satire_punch",
       "file": "anchor_satire_punch.wav",
-      "duration": 10.032,
-      "hnr_db": 2.76,
-      "centroid_hz": 1791.2,
+      "duration": 9.234,
+      "hnr_db": 2.67,
+      "centroid_hz": 1916.9,
       "text_zhtw": "結果翻開留言區，還有人護航說這叫行銷名稱，拜託，不要每次被抓包就把基層推出來擋，誰在跟你玩文字遊戲！",
       "text": "结果翻开留言区，还有人护航说这叫行销名称，拜托，不要每次被抓包就把基层推出来挡，谁在跟你玩文字游戏！"
     },
     {
       "role": "short_energetic",
       "file": "anchor_short_energetic.wav",
-      "duration": 9.156,
-      "hnr_db": 2.21,
-      "centroid_hz": 1694.9,
+      "duration": 8.082,
+      "hnr_db": 2.63,
+      "centroid_hz": 1842.6,
       "text_zhtw": "我只是把公開時間線排出來而已，怎麼越排越怪，前腳才剛說絕對沒問題，後腳賣場數字馬上反手一巴掌！",
       "text": "我只是把公开时间线排出来而已，怎么越排越怪，前脚才刚说绝对没问题，后脚卖场数字马上反手一巴掌！"
     }

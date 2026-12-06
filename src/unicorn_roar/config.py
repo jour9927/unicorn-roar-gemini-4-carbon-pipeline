@@ -88,6 +88,17 @@ def get_runtime_endpoint_path() -> Path:
     return CONFIG_DIR / "runtime_endpoints.json"
 
 
+def get_youtube_brand_dir(brand: str | None = None) -> Path:
+    """Return per-brand isolated YouTube OAuth & schedule ledger directory.
+
+    Defaults to `~/.config/unicorn-roar/youtube/<brand>/` (override root with `UNICORN_YT_CONFIG_DIR`).
+    """
+    bid = resolve_brand_id(brand)
+    override_root = os.environ.get("UNICORN_YT_CONFIG_DIR", "").strip()
+    base = Path(override_root).expanduser() if override_root else (Path.home() / ".config" / "unicorn-roar" / "youtube")
+    return base / bid
+
+
 def get_voice_pack_dir(brand: str | None = None) -> Path:
     bid = resolve_brand_id(brand)
     if bid == DEFAULT_BRAND:
@@ -172,6 +183,19 @@ def get_cosy3_python_bin() -> Path | None:
     """Locate local isolated Fun-CosyVoice3 Python binary if installed."""
     candidates = [
         Path(os.environ["UNICORN_COSY3_PYTHON"]) if os.environ.get("UNICORN_COSY3_PYTHON") else None,
+        REPO_ROOT / ".venv_cosy3" / "bin" / "python",
+    ]
+    for c in candidates:
+        if c is not None and c.is_file() and os.access(c, os.X_OK):
+            return c
+    return None
+
+
+def get_breezy_python_bin() -> Path | None:
+    """Locate local isolated MediaTek BreezyVoice-300M + g2pW Python binary if installed."""
+    candidates = [
+        Path(os.environ["UNICORN_BREEZY_PYTHON"]) if os.environ.get("UNICORN_BREEZY_PYTHON") else None,
+        REPO_ROOT / ".venv_breezy" / "bin" / "python",
         REPO_ROOT / ".venv_cosy3" / "bin" / "python",
     ]
     for c in candidates:

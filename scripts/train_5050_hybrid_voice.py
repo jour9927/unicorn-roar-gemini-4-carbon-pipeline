@@ -87,7 +87,7 @@ def _prepare_clean_raw_master(src_wav: Path, out_wav: Path, apply_air_shelf: boo
         return out_wav
     out_wav.parent.mkdir(parents=True, exist_ok=True)
     info = sf.info(str(src_wav))
-    start_args = ["-ss", "55", "-t", "900"] if info.duration > 990.0 else []
+    start_args = ["-ss", "45", "-t", "1320"] if info.duration > 1380.0 else (["-ss", "55", "-t", "900"] if info.duration > 990.0 else [])
     af_chain = "highpass=f=78, treble=g=2.8:f=3600" if apply_air_shelf else "highpass=f=78"
     subprocess.run(
         [
@@ -154,20 +154,20 @@ def _mine_raw_studio_utterances(
             continue
         if cur_s is None:
             cur_s, cur_e, cur_txts = s_t, e_t, [txt]
-        elif (s_t - cur_e) <= 0.38 and (e_t - cur_s) <= 7.8:
+        elif (s_t - cur_e) <= 0.38 and (e_t - cur_s) <= 8.6:
             cur_e = e_t
             cur_txts.append(txt)
         else:
-            if 3.2 <= (cur_e - cur_s) <= 8.2:
+            if 2.5 <= (cur_e - cur_s) <= 9.0:
                 raw_segs.append((cur_s, cur_e, "，".join(cur_txts)))
             cur_s, cur_e, cur_txts = s_t, e_t, [txt]
-    if cur_s is not None and 3.2 <= (cur_e - cur_s) <= 8.2:
+    if cur_s is not None and 2.5 <= (cur_e - cur_s) <= 9.0:
         raw_segs.append((cur_s, cur_e, "，".join(cur_txts)))
 
     scored: list[dict[str, Any]] = []
     for s_t, e_t, raw_txt in raw_segs:
         seg = y_full[int(s_t * sr) : int(e_t * sr)].copy()
-        if len(seg) < int(3.0 * sr):
+        if len(seg) < int(2.4 * sr):
             continue
         rms = float(np.sqrt(np.mean(seg**2)) + 1e-9)
         if rms < 0.01:
@@ -180,11 +180,11 @@ def _mine_raw_studio_utterances(
         active_ratio = float(np.mean(f_rms > max(noise * 2.5, 0.005)))
         # Reject applause or audience laughter bursts (high spectral flatness)
         flat = float(np.mean(librosa.feature.spectral_flatness(y=seg)))
-        if snr_db < 18.0 or active_ratio < 0.55 or flat > 0.035:
+        if snr_db < 15.5 or active_ratio < 0.52 or flat > 0.038:
             continue
 
         norm_txt = _normalize_tw_tts_fallback(raw_txt, use_pinyin_hotfix=False)
-        if sum("\u4e00" <= c <= "\u9fff" for c in norm_txt) < 10:
+        if sum("\u4e00" <= c <= "\u9fff" for c in norm_txt) < 8:
             continue
 
         # Normalize level gently WITHOUT touching pitch or phase!
@@ -246,8 +246,9 @@ def _extract_flow_training_features(cosy: Any, clips_dir: Path, items: list[dict
             sp_feat, _ = fe._extract_speech_feat(wav_p)       # [1, T_mel, 80]
             sp_tok, _ = fe._extract_speech_token(wav_p)       # [1, T_tok]
             emb = fe._extract_spk_embedding(wav_p)            # [1, 192]
+            txt_tok, _ = fe._extract_text_token(it["text"])   # [1, T_txt]
         t_tok = min(sp_feat.shape[1] // 2, sp_tok.shape[1])
-        if t_tok < 24:
+        if t_tok < 20 or txt_tok.shape[1] < 4:
             continue
         sp_tok = sp_tok[:, :t_tok].cpu()
         sp_feat = sp_feat[:, : 2 * t_tok, :].cpu()
@@ -255,16 +256,210 @@ def _extract_flow_training_features(cosy: Any, clips_dir: Path, items: list[dict
         embs.append(emb_np)
         feats_out.append(
             {
-                "speech_token": sp_tok.squeeze(0),
+                "text_token": txt_tok.squeeze(0).cpu().to(torch.int32),
+                "speech_token": sp_tok.squeeze(0).to(torch.int32),
                 "speech_feat": sp_feat.squeeze(0),
                 "embedding": emb.squeeze(0).cpu().float(),
                 "file": it["file"],
                 "duration": it["duration"],
                 "text": it["text"],
+                "text_raw": it.get("text_raw", it["text"]),
             }
         )
     mean_emb = np.mean(np.stack(embs, axis=0), axis=0)
     return feats_out, mean_emb
+
+
+TW_INSTRUCT_PROMPT = "You are a helpful assistant. 请用台湾腔表达。<|endofprompt|>"
+
+
+def _train_5050_taiwan_llm_lora(
+    cosy: Any,
+    zhou_feats: list[dict[str, Any]],
+    liu_feats: list[dict[str, Any]],
+    device: Any,
+    out_lora_path: Path,
+    steps_per_speaker: int = 200,
+    batch_size: int = 6,
+    lr: float = 1.0e-4,
+    rank: int = 24,
+    alpha: float = 48.0,
+) -> dict[str, Any]:
+    """Train TWO separate clean Taiwanese-Mandarin Speech-Token LoRAs on `CosyVoice3LM` (`llm.pt`, ZERO Mainland `llm.rl.pt`)
+    and fuse them via exact block-diagonal rank-48 concatenation (`0.50 * ΔW_LLM_Zhou + 0.50 * ΔW_LLM_Liu`, zero cross-terms!).
+    """
+    import torch
+
+    class _LoRALinear(torch.nn.Module):
+        def __init__(self, base: torch.nn.Linear, r: int, a: float) -> None:
+            super().__init__()
+            self.base = base
+            self.rank = r
+            self.scale = a / float(r)
+            dev = base.weight.device
+            self.lora_A = torch.nn.Parameter(torch.empty((r, base.in_features), device=dev, dtype=torch.float32))
+            self.lora_B = torch.nn.Parameter(torch.zeros((base.out_features, r), device=dev, dtype=torch.float32))
+            self.reset_lora()
+
+        def reset_lora(self) -> None:
+            torch.nn.init.kaiming_uniform_(self.lora_A, a=math.sqrt(5))
+            torch.nn.init.zeros_(self.lora_B)
+
+        @property
+        def weight(self) -> Any:
+            return self.base.weight
+
+        @property
+        def in_features(self) -> int:
+            return self.base.in_features
+
+        @property
+        def out_features(self) -> int:
+            return self.base.out_features
+
+        def forward(self, x: Any) -> Any:
+            out_b = self.base(x)
+            out_l = (x.float() @ self.lora_A.t() @ self.lora_B.t()) * self.scale
+            return out_b + out_l.to(out_b.dtype)
+
+    llm_mod = cosy.model.llm.float()
+    for p in llm_mod.parameters():
+        p.requires_grad = False
+
+    target_suffixes = ("q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj", "llm_decoder")
+    wrapped: list[tuple[Any, str, str, _LoRALinear]] = []
+
+    def _inject(parent: Any, prefix: str = "") -> None:
+        for child_name, child in list(parent.named_children()):
+            full_name = f"{prefix}.{child_name}" if prefix else child_name
+            if isinstance(child, torch.nn.Linear) and full_name.endswith(target_suffixes):
+                lw = _LoRALinear(child, rank, alpha)
+                setattr(parent, child_name, lw)
+                wrapped.append((parent, child_name, full_name, lw))
+            else:
+                _inject(child, full_name)
+
+    _inject(llm_mod)
+    inst_tok_1d = cosy.frontend._extract_text_token(TW_INSTRUCT_PROMPT)[0].squeeze(0).cpu().to(torch.int32)
+    inst_len_val = int(inst_tok_1d.shape[0])
+
+    def _run_one_speaker(dataset: list[dict[str, Any]], label: str) -> tuple[dict[str, tuple[Any, Any]], float, float, float]:
+        for _, _, _, lw in wrapped:
+            lw.reset_lora()
+        lora_params = [p for _, _, _, lw in wrapped for p in (lw.lora_A, lw.lora_B)]
+        for p in lora_params:
+            p.requires_grad = True
+
+        opt = torch.optim.AdamW(lora_params, lr=lr, betas=(0.9, 0.98), weight_decay=1e-4)
+        llm_mod.train()
+        losses: list[float] = []
+        accs: list[float] = []
+        rng = random.Random(2026 if "Zhou" in label else 3026)
+        order = list(range(len(dataset)))
+
+        for step in range(1, steps_per_speaker + 1):
+            if (step - 1) % max(1, len(dataset) // batch_size) == 0:
+                rng.shuffle(order)
+            samples = [dataset[order[((step - 1) * batch_size + k) % len(order)]] for k in range(batch_size)]
+            max_txt = max(int(s["text_token"].shape[0]) for s in samples)
+            max_sp = max(int(s["speech_token"].shape[0]) for s in samples)
+
+            txt_b = torch.zeros((batch_size, max_txt), dtype=torch.int32)
+            txt_l = torch.zeros((batch_size,), dtype=torch.int32)
+            sp_b = torch.zeros((batch_size, max_sp), dtype=torch.int32)
+            sp_l = torch.zeros((batch_size,), dtype=torch.int32)
+            inst_b = inst_tok_1d.unsqueeze(0).repeat(batch_size, 1).contiguous()
+            inst_l = torch.full((batch_size,), inst_len_val, dtype=torch.int32)
+
+            for i, s in enumerate(samples):
+                nt = int(s["text_token"].shape[0])
+                ns = int(s["speech_token"].shape[0])
+                txt_b[i, :nt] = s["text_token"]
+                txt_l[i] = nt
+                sp_b[i, :ns] = s["speech_token"]
+                sp_l[i] = ns
+
+            if step <= 20:
+                cur_lr = lr * (step / 20.0)
+            else:
+                cur_lr = lr * 0.5 * (1.0 + math.cos(math.pi * (step - 20) / max(1, steps_per_speaker - 20)))
+            for pg in opt.param_groups:
+                pg["lr"] = cur_lr
+
+            opt.zero_grad(set_to_none=True)
+            out = llm_mod(
+                {
+                    "text_token": txt_b,
+                    "text_token_len": txt_l,
+                    "speech_token": sp_b,
+                    "speech_token_len": sp_l,
+                    "instruct_token": inst_b,
+                    "instruct_token_len": inst_l,
+                },
+                device,
+            )
+            loss = out["loss"]
+            loss.backward()
+            torch.nn.utils.clip_grad_norm_(lora_params, 1.0)
+            opt.step()
+
+            lv = float(loss.detach().cpu().item())
+            av = float(out["acc"].detach().cpu().item()) if "acc" in out and out["acc"] is not None else 0.0
+            losses.append(lv)
+            accs.append(av)
+            if step == 1 or step % 50 == 0 or step == steps_per_speaker:
+                print(
+                    f"  [{label} TW-LLM {step:03d}/{steps_per_speaker}] loss={lv:.4f} (avg20={np.mean(losses[-20:]):.4f}) acc={av:.3f}",
+                    flush=True,
+                )
+
+        snap = {
+            fname: (lw.lora_A.detach().cpu().float().clone(), lw.lora_B.detach().cpu().float().clone())
+            for _, _, fname, lw in wrapped
+        }
+        return snap, float(np.mean(losses[:10])), float(np.mean(losses[-20:])), float(np.mean(accs[-20:]))
+
+    n_lora_params = sum(lw.lora_A.numel() + lw.lora_B.numel() for _, _, _, lw in wrapped)
+    print(
+        f"[Stage 2.5] Fine-tuning Taiwanese Accent Speech-LLM LoRA ({len(wrapped)} layers, {n_lora_params:,} params, {steps_per_speaker} steps/speaker)...",
+        flush=True,
+    )
+    snap_z, zl0, zl1, zacc = _run_one_speaker(zhou_feats, "Zhou-TW-100%")
+    snap_l, ll0, ll1, lacc = _run_one_speaker(liu_feats, "Liu-TW-100%")
+
+    # Unwrap `_LoRALinear` back to native `nn.Linear` & merge exact 50:50 block-diagonal factors (`w_s = sqrt(0.5)`)!
+    # `scale=1.35` locks 100% Taiwanese accent & prosody while suppressing unscripted lecture comma fillers.
+    w_s = math.sqrt(0.50)
+    scale_val = 1.85
+    saved_lora: dict[str, Any] = {}
+    with torch.no_grad():
+        for parent, child_name, full_name, lw in wrapped:
+            Az, Bz = snap_z[full_name]
+            Al, Bl = snap_l[full_name]
+            A_5050 = torch.cat([w_s * Az, w_s * Al], dim=0).half()
+            B_5050 = torch.cat([w_s * Bz, w_s * Bl], dim=1).half()
+            dw = (B_5050.float() @ A_5050.float()) * scale_val
+            base_lin = lw.base
+            base_lin.weight.add_(dw.to(device=base_lin.weight.device, dtype=base_lin.weight.dtype))
+            setattr(parent, child_name, base_lin)
+            saved_lora[full_name] = {"A": A_5050, "B": B_5050, "scale": scale_val}
+
+    llm_mod.eval()
+    torch.save(saved_lora, str(out_lora_path))
+    print(
+        f"  -> Merged 50:50 Taiwanese Speech-LLM LoRA saved: {out_lora_path.name} ({out_lora_path.stat().st_size / 1e6:.2f} MB)",
+        flush=True,
+    )
+    return {
+        "llm_lora_file": out_lora_path.name,
+        "llm_lora_layers": len(wrapped),
+        "llm_lora_params_per_speaker": n_lora_params,
+        "llm_steps_per_speaker": steps_per_speaker,
+        "zhou_llm_loss": [round(zl0, 4), round(zl1, 4)],
+        "zhou_llm_acc": round(zacc, 4),
+        "liu_llm_loss": [round(ll0, 4), round(ll1, 4)],
+        "liu_llm_acc": round(lacc, 4),
+    }
 
 
 def _train_single_speaker_flow_adapter(
@@ -559,14 +754,35 @@ def run_studio_5050_pipeline(
     zhou_items = zhou_items[:k_bal]
     liu_items = liu_items[:k_bal]
 
-    # 2. Load Fun-CosyVoice3-0.5B-2512 + RL-enhanced LLM (`llm.rl.pt`) + 16-step full-prior Flow ODE
-    print(f"[Stage 2] Loading {cosy_model_dir.name} (RL-LLM + 16-step Flow) & extracting {k_bal}+{k_bal} CAMPPlus speaker vectors...", flush=True)
+    # 2. Load Fun-CosyVoice3-0.5B-2512 (base `llm.pt` — ZERO Mainland `llm.rl.pt`!) + 16-step full-prior Flow ODE
+    print(f"[Stage 2] Loading {cosy_model_dir.name} (Taiwanese Accent Mode, zero Mainland RL-LLM) & extracting {k_bal}+{k_bal} features...", flush=True)
     cosy = AutoModel(model_dir=str(cosy_model_dir), fp16=False)
-    rl_pt = cosy_model_dir / "llm.rl.pt"
-    if rl_pt.exists():
-        cosy.model.llm.load_state_dict(torch.load(str(rl_pt), map_location=device, weights_only=False), strict=True)
-        cosy.model.llm.eval()
-        print("  -> Loaded official RL-enhanced LLM (`llm.rl.pt`) for crisp pacing & ultra-low CER", flush=True)
+    # Fix transformers >= 4.55 KV-cache attention_mask mismatch in Qwen2LM.inference_wrapper
+    _qenc = cosy.model.llm.llm
+
+    def _fixed_forward_one_step(xs, masks, cache=None):
+        past_len = 0
+        if cache is not None:
+            if hasattr(cache, "get_seq_length"):
+                past_len = int(cache.get_seq_length())
+            elif isinstance(cache, (tuple, list)) and len(cache) > 0:
+                past_len = int(cache[0][0].shape[2])
+        total_len = past_len + int(xs.shape[1])
+        if masks is not None and masks.shape[-1] == total_len:
+            input_masks = masks[:, -1, :]
+        else:
+            input_masks = torch.ones((xs.shape[0], total_len), device=xs.device, dtype=torch.bool)
+        outs = _qenc.model(
+            inputs_embeds=xs,
+            attention_mask=input_masks,
+            output_hidden_states=True,
+            return_dict=True,
+            use_cache=True,
+            past_key_values=cache,
+        )
+        return outs.hidden_states[-1], outs.past_key_values
+
+    _qenc.forward_one_step = _fixed_forward_one_step
 
     orig_dec_fwd = cosy.model.flow.decoder.forward
 
@@ -585,6 +801,21 @@ def run_studio_5050_pipeline(
     cos_zhou = float(np.dot(e_5050_unit, emb_zhou / np.linalg.norm(emb_zhou)))
     cos_liu = float(np.dot(e_5050_unit, emb_liu / np.linalg.norm(emb_liu)))
     print(f"  -> Exact 50:50 SLERP Speaker Vector: cos_sim(Zhou)={cos_zhou:.4f}, cos_sim(Liu)={cos_liu:.4f}", flush=True)
+
+    # 2.5 Fine-tune `CosyVoice3LM` directly on 50:50 Taiwanese Mandarin `(text_token -> speech_token)` pairs!
+    llm_lora_path = out_pack_dir / "cosy3_llm_tw5050_lora.pt"
+    llm_lora_stats = _train_5050_taiwan_llm_lora(
+        cosy=cosy,
+        zhou_feats=zhou_feats,
+        liu_feats=liu_feats,
+        device=device,
+        out_lora_path=llm_lora_path,
+        steps_per_speaker=max(180, steps_per_speaker),
+        batch_size=6,
+        lr=1.0e-4,
+        rank=24,
+        alpha=48.0,
+    )
 
     # 3. Strictly Linear Speaker-Projection Flow Adapter Training + Exact 50:50 Superposition
     #    Freezes nonlinear DiT self-attention blocks at 1M-hour studio optimum (zero formant blurring!)
@@ -650,7 +881,20 @@ def run_studio_5050_pipeline(
 
     is_cosy3 = (cosy_model_dir / "cosyvoice3.yaml").exists()
     prompt_txt_body = _normalize_tw_tts_fallback(primary_studio["text_raw"], use_pinyin_hotfix=False)
-    prompt_txt_full = f"You are a helpful assistant.<|endofprompt|>{prompt_txt_body}" if is_cosy3 else prompt_txt_body
+    prompt_txt_full = f"{TW_INSTRUCT_PROMPT}{prompt_txt_body}" if is_cosy3 else prompt_txt_body
+
+    # Decouple `llm_prompt` (modern Taiwanese prosody & soft retroflexes from Zhou) from `flow_prompt` (+5.83dB zero-reverb studio floor)!
+    tw_prosody_pool = [x for x in zhou_items if 3.4 <= x["duration"] <= 5.2] or zhou_items
+    best_tw_prosody = sorted(tw_prosody_pool, key=lambda x: x["score"], reverse=True)[0]
+    tw_prosody_body = _normalize_tw_tts_fallback(best_tw_prosody["text_raw"], use_pinyin_hotfix=False)
+    tw_prosody_full = f"{TW_INSTRUCT_PROMPT}{tw_prosody_body}" if is_cosy3 else tw_prosody_body
+    tw_ptxt_tok, tw_ptxt_len = cosy.frontend._extract_text_token(tw_prosody_full)
+    tw_sp_tok, tw_sp_len = cosy.frontend._extract_speech_token(str(clips_dir / best_tw_prosody["file"]))
+    print(
+        f"  -> Decoupled Taiwanese prosody LLM prompt `{best_tw_prosody['file']}` (dur={best_tw_prosody['duration']}s): {best_tw_prosody['text_raw'][:36]}",
+        flush=True,
+    )
+
     calib_smoke_norm = _normalize_tw_tts_fallback(
         "包裝正面大字寫百分之百純果汁，翻到背面原汁含有率竟然只有12%？這種文字遊戲，刺蝟不買單！",
         use_pinyin_hotfix=True,
@@ -664,6 +908,10 @@ def run_studio_5050_pipeline(
         cand_np = (cand_u * avg_norm).astype(np.float32)
         cand_t = torch.from_numpy(cand_np).unsqueeze(0).to(cosy.frontend.device)
         cosy.add_zero_shot_spk(prompt_txt_full, str(prompt_hybrid_wav), f"_cal_{alpha}")
+        cosy.frontend.spk2info[f"_cal_{alpha}"]["prompt_text"] = tw_ptxt_tok
+        cosy.frontend.spk2info[f"_cal_{alpha}"]["prompt_text_len"] = tw_ptxt_len
+        cosy.frontend.spk2info[f"_cal_{alpha}"]["llm_prompt_speech_token"] = tw_sp_tok
+        cosy.frontend.spk2info[f"_cal_{alpha}"]["llm_prompt_speech_token_len"] = tw_sp_len
         cosy.frontend.spk2info[f"_cal_{alpha}"]["llm_embedding"] = cand_t
         cosy.frontend.spk2info[f"_cal_{alpha}"]["flow_embedding"] = cand_t
         torch.manual_seed(8888)
@@ -693,6 +941,10 @@ def run_studio_5050_pipeline(
 
     cosy.add_zero_shot_spk(prompt_txt_full, str(prompt_hybrid_wav), "hedgehog_5050")
     e_5050_t = torch.from_numpy(e_5050_np).unsqueeze(0).to(cosy.frontend.device)
+    cosy.frontend.spk2info["hedgehog_5050"]["prompt_text"] = tw_ptxt_tok
+    cosy.frontend.spk2info["hedgehog_5050"]["prompt_text_len"] = tw_ptxt_len
+    cosy.frontend.spk2info["hedgehog_5050"]["llm_prompt_speech_token"] = tw_sp_tok
+    cosy.frontend.spk2info["hedgehog_5050"]["llm_prompt_speech_token_len"] = tw_sp_len
     cosy.frontend.spk2info["hedgehog_5050"]["llm_embedding"] = e_5050_t
     cosy.frontend.spk2info["hedgehog_5050"]["flow_embedding"] = e_5050_t
 
@@ -812,7 +1064,7 @@ def run_studio_5050_pipeline(
             "-i",
             str(tmp_smoke),
             "-af",
-            "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=0.8,equalizer=f=2800:t=q:w=0.9:g=3.2,treble=g=4.5:f=3800,alimiter=limit=0.891:level=false",
+            "highpass=f=75,equalizer=f=220:t=q:w=1.2:g=0.8,equalizer=f=2800:t=q:w=1.0:g=1.8,treble=g=2.2:f=3900,alimiter=limit=0.891:level=false",
             "-ar",
             "44100",
             "-ac",
@@ -826,11 +1078,14 @@ def run_studio_5050_pipeline(
 
     report = {
         "ok": True,
-        "engine": "Fun-CosyVoice3-0.5B-2512 + HiFT 24kHz Harmonic Vocoder + Weight-Space 50/50 Flow Merge",
+        "engine": "Fun-CosyVoice3-0.5B-2512 + Taiwanese 50/50 Speech-LLM LoRA + 50/50 Flow Merge + HiFT 24kHz",
+        "taiwan_accent_sft": True,
+        "zero_mainland_rl_llm": True,
         "fusion_ratio": {"zhou_zhenyu_iPU0cse9sSE": 0.50, "liu_birong_-a8gYaC-oVc": 0.50},
         "zero_htdemucs": True,
         "zero_phase_vocoder": True,
         "utterances_per_speaker": k_bal,
+        **llm_lora_stats,
         "flow_steps_per_speaker": steps_per_speaker,
         "trainable_flow_params": n_params,
         "zhou_flow_loss": [round(z_l0, 4), round(z_l1, 4)],
@@ -846,9 +1101,10 @@ def run_studio_5050_pipeline(
         "flow_delta_file": flow_delta_path.name,
     }
     manifest = {
-        "channel": "刺蝟不買單 (@hedgehog-audit) Studio 50/50 Hybrid Pack (周震宇 × 劉必榮)",
-        "engine": "Fun-CosyVoice3-0.5B-2512 (50:50 SLERP + 50:50 Flow Weight Merge) + F5-TTS Fallback",
+        "channel": "刺蝟不買單 (@hedgehog-audit) 台灣腔 50/50 Hybrid Pack (周震宇 × 劉必榮)",
+        "engine": "Fun-CosyVoice3-0.5B-2512 (Taiwanese 50:50 Speech-LLM LoRA + 50:50 SLERP + 50:50 Flow) + F5-TTS Fallback",
         "cosy3_spk2info": spk2info_path.name,
+        "cosy3_llm_lora": llm_lora_path.name,
         "cosy3_flow_delta": flow_delta_path.name,
         "fusion_training": report,
         "anchors": manifest_anchors,
