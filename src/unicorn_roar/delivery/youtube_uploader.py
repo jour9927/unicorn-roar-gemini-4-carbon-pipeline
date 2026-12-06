@@ -43,6 +43,31 @@ MAX_TAGS_TOTAL_CHARS = 450
 MIN_SCHEDULE_LEAD_MINUTES = 30
 RETRYABLE_HTTP_STATUS = {408, 429, 500, 502, 503, 504}
 
+# YouTube Data API v3 Quota units (resets daily at 00:00 America/Los_Angeles)
+QUOTA_TIMEZONE = "America/Los_Angeles"
+QUOTA_VIDEO_INSERT = 1600
+QUOTA_CAPTION_INSERT = 400
+QUOTA_THUMBNAIL_SET = 50
+QUOTA_LIST_CALL = 1
+DEFAULT_DAILY_QUOTA_LIMIT = 9000
+
+
+class QuotaExceededError(RuntimeError):
+    """Raised when local daily PT quota budget or YouTube API daily quota is exhausted."""
+
+    def __init__(
+        self,
+        message: str,
+        *,
+        reset_at_taipei: str,
+        used_units: int,
+        limit_units: int,
+    ) -> None:
+        super().__init__(message)
+        self.reset_at_taipei = reset_at_taipei
+        self.used_units = used_units
+        self.limit_units = limit_units
+
 
 @dataclass(frozen=True)
 class SchedulePolicy:
@@ -65,6 +90,8 @@ class BrandYouTubeSettings:
     default_audio_language: str
     made_for_kids: bool
     upload_captions: bool
+    upload_thumbnail: bool
+    daily_quota_limit: int
     schedule: SchedulePolicy
     config_dir: Path
 
@@ -83,6 +110,14 @@ class BrandYouTubeSettings:
     @property
     def ledger_path(self) -> Path:
         return self.config_dir / "schedule_ledger.json"
+
+    @property
+    def quota_ledger_path(self) -> Path:
+        return self.config_dir / "quota_ledger.json"
+
+    @property
+    def queue_path(self) -> Path:
+        return self.config_dir / "upload_queue.json"
 
 
 def get_brand_youtube_settings(brand: str | None = None) -> BrandYouTubeSettings:
@@ -110,6 +145,8 @@ def get_brand_youtube_settings(brand: str | None = None) -> BrandYouTubeSettings
         default_audio_language=str(yt_cfg.get("default_audio_language") or "zh-Hant"),
         made_for_kids=bool(yt_cfg.get("made_for_kids", False)),
         upload_captions=bool(yt_cfg.get("upload_captions", True)),
+        upload_thumbnail=bool(yt_cfg.get("upload_thumbnail", True)),
+        daily_quota_limit=max(1600, int(yt_cfg.get("daily_quota_limit", DEFAULT_DAILY_QUOTA_LIMIT))),
         schedule=policy,
         config_dir=get_youtube_brand_dir(bid),
     )
@@ -217,6 +254,120 @@ def save_schedule_ledger(settings: BrandYouTubeSettings, ledger: dict[str, Any])
     _write_private_json(settings.ledger_path, ledger)
 
 
+def next_quota_reset_taipei(settings: BrandYouTubeSettings, now: dt.datetime | None = None) -> dt.datetime:
+    """Return next YouTube quota reset timestamp (00:05 America/Los_Angeles) in channel timezone."""
+    pt_tz = ZoneInfo(QUOTA_TIMEZONE)
+    ch_tz = ZoneInfo(settings.schedule.timezone)
+    ref_pt = (now.astimezone(pt_tz) if now is not None else dt.datetime.now(pt_tz))
+    next_day_pt = ref_pt.date() + dt.timedelta(days=1)
+    reset_pt = dt.datetime(next_day_pt.year, next_day_pt.month, next_day_pt.day, 0, 5, 0, tzinfo=pt_tz)
+    return reset_pt.astimezone(ch_tz)
+
+
+def load_quota_usage(settings: BrandYouTubeSettings, now: dt.datetime | None = None) -> dict[str, Any]:
+    """Load daily YouTube Data API v3 quota ledger keyed by Pacific Time date."""
+    pt_tz = ZoneInfo(QUOTA_TIMEZONE)
+    ref_pt = (now.astimezone(pt_tz) if now is not None else dt.datetime.now(pt_tz))
+    today_pt = ref_pt.date().isoformat()
+    reset_local = next_quota_reset_taipei(settings, now=ref_pt)
+
+    raw: dict[str, Any] = {}
+    if settings.quota_ledger_path.exists():
+        try:
+            raw = json.loads(settings.quota_ledger_path.read_text(encoding="utf-8"))
+        except Exception:
+            raw = {}
+
+    if raw.get("date_pt") != today_pt:
+        used = 0
+        events: list[dict[str, Any]] = []
+    else:
+        used = max(0, int(raw.get("used_units", 0)))
+        events = list(raw.get("events") or [])
+
+    limit = settings.daily_quota_limit
+    return {
+        "brand": settings.brand,
+        "date_pt": today_pt,
+        "used_units": used,
+        "limit_units": limit,
+        "remaining_units": max(0, limit - used),
+        "next_reset_taipei": reset_local.isoformat(timespec="seconds"),
+        "events": events[-30:],
+    }
+
+
+def record_quota_usage(
+    settings: BrandYouTubeSettings,
+    units: int,
+    action: str,
+    *,
+    now: dt.datetime | None = None,
+    mark_exhausted: bool = False,
+) -> dict[str, Any]:
+    """Persist quota consumption into the per-brand Pacific Time daily quota ledger."""
+    state = load_quota_usage(settings, now=now)
+    new_used = state["limit_units"] if mark_exhausted else (state["used_units"] + max(0, int(units)))
+    events = list(state.get("events") or [])
+    events.append(
+        {
+            "at": dt.datetime.now(ZoneInfo(settings.schedule.timezone)).isoformat(timespec="seconds"),
+            "action": action,
+            "units": int(units),
+            "mark_exhausted": bool(mark_exhausted),
+        }
+    )
+    payload = {
+        "brand": settings.brand,
+        "date_pt": state["date_pt"],
+        "used_units": new_used,
+        "limit_units": state["limit_units"],
+        "remaining_units": max(0, state["limit_units"] - new_used),
+        "next_reset_taipei": state["next_reset_taipei"],
+        "events": events[-50:],
+    }
+    _write_private_json(settings.quota_ledger_path, payload)
+    return payload
+
+
+def _is_quota_http_error(exc: Exception) -> bool:
+    txt = str(exc or "").lower()
+    if any(k in txt for k in ("quotaexceeded", "dailylimitexceeded", "uploadlimitexceeded", "quota exceeded")):
+        return True
+    resp = getattr(exc, "resp", None)
+    status = getattr(resp, "status", None)
+    content = getattr(exc, "content", b"")
+    if isinstance(content, bytes):
+        content_s = content.decode("utf-8", errors="ignore").lower()
+    else:
+        content_s = str(content).lower()
+    if status == 403 and any(k in content_s for k in ("quotaexceeded", "dailylimitexceeded", "uploadlimitexceeded")):
+        return True
+    return False
+
+
+def _ensure_quota_available(
+    settings: BrandYouTubeSettings,
+    needed_units: int,
+    action_label: str,
+    *,
+    enforce: bool = True,
+) -> None:
+    if not enforce:
+        return
+    q = load_quota_usage(settings)
+    if q["remaining_units"] < needed_units:
+        raise QuotaExceededError(
+            f"Daily YouTube API quota budget reached for '{settings.brand}' "
+            f"({q['used_units']}/{q['limit_units']} units used on PT {q['date_pt']}; "
+            f"need {needed_units} units for {action_label}). "
+            f"Auto-resumes after {q['next_reset_taipei']}.",
+            reset_at_taipei=q["next_reset_taipei"],
+            used_units=q["used_units"],
+            limit_units=q["limit_units"],
+        )
+
+
 def _parse_iso_dt(value: str | None, tz: ZoneInfo) -> dt.datetime | None:
     if not value:
         return None
@@ -316,8 +467,13 @@ def _collect_ledger_publish_times(ledger: dict[str, Any], tz: ZoneInfo) -> list[
     return times
 
 
-def load_episode_upload_bundle(run_dir: Path, brand: str | None = None) -> dict[str, Any]:
-    """Load video paths, SRT paths, titles, descriptions, and SEO tags for a rendered run."""
+def load_episode_upload_bundle(
+    run_dir: Path,
+    brand: str | None = None,
+    *,
+    auto_generate_thumbnail: bool = True,
+) -> dict[str, Any]:
+    """Load video paths, SRT paths, 16:9 thumbnail, titles, descriptions, and SEO tags for a rendered run."""
     run_path = Path(run_dir).resolve()
     summary_path = run_path / "06_run_summary.json"
     blueprint_path = run_path / "03_episode_blueprint.json"
@@ -333,8 +489,22 @@ def load_episode_upload_bundle(run_dir: Path, brand: str | None = None) -> dict[
     short_mp4 = out_dir / "short_promo_1080x1920.mp4"
     long_srt = out_dir / "long_episode.zh-TW.srt"
     short_srt = out_dir / "short_promo.zh-TW.srt"
+    long_thumb = out_dir / "long_thumbnail_1280x720.jpg"
     long_desc_file = out_dir / "youtube_long_description.txt"
     short_desc_file = out_dir / "youtube_short_description.txt"
+
+    if auto_generate_thumbnail and settings.upload_thumbnail and not (long_thumb.is_file() and long_thumb.stat().st_size > 10_000):
+        try:
+            from unicorn_roar.visuals.thumbnail_gen import generate_episode_thumbnail
+
+            long_thumb = generate_episode_thumbnail(
+                run_path,
+                blueprint=blueprint or None,
+                brand=resolved_brand,
+                output_path=long_thumb,
+            )
+        except Exception as thumb_gen_exc:
+            print(f"  [WARN] Auto thumbnail generation skipped for {run_path.name}: {thumb_gen_exc}", flush=True)
 
     raw_long_title = (
         summary.get("long_title")
@@ -367,6 +537,7 @@ def load_episode_upload_bundle(run_dir: Path, brand: str | None = None) -> dict[
         extra_tags=[settings.channel_name, *extract_hashtags_from_text(raw_short_title)],
     )
 
+    thumb_ready = long_thumb.is_file() and long_thumb.stat().st_size > 5_000
     return {
         "brand": resolved_brand,
         "run_id": str(summary.get("run_id") or run_path.name),
@@ -374,6 +545,8 @@ def load_episode_upload_bundle(run_dir: Path, brand: str | None = None) -> dict[
         "long": {
             "video_path": long_mp4,
             "srt_path": long_srt if long_srt.exists() else None,
+            "thumbnail_path": long_thumb if thumb_ready else None,
+            "thumbnail_kb": round(long_thumb.stat().st_size / 1024, 1) if thumb_ready else 0.0,
             "title": sanitize_youtube_title(raw_long_title),
             "description": sanitize_youtube_description(raw_long_desc),
             "tags": long_tags,
@@ -644,11 +817,12 @@ def verify_brand_youtube(brand: str) -> dict[str, Any]:
             "long_taipei": next_long.isoformat(timespec="seconds"),
             "short_taipei": next_short.isoformat(timespec="seconds"),
         },
+        "quota": load_quota_usage(settings),
     }
 
 
 def get_brand_youtube_status(brand: str) -> dict[str, Any]:
-    """Return local credential status, bound channel info, ledger, and next available slot (no network call)."""
+    """Return local credential status, bound channel info, ledger, quota, and next available slot (no network call)."""
     settings = get_brand_youtube_settings(brand)
     ledger = load_schedule_ledger(settings)
     tz = ZoneInfo(settings.schedule.timezone)
@@ -670,6 +844,7 @@ def get_brand_youtube_status(brand: str) -> dict[str, Any]:
             "long_time": f"{settings.schedule.long_hour:02d}:{settings.schedule.long_minute:02d}",
             "short_time": f"{settings.schedule.short_hour:02d}:{settings.schedule.short_minute:02d}",
         },
+        "quota": load_quota_usage(settings),
         "next_available_slot": {
             "long_taipei": next_l.isoformat(timespec="seconds"),
             "short_taipei": next_s.isoformat(timespec="seconds"),
@@ -830,6 +1005,50 @@ def _upload_srt_caption(
     }
 
 
+def _upload_video_thumbnail(
+    youtube: Any,
+    *,
+    video_id: str,
+    thumbnail_path: Path,
+    max_retries: int = 4,
+) -> dict[str, Any]:
+    _, _, _, _, MediaFileUpload = _require_google_deps()
+    from googleapiclient.errors import HttpError
+
+    mimetype = "image/png" if thumbnail_path.suffix.lower() == ".png" else "image/jpeg"
+    retry = 0
+    while True:
+        try:
+            media = MediaFileUpload(str(thumbnail_path), mimetype=mimetype, resumable=False)
+            resp = youtube.thumbnails().set(videoId=video_id, media_body=media).execute()
+            items = resp.get("items") or []
+            thumb_url = ""
+            if items and isinstance(items[0], dict):
+                thumb_url = str(((items[0].get("high") or items[0].get("default") or {}).get("url")) or "")
+            return {
+                "ok": True,
+                "thumbnail_file": thumbnail_path.name,
+                "thumbnail_url": thumb_url,
+            }
+        except HttpError as err:
+            code = getattr(err.resp, "status", None)
+            if code in RETRYABLE_HTTP_STATUS and retry < max_retries:
+                retry += 1
+                wait_s = min(30, 2**retry)
+                print(f"  [WARN] thumbnail:{video_id} HTTP {code}, retrying in {wait_s}s...", flush=True)
+                time.sleep(wait_s)
+                continue
+            raise
+        except OSError as err:
+            if retry < max_retries:
+                retry += 1
+                wait_s = min(30, 2**retry)
+                print(f"  [WARN] thumbnail:{video_id} network error ({err}), retrying in {wait_s}s...", flush=True)
+                time.sleep(wait_s)
+                continue
+            raise
+
+
 def plan_or_upload_episodes(
     run_dirs: list[Path],
     *,
@@ -840,7 +1059,9 @@ def plan_or_upload_episodes(
     start_date: dt.date | None = None,
     interval_days: int | None = None,
     skip_captions: bool = False,
+    skip_thumbnail: bool = False,
     sync_channel_schedule: bool = True,
+    enforce_quota_guard: bool = True,
     force: bool = False,
 ) -> dict[str, Any]:
     """Plan (`dry_run=True`) or execute scheduled YouTube uploads for one or more episodes."""
@@ -849,7 +1070,10 @@ def plan_or_upload_episodes(
     if only_track not in ("both", "long", "short"):
         raise ValueError("only_track must be one of: both, long, short")
 
-    bundles = [load_episode_upload_bundle(p, brand=brand) for p in run_dirs]
+    bundles = [
+        load_episode_upload_bundle(p, brand=brand, auto_generate_thumbnail=not skip_thumbnail)
+        for p in run_dirs
+    ]
     target_brand = resolve_brand_id(brand or bundles[0]["brand"])
     for b in bundles:
         if b["brand"] != target_brand:
@@ -875,10 +1099,13 @@ def plan_or_upload_episodes(
     channel_info: dict[str, Any] | None = None
     if not dry_run:
         youtube, channel_info = _load_youtube_service_and_verify(settings)
+        record_quota_usage(settings, QUOTA_LIST_CALL, "channels.list")
         if sync_channel_schedule:
             occupied.extend(_fetch_channel_scheduled_times(youtube, channel_info, tz))
+            record_quota_usage(settings, QUOTA_LIST_CALL * 2, "schedule_sync")
 
     upload_captions = settings.upload_captions and not skip_captions
+    upload_thumbnail = settings.upload_thumbnail and not skip_thumbnail
     results: list[dict[str, Any]] = []
     next_start_date = start_date
 
@@ -945,6 +1172,8 @@ def plan_or_upload_episodes(
                     "description_chars": len(bundle["long"]["description"]),
                     "tags_count": len(bundle["long"]["tags"]),
                     "srt_path": str(bundle["long"]["srt_path"]) if (upload_captions and bundle["long"]["srt_path"]) else None,
+                    "thumbnail_path": str(bundle["long"]["thumbnail_path"]) if (upload_thumbnail and bundle["long"]["thumbnail_path"]) else None,
+                    "thumbnail_kb": bundle["long"].get("thumbnail_kb", 0.0),
                     "privacy_status": "private",
                     "publish_at_taipei": long_slot.isoformat(timespec="seconds") if long_slot else None,
                     "publish_at_utc": long_slot.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if long_slot else None,
@@ -977,37 +1206,97 @@ def plan_or_upload_episodes(
                 print(f"[YouTube] {run_id} LONG already uploaded ({existing_long['video_id']}), skipping video upload.", flush=True)
                 long_rec = dict(existing_long)
             else:
+                _ensure_quota_available(settings, QUOTA_VIDEO_INSERT, f"{run_id}/long", enforce=enforce_quota_guard)
                 print(
                     f"[YouTube] Uploading {run_id} LONG ({bundle['long']['size_mb']} MB) "
                     f"-> publishAt={long_slot.isoformat(timespec='seconds') if long_slot else 'PRIVATE_DRAFT'}",
                     flush=True,
                 )
-                long_rec = _upload_video_track(
-                    youtube,
-                    video_path=bundle["long"]["video_path"],
-                    title=bundle["long"]["title"],
-                    description=bundle["long"]["description"],
-                    tags=bundle["long"]["tags"],
-                    settings=settings,
-                    publish_at_local=long_slot,
-                    label=f"{run_id}/long",
-                )
+                try:
+                    long_rec = _upload_video_track(
+                        youtube,
+                        video_path=bundle["long"]["video_path"],
+                        title=bundle["long"]["title"],
+                        description=bundle["long"]["description"],
+                        tags=bundle["long"]["tags"],
+                        settings=settings,
+                        publish_at_local=long_slot,
+                        label=f"{run_id}/long",
+                    )
+                except Exception as up_exc:
+                    if _is_quota_http_error(up_exc):
+                        q_ex = record_quota_usage(settings, QUOTA_VIDEO_INSERT, f"{run_id}/long_quota_hit", mark_exhausted=True)
+                        raise QuotaExceededError(
+                            f"YouTube API quota exceeded during {run_id}/long: {up_exc}",
+                            reset_at_taipei=q_ex["next_reset_taipei"],
+                            used_units=q_ex["used_units"],
+                            limit_units=q_ex["limit_units"],
+                        ) from up_exc
+                    raise
+                record_quota_usage(settings, QUOTA_VIDEO_INSERT, f"videos.insert:{run_id}/long")
                 long_video_id = long_rec["video_id"]
+                ep_ledger["long"] = long_rec
+                ledger.setdefault("episodes", {})[run_id] = ep_ledger
+                save_schedule_ledger(settings, ledger)
+
+            # 1b. Upload 16:9 Custom Thumbnail via `thumbnails.set` (+50 units, non-fatal if phone verification pending)
+            if (
+                upload_thumbnail
+                and bundle["long"].get("thumbnail_path")
+                and long_rec.get("thumbnail_status") != "uploaded"
+            ):
+                try:
+                    _ensure_quota_available(settings, QUOTA_THUMBNAIL_SET, f"{run_id}/thumbnail", enforce=enforce_quota_guard)
+                    th_res = _upload_video_thumbnail(
+                        youtube,
+                        video_id=long_rec["video_id"],
+                        thumbnail_path=Path(bundle["long"]["thumbnail_path"]),
+                    )
+                    record_quota_usage(settings, QUOTA_THUMBNAIL_SET, f"thumbnails.set:{run_id}")
+                    long_rec["thumbnail_status"] = "uploaded"
+                    long_rec["thumbnail_file"] = th_res["thumbnail_file"]
+                    if th_res.get("thumbnail_url"):
+                        long_rec["thumbnail_url"] = th_res["thumbnail_url"]
+                except QuotaExceededError:
+                    raise
+                except Exception as th_exc:
+                    if _is_quota_http_error(th_exc):
+                        q_ex = record_quota_usage(settings, QUOTA_THUMBNAIL_SET, f"{run_id}/thumb_quota_hit", mark_exhausted=True)
+                        raise QuotaExceededError(
+                            f"YouTube API quota exceeded during {run_id}/thumbnail: {th_exc}",
+                            reset_at_taipei=q_ex["next_reset_taipei"],
+                            used_units=q_ex["used_units"],
+                            limit_units=q_ex["limit_units"],
+                        ) from th_exc
+                    long_rec["thumbnail_status"] = f"failed: {th_exc}"
+                    print(f"  [WARN] {run_id} LONG thumbnail upload failed (video is safe): {th_exc}", flush=True)
                 ep_ledger["long"] = long_rec
                 ledger.setdefault("episodes", {})[run_id] = ep_ledger
                 save_schedule_ledger(settings, ledger)
 
             if upload_captions and bundle["long"]["srt_path"] and not long_rec.get("caption_id"):
                 try:
+                    _ensure_quota_available(settings, QUOTA_CAPTION_INSERT, f"{run_id}/long_caption", enforce=enforce_quota_guard)
                     cap = _upload_srt_caption(
                         youtube,
                         video_id=long_rec["video_id"],
                         srt_path=bundle["long"]["srt_path"],
                         language=settings.default_language,
                     )
+                    record_quota_usage(settings, QUOTA_CAPTION_INSERT, f"captions.insert:{run_id}/long")
                     long_rec["caption_id"] = cap["caption_id"]
                     long_rec["caption_status"] = "uploaded"
+                except QuotaExceededError:
+                    raise
                 except Exception as cap_exc:
+                    if _is_quota_http_error(cap_exc):
+                        q_ex = record_quota_usage(settings, QUOTA_CAPTION_INSERT, f"{run_id}/long_cap_quota_hit", mark_exhausted=True)
+                        raise QuotaExceededError(
+                            f"YouTube API quota exceeded during {run_id}/long caption: {cap_exc}",
+                            reset_at_taipei=q_ex["next_reset_taipei"],
+                            used_units=q_ex["used_units"],
+                            limit_units=q_ex["limit_units"],
+                        ) from cap_exc
                     long_rec["caption_status"] = f"failed: {cap_exc}"
                     print(f"  [WARN] {run_id} LONG caption upload failed (video is safe): {cap_exc}", flush=True)
                 ep_ledger["long"] = long_rec
@@ -1022,6 +1311,7 @@ def plan_or_upload_episodes(
                 print(f"[YouTube] {run_id} SHORT already uploaded ({existing_short['video_id']}), skipping video upload.", flush=True)
                 short_rec = dict(existing_short)
             else:
+                _ensure_quota_available(settings, QUOTA_VIDEO_INSERT, f"{run_id}/short", enforce=enforce_quota_guard)
                 short_desc = inject_long_url_into_short_description(
                     bundle["short"]["description"],
                     long_video_id=long_video_id,
@@ -1031,31 +1321,55 @@ def plan_or_upload_episodes(
                     f"-> publishAt={short_slot.isoformat(timespec='seconds') if short_slot else 'PRIVATE_DRAFT'}",
                     flush=True,
                 )
-                short_rec = _upload_video_track(
-                    youtube,
-                    video_path=bundle["short"]["video_path"],
-                    title=bundle["short"]["title"],
-                    description=short_desc,
-                    tags=bundle["short"]["tags"],
-                    settings=settings,
-                    publish_at_local=short_slot,
-                    label=f"{run_id}/short",
-                )
+                try:
+                    short_rec = _upload_video_track(
+                        youtube,
+                        video_path=bundle["short"]["video_path"],
+                        title=bundle["short"]["title"],
+                        description=short_desc,
+                        tags=bundle["short"]["tags"],
+                        settings=settings,
+                        publish_at_local=short_slot,
+                        label=f"{run_id}/short",
+                    )
+                except Exception as up_exc:
+                    if _is_quota_http_error(up_exc):
+                        q_ex = record_quota_usage(settings, QUOTA_VIDEO_INSERT, f"{run_id}/short_quota_hit", mark_exhausted=True)
+                        raise QuotaExceededError(
+                            f"YouTube API quota exceeded during {run_id}/short: {up_exc}",
+                            reset_at_taipei=q_ex["next_reset_taipei"],
+                            used_units=q_ex["used_units"],
+                            limit_units=q_ex["limit_units"],
+                        ) from up_exc
+                    raise
+                record_quota_usage(settings, QUOTA_VIDEO_INSERT, f"videos.insert:{run_id}/short")
                 ep_ledger["short"] = short_rec
                 ledger.setdefault("episodes", {})[run_id] = ep_ledger
                 save_schedule_ledger(settings, ledger)
 
             if upload_captions and bundle["short"]["srt_path"] and not short_rec.get("caption_id"):
                 try:
+                    _ensure_quota_available(settings, QUOTA_CAPTION_INSERT, f"{run_id}/short_caption", enforce=enforce_quota_guard)
                     cap = _upload_srt_caption(
                         youtube,
                         video_id=short_rec["video_id"],
                         srt_path=bundle["short"]["srt_path"],
                         language=settings.default_language,
                     )
+                    record_quota_usage(settings, QUOTA_CAPTION_INSERT, f"captions.insert:{run_id}/short")
                     short_rec["caption_id"] = cap["caption_id"]
                     short_rec["caption_status"] = "uploaded"
+                except QuotaExceededError:
+                    raise
                 except Exception as cap_exc:
+                    if _is_quota_http_error(cap_exc):
+                        q_ex = record_quota_usage(settings, QUOTA_CAPTION_INSERT, f"{run_id}/short_cap_quota_hit", mark_exhausted=True)
+                        raise QuotaExceededError(
+                            f"YouTube API quota exceeded during {run_id}/short caption: {cap_exc}",
+                            reset_at_taipei=q_ex["next_reset_taipei"],
+                            used_units=q_ex["used_units"],
+                            limit_units=q_ex["limit_units"],
+                        ) from cap_exc
                     short_rec["caption_status"] = f"failed: {cap_exc}"
                     print(f"  [WARN] {run_id} SHORT caption upload failed (video is safe): {cap_exc}", flush=True)
                 ep_ledger["short"] = short_rec
@@ -1081,6 +1395,7 @@ def plan_or_upload_episodes(
         "expected_handle": settings.expected_handle,
         "channel": channel_info,
         "dry_run": dry_run,
+        "quota": load_quota_usage(settings),
         "schedule_policy": {
             "timezone": policy.timezone,
             "interval_days": policy.interval_days,

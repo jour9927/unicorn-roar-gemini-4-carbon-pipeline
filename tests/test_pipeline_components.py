@@ -835,11 +835,193 @@ def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
         assert plan["episodes"][1]["tracks"]["long"]["publish_at_taipei"] == "2027-01-11T19:00:00+08:00"
         assert plan["episodes"][1]["tracks"]["short"]["publish_at_taipei"] == "2027-01-11T21:00:00+08:00"
         assert plan["episodes"][1]["tracks"]["long"]["srt_path"].endswith("long_episode.zh-TW.srt")
+        assert plan["episodes"][1]["tracks"]["long"]["thumbnail_path"].endswith("long_thumbnail_1280x720.jpg")
     finally:
         if old_yt_dir is None:
             os.environ.pop("UNICORN_YT_CONFIG_DIR", None)
         else:
             os.environ["UNICORN_YT_CONFIG_DIR"] = old_yt_dir
+
+
+def test_thumbnail_generator_and_quota_protected_upload_queue(tmp_path: Path) -> None:
+    import datetime as dt
+    import json
+    import os
+    from zoneinfo import ZoneInfo
+
+    from PIL import Image
+
+    from unicorn_roar.delivery.upload_queue import (
+        drain_upload_queue,
+        enqueue_episode_upload,
+        get_queue_status,
+        retry_failed_items,
+    )
+    from unicorn_roar.delivery.youtube_uploader import (
+        QUOTA_VIDEO_INSERT,
+        QuotaExceededError,
+        get_brand_youtube_settings,
+        load_quota_usage,
+        record_quota_usage,
+    )
+    from unicorn_roar.visuals.thumbnail_gen import (
+        MAX_THUMB_BYTES,
+        extract_thumbnail_copy,
+        generate_episode_thumbnail,
+    )
+
+    old_yt_dir = os.environ.get("UNICORN_YT_CONFIG_DIR")
+    os.environ["UNICORN_YT_CONFIG_DIR"] = str(tmp_path / "yt_q_cfg")
+    try:
+        # 1. Verify high-CTR thumbnail copy distillation & 1280x720 JPEG generation (< 2MB)
+        copy = extract_thumbnail_copy(
+            long_title="撒300億補貼租客，房租還創新高？租屋黑市沒透明，納稅錢進了誰口袋？",
+            pillar="macro_housing_policy",
+            top_hook_line1="撒300億救租客？",
+            top_hook_line2="租金房價竟創新高！",
+        )
+        assert copy["pillar_badge"] == "居住經濟拆解"
+        assert copy["stat_chip"] == "300億"
+        assert copy["line1"] == "撒300億救租客？"
+        assert copy["line2"] == "租金房價竟創新高！"
+
+        ep1 = tmp_path / "prod_ep01"
+        (ep1 / "output").mkdir(parents=True)
+        (ep1 / "visuals").mkdir(parents=True)
+        # Create a vivid non-flat mock AI hero visual
+        hero = Image.new("RGB", (1344, 768), (35, 65, 110))
+        for x in range(0, 1344, 24):
+            for y in range(0, 768, 24):
+                hero.putpixel((x, y), (220, 180, 70))
+        hero.save(ep1 / "visuals" / "L01.png")
+        (ep1 / "output/long_episode_1080p.mp4").write_bytes(b"\x00" * 200_000)
+        (ep1 / "output/short_promo_1080x1920.mp4").write_bytes(b"\x00" * 150_000)
+        (ep1 / "output/long_episode.zh-TW.srt").write_text("1\n00:00:00,000 --> 00:00:02,000\n測試\n", encoding="utf-8")
+        (ep1 / "output/short_promo.zh-TW.srt").write_text("1\n00:00:00,000 --> 00:00:02,000\n短片\n", encoding="utf-8")
+        (ep1 / "06_run_summary.json").write_text(
+            json.dumps(
+                {
+                    "brand": "hedgehog_audit",
+                    "run_id": "prod_ep01",
+                    "long_title": "撒300億補貼租客，房租還創新高？納稅錢進了誰口袋？",
+                    "short_title": "撒300億租金補貼房租創新高？ #租金補貼 #刺蝟不買單",
+                },
+                ensure_ascii=False,
+            ),
+            encoding="utf-8",
+        )
+        (ep1 / "03_episode_blueprint.json").write_text(
+            json.dumps(
+                {
+                    "pillar": "macro_housing_policy",
+                    "long_video": {"seo_tags": ["租金補貼", "房價"]},
+                    "short_video": {
+                        "top_hook_line1": "撒300億救租客？",
+                        "top_hook_line2": "租金房價竟創新高！",
+                    },
+                },
+                ensure_ascii=False,
+            ),
+            encoding="utf-8",
+        )
+
+        thumb = generate_episode_thumbnail(ep1, brand="hedgehog_audit", force=True)
+        assert thumb.is_file()
+        assert 10_000 < thumb.stat().st_size <= MAX_THUMB_BYTES
+        with Image.open(thumb) as im:
+            assert im.size == (1280, 720)
+            assert im.format == "JPEG"
+
+        # 2. Verify Pacific Time daily quota ledger & reset rollover
+        s_h = get_brand_youtube_settings("hedgehog_audit")
+        pt_tz = ZoneInfo("America/Los_Angeles")
+        t_day1 = dt.datetime(2026, 12, 6, 10, 0, tzinfo=pt_tz)
+        t_day2 = dt.datetime(2026, 12, 7, 0, 10, tzinfo=pt_tz)
+        q0 = load_quota_usage(s_h, now=t_day1)
+        assert q0["used_units"] == 0 and q0["limit_units"] == 9000
+        q1 = record_quota_usage(s_h, QUOTA_VIDEO_INSERT, "test_long", now=t_day1)
+        assert q1["used_units"] == 1600 and q1["remaining_units"] == 7400
+        q_next_day = load_quota_usage(s_h, now=t_day2)
+        assert q_next_day["used_units"] == 0 and q_next_day["remaining_units"] == 9000
+
+        # 3. Verify quota-protected queue lifecycle: quota_deferred -> retry_wait -> completed
+        enq = enqueue_episode_upload(ep1, brand="hedgehog_audit")
+        assert enq["action"] == "enqueued"
+        assert enq["item"]["thumbnail_path"].endswith("long_thumbnail_1280x720.jpg")
+
+        # Simulate daily quota hit -> cleanly defers to reset timestamp
+        def _fake_quota_hit(**_kwargs):
+            raise QuotaExceededError(
+                "quota full",
+                reset_at_taipei="2026-12-07T16:05:00+08:00",
+                used_units=9000,
+                limit_units=9000,
+            )
+
+        t_now = dt.datetime(2026, 12, 6, 20, 0, tzinfo=ZoneInfo("Asia/Taipei"))
+        d1 = drain_upload_queue("hedgehog_audit", notify_telegram=False, now=t_now, uploader_fn=_fake_quota_hit)
+        assert len(d1["deferred"]) == 1 and d1["deferred"][0]["status"] == "quota_deferred"
+        # Before reset time -> skipped_not_due
+        d_early = drain_upload_queue(
+            "hedgehog_audit",
+            notify_telegram=False,
+            now=dt.datetime(2026, 12, 7, 10, 0, tzinfo=ZoneInfo("Asia/Taipei")),
+            uploader_fn=_fake_quota_hit,
+        )
+        assert d_early["skipped_not_due"] == 1 and not d_early["processed"]
+
+        # Simulate transient network flake after reset -> retry_wait with backoff
+        def _fake_transient(**_kwargs):
+            raise OSError("temporary reset by peer")
+
+        t_after_reset = dt.datetime(2026, 12, 7, 16, 10, tzinfo=ZoneInfo("Asia/Taipei"))
+        d2 = drain_upload_queue("hedgehog_audit", notify_telegram=False, now=t_after_reset, uploader_fn=_fake_transient)
+        assert len(d2["deferred"]) == 1 and d2["deferred"][0]["status"] == "retry_wait"
+
+        # Reset & succeed -> completed
+        retry_failed_items("hedgehog_audit")
+
+        def _fake_success(**_kwargs):
+            return {
+                "ok": True,
+                "quota": load_quota_usage(s_h),
+                "episodes": [
+                    {
+                        "run_id": "prod_ep01",
+                        "tracks": {
+                            "long": {
+                                "video_id": "VID_LONG_OK",
+                                "url": "https://youtu.be/VID_LONG_OK",
+                                "publish_at_taipei": "2026-12-08T19:00:00+08:00",
+                                "thumbnail_status": "uploaded",
+                                "caption_status": "uploaded",
+                            },
+                            "short": {
+                                "video_id": "VID_SHORT_OK",
+                                "url": "https://youtu.be/VID_SHORT_OK",
+                                "publish_at_taipei": "2026-12-08T21:00:00+08:00",
+                                "caption_status": "uploaded",
+                            },
+                        },
+                    }
+                ],
+            }
+
+        d3 = drain_upload_queue(
+            "hedgehog_audit",
+            notify_telegram=False,
+            now=dt.datetime(2026, 12, 7, 17, 0, tzinfo=ZoneInfo("Asia/Taipei")),
+            uploader_fn=_fake_success,
+        )
+        assert d3["ok"] is True and len(d3["processed"]) == 1
+        st = get_queue_status("hedgehog_audit")
+        assert st["counts"].get("completed") == 1
+    finally:
+        if old_yt_dir is None:
+            os.environ.pop("UNICORN_YT_CONFIG_DIR", None)
+        else:
+            os.environ["UNICORN_YT_CONFIG_DIR"] = old_yt_dir
+
 
 
 

@@ -73,6 +73,8 @@ youtube:
   default_audio_language: "zh-Hant"
   made_for_kids: false
   upload_captions: true
+  upload_thumbnail: true
+  daily_quota_limit: 9000
   schedule:
     timezone: "Asia/Taipei"
     interval_days: 1

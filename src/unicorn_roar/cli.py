@@ -81,12 +81,17 @@ def main() -> None:
     run_p.add_argument(
         "--youtube",
         action="store_true",
-        help="產片完成後直接於主控節點依品牌每日排程上傳至 YouTube（正片 + Short + zh-TW 字幕）",
+        help="產片完成後直接於主控節點依品牌每日排程上傳至 YouTube（正片 + 封面 + Short + zh-TW 字幕）",
+    )
+    run_p.add_argument(
+        "--youtube-queue",
+        action="store_true",
+        help="產片完成後加入每日配額保護 YouTube 上傳佇列並立即嘗試上傳（含失敗自動重試與 Telegram 狀態回報）",
     )
     run_p.add_argument(
         "--yt-private-only",
         action="store_true",
-        help="搭配 --youtube 使用：僅上傳為私人草稿，不自動設定 publishAt 排程時間",
+        help="搭配 --youtube / --youtube-queue 使用：僅上傳為私人草稿，不自動設定 publishAt 排程時間",
     )
     run_p.add_argument(
         "--sync-hub",
@@ -127,7 +132,22 @@ def main() -> None:
             check=True,
         )
 
-    if getattr(args, "youtube", False) or os.environ.get("UNICORN_AUTO_YOUTUBE", "").strip() == "1":
+    if getattr(args, "youtube_queue", False) or os.environ.get("UNICORN_AUTO_YOUTUBE_QUEUE", "").strip() == "1":
+        q_cmd = [
+            sys.executable,
+            str(REPO_ROOT / "scripts/youtube_queue_worker.py"),
+            "enqueue",
+            "--brand",
+            str(summary["brand"]),
+            "--run-dir",
+            str(Path(summary["run_dir"])),
+            "--drain",
+            "--local",
+        ]
+        if getattr(args, "yt_private_only", False):
+            q_cmd.append("--private-only")
+        subprocess.run(q_cmd, check=True)
+    elif getattr(args, "youtube", False) or os.environ.get("UNICORN_AUTO_YOUTUBE", "").strip() == "1":
         yt_cmd = [
             sys.executable,
             str(REPO_ROOT / "scripts/youtube_upload.py"),

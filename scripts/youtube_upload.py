@@ -140,12 +140,19 @@ def main() -> None:
     p_ver.add_argument("--local", action="store_true", help="在目前主機執行")
 
     # status
-    p_st = sub.add_parser("status", help="檢視品牌排程上傳帳本 (schedule_ledger.json) 與下次可用時段")
+    p_st = sub.add_parser("status", help="檢視品牌排程上傳帳本 (schedule_ledger.json)、每日配額與下次可用時段")
     p_st.add_argument("--brand", required=True, help="品牌 ID（如 hedgehog_audit / unicorn_roar）")
     p_st.add_argument("--local", action="store_true", help="在目前主機執行")
 
+    # thumbnail
+    p_th = sub.add_parser("thumbnail", help="生成或重新生成指定集數的 16:9 高點擊 YouTube 封面縮圖 (1280x720)")
+    p_th.add_argument("--brand", default=None, help="品牌 ID（留空自動偵測）")
+    p_th.add_argument("--run-dir", type=Path, required=True, help="集數目錄")
+    p_th.add_argument("--force", action="store_true", help="強制重新生成覆蓋既有封面")
+    p_th.add_argument("--local", action="store_true", help="在目前主機執行")
+
     # upload
-    p_up = sub.add_parser("upload", help="依品牌每日排程上傳正片 + 導流 Short（含說明欄、Tags 與繁中 SRT 字幕）")
+    p_up = sub.add_parser("upload", help="依品牌每日排程上傳正片 + 導流 Short（含封面縮圖、說明欄、Tags 與繁中 SRT 字幕）")
     p_up.add_argument("--brand", default=None, help="品牌 ID（若留空自動從 06_run_summary.json 偵測）")
     p_up.add_argument(
         "--run-dir",
@@ -160,6 +167,8 @@ def main() -> None:
     p_up.add_argument("--interval-days", type=int, default=None, help="覆寫每集間隔天數（預設依 YAML，通常為 1 天）")
     p_up.add_argument("--only", choices=["both", "long", "short"], default="both", help="只上傳正片、只上傳 Short 或雙軌皆上傳")
     p_up.add_argument("--skip-captions", action="store_true", help="略過繁體中文 .srt 字幕軌上傳")
+    p_up.add_argument("--skip-thumbnail", action="store_true", help="略過 16:9 封面縮圖生成與 thumbnails.set 上傳")
+    p_up.add_argument("--no-quota-guard", action="store_true", help="關閉每日 PT 配額保護上限檢查")
     p_up.add_argument("--no-sync-channel", action="store_true", help="不先查詢頻道上既有預約時間，只看本機帳本")
     p_up.add_argument("--sync-run", action="store_true", help="從 Alan Hub 執行時，先將本機集數 output/ 同步至 B850 再上傳")
     p_up.add_argument("--force", action="store_true", help="強制重新上傳（忽略帳本中已上傳紀錄）")
@@ -264,6 +273,32 @@ def main() -> None:
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return
 
+    # ---- thumbnail ----
+    if args.command == "thumbnail":
+        if not is_b850_host() and not force_local:
+            fwd = ["thumbnail", "--run-dir", _to_repo_rel(args.run_dir), "--local"]
+            if args.brand:
+                fwd += ["--brand", resolve_brand_id(args.brand)]
+            if args.force:
+                fwd.append("--force")
+            raise SystemExit(_dispatch_b850(fwd))
+        from unicorn_roar.visuals.thumbnail_gen import generate_episode_thumbnail
+
+        out_p = generate_episode_thumbnail(args.run_dir, brand=args.brand, force=bool(args.force))
+        print(
+            json.dumps(
+                {
+                    "ok": True,
+                    "thumbnail_path": str(out_p),
+                    "size_kb": round(out_p.stat().st_size / 1024, 1),
+                    "host": "b850" if is_b850_host() else "local",
+                },
+                ensure_ascii=False,
+                indent=2,
+            )
+        )
+        return
+
     # ---- upload ----
     if args.command == "upload":
         if not is_b850_host() and not force_local:
@@ -287,6 +322,10 @@ def main() -> None:
                 fwd += ["--only", args.only]
             if args.skip_captions:
                 fwd.append("--skip-captions")
+            if args.skip_thumbnail:
+                fwd.append("--skip-thumbnail")
+            if args.no_quota_guard:
+                fwd.append("--no-quota-guard")
             if args.no_sync_channel:
                 fwd.append("--no-sync-channel")
             if args.force:
@@ -302,7 +341,9 @@ def main() -> None:
             start_date=_parse_date(args.start_date),
             interval_days=args.interval_days,
             skip_captions=bool(args.skip_captions),
+            skip_thumbnail=bool(args.skip_thumbnail),
             sync_channel_schedule=not bool(args.no_sync_channel),
+            enforce_quota_guard=not bool(args.no_quota_guard),
             force=bool(args.force),
         )
         res["host"] = "b850" if is_b850_host() else "local"

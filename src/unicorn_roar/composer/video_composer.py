@@ -1557,9 +1557,21 @@ def compose_long_and_short_videos(
     (out_dir / "youtube_long_description.txt").write_text(blueprint.long_description, encoding="utf-8")
     (out_dir / "youtube_short_description.txt").write_text(blueprint.short_description, encoding="utf-8")
 
+    # Generate high-CTR 16:9 YouTube thumbnail (1280x720 JPEG < 2MB)
+    from unicorn_roar.visuals.thumbnail_gen import generate_episode_thumbnail
+
+    long_thumb_path = generate_episode_thumbnail(
+        run_dir,
+        blueprint=blueprint,
+        ai_images=ai_images,
+        output_path=out_dir / "long_thumbnail_1280x720.jpg",
+        force=True,
+    )
+
     return {
         "long_video_path": str(long_final_mp4),
         "long_srt_path": str(long_srt),
+        "long_thumbnail_path": str(long_thumb_path),
         "long_duration_sec": round(long_timings[-1][1] + 0.32, 2),
         "short_video_path": str(short_final_mp4),
         "short_srt_path": str(short_srt),
