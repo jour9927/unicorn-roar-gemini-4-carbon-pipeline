@@ -113,6 +113,37 @@ def _build_1080p_master_excerpt(long_mp4: Path, dur_sec: int = 75) -> Path:
     return out
 
 
+def _post_video_with_retry(
+    base_url: str,
+    video_path: Path,
+    data: dict[str, str],
+    max_attempts: int = 4,
+) -> dict:
+    import time
+
+    last_exc: Exception | None = None
+    timeout = httpx.Timeout(360.0, connect=30.0)
+    for attempt in range(1, max_attempts + 1):
+        try:
+            with httpx.Client(timeout=timeout) as client, video_path.open("rb") as fh:
+                resp = client.post(
+                    f"{base_url}/sendVideo",
+                    data=data,
+                    files={"video": (video_path.name, fh, "video/mp4")},
+                )
+                resp.raise_for_status()
+                return resp.json()
+        except (httpx.TransportError, httpx.HTTPStatusError) as exc:
+            last_exc = exc
+            if attempt >= max_attempts:
+                break
+            wait_s = min(15, 3 * attempt)
+            print(f"[Telegram] Retry {attempt}/{max_attempts} for {video_path.name} after {exc} (sleep {wait_s}s)...", flush=True)
+            time.sleep(wait_s)
+    assert last_exc is not None
+    raise last_exc
+
+
 def send_run_to_telegram(run_dir: Path, chat_id: str, token: str) -> dict:
     summary = json.loads((run_dir / "06_run_summary.json").read_text(encoding="utf-8"))
     ch_tag = f"【{summary['channel_name']}】" if summary.get("channel_name") and summary.get("brand") not in (None, "unicorn_roar") else ""
@@ -127,62 +158,58 @@ def send_run_to_telegram(run_dir: Path, chat_id: str, token: str) -> dict:
     base_url = f"https://api.telegram.org/bot{token}"
     sent_ids = []
 
-    with httpx.Client(timeout=300.0) as client:
-        with tg_master_75s.open("rb") as fh:
-            r0 = client.post(
-                f"{base_url}/sendVideo",
-                data={
-                    "chat_id": chat_id,
-                    "caption": (
-                        f"🎧{ch_tag}【V4 配音精修＋Gemini 4 Hydrogen｜1080p 無損音質前 75 秒試聽】\n"
-                        f"{summary['long_title']}\n"
-                        f"• 音訊：192kbps AAC｜台灣語境正音（零中式英文數字／零破音字）＋原聲抑揚頓挫＋輕撥弦配樂"
-                    ),
-                    "width": "1920",
-                    "height": "1080",
-                    "duration": "75",
-                    "supports_streaming": "true",
-                },
-                files={"video": (tg_master_75s.name, fh, "video/mp4")},
-            ).json()
-            sent_ids.append(("long_1080p_75s", r0.get("ok"), r0.get("result", {}).get("message_id")))
+    r0 = _post_video_with_retry(
+        base_url,
+        tg_master_75s,
+        {
+            "chat_id": chat_id,
+            "caption": (
+                f"🎧{ch_tag}【V4 配音精修＋Gemini 4 Hydrogen｜1080p 無損音質前 75 秒試聽】\n"
+                f"{summary['long_title']}\n"
+                f"• 音訊：192kbps AAC｜台灣語境正音（零中式英文數字／零破音字）＋原聲抑揚頓挫＋輕撥弦配樂"
+            ),
+            "width": "1920",
+            "height": "1080",
+            "duration": "75",
+            "supports_streaming": "true",
+        },
+    )
+    sent_ids.append(("long_1080p_75s", r0.get("ok"), r0.get("result", {}).get("message_id")))
 
-        with tg_long.open("rb") as fh:
-            r1 = client.post(
-                f"{base_url}/sendVideo",
-                data={
-                    "chat_id": chat_id,
-                    "caption": (
-                        f"🎬{ch_tag}【V4 完整正片｜{long_probe['duration_min']} 分鐘｜Gemini 4 Hydrogen】\n"
-                        f"{summary['long_title']}\n"
-                        f"• 字數：{summary['long_cjk_chars']} 字｜{summary.get('long_scene_count', 57)} 場景｜160kbps 高音質串流版"
-                    ),
-                    "width": "1280",
-                    "height": "720",
-                    "duration": str(int(round(long_probe["duration_sec"]))),
-                    "supports_streaming": "true",
-                },
-                files={"video": (tg_long.name, fh, "video/mp4")},
-            ).json()
-            sent_ids.append(("long_full", r1.get("ok"), r1.get("result", {}).get("message_id")))
+    r1 = _post_video_with_retry(
+        base_url,
+        tg_long,
+        {
+            "chat_id": chat_id,
+            "caption": (
+                f"🎬{ch_tag}【V4 完整正片｜{long_probe['duration_min']} 分鐘｜Gemini 4 Hydrogen】\n"
+                f"{summary['long_title']}\n"
+                f"• 字數：{summary['long_cjk_chars']} 字｜{summary.get('long_scene_count', 57)} 場景｜160kbps 高音質串流版"
+            ),
+            "width": "1280",
+            "height": "720",
+            "duration": str(int(round(long_probe["duration_sec"]))),
+            "supports_streaming": "true",
+        },
+    )
+    sent_ids.append(("long_full", r1.get("ok"), r1.get("result", {}).get("message_id")))
 
-        with tg_short.open("rb") as fh:
-            r2 = client.post(
-                f"{base_url}/sendVideo",
-                data={
-                    "chat_id": chat_id,
-                    "caption": (
-                        f"📱{ch_tag}【V4 對應導流 Short｜1080x1920 ({short_probe['duration_sec']}s)｜Gemini 4 Hydrogen】\n"
-                        f"{summary['short_title']}"
-                    ),
-                    "width": "1080",
-                    "height": "1920",
-                    "duration": str(int(round(short_probe["duration_sec"]))),
-                    "supports_streaming": "true",
-                },
-                files={"video": (tg_short.name, fh, "video/mp4")},
-            ).json()
-            sent_ids.append(("short_1080x1920", r2.get("ok"), r2.get("result", {}).get("message_id")))
+    r2 = _post_video_with_retry(
+        base_url,
+        tg_short,
+        {
+            "chat_id": chat_id,
+            "caption": (
+                f"📱{ch_tag}【V4 對應導流 Short｜1080x1920 ({short_probe['duration_sec']}s)｜Gemini 4 Hydrogen】\n"
+                f"{summary['short_title']}"
+            ),
+            "width": "1080",
+            "height": "1920",
+            "duration": str(int(round(short_probe["duration_sec"]))),
+            "supports_streaming": "true",
+        },
+    )
+    sent_ids.append(("short_1080x1920", r2.get("ok"), r2.get("result", {}).get("message_id")))
 
     return {"ok": all(x[1] for x in sent_ids), "sent": sent_ids}
 
