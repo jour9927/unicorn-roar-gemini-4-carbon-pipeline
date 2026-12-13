@@ -110,4 +110,5 @@ fi
 
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] Exec: ${CMD[*]}" | tee -a "${LOG_FILE}"
 "${CMD[@]}" 2>&1 | tee -a "${LOG_FILE}"
+rm -rf "${REPO_ROOT}/runs/${RUN_ID}/temp" "${REPO_ROOT}/runs/${BRAND}/${RUN_ID}/temp" 2>/dev/null || true
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] Formal production + YouTube queue finished OK: ${RUN_ID}" | tee -a "${LOG_FILE}"

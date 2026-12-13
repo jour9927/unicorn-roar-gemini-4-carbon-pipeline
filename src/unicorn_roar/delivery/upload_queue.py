@@ -296,6 +296,19 @@ def drain_upload_queue(
     """Process due items in `brand`'s upload queue with quota guard, backoff retry, and Telegram reports."""
     bid = resolve_brand_id(brand)
     settings = get_brand_youtube_settings(bid)
+    if uploader_fn is None and not dry_run and not settings.token_path.is_file():
+        return {
+            "ok": True,
+            "brand": bid,
+            "dry_run": dry_run,
+            "awaiting_oauth": True,
+            "reason": f"Waiting for initial YouTube OAuth token at {settings.token_path}",
+            "processed": [],
+            "deferred": [],
+            "failed": [],
+            "skipped_not_due": 0,
+            "quota": load_quota_usage(settings),
+        }
     tz = ZoneInfo(settings.schedule.timezone)
     run_uploader = uploader_fn or plan_or_upload_episodes
 
