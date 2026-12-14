@@ -953,19 +953,19 @@ def test_thumbnail_generator_and_quota_protected_upload_queue(tmp_path: Path) ->
         def _fake_quota_hit(**_kwargs):
             raise QuotaExceededError(
                 "quota full",
-                reset_at_taipei="2026-12-07T16:05:00+08:00",
+                reset_at_taipei="2030-01-07T16:05:00+08:00",
                 used_units=9000,
                 limit_units=9000,
             )
 
-        t_now = dt.datetime(2026, 12, 6, 20, 0, tzinfo=ZoneInfo("Asia/Taipei"))
+        t_now = dt.datetime(2030, 1, 6, 20, 0, tzinfo=ZoneInfo("Asia/Taipei"))
         d1 = drain_upload_queue("hedgehog_audit", notify_telegram=False, now=t_now, uploader_fn=_fake_quota_hit)
         assert len(d1["deferred"]) == 1 and d1["deferred"][0]["status"] == "quota_deferred"
         # Before reset time -> skipped_not_due
         d_early = drain_upload_queue(
             "hedgehog_audit",
             notify_telegram=False,
-            now=dt.datetime(2026, 12, 7, 10, 0, tzinfo=ZoneInfo("Asia/Taipei")),
+            now=dt.datetime(2030, 1, 7, 10, 0, tzinfo=ZoneInfo("Asia/Taipei")),
             uploader_fn=_fake_quota_hit,
         )
         assert d_early["skipped_not_due"] == 1 and not d_early["processed"]
@@ -974,7 +974,7 @@ def test_thumbnail_generator_and_quota_protected_upload_queue(tmp_path: Path) ->
         def _fake_transient(**_kwargs):
             raise OSError("temporary reset by peer")
 
-        t_after_reset = dt.datetime(2026, 12, 7, 16, 10, tzinfo=ZoneInfo("Asia/Taipei"))
+        t_after_reset = dt.datetime(2030, 1, 7, 16, 10, tzinfo=ZoneInfo("Asia/Taipei"))
         d2 = drain_upload_queue("hedgehog_audit", notify_telegram=False, now=t_after_reset, uploader_fn=_fake_transient)
         assert len(d2["deferred"]) == 1 and d2["deferred"][0]["status"] == "retry_wait"
 
@@ -1010,7 +1010,7 @@ def test_thumbnail_generator_and_quota_protected_upload_queue(tmp_path: Path) ->
         d3 = drain_upload_queue(
             "hedgehog_audit",
             notify_telegram=False,
-            now=dt.datetime(2026, 12, 7, 17, 0, tzinfo=ZoneInfo("Asia/Taipei")),
+            now=dt.datetime(2030, 1, 7, 17, 0, tzinfo=ZoneInfo("Asia/Taipei")),
             uploader_fn=_fake_success,
         )
         assert d3["ok"] is True and len(d3["processed"]) == 1

@@ -132,6 +132,9 @@ class SceneSpec(BaseModel):
 class LongVideoSpec(BaseModel):
     title: str
     seo_tags: list[str] = Field(default_factory=list)
+    thumbnail_line1: str = ""
+    thumbnail_line2: str = ""
+    thumbnail_image_prompt: str = ""
     scenes: list[SceneSpec]
 
 
@@ -390,7 +393,7 @@ def _build_six_act_passes(
     # Pass 8: Showrunner Viral Title & Hook Critic Pass (referencing real 300k-700k view @unicorn-roar titles!)
     real_titles = [e["title"] for e in playbook.get("long_exemplars", [])[:8]]
     titles_ref = "\n".join(f"- {t}" for t in real_titles)
-    critic_user = f"""請擔任「{ch_name} ({ch_handle})」頻道主理人，為本集正片與推流 Short 敲定最終【高點閱靈魂標題】與【Short 頂部雙行大字】。
+    critic_user = f"""請擔任「{ch_name} ({ch_handle})」頻道主理人，為本集正片與推流 Short 敲定最終【高點閱靈魂標題】、【正片 16:9 封面雙行大字＋實物特寫底圖描述】與【Short 頂部雙行大字】。
 
 【頻道真實 30萬～70萬觀看代表作標題風格參考】：
 {titles_ref}
@@ -398,14 +401,22 @@ def _build_six_act_passes(
 【本集主題】：{candidate.proposed_title}
 【核心矛盾】：{candidate.core_contradiction}
 
-請注意原片標題特徵：
-- 長度 38～62 字，由 **2～3 個連續犀利反問句** 組成，直接點出具體數字／制度矛盾／業界話術，絕不用「淺談」「價格遊戲」「大解密」這種平庸詞！
-- Short 頂部滿版雙行大字 `top_hook_line1`（8～12字，亮黃色）+ `top_hook_line2`（8～12字，鮮紅色震撼反轉句，例如：「瓶身大字寫義大利橄欖油？ / 翻到背面竟是廉價調合油！」或「台灣鯛開始補血準備復活了？ / 但請先講清楚是什麼魚好嗎！」），嚴禁只寫短短三四個字！
+請注意原片標題與正片封面特徵（100% 貼齊參考頻道封面公式）：
+- 正片標題：長度 38～62 字，由 **2～3 個連續犀利反問句** 組成，直接點出具體數字／制度矛盾／業界話術，絕不用「淺談」「價格遊戲」「大解密」這種平庸詞！
+- 正片 16:9 封面雙行大字（`thumbnail_line1` 亮黃色上行 + `thumbnail_line2` 純白色下行）：
+  - 每行 **8～11 個繁體中文字**（含數字），語意必須**100% 完整不斷句**，問號與驚嘆號統一用半形 `?` / `!`，句中停頓用半形空白 `" "` 不加逗號！
+  - 上下兩行構成強烈「日常現象／官方說法 vs 荒謬反轉／靈魂拷問」反差（真跡範例：`全麥饅頭完全不含全麥` / `全麥吐司是糖漿染色?`、`台灣有126萬人低薪?` / `亂說! 低薪是0人!`、`薪水比日韓低` / `星巴克比日韓貴`、`缺工寧願倒閉也不加薪` / `是腦子進水還是真沒錢?`）。
+- 正片封面底圖英文攝影指令 `thumbnail_image_prompt`：
+  - 描述一張**明亮寫實的台灣日常生活實物大特寫照片**（例如便當菜色、吐司切面、手搖飲封膜杯、鐵板麵、超市貨架、台灣老公寓住宅群、電錶箱、外送保溫袋與餐盒等具體實物），**主體實物必須構圖在畫面下半部 55%（lower half of frame）**，上半部 45% 為自然淺景深散景供壓雙行大字，嚴禁任何文字、招牌字母、浮水印或正臉看鏡頭的人像！
+- Short 頂部滿版雙行大字 `top_hook_line1`（8～12字，亮黃色）+ `top_hook_line2`（8～12字，鮮紅色震撼反轉句）。
 
 請只輸出合法 JSON：
 {{
   "long_title": "40-62字{ch_name}真跡級正片標題",
   "seo_tags": ["關鍵字1", "關鍵字2", "關鍵字3", "關鍵字4", "關鍵字5", "關鍵字6"],
+  "thumbnail_line1": "8-11字正片封面第一行亮黃完整短句",
+  "thumbnail_line2": "8-11字正片封面第二行純白反轉拷問?",
+  "thumbnail_image_prompt": "Candid real-world Taiwanese close-up photograph of [concrete everyday object] prominently positioned in the lower half of the frame, upper 40 percent soft natural out-of-focus background bokeh, bright realistic everyday lighting, shot on Sony A7C 35mm f/2.8, no text, no labels, no watermark, no faces",
   "short_title": "犀利問句 Short 標題 #標籤1 #標籤2 #{ch_name}",
   "top_hook_line1": "7-9字第一行亮黃大字",
   "top_hook_line2": "6-9字第二行鮮紅重擊大字",
@@ -1295,6 +1306,17 @@ def generate_episode_blueprint(
             {
                 "title": long_title,
                 "seo_tags": seo_tags,
+                "thumbnail_line1": _rebrand_text_if_needed(
+                    str(critic_parsed.get("thumbnail_line1") or "").strip(),
+                    ch_name,
+                    ch_handle,
+                ),
+                "thumbnail_line2": _rebrand_text_if_needed(
+                    str(critic_parsed.get("thumbnail_line2") or "").strip(),
+                    ch_name,
+                    ch_handle,
+                ),
+                "thumbnail_image_prompt": str(critic_parsed.get("thumbnail_image_prompt") or "").strip(),
                 "scenes": clean_long_scenes,
             }
         ),

@@ -1711,31 +1711,78 @@ def task_synthesize_voice(req_path: Path, out_dir: Path) -> None:
 
 
 def task_generate_images(req_path: Path, out_dir: Path) -> None:
-    """24-step High-Definition SDXL Base 1.0 (EulerDiscreteScheduler, CFG=6.5) — zero 4-step melting."""
+    """Photorealistic RealVisXL V5.0 (28-step DPM++ 2M Karras) with SDXL Base 1.0 fallback."""
     import torch
-    from diffusers import EulerDiscreteScheduler, StableDiffusionXLPipeline
+    from diffusers import (
+        AutoencoderKL,
+        DPMSolverMultistepScheduler,
+        EulerDiscreteScheduler,
+        StableDiffusionXLPipeline,
+    )
 
     req = json.loads(req_path.read_text(encoding="utf-8"))
-    base_id = "stabilityai/stable-diffusion-xl-base-1.0"
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA unavailable for local SDXL image generation.")
     free_gib = torch.cuda.mem_get_info(0)[0] / (1024**3)
     if free_gib < 2.2:
         raise RuntimeError(f"Insufficient free CUDA VRAM ({free_gib:.2f} GiB < 2.2 GiB) for safe SDXL offload.")
-    pipe = StableDiffusionXLPipeline.from_pretrained(
-        base_id, torch_dtype=torch.float16, variant="fp16"
-    )
+
+    hf_hub_cache = Path.home() / ".cache" / "huggingface" / "hub"
+    has_realvis = (hf_hub_cache / "models--SG161222--RealVisXL_V5.0").is_dir()
+    has_fp16_vae = (hf_hub_cache / "models--madebyollin--sdxl-vae-fp16-fix").is_dir()
+
+    vae = None
+    if has_fp16_vae:
+        try:
+            vae = AutoencoderKL.from_pretrained(
+                "madebyollin/sdxl-vae-fp16-fix",
+                torch_dtype=torch.float16,
+                local_files_only=True,
+            )
+        except Exception:
+            vae = None
+
+    use_realvis = False
+    pipe = None
+    if has_realvis:
+        try:
+            pipe_kwargs = {"torch_dtype": torch.float16, "local_files_only": True}
+            if vae is not None:
+                pipe_kwargs["vae"] = vae
+            pipe = StableDiffusionXLPipeline.from_pretrained("SG161222/RealVisXL_V5.0", **pipe_kwargs)
+            pipe.scheduler = DPMSolverMultistepScheduler.from_config(
+                pipe.scheduler.config,
+                use_karras_sigmas=True,
+                algorithm_type="dpmsolver++",
+            )
+            use_realvis = True
+        except Exception as exc:
+            print(f"[WARN] RealVisXL_V5.0 load fallback ({exc}); using SDXL Base 1.0.", flush=True)
+            pipe = None
+
+    if pipe is None:
+        base_kwargs = {"torch_dtype": torch.float16, "variant": "fp16"}
+        if vae is not None:
+            base_kwargs["vae"] = vae
+        pipe = StableDiffusionXLPipeline.from_pretrained(
+            "stabilityai/stable-diffusion-xl-base-1.0", **base_kwargs
+        )
+        pipe.scheduler = EulerDiscreteScheduler.from_config(pipe.scheduler.config)
+
     if free_gib >= 9.0:
         pipe = pipe.to("cuda")
     elif free_gib >= 5.0:
         pipe.enable_model_cpu_offload()
     else:
         pipe.enable_sequential_cpu_offload()
-    pipe.scheduler = EulerDiscreteScheduler.from_config(pipe.scheduler.config)
     if hasattr(pipe, "vae") and hasattr(pipe.vae, "enable_slicing"):
         pipe.vae.enable_slicing()
     if hasattr(pipe, "vae") and hasattr(pipe.vae, "enable_tiling"):
         pipe.vae.enable_tiling()
+
+    steps = 28 if use_realvis else 24
+    cfg_scale = 5.5 if use_realvis else 6.5
+    engine_tag = "REALVISXL-V5" if use_realvis else "SDXL-24STEP"
 
     out_dir.mkdir(parents=True, exist_ok=True)
     generated = []
@@ -1745,7 +1792,11 @@ def task_generate_images(req_path: Path, out_dir: Path) -> None:
         prompt = item["prompt"]
         neg_prompt = item.get(
             "negative_prompt",
-            "text, letters, typography, watermark, logo, gibberish writing, blurry, melted, deformed hands, lowres, cartoon",
+            (
+                "text, letters, chinese characters, english words, typography, signage, labels, watermark, logo, "
+                "gibberish writing, portrait face looking at camera, cartoon, anime, CGI, 3d render, illustration, "
+                "oversaturated neon, dark gloomy vignette, blurry, melted, deformed hands, lowres"
+            ),
         )
         w = int(item.get("width", 1344))
         h = int(item.get("height", 768))
@@ -1756,18 +1807,18 @@ def task_generate_images(req_path: Path, out_dir: Path) -> None:
             negative_prompt=neg_prompt,
             width=w,
             height=h,
-            num_inference_steps=24,
-            guidance_scale=6.5,
+            num_inference_steps=int(item.get("steps", steps)),
+            guidance_scale=float(item.get("cfg_scale", cfg_scale)),
             generator=gen,
         ).images[0]
         out_file = out_dir / f"{img_id}.png"
         img.save(out_file)
-        generated.append({"id": img_id, "file": out_file.name, "width": w, "height": h})
-        if idx % 5 == 0 or idx == total:
-            print(f"[SDXL-24STEP {idx}/{total}] {img_id} ({w}x{h}) saved", flush=True)
+        generated.append({"id": img_id, "file": out_file.name, "width": w, "height": h, "engine": engine_tag})
+        if idx % 4 == 0 or idx == total:
+            print(f"[{engine_tag} {idx}/{total}] {img_id} ({w}x{h}) saved", flush=True)
 
     (out_dir / "image_results.json").write_text(
-        json.dumps({"ok": True, "images": generated}, ensure_ascii=False, indent=2),
+        json.dumps({"ok": True, "engine": engine_tag, "images": generated}, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
     del pipe
