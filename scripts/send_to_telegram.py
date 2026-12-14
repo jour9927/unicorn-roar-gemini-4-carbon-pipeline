@@ -69,9 +69,9 @@ def _ensure_tg_stream_copy(mp4_path: Path, out_name: str, scale_wh: str, max_kbp
     return out
 
 
-def _build_1080p_master_excerpt(long_mp4: Path, dur_sec: int = 75) -> Path:
+def _build_1080p_master_excerpt(long_mp4: Path, dur_sec: int = 75, max_mb: float = 44.0) -> Path:
     out = long_mp4.parent / f"tg_long_1080p_master_{dur_sec}s.mp4"
-    if out.exists() and out.stat().st_mtime >= long_mp4.stat().st_mtime:
+    if out.exists() and out.stat().st_mtime >= long_mp4.stat().st_mtime and (out.stat().st_size / (1024 * 1024)) <= max_mb:
         return out
     subprocess.run(
         [
@@ -91,11 +91,13 @@ def _build_1080p_master_excerpt(long_mp4: Path, dur_sec: int = 75) -> Path:
             "-preset",
             "veryfast",
             "-crf",
-            "21",
+            "22",
             "-maxrate",
-            "3200k",
+            "2600k",
             "-bufsize",
-            "6400k",
+            "5200k",
+            "-fs",
+            "44M",
             "-pix_fmt",
             "yuv420p",
             "-c:a",

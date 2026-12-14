@@ -120,17 +120,22 @@ def main() -> None:
         brand=getattr(args, "brand", "unicorn_roar"),
     )
 
+    tg_exc: Exception | None = None
     if getattr(args, "upload", False) or os.environ.get("UNICORN_AUTO_UPLOAD", "").strip() == "1":
-        subprocess.run(
-            [
-                sys.executable,
-                str(REPO_ROOT / "scripts/send_to_telegram.py"),
-                "--run-dir",
-                str(Path(summary["run_dir"])),
-                "--local",
-            ],
-            check=True,
-        )
+        try:
+            subprocess.run(
+                [
+                    sys.executable,
+                    str(REPO_ROOT / "scripts/send_to_telegram.py"),
+                    "--run-dir",
+                    str(Path(summary["run_dir"])),
+                    "--local",
+                ],
+                check=True,
+            )
+        except Exception as exc:
+            tg_exc = exc
+            print(f"[WARN] Telegram delivery encountered an error (continuing to YouTube queue): {exc}", flush=True)
 
     if getattr(args, "youtube_queue", False) or os.environ.get("UNICORN_AUTO_YOUTUBE_QUEUE", "").strip() == "1":
         q_cmd = [
