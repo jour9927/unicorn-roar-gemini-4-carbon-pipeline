@@ -14,11 +14,16 @@ REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 BRAND="${1:-hedgehog_audit}"
 SCALE="${UNICORN_PROD_SCALE:-0.90}"
 PILLAR="${UNICORN_PROD_PILLAR:-}"
+FORCE_PRODUCE=0
 EXTRA_FLAGS=()
 shift || true
-if [[ $# -gt 0 ]]; then
-  EXTRA_FLAGS=("$@")
-fi
+for arg in "$@"; do
+  if [[ "${arg}" == "--force-produce" ]]; then
+    FORCE_PRODUCE=1
+  else
+    EXTRA_FLAGS+=("${arg}")
+  fi
+done
 
 cd "${REPO_ROOT}"
 export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin:$PATH"
@@ -70,6 +75,26 @@ on_error() {
 trap on_error ERR
 
 echo "[$(date '+%Y-%m-%d %H:%M:%S')] Starting formal unattended production: brand=${BRAND} run_id=${RUN_ID} scale=${SCALE}" | tee -a "${LOG_FILE}"
+
+# Freshness buffer guard: keep topics timely on @unicorn-roar weekly cadence (default max 3 weeks stocked)
+if [[ "${FORCE_PRODUCE}" -eq 0 ]]; then
+  BUF_STATUS="$("${REPO_ROOT}/.venv/bin/python" - "${BRAND}" "${UNICORN_MAX_BUFFER_EPISODES:-}" <<'PY'
+import json, sys
+from unicorn_roar.delivery.youtube_uploader import count_unpublished_buffer_episodes
+brand = sys.argv[1]
+raw_max = sys.argv[2].strip()
+max_ov = int(raw_max) if raw_max else None
+info = count_unpublished_buffer_episodes(brand, max_buffer_override=max_ov)
+print(json.dumps(info, ensure_ascii=False))
+PY
+)"
+  SHOULD_PROD="$(printf '%s' "${BUF_STATUS}" | "${REPO_ROOT}/.venv/bin/python" -c 'import json,sys; print("1" if json.load(sys.stdin).get("should_produce") else "0")')"
+  echo "[$(date '+%Y-%m-%d %H:%M:%S')] Buffer check: ${BUF_STATUS}" | tee -a "${LOG_FILE}"
+  if [[ "${SHOULD_PROD}" == "0" ]]; then
+    echo "[$(date '+%Y-%m-%d %H:%M:%S')] Inventory buffer already healthy; skipping new episode render so future news topics remain timely (pass --force-produce to override)." | tee -a "${LOG_FILE}"
+    exit 0
+  fi
+fi
 
 # Polite read-only GPU VRAM guard: wait up to 20 min if another session is temporarily using VRAM
 if command -v nvidia-smi >/dev/null 2>&1; then

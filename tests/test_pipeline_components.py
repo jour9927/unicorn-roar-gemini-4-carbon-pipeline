@@ -729,6 +729,9 @@ def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
         assert s_u.expected_handle == "@unicorn-roar"
         assert s_h.expected_handle == "@hedgehog-audit"
         assert s_h.schedule.timezone == "Asia/Taipei"
+        assert s_h.schedule.interval_days == 7
+        assert s_h.schedule.preferred_weekday == 4
+        assert s_h.schedule.max_scheduled_buffer == 3
         assert (s_h.schedule.long_hour, s_h.schedule.short_hour) == (19, 21)
         assert s_h.upload_captions is True
 
@@ -758,6 +761,28 @@ def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
         l3, s3 = compute_next_episode_slots(pol, now=now_early, occupied_publish_times=[l1, s1])
         assert l3 == dt.datetime(2026, 12, 7, 19, 0, tzinfo=tz)
         assert s3 == dt.datetime(2026, 12, 7, 21, 0, tzinfo=tz)
+
+        # Verify reference-aligned weekly Friday cadence (interval_days=7, preferred_weekday=4)
+        pol_wk = SchedulePolicy(
+            timezone="Asia/Taipei",
+            interval_days=7,
+            long_hour=19,
+            long_minute=0,
+            short_hour=21,
+            short_minute=0,
+            preferred_weekday=4,
+        )
+        # 2026-12-15 is Tuesday -> snaps to Friday 2026-12-18 19:00
+        wk1_l, wk1_s = compute_next_episode_slots(pol_wk, now=dt.datetime(2026, 12, 15, 20, 0, tzinfo=tz))
+        assert wk1_l == dt.datetime(2026, 12, 18, 19, 0, tzinfo=tz) and wk1_l.weekday() == 4
+        assert wk1_s == dt.datetime(2026, 12, 18, 21, 0, tzinfo=tz)
+        # Next episode after Friday 2026-12-18 -> Friday 2026-12-25 19:00
+        wk2_l, _ = compute_next_episode_slots(
+            pol_wk,
+            now=dt.datetime(2026, 12, 15, 20, 0, tzinfo=tz),
+            occupied_publish_times=[wk1_l, wk1_s],
+        )
+        assert wk2_l == dt.datetime(2026, 12, 25, 19, 0, tzinfo=tz) and wk2_l.weekday() == 4
 
         # 4. Verify client_secret.json validation & installation
         fake_secret = tmp_path / "client_secret_test.json"
@@ -809,7 +834,7 @@ def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
             )
             ep_dirs.append(ep)
 
-        # Simulate ep01 already uploaded on 2027-01-10 -> ep02 should auto-schedule 2027-01-11
+        # Simulate ep01 already uploaded on Friday 2027-01-08 -> ep02 should auto-schedule Friday 2027-01-15 (+7d)
         save_schedule_ledger(
             s_h,
             {
@@ -817,11 +842,11 @@ def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
                     "hh_ep01": {
                         "long": {
                             "video_id": "ALREADY_LONG_1",
-                            "publish_at_taipei": "2027-01-10T19:00:00+08:00",
+                            "publish_at_taipei": "2027-01-08T19:00:00+08:00",
                         },
                         "short": {
                             "video_id": "ALREADY_SHORT_1",
-                            "publish_at_taipei": "2027-01-10T21:00:00+08:00",
+                            "publish_at_taipei": "2027-01-08T21:00:00+08:00",
                         },
                     }
                 }
@@ -832,10 +857,22 @@ def test_youtube_multi_brand_scheduler_and_dry_run(tmp_path: Path) -> None:
         assert plan["episodes"][0]["tracks"]["long"]["action"] == "skip_already_uploaded"
         assert plan["episodes"][0]["tracks"]["short"]["action"] == "skip_already_uploaded"
         assert plan["episodes"][1]["tracks"]["long"]["action"] == "upload"
-        assert plan["episodes"][1]["tracks"]["long"]["publish_at_taipei"] == "2027-01-11T19:00:00+08:00"
-        assert plan["episodes"][1]["tracks"]["short"]["publish_at_taipei"] == "2027-01-11T21:00:00+08:00"
+        assert plan["episodes"][1]["tracks"]["long"]["publish_at_taipei"] == "2027-01-15T19:00:00+08:00"
+        assert plan["episodes"][1]["tracks"]["short"]["publish_at_taipei"] == "2027-01-15T21:00:00+08:00"
         assert plan["episodes"][1]["tracks"]["long"]["srt_path"].endswith("long_episode.zh-TW.srt")
         assert plan["episodes"][1]["tracks"]["long"]["thumbnail_path"].endswith("long_thumbnail_1280x720.jpg")
+
+        # 6. Verify unpublished inventory freshness buffer guard
+        from unicorn_roar.delivery.youtube_uploader import count_unpublished_buffer_episodes
+
+        buf1 = count_unpublished_buffer_episodes("hedgehog_audit", now=dt.datetime(2026, 12, 15, 20, 0, tzinfo=tz))
+        assert buf1["buffered_episodes"] == 1 and buf1["should_produce"] is True
+        buf_capped = count_unpublished_buffer_episodes(
+            "hedgehog_audit",
+            now=dt.datetime(2026, 12, 15, 20, 0, tzinfo=tz),
+            max_buffer_override=1,
+        )
+        assert buf_capped["should_produce"] is False
     finally:
         if old_yt_dir is None:
             os.environ.pop("UNICORN_YT_CONFIG_DIR", None)

@@ -95,12 +95,14 @@ youtube:
   daily_quota_limit: 9000
   schedule:
     timezone: "Asia/Taipei"
-    interval_days: 1
-    long_hour: 19
+    interval_days: 7          # 對齊原參考頻道 @unicorn-roar 2026 近10集平均 6.99 天（週更1集）
+    preferred_weekday: 4      # 週五（@unicorn-roar 最高頻發布日）
+    long_hour: 19             # 晚間 19:00（@unicorn-roar 最高頻黃金檔）
     long_minute: 0
     short_hour: 21
     short_minute: 0
     short_day_offset: 0
+    max_scheduled_buffer: 3   # 最多預儲 3 週未公開庫存，確保新聞時事新鮮度
 
 compute_cluster:
   primary_controller: "b850"

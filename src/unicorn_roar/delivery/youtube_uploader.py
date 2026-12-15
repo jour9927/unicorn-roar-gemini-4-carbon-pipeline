@@ -46,6 +46,7 @@ RETRYABLE_HTTP_STATUS = {408, 429, 500, 502, 503, 504}
 # YouTube Data API v3 Quota units (resets daily at 00:00 America/Los_Angeles)
 QUOTA_TIMEZONE = "America/Los_Angeles"
 QUOTA_VIDEO_INSERT = 1600
+QUOTA_VIDEO_UPDATE = 50
 QUOTA_CAPTION_INSERT = 400
 QUOTA_THUMBNAIL_SET = 50
 QUOTA_LIST_CALL = 1
@@ -72,12 +73,14 @@ class QuotaExceededError(RuntimeError):
 @dataclass(frozen=True)
 class SchedulePolicy:
     timezone: str = "Asia/Taipei"
-    interval_days: int = 1
+    interval_days: int = 7
     long_hour: int = 19
     long_minute: int = 0
     short_hour: int = 21
     short_minute: int = 0
     short_day_offset: int = 0
+    preferred_weekday: int | None = None  # 0=Mon .. 6=Sun (e.g., 4=Fri matching @unicorn-roar)
+    max_scheduled_buffer: int = 3         # Max future unpublished episodes to keep news topics fresh
 
 
 @dataclass(frozen=True)
@@ -127,14 +130,18 @@ def get_brand_youtube_settings(brand: str | None = None) -> BrandYouTubeSettings
     yt_cfg = profile.get("youtube") or {}
     sched_cfg = yt_cfg.get("schedule") or {}
 
+    raw_pref_wd = sched_cfg.get("preferred_weekday")
+    pref_wd = int(raw_pref_wd) if (raw_pref_wd is not None and str(raw_pref_wd).strip() != "") else None
     policy = SchedulePolicy(
         timezone=str(sched_cfg.get("timezone") or "Asia/Taipei"),
-        interval_days=max(1, int(sched_cfg.get("interval_days", 1))),
+        interval_days=max(1, int(sched_cfg.get("interval_days", 7))),
         long_hour=int(sched_cfg.get("long_hour", 19)),
         long_minute=int(sched_cfg.get("long_minute", 0)),
         short_hour=int(sched_cfg.get("short_hour", 21)),
         short_minute=int(sched_cfg.get("short_minute", 0)),
         short_day_offset=int(sched_cfg.get("short_day_offset", 0)),
+        preferred_weekday=(pref_wd % 7) if pref_wd is not None else None,
+        max_scheduled_buffer=max(0, int(sched_cfg.get("max_scheduled_buffer", 3))),
     )
     return BrandYouTubeSettings(
         brand=bid,
@@ -424,6 +431,10 @@ def compute_next_episode_slots(
         candidate_date = ref_now.date()
 
     while True:
+        if start_date is None and policy.preferred_weekday is not None:
+            wd_delta = (policy.preferred_weekday - candidate_date.weekday()) % 7
+            if wd_delta:
+                candidate_date += dt.timedelta(days=wd_delta)
         long_dt = dt.datetime(
             candidate_date.year,
             candidate_date.month,
@@ -447,7 +458,8 @@ def compute_next_episode_slots(
             short_dt = short_dt + dt.timedelta(days=1)
 
         if long_dt < min_allowed or candidate_date in occupied_dates:
-            candidate_date += dt.timedelta(days=1)
+            step = 7 if (start_date is None and policy.preferred_weekday is not None) else 1
+            candidate_date += dt.timedelta(days=step)
             continue
         return long_dt, short_dt
 
@@ -1399,8 +1411,225 @@ def plan_or_upload_episodes(
         "schedule_policy": {
             "timezone": policy.timezone,
             "interval_days": policy.interval_days,
+            "preferred_weekday": policy.preferred_weekday,
+            "max_scheduled_buffer": policy.max_scheduled_buffer,
             "long_time": f"{policy.long_hour:02d}:{policy.long_minute:02d}",
             "short_time": f"{policy.short_hour:02d}:{policy.short_minute:02d}",
         },
         "episodes": results,
+    }
+
+
+def count_unpublished_buffer_episodes(
+    brand: str | None = None,
+    *,
+    now: dt.datetime | None = None,
+    max_buffer_override: int | None = None,
+) -> dict[str, Any]:
+    """Count future scheduled + queued unpublished episodes so weekly production stays fresh."""
+    bid = resolve_brand_id(brand)
+    settings = get_brand_youtube_settings(bid)
+    tz = ZoneInfo(settings.schedule.timezone)
+    ref_now = now.astimezone(tz) if now is not None else dt.datetime.now(tz)
+
+    ledger = load_schedule_ledger(settings)
+    scheduled_future: list[tuple[dt.datetime, str]] = []
+    for run_id, ep_rec in (ledger.get("episodes") or {}).items():
+        if not isinstance(ep_rec, dict):
+            continue
+        long_rec = ep_rec.get("long") or {}
+        pub = _parse_iso_dt(long_rec.get("publish_at_taipei") or long_rec.get("publish_at_utc"), tz)
+        if pub is not None and pub > ref_now:
+            scheduled_future.append((pub, str(run_id)))
+    scheduled_future.sort(key=lambda t: t[0])
+    scheduled_ids = [rid for _, rid in scheduled_future]
+
+    queued_ids: list[str] = []
+    if settings.queue_path.is_file():
+        try:
+            q_data = json.loads(settings.queue_path.read_text(encoding="utf-8"))
+            for item in q_data.get("items") or []:
+                st = str(item.get("status") or "")
+                rid = str(item.get("run_id") or "")
+                if rid and st in ("pending", "retry_wait", "quota_deferred", "uploading") and rid not in scheduled_ids:
+                    queued_ids.append(rid)
+        except Exception:
+            pass
+
+    total_buffered = len(scheduled_ids) + len(queued_ids)
+    max_buf = (
+        max(0, int(max_buffer_override))
+        if max_buffer_override is not None
+        else settings.schedule.max_scheduled_buffer
+    )
+    should_produce = True if max_buf == 0 else (total_buffered < max_buf)
+    latest_pub = scheduled_future[-1][0].isoformat(timespec="seconds") if scheduled_future else None
+    return {
+        "brand": bid,
+        "interval_days": settings.schedule.interval_days,
+        "preferred_weekday": settings.schedule.preferred_weekday,
+        "scheduled_future_ids": scheduled_ids,
+        "queued_pending_ids": queued_ids,
+        "buffered_episodes": total_buffered,
+        "max_scheduled_buffer": max_buf,
+        "should_produce": should_produce,
+        "latest_scheduled_publish_at_taipei": latest_pub,
+    }
+
+
+def reschedule_unpublished_episodes(
+    brand: str | None = None,
+    *,
+    start_date: dt.date,
+    interval_days: int | None = None,
+    dry_run: bool = False,
+    now: dt.datetime | None = None,
+) -> dict[str, Any]:
+    """Reschedule already-uploaded future private episodes on YouTube to align with reference cadence."""
+    bid = resolve_brand_id(brand)
+    settings = get_brand_youtube_settings(bid)
+    tz = ZoneInfo(settings.schedule.timezone)
+    ref_now = now.astimezone(tz) if now is not None else dt.datetime.now(tz)
+    step_days = max(1, int(interval_days)) if interval_days is not None else settings.schedule.interval_days
+
+    ledger = load_schedule_ledger(settings)
+    future_eps: list[tuple[dt.datetime, str, dict[str, Any]]] = []
+    for run_id, ep_rec in (ledger.get("episodes") or {}).items():
+        if not isinstance(ep_rec, dict):
+            continue
+        long_rec = ep_rec.get("long") or {}
+        pub = _parse_iso_dt(long_rec.get("publish_at_taipei") or long_rec.get("publish_at_utc"), tz)
+        if pub is not None and pub > ref_now and long_rec.get("video_id"):
+            future_eps.append((pub, str(run_id), ep_rec))
+    future_eps.sort(key=lambda t: (t[0], t[1]))
+
+    plan_rows: list[dict[str, Any]] = []
+    cur_date = start_date
+    for _old_pub, run_id, ep_rec in future_eps:
+        long_dt = dt.datetime(
+            cur_date.year,
+            cur_date.month,
+            cur_date.day,
+            settings.schedule.long_hour,
+            settings.schedule.long_minute,
+            0,
+            tzinfo=tz,
+        )
+        s_date = cur_date + dt.timedelta(days=settings.schedule.short_day_offset)
+        short_dt = dt.datetime(
+            s_date.year,
+            s_date.month,
+            s_date.day,
+            settings.schedule.short_hour,
+            settings.schedule.short_minute,
+            0,
+            tzinfo=tz,
+        )
+        if short_dt <= long_dt:
+            short_dt += dt.timedelta(days=1)
+        plan_rows.append(
+            {
+                "run_id": run_id,
+                "ep_rec": ep_rec,
+                "long_dt": long_dt,
+                "short_dt": short_dt,
+            }
+        )
+        cur_date += dt.timedelta(days=step_days)
+
+    if dry_run or not plan_rows:
+        return {
+            "ok": True,
+            "brand": bid,
+            "dry_run": dry_run,
+            "interval_days": step_days,
+            "episodes": [
+                {
+                    "run_id": r["run_id"],
+                    "long_video_id": (r["ep_rec"].get("long") or {}).get("video_id"),
+                    "short_video_id": (r["ep_rec"].get("short") or {}).get("video_id"),
+                    "old_long_publish_at": (r["ep_rec"].get("long") or {}).get("publish_at_taipei"),
+                    "new_long_publish_at": r["long_dt"].isoformat(timespec="seconds"),
+                    "new_short_publish_at": r["short_dt"].isoformat(timespec="seconds"),
+                }
+                for r in plan_rows
+            ],
+        }
+
+    total_tracks = sum(
+        (1 if (r["ep_rec"].get("long") or {}).get("video_id") else 0)
+        + (1 if (r["ep_rec"].get("short") or {}).get("video_id") else 0)
+        for r in plan_rows
+    )
+    _ensure_quota_available(settings, total_tracks * QUOTA_VIDEO_UPDATE, f"reschedule:{len(plan_rows)}_eps")
+    youtube, _ = _load_youtube_service_and_verify(settings)
+
+    q_data: dict[str, Any] | None = None
+    if settings.queue_path.is_file():
+        try:
+            q_data = json.loads(settings.queue_path.read_text(encoding="utf-8"))
+        except Exception:
+            q_data = None
+
+    updated_out: list[dict[str, Any]] = []
+    for row in plan_rows:
+        run_id = row["run_id"]
+        ep_rec = row["ep_rec"]
+        ep_summary: dict[str, Any] = {"run_id": run_id, "tracks": {}}
+        for track_name, target_dt in (("long", row["long_dt"]), ("short", row["short_dt"])):
+            t_rec = ep_rec.get(track_name)
+            if not isinstance(t_rec, dict) or not t_rec.get("video_id"):
+                continue
+            vid = str(t_rec["video_id"])
+            utc_iso = target_dt.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            tw_iso = target_dt.isoformat(timespec="seconds")
+            body = {
+                "id": vid,
+                "status": {
+                    "privacyStatus": "private",
+                    "publishAt": utc_iso,
+                    "selfDeclaredMadeForKids": settings.made_for_kids,
+                },
+            }
+            youtube.videos().update(part="status", body=body).execute()
+            record_quota_usage(settings, QUOTA_VIDEO_UPDATE, f"videos.update:{run_id}/{track_name}")
+            old_tw = t_rec.get("publish_at_taipei")
+            t_rec["privacy_status"] = "private"
+            t_rec["publish_at_taipei"] = tw_iso
+            t_rec["publish_at_utc"] = utc_iso
+            ep_summary["tracks"][track_name] = {
+                "video_id": vid,
+                "old_publish_at_taipei": old_tw,
+                "new_publish_at_taipei": tw_iso,
+                "new_publish_at_utc": utc_iso,
+            }
+
+        save_schedule_ledger(settings, ledger)
+        run_dir_raw = ep_rec.get("run_dir")
+        if run_dir_raw:
+            receipt = Path(str(run_dir_raw)) / "07_youtube_upload.json"
+            try:
+                receipt.write_text(json.dumps(ep_rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            except OSError:
+                pass
+        if q_data and isinstance(q_data.get("items"), list):
+            for q_it in q_data["items"]:
+                if q_it.get("run_id") == run_id and isinstance(q_it.get("result"), dict):
+                    res_tracks = q_it["result"].setdefault("tracks", {})
+                    for tn in ("long", "short"):
+                        if tn in ep_rec and isinstance(ep_rec[tn], dict):
+                            res_tracks[tn] = dict(ep_rec[tn])
+        updated_out.append(ep_summary)
+
+    if q_data is not None:
+        q_data["updated_at"] = dt.datetime.now(tz).isoformat(timespec="seconds")
+        _write_private_json(settings.queue_path, q_data)
+
+    return {
+        "ok": True,
+        "brand": bid,
+        "dry_run": False,
+        "interval_days": step_days,
+        "quota": load_quota_usage(settings),
+        "episodes": updated_out,
     }

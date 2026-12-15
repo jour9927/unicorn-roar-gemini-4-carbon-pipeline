@@ -43,9 +43,11 @@ from unicorn_roar.config import (
 )
 from unicorn_roar.delivery.youtube_uploader import (
     authorize_brand_youtube,
+    count_unpublished_buffer_episodes,
     get_brand_youtube_status,
     install_client_secret,
     plan_or_upload_episodes,
+    reschedule_unpublished_episodes,
     validate_client_secret_file,
     verify_brand_youtube,
 )
@@ -143,6 +145,20 @@ def main() -> None:
     p_st = sub.add_parser("status", help="檢視品牌排程上傳帳本 (schedule_ledger.json)、每日配額與下次可用時段")
     p_st.add_argument("--brand", required=True, help="品牌 ID（如 hedgehog_audit / unicorn_roar）")
     p_st.add_argument("--local", action="store_true", help="在目前主機執行")
+
+    # buffer-check
+    p_buf = sub.add_parser("buffer-check", help="檢查未來未公開排程與佇列庫存集數，避免過量產出過期時事")
+    p_buf.add_argument("--brand", required=True, help="品牌 ID")
+    p_buf.add_argument("--max-buffer", type=int, default=None, help="覆寫最大預儲集數上限（0=不限制）")
+    p_buf.add_argument("--local", action="store_true", help="在目前主機執行")
+
+    # reschedule
+    p_rs = sub.add_parser("reschedule", help="重排已上傳尚未公開之預約影片發布日期（如對齊原頻道週更每週五 19:00）")
+    p_rs.add_argument("--brand", required=True, help="品牌 ID")
+    p_rs.add_argument("--start-date", type=str, required=True, help="首集新發布日 (YYYY-MM-DD，Asia/Taipei)")
+    p_rs.add_argument("--interval-days", type=int, default=None, help="每集間隔天數（預設依 YAML，週更為 7）")
+    p_rs.add_argument("--dry-run", action="store_true", help="僅預演重排日期，不呼叫 YouTube API")
+    p_rs.add_argument("--local", action="store_true", help="在目前主機執行")
 
     # thumbnail
     p_th = sub.add_parser("thumbnail", help="生成或重新生成指定集數的 16:9 高點擊 YouTube 封面縮圖 (1280x720)")
@@ -271,6 +287,39 @@ def main() -> None:
         if not is_b850_host() and not force_local:
             raise SystemExit(_dispatch_b850(["status", "--brand", bid, "--local"]))
         out = get_brand_youtube_status(bid)
+        out["host"] = "b850" if is_b850_host() else "local"
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+        return
+
+    # ---- buffer-check ----
+    if args.command == "buffer-check":
+        bid = resolve_brand_id(args.brand)
+        if not is_b850_host() and not force_local:
+            fwd = ["buffer-check", "--brand", bid, "--local"]
+            if args.max_buffer is not None:
+                fwd += ["--max-buffer", str(args.max_buffer)]
+            raise SystemExit(_dispatch_b850(fwd))
+        out = count_unpublished_buffer_episodes(bid, max_buffer_override=args.max_buffer)
+        out["host"] = "b850" if is_b850_host() else "local"
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+        return
+
+    # ---- reschedule ----
+    if args.command == "reschedule":
+        bid = resolve_brand_id(args.brand)
+        if not is_b850_host() and not force_local:
+            fwd = ["reschedule", "--brand", bid, "--start-date", args.start_date, "--local"]
+            if args.interval_days is not None:
+                fwd += ["--interval-days", str(args.interval_days)]
+            if args.dry_run:
+                fwd.append("--dry-run")
+            raise SystemExit(_dispatch_b850(fwd))
+        out = reschedule_unpublished_episodes(
+            bid,
+            start_date=dt.date.fromisoformat(args.start_date.strip()),
+            interval_days=args.interval_days,
+            dry_run=bool(args.dry_run),
+        )
         out["host"] = "b850" if is_b850_host() else "local"
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return

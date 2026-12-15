@@ -1,12 +1,15 @@
 #!/usr/bin/env bash
 # Install and enable brand-isolated B850M systemd --user timers for formal YouTube production.
-# Strictly creates ONLY `hedgehog-audit-daily-prod.*` and `hedgehog-audit-yt-queue.*` units.
+# Strictly updates ONLY `<brand>-daily-prod.*` (now weekly-aligned to @unicorn-roar cadence)
+# and `<brand>-yt-queue.*` units.
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 BRAND="${1:-hedgehog_audit}"
-DAILY_TIME="${2:-10:00:00}"
+# Aligned to @unicorn-roar 2026 weekly cadence (6.99d mean / Fri 19:00 peak):
+# Produce fresh episode every Thursday 10:00 Asia/Taipei (1 day before Friday 19:00 publish).
+PROD_ON_CALENDAR="${2:-Thu *-*-* 10:00:00}"
 UNIT_PREFIX="${BRAND//_/-}"
 UNIT_DIR="${HOME}/.config/systemd/user"
 
@@ -14,7 +17,7 @@ mkdir -p "${UNIT_DIR}"
 
 cat > "${UNIT_DIR}/${UNIT_PREFIX}-daily-prod.service" <<EOF
 [Unit]
-Description=Formal Daily Unattended Production & YouTube Publishing (${BRAND})
+Description=Formal Weekly Unattended Production & YouTube Publishing (${BRAND}, @unicorn-roar aligned)
 After=network-online.target
 Wants=network-online.target
 
@@ -30,10 +33,10 @@ EOF
 
 cat > "${UNIT_DIR}/${UNIT_PREFIX}-daily-prod.timer" <<EOF
 [Unit]
-Description=Run Daily Formal YouTube Production for ${BRAND} at ${DAILY_TIME}
+Description=Run Weekly Formal YouTube Production for ${BRAND} (${PROD_ON_CALENDAR})
 
 [Timer]
-OnCalendar=*-*-* ${DAILY_TIME}
+OnCalendar=${PROD_ON_CALENDAR}
 RandomizedDelaySec=120
 AccuracySec=1min
 Persistent=true
