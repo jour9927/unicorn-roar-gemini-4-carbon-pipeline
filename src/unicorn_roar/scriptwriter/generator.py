@@ -62,6 +62,7 @@ def _ensure_zhtw(val: Any) -> Any:
 from unicorn_roar.config import (
     REPO_ROOT,
     get_b850_ssh_cmd,
+    get_brand_runs_dir,
     get_runtime_endpoint_path,
     is_b850_host,
     load_channel_profile,
@@ -135,6 +136,8 @@ class LongVideoSpec(BaseModel):
     thumbnail_line1: str = ""
     thumbnail_line2: str = ""
     thumbnail_image_prompt: str = ""
+    thumbnail_style: str = ""
+    thumbnail_color_polarity: str = ""
     scenes: list[SceneSpec]
 
 
@@ -239,6 +242,139 @@ def _format_fulltext_sources(dossier: ResearchDossier) -> str:
     if dossier.background_notes:
         blocks.append("\n【制度與法規百科全文補充】：\n" + "\n".join(dossier.background_notes[:3]))
     return "\n\n".join(blocks)
+
+
+_COVER_STYLE_BRIEFS: list[dict[str, str]] = [
+    {
+        "style_id": "overhead_macro_fullbleed",
+        "style_desc_zh": "90度垂直俯拍滿版特寫（食材／實體物件鋪滿整個 16:9 畫面邊緣、冷白俐落不鏽鋼或瓷盤底色、零空白糊牆、零暖黃木桌）",
+        "prompt_example_en": "Top-down 90-degree full-frame Taiwanese bento bowl or sizzling iron platter filling 100 percent of frame edge-to-edge on brushed stainless steel, glossy vivid red and emerald textures",
+        "prompt_template_en": "Top-down 90-degree full-frame Taiwanese [topic physical object] filling 100 percent of frame edge-to-edge on cool stainless-steel or white tile surface, vivid high-contrast red green textures",
+    },
+    {
+        "style_id": "cool_retail_shelf",
+        "style_desc_zh": "冷白日光燈（6000K）台灣超商／賣場冷藏櫃或自助結帳機 35 度斜角紀實（鮮明紅藍綠包裝幾何色塊對比，拒絕暖黃色偏）",
+        "prompt_example_en": "35-degree oblique shot inside cool-white 6000K fluorescent Taiwanese supermarket refrigerator shelf stocked with colorful red blue green cartons and yellow price tag strips",
+        "prompt_template_en": "35-degree oblique documentary shot inside cool-white 6000K fluorescent Taiwanese store showing [topic retail display or counter] with vivid red blue green color blocks",
+    },
+    {
+        "style_id": "wide_taiwan_cityscape",
+        "style_desc_zh": "24mm 超廣角深景深台灣城市地標／港口碼頭／山海天際線鳥瞰大景（晴空湛藍與翠綠山景，大字將壓在畫面中段露出上方藍天，嚴禁貼臉拍灰黃水泥窗格牆）",
+        "prompt_example_en": "Elevated aerial wide-angle panorama of Taipei urban skyline or container port gantry cranes under vivid blue sky, white clouds and emerald mountains, 24mm f/8 deep focus",
+        "prompt_template_en": "Elevated aerial wide-angle Taiwanese panorama of [topic urban skyline, port cranes, or infrastructure] under vivid blue sky and lush green hills, 24mm f/8 deep focus",
+    },
+    {
+        "style_id": "candid_hands_action",
+        "style_desc_zh": "現場手部動態抓拍（店員黑手套倒飲品／筷子夾起料理／收銀點鈔／產線作業中雙手動態，裁切於肩膀以下不露臉，充滿真實臨場感）",
+        "prompt_example_en": "Dynamic mid-action close-up of Taiwanese staff hands in black gloves pouring fresh milk over ice and dark pearls behind cool stainless-steel bar, cropped below shoulders",
+        "prompt_template_en": "Dynamic mid-action documentary close-up of hands [performing concrete Taiwanese topic action] over cool stainless-steel or glass counter, cropped below shoulders",
+    },
+    {
+        "style_id": "dark_moody_contrast",
+        "style_desc_zh": "暗場高反差冷峻紀實（深藍暮色高壓電塔與橘金萬家燈火／暗底炭火煙霧／夜間工業設備冷青光影，保留深邃暗部戲劇張力）",
+        "prompt_example_en": "Towering steel high-voltage transmission pylons silhouetted against deep cobalt-blue twilight sky above glowing amber Taiwanese city lights",
+        "prompt_template_en": "Dramatic dark cobalt-blue twilight and glowing amber high-contrast documentary shot of [topic industrial, night-grid, or moody scene] with deep shadows",
+    },
+    {
+        "style_id": "vivid_street_market",
+        "style_desc_zh": "高飽和台灣街頭／傳統市場／騎樓霓虹撞色紀實（鮮紅亮黃塑膠菜籃、桃紅亮綠機車外送箱、濕潤柏油反光，真實深景深街頭生命力）",
+        "prompt_example_en": "Candid Taiwanese evening street arcade scooter with vibrant magenta and neon-green insulated delivery box open with steaming meal bags, wet asphalt reflections",
+        "prompt_template_en": "Candid Taiwanese street or market documentary shot of [topic street scene] with bold red yellow cyan magenta primary color contrast and deep street focus",
+    },
+]
+
+_PILLAR_PREFERRED_STYLES: dict[str, tuple[str, ...]] = {
+    "food_labeling": ("overhead_macro_fullbleed", "cool_retail_shelf", "vivid_street_market", "candid_hands_action"),
+    "consumer_pricing": ("candid_hands_action", "vivid_street_market", "overhead_macro_fullbleed", "cool_retail_shelf"),
+    "wage_labor_stats": ("cool_retail_shelf", "candid_hands_action", "dark_moody_contrast", "vivid_street_market"),
+    "industry_policy": ("dark_moody_contrast", "wide_taiwan_cityscape", "cool_retail_shelf", "vivid_street_market"),
+    "macro_housing_policy": ("wide_taiwan_cityscape", "dark_moody_contrast", "cool_retail_shelf", "vivid_street_market"),
+}
+
+_COPY_RHYTHM_BRIEFS: list[tuple[str, str]] = [
+    (
+        "【極短直球超大字（每行 6～8 字、句中零空格）】讓字級放到最大直接重擊視覺",
+        "薪水比日韓低 / 星巴克比日韓貴 ｜ 鮪魚罐頭不是鮪魚 / 現在終於能檢舉了?",
+    ),
+    (
+        "【反諷對話打臉體】上行拋出荒謬說法問句（7～10字），下行以 `亂說!`、`答:` 或 `不!` 開頭反手拆穿",
+        "台灣有126萬人低薪? / 亂說! 低薪是0人! ｜ 國際小麥跌 台灣卻能漲? / 答: 叫媒體喊原物料漲",
+    ),
+    (
+        "【上短下長階梯不對稱】上行僅 5～7 字點名主角，下行 9～11 字揭露荒謬反轉（形成鮮明長短落差）",
+        "中國甲醛白菜 / 意外照出台灣食安問題 ｜ 撒300億救租客 / 房租卻飆破歷史新高?",
+    ),
+    (
+        "【犀利數字反差拷問（每行 8～10 字精煉連貫句）】直接把關鍵倍數／金額放進單一完整句，不硬切對稱空格",
+        "全麥饅頭完全不含全麥 / 全麥吐司是糖漿染色? ｜ 買外送免運菜單貴30% / 這叫免運還是剝兩層皮?",
+    ),
+]
+
+
+def _select_cover_creative_brief(candidate: TopicCandidate) -> dict[str, str]:
+    """Rotate cover visual archetype, copy rhythm & color polarity against recent sibling runs."""
+    import hashlib
+
+    recent_styles: list[str] = []
+    recent_polarities: list[str] = []
+    try:
+        runs_dir = get_brand_runs_dir()
+        if runs_dir.is_dir():
+            metas: list[tuple[float, dict[str, Any]]] = []
+            for child in runs_dir.iterdir():
+                if not child.is_dir():
+                    continue
+                mp = child / "output" / "thumbnail_meta.json"
+                bp = child / "03_episode_blueprint.json"
+                if mp.is_file():
+                    d = json.loads(mp.read_text(encoding="utf-8"))
+                    metas.append((mp.stat().st_mtime, d))
+                elif bp.is_file():
+                    d = json.loads(bp.read_text(encoding="utf-8"))
+                    lv = d.get("long_video") or {}
+                    if lv.get("thumbnail_style"):
+                        metas.append(
+                            (
+                                bp.stat().st_mtime,
+                                {
+                                    "archetype": lv.get("thumbnail_style"),
+                                    "color_polarity": lv.get("thumbnail_color_polarity") or "yellow_top",
+                                },
+                            )
+                        )
+            metas.sort(key=lambda t: t[0])
+            recent_styles = [str(m[1].get("archetype") or "") for m in metas[-3:] if m[1].get("archetype")]
+            recent_polarities = [str(m[1].get("color_polarity") or "yellow_top") for m in metas[-2:]]
+    except Exception:
+        pass
+
+    h = int(hashlib.sha256(f"{candidate.pillar}:{candidate.proposed_title}".encode("utf-8")).hexdigest()[:8], 16)
+    by_id = {b["style_id"]: b for b in _COVER_STYLE_BRIEFS}
+    pref_ids = list(_PILLAR_PREFERRED_STYLES.get(candidate.pillar, tuple(by_id.keys())))
+    for sid in by_id:
+        if sid not in pref_ids:
+            pref_ids.append(sid)
+
+    chosen_id = pref_ids[h % len(pref_ids)]
+    for offset in range(len(pref_ids)):
+        cand_id = pref_ids[(h + offset) % len(pref_ids)]
+        if cand_id not in recent_styles:
+            chosen_id = cand_id
+            break
+
+    brief = dict(by_id[chosen_id])
+    rhythm_zh, rhythm_ex = _COPY_RHYTHM_BRIEFS[(h + len(recent_styles)) % len(_COPY_RHYTHM_BRIEFS)]
+    if "white_top" in recent_polarities:
+        polarity = "yellow_top"
+    elif len(recent_polarities) >= 2 and all(p == "yellow_top" for p in recent_polarities):
+        polarity = "white_top"
+    else:
+        polarity = "white_top" if (h % 4 == 3) else "yellow_top"
+
+    brief["copy_rhythm_zh"] = rhythm_zh
+    brief["copy_example_zh"] = rhythm_ex
+    brief["polarity"] = polarity
+    return brief
 
 
 def _build_six_act_passes(
@@ -390,10 +526,11 @@ def _build_six_act_passes(
         }
     )
 
-    # Pass 8: Showrunner Viral Title & Hook Critic Pass (referencing real 300k-700k view @unicorn-roar titles!)
+    # Pass 8: Showrunner Viral Title & Anti-Homogenization Cover Critic Pass
     real_titles = [e["title"] for e in playbook.get("long_exemplars", [])[:8]]
     titles_ref = "\n".join(f"- {t}" for t in real_titles)
-    critic_user = f"""請擔任「{ch_name} ({ch_handle})」頻道主理人，為本集正片與推流 Short 敲定最終【高點閱靈魂標題】、【正片 16:9 封面雙行大字＋實物特寫底圖描述】與【Short 頂部雙行大字】。
+    cover_brief = _select_cover_creative_brief(candidate)
+    critic_user = f"""請擔任「{ch_name} ({ch_handle})」頻道主理人，為本集正片與推流 Short 敲定最終【高點閱靈魂標題】、【正片 16:9 差異化封面雙行大字＋紀實底圖指令】與【Short 頂部雙行大字】。
 
 【頻道真實 30萬～70萬觀看代表作標題風格參考】：
 {titles_ref}
@@ -401,22 +538,32 @@ def _build_six_act_passes(
 【本集主題】：{candidate.proposed_title}
 【核心矛盾】：{candidate.core_contradiction}
 
-請注意原片標題與正片封面特徵（100% 貼齊參考頻道封面公式）：
+【本集專屬封面防撞視覺與文案方向（務必嚴格採用，確保與前後集視覺完全拉開差異）】：
+- 指定攝影鏡位與色調 `thumbnail_style`：`{cover_brief["style_id"]}` — {cover_brief["style_desc_zh"]}
+- 指定底圖英文範例結構：{cover_brief["prompt_example_en"]}
+- 指定雙行大字節奏：{cover_brief["copy_rhythm_zh"]}（真跡範例：`{cover_brief["copy_example_zh"]}`）
+- 指定配色極性 `thumbnail_color_polarity`：`{cover_brief["polarity"]}`
+
+請注意原片標題與正片封面鐵律：
 - 正片標題：長度 38～62 字，由 **2～3 個連續犀利反問句** 組成，直接點出具體數字／制度矛盾／業界話術，絕不用「淺談」「價格遊戲」「大解密」這種平庸詞！
-- 正片 16:9 封面雙行大字（`thumbnail_line1` 亮黃色上行 + `thumbnail_line2` 純白色下行）：
-  - 每行 **8～11 個繁體中文字**（含數字），語意必須**100% 完整不斷句**，問號與驚嘆號統一用半形 `?` / `!`，句中停頓用半形空白 `" "` 不加逗號！
-  - 上下兩行構成強烈「日常現象／官方說法 vs 荒謬反轉／靈魂拷問」反差（真跡範例：`全麥饅頭完全不含全麥` / `全麥吐司是糖漿染色?`、`台灣有126萬人低薪?` / `亂說! 低薪是0人!`、`薪水比日韓低` / `星巴克比日韓貴`、`缺工寧願倒閉也不加薪` / `是腦子進水還是真沒錢?`）。
+- 正片 16:9 封面雙行大字（`thumbnail_line1` + `thumbnail_line2`）：
+  - 語意必須 **100% 完整不斷句**，問號／驚嘆號／冒號統一用半形 `?` / `!` / `:`，嚴禁逗號！
+  - **嚴禁每集都寫成「6字 空格 6字」的等長對仗模板**！請嚴格依照上方【指定雙行大字節奏】寫出極短直球句（6～8字無空格）、上短下長階梯句，或 `亂說!` / `答:` / `不!` 反諷對話句！
 - 正片封面底圖英文攝影指令 `thumbnail_image_prompt`：
-  - 描述一張**明亮寫實的台灣日常生活實物大特寫照片**（例如便當菜色、吐司切面、手搖飲封膜杯、鐵板麵、超市貨架、台灣老公寓住宅群、電錶箱、外送保溫袋與餐盒等具體實物），**主體實物必須構圖在畫面下半部 55%（lower half of frame）**，上半部 45% 為自然淺景深散景供壓雙行大字，嚴禁任何文字、招牌字母、浮水印或正臉看鏡頭的人像！
+  - 嚴格依照上方 `{cover_brief["style_id"]}` 的鏡位視角與色溫描寫與本集議題直接扣合的**具體台灣現場畫面**！
+  - **嚴禁千篇一律寫 `wooden counter / wooden dining table / warm soft blurred bokeh`（禁止暖黃木桌商業擺拍）**，也嚴禁把勞工題畫成甜點麵包、或把每集房市總經題都畫成同一面泛黃老公寓水泥窗牆！
+  - 嚴禁出現任何文字字母、招牌字、浮水印或正臉看鏡頭的人像！
 - Short 頂部滿版雙行大字 `top_hook_line1`（8～12字，亮黃色）+ `top_hook_line2`（8～12字，鮮紅色震撼反轉句）。
 
 請只輸出合法 JSON：
 {{
   "long_title": "40-62字{ch_name}真跡級正片標題",
   "seo_tags": ["關鍵字1", "關鍵字2", "關鍵字3", "關鍵字4", "關鍵字5", "關鍵字6"],
-  "thumbnail_line1": "8-11字正片封面第一行亮黃完整短句",
-  "thumbnail_line2": "8-11字正片封面第二行純白反轉拷問?",
-  "thumbnail_image_prompt": "Candid real-world Taiwanese close-up photograph of [concrete everyday object] prominently positioned in the lower half of the frame, upper 40 percent soft natural out-of-focus background bokeh, bright realistic everyday lighting, shot on Sony A7C 35mm f/2.8, no text, no labels, no watermark, no faces",
+  "thumbnail_style": "{cover_brief["style_id"]}",
+  "thumbnail_color_polarity": "{cover_brief["polarity"]}",
+  "thumbnail_line1": "符合本集指定大字節奏的第一行完整短句",
+  "thumbnail_line2": "符合本集指定大字節奏的第二行反轉重擊?",
+  "thumbnail_image_prompt": "{cover_brief["prompt_template_en"]}",
   "short_title": "犀利問句 Short 標題 #標籤1 #標籤2 #{ch_name}",
   "top_hook_line1": "7-9字第一行亮黃大字",
   "top_hook_line2": "6-9字第二行鮮紅重擊大字",
@@ -1317,6 +1464,8 @@ def generate_episode_blueprint(
                     ch_handle,
                 ),
                 "thumbnail_image_prompt": str(critic_parsed.get("thumbnail_image_prompt") or "").strip(),
+                "thumbnail_style": str(critic_parsed.get("thumbnail_style") or "").strip(),
+                "thumbnail_color_polarity": str(critic_parsed.get("thumbnail_color_polarity") or "").strip(),
                 "scenes": clean_long_scenes,
             }
         ),

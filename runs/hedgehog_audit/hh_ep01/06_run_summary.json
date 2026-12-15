@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "brand": "hedgehog_audit",
+  "channel_name": "刺蝟不買單",
+  "channel_handle": "@hedgehog-audit",
+  "run_id": "hh_ep01",
+  "run_dir": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep01",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "food_labeling",
+    "proposed_title": "北市抽驗105件食用容器，11項標示違規？官方抽驗點名背後：為什麼現行品名標示標準還是讓消費者買錯？",
+    "short_hook_question": "北市抽驗105件食用容器？背後的制度真相 回答我！",
+    "core_contradiction": "從近期台灣公開新聞事件「北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名」切入，交叉比對官方統計、法規條文與市場實況背後的結構性落差",
+    "search_queries": [
+      "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+      "105件 食藥署 台灣 法規 統計 回應",
+      "食品安全衛生管理法 第22條 第28條 品名標示 食藥署"
+    ],
+    "seed_headlines": [
+      "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+      "早安美芝城、拉亞漢堡都入列！ 食藥署公佈9家早餐店違規名單 | 鏡週刊",
+      "北市衛生局抽驗 2連鎖早餐店反式脂肪超標",
+      "食藥署查飲品冰品：手搖飲甜度2顆方糖 實際驗出12顆"
+    ],
+    "anchor_entities": [
+      "105件",
+      "食藥署"
+    ],
+    "is_live_event": true,
+    "score": 97.0
+  },
+  "citations_count": 8,
+  "long_cjk_chars": 3841,
+  "short_cjk_chars": 509,
+  "long_scene_count": 48,
+  "short_scene_count": 6,
+  "long_title": "北市抽驗105件食用容器，11項標示違規？全聯TRITAN杯、三商炸雞盒都被點名？為何現行品名標準還是讓消費者買錯？",
+  "short_title": "北市抽驗105件容器11項違規？為何照現行品名標準還是買錯？ #食用容器 #標示違規 #刺蝟不買單",
+  "outputs": {
+    "long_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep01/output/long_episode_1080p.mp4",
+    "long_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep01/output/long_episode.zh-TW.srt",
+    "long_duration_sec": 891.87,
+    "short_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep01/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep01/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 116.25
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 891.87,
+      "duration_min": 14.86,
+      "size_mb": 725.15
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 116.25,
+      "duration_min": 1.94,
+      "size_mb": 85.93
+    }
+  },
+  "thumbnail_line1": "全聯水杯 連鎖炸雞盒都違規?",
+  "thumbnail_line2": "標示全合格 照樣讓你買錯!"
+}

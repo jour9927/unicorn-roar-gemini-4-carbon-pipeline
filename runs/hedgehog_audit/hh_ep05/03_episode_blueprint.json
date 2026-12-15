@@ -1,0 +1,1270 @@
+{
+  "topic": "撒300億發租金補貼、推新青安寬限期，結果房租指數跟房價雙雙創歷史新高？拿納稅錢補貼租客，最後都進了誰的口袋？",
+  "pillar": "macro_housing_policy",
+  "long_cjk_chars": 4104,
+  "short_cjk_chars": 538,
+  "long_video": {
+    "title": "撒300億補貼租客，房租還創新高？新青安推寬限期，為何連央行都警示？租屋黑市沒透明，納稅錢進了誰口袋？",
+    "seo_tags": [
+      "刺蝟不買單",
+      "租金補貼",
+      "新青安",
+      "房租指數",
+      "租屋黑市",
+      "寬限期",
+      "房價"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？你先別急著生氣啊！政府年撒三百億發租金補貼，還推一點三八兆元的新青安房貸幫年輕人圓夢，結果房租指數連五十六個月創新高，全臺房價更在一年內暴漲近一成二，這算哪門子救市？",
+        "trigger_meme": true,
+        "citation_id": "S12",
+        "document_heading": "補貼利息追不上房價！新青安成「助燃劑」 全臺房價創新高",
+        "document_paragraphs": [],
+        "red_underline_quote": "全臺住宅價格指數在短短一年間暴漲近12%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a handheld calculator beside Taiwan apartment keys and a red rising chart on a wooden desk, moody lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "你沒聽錯！先別急著只罵房東貪心，問題比你想的還荒謬。三百億租補從二〇二二年七月上路到現在，官方租金指數漲近九點三六％，連五十六個月創高，連房產業者都坦言實際漲幅遠大於統計！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "300億租金補貼上路至今 租金漲幅不到10％",
+        "document_paragraphs": [
+          "房產業者認為，實際上租金漲幅遠大於官方統計。（記者徐義平攝）",
+          "〔記者徐義平／臺北報導〕今年是「300億中央擴大租金補貼」的最後一個年度，明年將回歸中央、地方共同負擔比率，根據主計總處發布的租金指數（消費者物價房租類指數），該政策是2022年7月上路、截至2026年10月為止，指數漲幅不到10%、近9.36%。",
+          "信義房屋不動產企研室專案經理曾敬德表示，實際上租金漲幅遠大於官方統計，才有租金補貼的需求，主要受通膨、房價上揚，供給端並未出現大量供給抑制房租有關。",
+          "房產業者指出，若以2023至2025年的3個完整年度來看，單一年度租金指數漲幅以2024年最高、全年指數年漲幅約2.48%，而2023、2025年的兩個年度指數年漲幅則不到2%。"
+        ],
+        "red_underline_quote": "實際上租金漲幅遠大於官方統計",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked rental lease papers and Taiwanese banknotes under a warm desk lamp, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "我不站隊也不針對個人，我們只看公開資料！每年花相當於整個司法院的預算發兩千到八千元補貼，再把新青安貸款拉到一千萬、寬限期五年，供給沒增加卻狂撒錢，最後到底補貼了誰的口袋？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "租金補貼反推高房價？專家揭「兩極化現象」：逼民眾去買房",
+        "document_paragraphs": [],
+        "red_underline_quote": "補貼可能推升租金上漲，讓民眾看得到卻吃不到",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "政策初衷宣稱 vs 市場真實結果",
+          "left_title": "官方補貼方案表面",
+          "left_points": [
+            "年撒300億補助租客2千至8千元",
+            "新青安1000萬額度加5年寬限期"
+          ],
+          "right_title": "公開統計拆解真相",
+          "right_points": [
+            "租金連56個月創高且黑市持續",
+            "住宅指數年飆近12%首購多背債"
+          ],
+          "delta_badge": "雙雙創歷史新高"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of an empty concrete apartment room overlooking dense urban residential towers through glass window, overcast daylight, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "還有人護航說租金補貼絕非幫兇、租客負擔得起自然埋單！你回答我，這跟拿消防車灌汽油救火有什麼兩樣？九成三學生知道補貼卻只有四成領得到，房東直接漲租或禁申請，把租客當盤子嗎？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "獨家／租金連漲56個月！租金補貼是幫兇？專家一原因指「根本搞錯了」",
+        "document_paragraphs": [
+          "租金補貼會導致房價上漲嗎？近期有媒體報導製出，政府推動租賃補貼5年，租金指數連56個月創高，政策扭曲市場機制，還導致買不起、租不起。房東總會理事長、兆基屋管副總陳柏勳則提出截然不同看法，他指出「租金補貼絕非租金上漲的幫兇，甚至多數房東挑選房客不會想鎖定『租補物件』，真正影響租金的始終是市場供需原則。」",
+          "該報導指出，政府推行300億元租金補貼政策邁入第5年，雖短期減輕部分租屋族負擔，卻也引發嚴重的市場扭曲與副作用，首先，房東走向「非租補族不租」或「死守黑市拒絕一般人」的兩極化，使月薪高於補助門檻的中產階級淪為被排擠的「夾心餅乾」；其次，因政策盲區容許同門牌重複申請補貼，吸引二房東將舊公寓改建為極小雅房或床位套利，甚至將補貼直接算入定價，引發「錨定效應」，導致租金指數連續56個月創新高。",
+          "陳柏勳表示，租金漲跌與租金補貼無關，始終由市場機制決定，包括「一、區位、二、生活機能，三、房屋本身裝修」，等三大條件，最基本的概念，一個租客在選擇租屋處時，有捷運、離公司近、生活機能好，比較無捷運、偏遠地帶、無機能，兩者租金自然就會有差別。",
+          "而房東在物價通膨、捷運完工等因素下，或許將租金喊漲，但最後也是租客自己是否願意繼續承租，倘若全區喊漲，租客也覺得負擔得起，有那個價值，自然就會願意埋單。"
+        ],
+        "red_underline_quote": "租金補貼絕非租金上漲的幫兇",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of cramped old Taiwanese apartment mailboxes and metal apartment doors in a dim hallway, gritty documentary style, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "更諷刺的是，租不到又怕漲租的白領被逼去買房，剛好撞進新青安的槓桿陷阱！中研院經濟所指出首購族平均多借一成三、總價卻貴了一成八，全臺雙背房貸與信貸更衝破四十三點四萬人！",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "首批新青安寬限期將屆引熱議 王婉諭提3解方改善住宅市場失衡",
+        "document_paragraphs": [],
+        "red_underline_quote": "全臺同時背著房貸和信貸的人已達43.4 萬人",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of dense high-rise apartment construction cranes against a hazy Taipei city skyline at dusk, documentary photography, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "別再把照顧年輕人當無敵星星了！沒解決供給不足跟租屋黑市，撒錢補貼只會墊高租金地板、把低利變成房價助燃劑。你以為賺到利差，其實是幫賣方跟房東抬轎，這筆帳我們今天一條條算清楚！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "學生租補領取率僅4成...立委籲公益出租人享10％土增稅率 卓榮泰：租稅須兼顧公平",
+        "document_paragraphs": [],
+        "red_underline_quote": "房客若面臨不續約或漲租壓力，仍可能放棄申請",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿偉看房-tw",
+            "time": "1天前",
+            "text": "申請租補直接被房東說下個月要漲兩千，不申請當沒事，補助全進房東口袋笑死",
+            "likes": 842
+          },
+          {
+            "user": "@月薪五萬夾心餅",
+            "time": "2天前",
+            "text": "月薪五萬過門檻領不到租補，房價又被新青安墊高一成八，中產階級直接原地罰站",
+            "likes": 615
+          },
+          {
+            "user": "@臺北社畜日常",
+            "time": "3天前",
+            "text": "二房東把老公寓隔成極小雅房重複申請補貼，套利套爽爽，苦的都是租客",
+            "likes": 493
+          },
+          {
+            "user": "@寬限期倒數中",
+            "time": "1天前",
+            "text": "寬限期月繳一萬五很香沒錯，五年後直接跳四萬再來哭，銀行審核六成薪真的太狠",
+            "likes": 378
+          },
+          {
+            "user": "@黑市房東退散",
+            "time": "4天前",
+            "text": "學生九成三知道但只有四成領得到，嘴上說禁止阻擋申請，結果不續約你奈他何",
+            "likes": 289
+          },
+          {
+            "user": "@資料會說話",
+            "time": "2天前",
+            "text": "一年撒三百億跟司法院預算一樣多，結果租金連漲五十六個月，這政策根本在反著打",
+            "likes": 521
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of stacks of Taiwanese currency notes and house keys weighing down one side of a brass balance scale, dark background, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "先看審計報告算給你看，月薪八萬元銀行竟認定能扛四萬到四萬八房貸，首波新青安寬限期一到，近兩成核貸戶房貸直接吃掉收入一半以上！買一千兩百五十萬貸八成，月繳從一萬五跳四萬，你確定撐得住？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "月薪8萬銀行竟認定能扛4.8萬房貸！ZACK批「臺灣審核太寬鬆」：2成新青安淪房奴",
+        "document_paragraphs": [],
+        "red_underline_quote": "竟有近兩成房貸支出超過收入一半",
+        "kinetic_lines": [
+          {
+            "text": "月薪 8 萬 × 銀行核貸門檻 60% = 月扛 4.8 萬",
+            "highlight": "月扛 4.8 萬",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "1,250 萬貸 8 成寬限期前後：1.5 萬 → 4 萬元",
+            "highlight": "1.5 萬 → 4 萬元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a bank loan amortization sheet and a dark metal pen on an oak desk, dramatic side lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "我只是把時間線排出來而已，怎麼越排越怪？七月財政部才喊新青安二點零只是替罪羔羊、八月馬上推三點零；結果九月央行就警告這會帶動房價上漲，九月居住類物價漲幅更擴大至二點三八％，到底誰在說真話？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "9月居住CPI漲幅擴大 房仲：房租漲勢趨緩生活開支齊漲",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北8日電）主計總處公佈9月消費者物價指數（CPI）年增2.73%，創逾2年半新高，其中居住類漲幅擴大至2.38% ..."
+        ],
+        "red_underline_quote": "其中居住類漲幅擴大至2.38%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of dense concrete residential apartment buildings in Taipei under a grey sky, documentary lens, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "好吧認真來說，主計總處九月CPI年增二點七三％、居住類擴大到二點三八％，照定義一％到三％還叫溫和通膨。然而CPI本質是固定數量價格指數，既反映不了居住品質下降更測不到未申報的租屋黑市！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "行政院主計總處消費者物價指數（CPI）定義與統計",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北8日電）主計總處公佈9月消費者物價指數（CPI）年增2.73%，創逾2年半新高，其中居住類漲幅擴大至2.38% ..."
+        ],
+        "red_underline_quote": "9月消費者物價指數（CPI）年增2.73%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "再看二〇二三到二〇二五年房租指數，二四年最高漲二點四八％，其餘兩年甚至不到二％，連房產業者都坦言實際漲幅遠大於官方統計！抽樣追不上未申報的黑市租金，跟拿失準體重計量體重有啥差別！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an aging concrete residential apartment building facade with clustered utility meters in Taipei, overcast daylight, documentary style, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "法律不是沒規定喔！內政部早已明定租約不得限制房客申請租補，現在還修訂住宅租賃定型化契約，宣告任何形式禁止條款均屬無效，並擬針對租賃專法增訂罰則。問題是白紙黑字寫得這麼嚴，怎麼還是擋不住？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "內政部住宅租賃定型化契約與租賃條例修法說明",
+        "document_paragraphs": [
+          "大學生租金經驗調查顯示，93％受訪學生知道租金補貼政策，實際領取的卻僅有4成。立委指出，房東反對是學生未申請租補的原因之一，並提到公益出租人日後售屋可能無法適用自用住宅用地的土地增值稅優惠，影響房東參與意願，建議研議讓公益出租人比照適用10％優惠稅率。行政院長卓榮泰回應，租稅制度須兼顧公平，對於租稅優惠實施一定期限後再行檢討，政府持開放態度。另外，內政部也擬對阻擋房客申請租補的房東增訂罰則。",
+          "行政院卓榮泰今天赴立法院施政報告並備詢。立委指出，現行規範已明定房東不得禁止房客申請租補，但房客若面臨不續約或漲租壓力，仍可能放棄申請，關切《租賃住宅市場發展及管理條例》修法進度。",
+          "內政部長劉世芳說，現行規範已禁止租約記載限制承租人申請租金補貼的條款，內政部正修訂住宅租賃定型化契約，明定以任何形式禁止房客申請租補的條款均屬無效。另外，內政部也將在大學周邊加強推廣包租代管與公益出租人機制，透過包租代管業者協助學生租屋，讓更多空屋釋出供學生承租。",
+          "立委也指出，公益出租人出售房屋時，無法適用自用住宅用地的土地增值稅優惠，影響房東參與意願，並可能將稅負轉嫁給學生。他建議行政院協調財政部，研議讓公益出租人出售房屋時比照自用住宅用地適用10％土增稅率，或將大學周邊學生租屋的租金所得免稅額提高至每月1.5萬元，提升房東誘因。"
+        ],
+        "red_underline_quote": "明定以任何形式禁止房客申請租補的條款均屬無效",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "因為房東根本不寫進合約裡！只要口頭拒絕或拿不續約施壓，條款無效有用嗎？更何況公益出租人賣屋竟無法適用十％自用土增稅優惠，誰要配合登記？黑市照樣死守，只剩租客看得到卻吃不到，到底補貼誰？",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a blank paper contract and a black ballpoint pen resting on a wooden desk in dim natural window light, shallow depth of field, documentary style, no readable text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "更離譜的在規則盲區！補貼每月發兩千到八千元，卻容許同門牌重複申請，二房東就把舊公寓隔成極小雅房或床位，直接把補貼算進定價產生錨定效應。不知道是設計沒算到還是默許，總之帳單全民買單！",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "單戶補貼 = 2,000 ~ 8,000 元/月",
+            "highlight": "2,000 ~ 8,000 元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "政策盲區：同門牌重複申請 × 極小雅房 / 床位",
+            "highlight": "同門牌重複申請",
+            "highlight_color": "red"
+          },
+          {
+            "text": "錨定效應：補貼額度 → 直接計入租金定價",
+            "highlight": "直接計入租金定價",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "再算新青安這筆帳！十七點七萬戶搭一點七七五％利率，買一千兩百五十萬貸八成三十年，寬限期月繳約一萬五，一到期立刻暴衝四萬、月付多出近兩萬五！房貸信貸雙背衝四十三點四萬人，誰跟你爸媽救援？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "新青安政策宣稱 vs 實際還款與市場資料",
+          "left_title": "官方與市場樂觀口徑",
+          "left_points": [
+            "一段式利率 1.775%、寬限期 5 年",
+            "公股行庫稱逾 5 成用不到寬限期",
+            "市場流傳父母會出手金援還款"
+          ],
+          "right_title": "試算與官方實證資料",
+          "right_points": [
+            "1250萬貸8成：寬限期 1.5 萬→期滿 4 萬",
+            "房貸＋信貸同時背負達 43.4 萬人",
+            "前 7 月預售屋半年解約達 3,066 件"
+          ],
+          "delta_badge": "寬限期滿月付多 2.5 萬"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "公股行庫說逾五成用不到寬限期、官方喊三限能讓房市量縮價平，結果前七月預售屋半年解約三千零六十六件！若真有長輩無條件幫忙，誰會付不出尾款解約？這到底讓年輕人買得起房，還是只讓人借得起更多錢？",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a dense urban residential construction site with concrete towers and tower cranes under an overcast grey sky, documentary photography, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "再看申貸結構更殘酷！新青安未滿四十歲佔比高達七成二、總價一千五百萬以下逾七成三；新北佔兩成、桃園十六點四％、臺中近一成五，臺北只剩六點二％。更別說換屋族名下有房，第二間限貸五到六成，根本動彈不得！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "補貼利息追不上房價！新青安成「助燃劑」 全臺房價創新高",
+        "document_paragraphs": [
+          "自2023年8月推出的青年安心成家購屋優惠貸款精進方案（新青安2.0），累計協助約17.7萬戶購屋，總撥貸金額達1.38兆元，其中40歲以下族群佔比超過72%。然而學者專家指出，這項政策雖降低購屋門檻，卻也成為推升房價的助燃劑，導致全臺住宅價格指數在短短一年間暴漲近12%，讓「賺了利差、賠了價差」成為首購族的無奈寫照。",
+          "新青安2.0將貸款額度放寬至1000萬元，寬限期延長至5年，一段式機動利率降至1.775%，且一生僅能使用一次。國庫署副署長林秀燕表示，實際執行結果顯示，未滿40歲的青壯族群佔比高達72%，從房屋總價來看，買賣總價在1500萬元以下的貸款戶數也超過73%，顯示借款人仍會衡量自身財務能力與還款狀況。",
+          "從全臺申貸戶數分佈來看，新北市以約20%的佔比位居第一，桃園市達16.4%，臺中市也接近15%。中原大學國際貿易學系教授廖仁傑指出，臺北市的比例僅有6.2%左右，而在30歲以下年輕族群中，桃園和臺中都位居前段班，政府可參考新北市的經驗。",
+          "對於換屋族而言，新青安最大的挑戰在於必須先賣掉舊宅才能申請。購屋民眾Stanly表示，由於限貸令的影響，名下若有一間房，第二間只能貸到五成至六成，對經濟條件較不寬裕的家庭來說，八成貸款才能降低首付壓力，解決因家庭人員增加或工作轉換所產生的居住需求。"
+        ],
+        "red_underline_quote": "未滿40歲的青壯族群佔比高達72%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "還有人曬零點零四％逾放率反問真的危險嗎？你回答我，首批寬限期才剛陸續截止，扣掉房貸與水電開銷就幾乎沒餘裕，拿低逾放安慰誰？更何況三百億租補今年就是最後一年度，明年回歸中央地方共同負擔，這筆帳最後誰來扛？",
+        "trigger_meme": true,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a handheld calculator, blank financial ledger paper, and stacked coins on a wooden desk in cool natural daylight, shallow depth of field, documentary style, clean unbranded surface, no readable text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "今年就是三百億租金補貼最後年度，明年回歸中央地方共同負擔。每年撒掉相當於整個司法院的預算，官方租金指數卻連五十六個月創高、累積漲近九點三六％。錢沒省到反而墊高地板，這筆錢到底流進誰口袋？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "300億租金補貼上路至今 租金漲幅不到10％",
+        "document_paragraphs": [
+          "房產業者認為，實際上租金漲幅遠大於官方統計。（記者徐義平攝）",
+          "〔記者徐義平／臺北報導〕今年是「300億中央擴大租金補貼」的最後一個年度，明年將回歸中央、地方共同負擔比率，根據主計總處發布的租金指數（消費者物價房租類指數），該政策是2022年7月上路、截至2026年10月為止，指數漲幅不到10%、近9.36%。",
+          "信義房屋不動產企研室專案經理曾敬德表示，實際上租金漲幅遠大於官方統計，才有租金補貼的需求，主要受通膨、房價上揚，供給端並未出現大量供給抑制房租有關。",
+          "房產業者指出，若以2023至2025年的3個完整年度來看，單一年度租金指數漲幅以2024年最高、全年指數年漲幅約2.48%，而2023、2025年的兩個年度指數年漲幅則不到2%。"
+        ],
+        "red_underline_quote": "指數漲幅不到10%、近9.36%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "房東總會代表跳出來喊冤，說租金補貼絕非幫兇，漲價是反映區位機能與裝修，租客覺得有價值自然埋單。你回答我！房子還是同一間四十年老屋，怎麼補貼一發，大家就突然覺得特別有價值、甘願多繳錢？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of aging concrete apartment buildings in Taipei alley, weathered exterior tiles and air conditioner units, overcast daylight, documentary photography, no text, no watermark",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "再看租屋市場的兩極化潛規則：一邊死守黑市不讓報稅，臺北有租客找房當場遭拒兩次，連標榜社宅的物件一問收入就顯為難；另一邊非租補族不租，月薪五萬白領反而被門檻卡死，看得到卻吃不到。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "租屋供給結構：政策宣稱 vs 黑市實況",
+          "left_title": "官方補助宣稱",
+          "left_points": [
+            "每年投入 300 億元補貼",
+            "定型化契約禁限領條款"
+          ],
+          "right_title": "市場兩極現實",
+          "right_points": [
+            "死守黑市拒報稅、找房遭拒",
+            "非租補族不租、月薪5萬成夾心"
+          ],
+          "delta_badge": "看得到卻吃不到"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "再看學生租屋市場這筆成本帳：九成三大大學生都知道租金補貼，實際領到卻僅剩四成！房東一算售屋稅負可能增加，立刻把成本轉嫁到學生租金上，逼得立委只好喊出把租金所得免稅額提高到每月一萬五來換屋源。",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of calculator, Taiwan currency banknotes and rental lease paper on wooden desk, moody natural lighting, documentary style, no readable text, no logos",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "租市這樣，買房的資金槓桿更驚人！新青安二點零撥貸高達一點三八兆元，全臺住宅價格指數一年暴漲近一成二；中研院經濟所研究戳破，首購平均多借一成三、總價卻貴一成八，根本賺了利差賠了價差！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "新青安 2.0 總撥貸 = 1.38 兆元",
+            "highlight": "1.38 兆元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "首購平均多借 +13% → 房價總價貴 +18%",
+            "highlight": "+18%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "全臺住宅價格指數 1 年暴漲 ≈ 12%",
+            "highlight": "12%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "房子越買越貴，頭期跟裝潢費不夠怎麼辦？聯徵中心七月資料揭露，全臺同時背著房貸和信貸的人衝到四十三點四萬人，創二〇一二年以來新高！臺北兩千萬預算以下多是四十年老屋，這究竟算幫誰買得起？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "首批新青安寬限期將屆引熱議 王婉諭提3解方改善住宅市場失衡",
+        "document_paragraphs": [
+          "新青安 房貸政策自2023年上路，今年將陸續出現首批寬限期截止的貸款戶，引起各界關注。 時代力量 黨主席 王婉諭 昨（29）日發文指出，",
+          "經試算，使用新青安政策的貸款戶，購買總價 1,250 萬元的房子、貸款 8 成、30 年期，在寬限期內每個月約繳 1.5 萬元；但寬限期一結束，月付就會多出近 2.5 萬元，高達4萬元。而據房仲業者整理聯徵中心資料，今年7月資料中，全臺同時背著房貸和信貸的人已達43.4 萬人，創2012 年以來新高。",
+          "王婉諭表示，案例一增加，受到衝擊的不只是房市，還有銀行和整個金融體系。因此她向總統賴清德提問：政府當初說要幫年輕人買房，最後究竟是讓年輕人買得起房，還是只讓年輕人借得起更多錢？",
+          "她引述中研院經濟所的研究指出，新青安雖然確實讓不少年輕人買得到房，但額度放寬之後，受惠的首購族平均多借了約 13 %，買的房子總價也貴了約 18 %，而且購屋選擇更往高價的都會區集中。「政府讓年輕人借更多錢，卻沒有真正解決房價過高的問題。貸款額度提高了、房價也跟著更貴，最後背負長期債務的，還是年輕人。」就連央行都在今年 9 月時提醒，青安 3.0 加上股市熱絡，可能會帶動房價上漲。"
+        ],
+        "red_underline_quote": "背著房貸和信貸的人已達43.4 萬人",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "更諷刺的是，不少北漂租屋族拿到資格也不敢動用寬限期，就怕未來房貸變成房租的三到四倍！反觀官方CPI固定數量算式，根本測不出花兩千萬只能買四十年老屋的品質縮水。誰還在跟你喊溫和通膨？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "居住成本帳本：統計口徑 vs 真實代價",
+          "left_title": "官方CPI表面資料",
+          "left_points": [
+            "居住類年漲 2.38% 屬溫和通膨",
+            "固定數量價格指數計算"
+          ],
+          "right_title": "購屋族實際負擔",
+          "right_points": [
+            "寬限期後月付為房租 3 至 4 倍",
+            "2000萬以下屋齡多 40 年品質落差"
+          ],
+          "delta_badge": "月繳跳升 3～4 倍"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "拆到這裡默契全攤開了：拿三百億替黑市房東撐住租金地板，放寬房貸讓兩成新青安變房奴，再讓租補取代真正該蓋的社會住宅。別拿照顧青年當遮羞布，誰掌握定價權跟統計口徑，誰就掌握割韭菜的權力！",
+        "trigger_meme": true,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of dense urban residential high-rise construction cranes against hazy twilight sky in Taiwan city, documentary cinematography, no text, no signs",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "補貼越發越大，名單卻超反常！一百零二年度開跑才十一天，舊戶直接帶入逾二十一萬八千戶、新申請破十萬八千戶，臺中就佔兩萬兩千多戶、新北一萬六千多戶，租金最貴的臺北卻不到一萬戶，黑市根本沒被撬動！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "最多月領8千！「300億擴大租金補貼」11天新申請破10萬戶",
+        "document_paragraphs": [
+          "▲102年度租金補貼申請開跑11天，目前新申請戶數達10萬8,940戶。（示意圖／記者陳韋帆攝影）",
+          "內政部「300億元中央擴大租金補貼」新申請戶破10萬戶！102年度租金補貼方7月3日開跑，符合資格者，依級距、區域，每月補助2000元~8000元不等租金，舊戶21萬8,465戶免申請直接帶入，新申請戶，累積至昨(13)日上午已達10萬8,940戶。",
+          "內政部營建署表示，線上申請的新申請戶中，各縣市依數量排序，臺中市2萬2,764戶、新北市1萬6,111戶、高雄市1萬1,842戶、桃園市1萬1,342戶、臺北市9,983戶、臺南市9,895戶，六都佔租屋新戶申請總數8成，而其餘縣市亦有2萬1,812戶申請。",
+          "營建署提醒，租金補貼即日起受理申請至113年12月31日下午5時止，採隨到隨辦方式辦理，舊戶資料直接帶入申請，而未曾申請過租金補貼的新戶，於完成租賃契約簽約即可透過線上或郵寄方式提出申請。"
+        ],
+        "red_underline_quote": "舊戶21萬8,465戶免申請直接帶入",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "國庫署官員還在說借款人會衡量財務能力，一邊端出新青安三點零排富跟婚育加碼，另一邊換屋族名下有房第二間卻只能貸五到六成！當四十年房貸被拿來當創業緩衝，這場槓桿誰收場？",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@北漂社畜日常",
+            "time": "1天前",
+            "text": "笑死，以前看房先問格局採光，現在第一句都先問房東能不能報租補，不能直接謝謝再聯絡。",
+            "likes": 412
+          },
+          {
+            "user": "@租屋黑市觀察員",
+            "time": "2天前",
+            "text": "補助發三百億結果房東直接把補助算進租金定價，沒領到補助的月薪五萬族最慘，兩頭被扒皮。",
+            "likes": 368
+          },
+          {
+            "user": "@臺中租屋仔",
+            "time": "2天前",
+            "text": "臺北租金最貴結果新申請戶不到一萬戶，臺中兩萬多戶，這還不夠明顯嗎？誰敢在天龍國強迫房東報稅。",
+            "likes": 295
+          },
+          {
+            "user": "@首購變房奴",
+            "time": "3天前",
+            "text": "寬限期五年過了月繳直接從一萬五變四萬，還要再背四十年，到底幫誰買得起房還是幫銀行衝業績？",
+            "likes": 521
+          },
+          {
+            "user": "@學貸還沒還完",
+            "time": "4天前",
+            "text": "九成三學生都知道租補，結果只有四成領得到，房東一句不續約誰敢申請？定型化契約寫無效有什麼用。",
+            "likes": 184
+          },
+          {
+            "user": "@換屋卡關中",
+            "time": "5天前",
+            "text": "說要靠爸媽救援的真的拿不出半點資料，預售半年解約三千多件還不夠醒嗎？",
+            "likes": 247
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "制度把關到底寫給誰看？經濟學標準明載，壓通膨得靠緊縮銀根、增加生產並平抑物價，臺灣卻擴大補貼與放水！法條表面寫滿保護租客跟首購族，實際執行卻逼民眾拿放大鏡自保，這套規則到底怎麼設計出來的？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "300億租金補貼上路至今 租金漲幅不到10％",
+        "document_paragraphs": [],
+        "red_underline_quote": "供給端並未出現大量供給抑制房租",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a person holding a magnifying glass over stacks of apartment lease contracts on a wooden desk, moody documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "先看國際通膨標準：一％到三％為溫和通膨，超過五％就是嚴重通膨。主計總處公佈九月物價指數年增二點七三％創逾兩年半新高，居住類漲幅擴大至二點三八％。行政三聯制寫明要考核，沒增供給怎麼平抑物價？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "9月居住CPI漲幅擴大 房仲：房租漲勢趨緩生活開支齊漲",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北8日電）主計總處公佈9月消費者物價指數（CPI）年增2.73%，創逾2年半新高，其中居住類漲幅擴大至2.38% ..."
+        ],
+        "red_underline_quote": "其中居住類漲幅擴大至2.38%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of financial statistical charts and government economic index folders on a clean office table, natural daylight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "economy"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "我把時間線排出來怎麼越排越怪！七月財政部次長阮清華才說二點零只是替罪羔羊，三點零加三限會量縮價平；結果九月央行直接提醒，青安三點零加股市熱絡恐帶動房價上漲！不針對個人，這算哪門子替罪羔羊？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "新青安3.0不當房價助燃劑！阮清華：三限＋信用管制 房市將「量縮價平」",
+        "document_paragraphs": [
+          "財政部次長阮清華今（16）日在記者會上表示，對於外界質疑新青安 2.0 助漲房價的說法，他強調，2.0 推出時正值房市上升階段，因此被當成「替罪羔羊」；而 3.0 方案在「三限」限制與央行信用 ..."
+        ],
+        "red_underline_quote": "正值房市上升階段，因此被當成「替罪羔羊」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a classic central bank marble facade and glass doors in overcast daylight, architectural documentary shot, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "bank"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "再對照租屋法規的正面跟背面：現行規範早已明定房東不得禁止申請租補，結果內政部長劉世芳現在還要重修定型化契約寫成無效、擬增訂罰則！甚至盲區容許同門牌重複申請，讓二房東改建極小雅房或床位套利！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "學生租補領取率僅4成...立委籲公益出租人享10％土增稅率 卓榮泰：租稅須兼顧公平",
+        "document_paragraphs": [],
+        "red_underline_quote": "以任何形式禁止房客申請租補的條款均屬無效",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "法條正面宣稱 vs 市場背面現實",
+          "left_title": "官方條文與政策宣稱",
+          "left_points": [
+            "現行規範明定不得禁止申請租補",
+            "擬修定型化契約明定禁止均無效"
+          ],
+          "right_title": "租屋黑市與執法漏洞",
+          "right_points": [
+            "阻擋罰則仍在研擬且房客怕漲租",
+            "同門牌重複申請供二房東床位套利"
+          ],
+          "delta_badge": "有條文無實罰"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an old apartment hallway divided into narrow doors and utility meters, dim realistic lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "contract"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "法條欠缺罰則，立委只好建議讓公益出租人比照十％土增稅率，或將大學周邊租金免稅額拉高至每月一點五萬元，卓榮泰回應租稅須兼顧公平。你回答我！規則罰不到阻擋者，反而先加碼減稅，這到底是在照顧誰啊？",
+        "trigger_meme": true,
+        "citation_id": "S8",
+        "document_heading": "學生租補領取率僅4成...立委籲公益出租人享10％土增稅率 卓榮泰：租稅須兼顧公平",
+        "document_paragraphs": [],
+        "red_underline_quote": "比照自用住宅用地適用10％土增稅率",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of university campus buildings and student rental apartments across the street in daylight, documentary photography, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "university"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "再算國內銀行核貸門檻有多寬鬆：月薪八萬竟認定能扛四萬到四點八萬房貸，審計報告顯示首波近兩成支出過半淪房奴。以一千兩百五十萬貸八成、三十年計，寬限期月繳一點五萬，期滿暴增近兩點五萬直衝四萬元！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "月薪8萬銀行竟認定能扛4.8萬房貸！ZACK批「臺灣審核太寬鬆」：2成新青安淪房奴",
+        "document_paragraphs": [],
+        "red_underline_quote": "竟有近兩成房貸支出超過收入一半淪為「房奴」",
+        "kinetic_lines": [
+          {
+            "text": "核貸基準：月薪 8 萬 × 50%~60% = 4 萬~4.8 萬/月",
+            "highlight": "4 萬~4.8 萬/月",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "1,250 萬貸 8 成 30 年：1.5 萬 → 期滿 4 萬（+2.5 萬）",
+            "highlight": "+2.5 萬",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a matte black desk with a clean calculator, mortgage amortization paper, and a pen under sharp overhead studio light, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "還在用「爸媽救援論」護航？Zack戳破這套話術講了兩三年卻拿不出任何統計依據，反觀前七月預售屋半年解約三千零六十六件！難怪王婉諭反問：政策到底讓年輕人買得起房，還是只讓年輕人借得起更多錢？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "新青安斷頭靠父母撐腰？前7月預售資料打臉：半年解約3066件",
+        "document_paragraphs": [],
+        "red_underline_quote": "證明「爸媽救援論」根本只是市場話術",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of an unfinished high-rise residential construction site with tower cranes under a grey sky, documentary architectural photography, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "不針對單一銀行，但八月一日新青安三點零上路前，第一金才力挺說逾五成申貸人用不到寬限期、房市回歸剛需！你回答我，那二點零幹嘛把額度放到一千萬、寬限期拉到五年、利率壓到一點七七五％？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "力挺新青安3.0！第一金：逾5成申貸人「用不到寬限期」看房市將回歸剛需",
+        "document_paragraphs": [
+          "隨著新青安貸款 3.0 方案即將於 8 月 1 日正式上路，公股行庫表態全力支援。第一金 (2892-TW) 表肯定，認為 3.0 方案新增的「排富機制」與「婚育加碼」能確保政府資源精準投放至真正需要的年輕 ..."
+        ],
+        "red_underline_quote": "新增的「排富機制」與「婚育加碼」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a commercial bank glass entrance and steel teller counter in crisp daylight, documentary architectural photography, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "bank"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "政大財政系教授陳國樑也點破兩大問題：補貼恐推升租金讓人看得到吃不到，房東未申報租賃所得更惡化黑市！照規定還得先簽約才能請領兩千到八千元，六都就佔新申請八成，資源到底補進了誰的口袋？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "租金補貼反推高房價？專家揭「兩極化現象」：逼民眾去買房",
+        "document_paragraphs": [],
+        "red_underline_quote": "房東未申報租賃所得，使問題更加惡化",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of apartment keys resting on an unsigned rental lease form beside a wooden door, natural afternoon light, documentary style, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "我不站隊也不針對個人，但房東總會理事長陳柏勳說，租補絕非幫兇，全區喊漲租客願埋單就是有那個價值。你回答我，那租金指數連五十六個月創高、二房東切極小雅房床位套利，也叫供需嗎？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "獨家／租金連漲56個月！租金補貼是幫兇？專家一原因指「根本搞錯了」",
+        "document_paragraphs": [
+          "租金補貼會導致房價上漲嗎？近期有媒體報導製出，政府推動租賃補貼5年，租金指數連56個月創高，政策扭曲市場機制，還導致買不起、租不起。房東總會理事長、兆基屋管副總陳柏勳則提出截然不同看法，他指出「租金補貼絕非租金上漲的幫兇，甚至多數房東挑選房客不會想鎖定『租補物件』，真正影響租金的始終是市場供需原則。」",
+          "該報導指出，政府推行300億元租金補貼政策邁入第5年，雖短期減輕部分租屋族負擔，卻也引發嚴重的市場扭曲與副作用，首先，房東走向「非租補族不租」或「死守黑市拒絕一般人」的兩極化，使月薪高於補助門檻的中產階級淪為被排擠的「夾心餅乾」；其次，因政策盲區容許同門牌重複申請補貼，吸引二房東將舊公寓改建為極小雅房或床位套利，甚至將補貼直接算入定價，引發「錨定效應」，導致租金指數連續56個月創新高。",
+          "陳柏勳表示，租金漲跌與租金補貼無關，始終由市場機制決定，包括「一、區位、二、生活機能，三、房屋本身裝修」，等三大條件，最基本的概念，一個租客在選擇租屋處時，有捷運、離公司近、生活機能好，比較無捷運、偏遠地帶、無機能，兩者租金自然就會有差別。",
+          "而房東在物價通膨、捷運完工等因素下，或許將租金喊漲，但最後也是租客自己是否願意繼續承租，倘若全區喊漲，租客也覺得負擔得起，有那個價值，自然就會願意埋單。"
+        ],
+        "red_underline_quote": "有那個價值，自然就會願意埋單",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial photo of a narrow partitioned apartment hallway with cramped wooden doors in Taiwan, dim fluorescent lighting, unbranded, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "這就像把牛肉便當換成半塊豬肉賣原價，還怪客人願意埋單！更荒謬的是劣幣驅逐良幣：誠實報稅、老實寫進合約的房東要扛稅負，死守黑市拒租補、拿補貼錨定漲價的業者卻越賺越肥！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a metal lunchbox with sparse portion on a plain wooden table, harsh overhead light, unbranded, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "還有護航說法搬出官方統計：主計總處租金指數從二零二二年七月到二零二六年十月才漲不到十％、近九點三六％！但曾敬德直言實際漲幅遠大於統計，因消費者物價指數固定數量，根本反映不出品質下降！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "主計總處消費者物價房租類指數統計（2022年7月－2026年10月）",
+        "document_paragraphs": [
+          "房產業者認為，實際上租金漲幅遠大於官方統計。（記者徐義平攝）",
+          "〔記者徐義平／臺北報導〕今年是「300億中央擴大租金補貼」的最後一個年度，明年將回歸中央、地方共同負擔比率，根據主計總處發布的租金指數（消費者物價房租類指數），該政策是2022年7月上路、截至2026年10月為止，指數漲幅不到10%、近9.36%。",
+          "信義房屋不動產企研室專案經理曾敬德表示，實際上租金漲幅遠大於官方統計，才有租金補貼的需求，主要受通膨、房價上揚，供給端並未出現大量供給抑制房租有關。",
+          "房產業者指出，若以2023至2025年的3個完整年度來看，單一年度租金指數漲幅以2024年最高、全年指數年漲幅約2.48%，而2023、2025年的兩個年度指數年漲幅則不到2%。"
+        ],
+        "red_underline_quote": "實際上租金漲幅遠大於官方統計",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial photo of official statistical report pages and a magnifying glass on a dark desk, unbranded, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "再看另一句護航神話：有人曬出新青安零點零四％逾放率喊安啦！但聯徵中心七月統計，同時背房貸跟信貸高達四十三萬四千人，創二零一二年新高；中研院研究更揭露，首購族多借十三％、買貴十八％！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "新青安逾放率 = 0.04%（逾13萬戶 / 約1兆元）",
+            "highlight": "0.04%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "房貸 + 信貸雙貸族 = 43.4萬人（2012年以來新高）",
+            "highlight": "43.4萬人",
+            "highlight_color": "red"
+          },
+          {
+            "text": "首購平均多借 +13% → 購屋總價反貴 +18%",
+            "highlight": "+18%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist dark blackboard background with clean white chalk grid lines, studio lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "結果誰出局？九十三％學生知道租補卻僅四成領到，連陳宣翰找房都被拒兩次，月薪五萬更成買不起租不到的夾心！不知是低估了轉嫁效應、還是高估稽查黑市力道，這得交給主管機關認定！",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial photo of a young Taiwanese office worker holding apartment keys outside an aging concrete residential building at dusk, unbranded, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "當住宅指數一年暴漲近十二％、兩千萬在臺北只能買四十年老屋，房貸是房租三到四倍，別再拿照顧弱勢當無敵星星！誰掌握黑市定價權跟補助規則，誰就讓守法者與受薪族雙雙出局！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial photo of stacked Taiwanese apartment mailboxes with metallic keys in a dim concrete lobby, unbranded, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "還有人護航新青安利率降到一點七七五％、逾七成三買在一千五百萬內！但一點三八兆撥進十七點七萬戶、臺北僅六點二％，專家直言這幫的仍是本來買得起的人，首購族賺了利差賠了價差！",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "新青安政策宣稱 vs 實際撥貸結構",
+          "left_title": "表面門檻降溫宣稱",
+          "left_points": [
+            "一段式機動利率降至 1.775%",
+            "總價 1500 萬以下戶數逾 73%"
+          ],
+          "right_title": "實際流向與專家警示",
+          "right_points": [
+            "撥貸 1.38 兆 / 臺北僅佔 6.2%",
+            "實質幫到本來就買得起房的人"
+          ],
+          "delta_badge": "賺了利差賠了價差"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial photo of a wooden desk with loan contract papers, calculator, and small house keys under cool studio lighting, unbranded, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "還有人喊管太嚴房東會退場！可每年花相當司法院的預算，明年租補將回歸中央地方共同負擔，二零二四年租金指數照漲二點四八％，供給端卻無大量供給！這到底是救急，還是讓照規矩走的人自己吞成本？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "300億租金補貼上路至今 租金漲幅不到10％",
+        "document_paragraphs": [
+          "房產業者認為，實際上租金漲幅遠大於官方統計。（記者徐義平攝）",
+          "〔記者徐義平／臺北報導〕今年是「300億中央擴大租金補貼」的最後一個年度，明年將回歸中央、地方共同負擔比率，根據主計總處發布的租金指數（消費者物價房租類指數），該政策是2022年7月上路、截至2026年10月為止，指數漲幅不到10%、近9.36%。",
+          "信義房屋不動產企研室專案經理曾敬德表示，實際上租金漲幅遠大於官方統計，才有租金補貼的需求，主要受通膨、房價上揚，供給端並未出現大量供給抑制房租有關。",
+          "房產業者指出，若以2023至2025年的3個完整年度來看，單一年度租金指數漲幅以2024年最高、全年指數年漲幅約2.48%，而2023、2025年的兩個年度指數年漲幅則不到2%。"
+        ],
+        "red_underline_quote": "供給端並未出現大量供給抑制房租",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial photo of high-rise concrete apartment buildings under overcast sky in Taiwan, sharp architectural perspective, unbranded, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "前面拆完制度漏洞，最後留四條實戰自保檢查線。第一，簽約先看有無限制租補文字，現行規範已禁止記載，修法更擬對阻擋房東開罰；簽約完成就能直接線上或郵寄送件，口頭刁難務必留證交主管機關。",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "住宅租賃定型化契約與租賃條例修法說明",
+        "document_paragraphs": [
+          "大學生租金經驗調查顯示，93％受訪學生知道租金補貼政策，實際領取的卻僅有4成。立委指出，房東反對是學生未申請租補的原因之一，並提到公益出租人日後售屋可能無法適用自用住宅用地的土地增值稅優惠，影響房東參與意願，建議研議讓公益出租人比照適用10％優惠稅率。行政院長卓榮泰回應，租稅制度須兼顧公平，對於租稅優惠實施一定期限後再行檢討，政府持開放態度。另外，內政部也擬對阻擋房客申請租補的房東增訂罰則。",
+          "行政院卓榮泰今天赴立法院施政報告並備詢。立委指出，現行規範已明定房東不得禁止房客申請租補，但房客若面臨不續約或漲租壓力，仍可能放棄申請，關切《租賃住宅市場發展及管理條例》修法進度。",
+          "內政部長劉世芳說，現行規範已禁止租約記載限制承租人申請租金補貼的條款，內政部正修訂住宅租賃定型化契約，明定以任何形式禁止房客申請租補的條款均屬無效。另外，內政部也將在大學周邊加強推廣包租代管與公益出租人機制，透過包租代管業者協助學生租屋，讓更多空屋釋出供學生承租。",
+          "立委也指出，公益出租人出售房屋時，無法適用自用住宅用地的土地增值稅優惠，影響房東參與意願，並可能將稅負轉嫁給學生。他建議行政院協調財政部，研議讓公益出租人出售房屋時比照自用住宅用地適用10％土增稅率，或將大學周邊學生租屋的租金所得免稅額提高至每月1.5萬元，提升房東誘因。"
+        ],
+        "red_underline_quote": "以任何形式禁止房客申請租補的條款均屬無效",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "第二，看房別被招牌跟試算表糊弄！遇到網站標榜社宅、一問政府證明就推託的，直接轉身走人；買房別被一生一次的寬限期誘餌沖昏頭，名下有房第二間限貸五到六成，沒賣舊宅連新青安都別想申請。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "市場包裝話術 vs 合約與核貸實底",
+          "left_title": "表面誘餌與物件包裝",
+          "left_points": [
+            "網路標榜社會住宅物件",
+            "寬限期內月繳 1.5 萬輕鬆進場",
+            "宣稱首購優惠門檻極低"
+          ],
+          "right_title": "自保必核實際規則",
+          "right_points": [
+            "真社宅須依規定檢附政府證明檔案",
+            "期滿月付跳升至 4 萬元且一生僅一次",
+            "名下有房未先售舊宅二房限貸五至六成"
+          ],
+          "delta_badge": "寬限期滿月付多出近 2.5 "
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "第三，自己算壓力測試別信銀行基準！國核心貸常看月薪五成到六成，卻沒扣管理費、水電、手機與基本開銷。面對四十年期跟寬限期設計，進場先算無寬限月付與突發預備金，別把還款賭在沒根據的家人救援。",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "銀行核貸基準：月薪 50%–60% 計算負擔能力",
+            "highlight": "50%–60%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "實戰扣除項：房貸 + 管理費 + 水電 + 手機 + 生活開銷",
+            "highlight": "管理費 + 水電",
+            "highlight_color": "red"
+          },
+          {
+            "text": "40 年期 + 5 年寬限期 ≠ 無寬限本息還款餘裕",
+            "highlight": "無寬限本息還款餘裕",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "第四，看懂統計的盲區！九月物價指數年增二點七三％、居住類二點三八％，表面都在一到三％溫和區間。但定義早寫明，固定數量價格指數無法反映品質下降！錢越付越多、空間越縮水，指數哪測得出這筆帳？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "9月居住CPI漲幅擴大 房仲：房租漲勢趨緩生活開支齊漲",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北8日電）主計總處公佈9月消費者物價指數（CPI）年增2.73%，創逾2年半新高，其中居住類漲幅擴大至2.38% ..."
+        ],
+        "red_underline_quote": "其中居住類漲幅擴大至2.38%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "自保歸自保，制度的帳還是得算清楚！官員才替二點零喊冤說是替罪羔羊，另一頭三百億租補恐將取代社宅，還得靠減稅誘因求房東點頭！供給沒長出房子、黑市沒透明，這究竟是打房還是替價格續命？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of dense concrete apartment buildings in Taipei under overcast sky, high-rise residential towers beside aging walk-up apartments, muted documentary tones, no text, no logos",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "連央行都提醒三點零恐帶動房價，專家更指唯有實質薪資成長才是解方。三百億流進黑市、上兆信貸把青年鎖進長期債務，納稅錢到底進了誰口袋？下回再喊居住正義，究竟是幫你成家，還是借錢替房價託底？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of unfinished residential construction cranes and steel scaffolding silhouetted against twilight city skyline, moody cold lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "construction"
+      }
+    ],
+    "thumbnail_line1": "撒300億救租客",
+    "thumbnail_line2": "房租卻飆破歷史新高?",
+    "thumbnail_image_prompt": "High-angle aerial drone view over Taipei urban skyline with modern high-rise residential towers, tree-lined avenues, lush emerald mountain ridge and vivid blue sky with white clouds",
+    "thumbnail_style": "wide_taiwan_cityscape",
+    "thumbnail_color_polarity": "yellow_top"
+  },
+  "short_video": {
+    "title": "撒300億租金補貼、推新青安寬限期，房租房價竟雙創新高？ #租金補貼 #新青安 #刺蝟不買單",
+    "top_hook_line1": "撒300億救租客？",
+    "top_hook_line2": "租金房價竟創新高！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "300億",
+      "誰口袋"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些天天喊『政府撒錢好貼心』的人，你回答我！一年砸三百億、相當於整個司法院預算發租金補貼，結果呢？主計總處房租指數一路連漲五十六個月創歷史新高，大學生九成三知道補貼，實際領到的卻只有四成！這叫減輕負擔嗎？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我不站隊也不針對個人，我們只看這套說法！有人硬扯租金補貼絕非幫兇，全區喊漲租客埋單就代表有那個價值？拜託，難道租客不繳房租可以睡公園嗎？還放任同門牌重複申請，二房東直接把舊公寓切出極小雅房和床位，把補貼算進定價套利！",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "租金補貼絕非租金上漲的幫兇",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "你以為只有租屋族被割嗎？租屋市場死守黑市，月薪高於門檻的白領直接被排擠成夾心餅乾，政府再端出新青安催你去買房！結果呢？貸款額度拉到1000萬、寬限期給5年，全臺住宅價格指數短短一年就暴漲近12%，你賺了利差卻賠掉價差！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "9月居住CPI漲幅擴大 房仲：房租漲勢趨緩生活開支齊漲",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北8日電）主計總處公佈9月消費者物價指數（CPI）年增2.73%，創逾2年半新高，其中居住類漲幅擴大至2.38% ..."
+        ],
+        "red_underline_quote": "（中央社記者潘姿羽臺北8日電）主計總處公",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我只是把算式攤出來而已，怎麼越算越毛？買1250萬貸8成，寬限期每月繳1.5萬，期滿直接跳上4萬！首購族平均多借13%、房子卻貴18%，全臺已有43.4萬人同時背房貸加信貸，預售屋更是半年就解約3066件！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "還有臉說新青安只是替罪羔羊，年輕人繳不起也有爸媽撐腰？你拿統計資料給我看啊！銀行用月薪五到六成核貸，近兩成新青安族寬限期後直接淪為房奴！你告訴我，這到底是在幫年輕人買得起房，還是只讓年輕人借得起更多債？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "政府左發三百億租補讓房東錨定漲租，右推新青安把房價推上歷史新高，出了事再把市場機制跟年輕人推出來擋！我就喜歡把這塊遮羞布撕下來講：當你拿青春沒苦硬吃的時候，誰正拿著納稅錢跟你的負債去吃香喝辣？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "政府左發三百億租補讓房東錨定漲租",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "右推新青安把房價推上歷史新高",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "money"
+      }
+    ]
+  },
+  "long_description": "撒300億補貼租客，房租還創新高？新青安推寬限期，為何連央行都警示？租屋黑市沒透明，納稅錢進了誰口袋？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「撒300億發租金補貼、推新青安寬限期，結果房租指數跟房價雙雙創歷史新高？拿納稅錢補貼租客，最後都進了誰的口袋？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「盤子」、「縮水」、「護航」、「割韭菜」、「話術」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片討論之社會住宅興辦進度（含新建、規劃中與包租代管）、租金補貼、房價所得比、匯率購買力及吉尼係數（Gini），分別引用內政部、中央銀行、主計總處、財政部及《經濟學人》、OECD、IMF 等公開資料；不同機構之抽樣母體、稅務資料範圍與推估模型各有差異，應依原始發布口徑理解。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] 自由財經（2026-11-18）：300億租金補貼上路至今 租金漲幅不到10％ accessed:20261204\n  https://ec.ltn.com.tw/article/breakingnews/5644784\n• [S2] 三立新聞網（2023-07-14）：最多月領8千！「300億擴大租金補貼」11天新申請破10萬戶 accessed:20261204\n  https://www.setn.com/news/1322721\n• [S3] 華視（2026-10-08）：9月居住CPI漲幅擴大 房仲：房租漲勢趨緩生活開支齊漲 accessed:20261204\n  https://news.cts.com.tw/cna/money/202610/202610083087636.html\n• [S4] 聯合新聞網房地產頻道（2026-12-03）：新青安斷頭靠父母撐腰？前7月預售資料打臉：半年解約3066件 accessed:20261204\n  https://house.udn.com/house/story/123589/9919543\n• [S5] 聯合新聞網房地產頻道（2026-12-03）：月薪8萬銀行竟認定能扛4.8萬房貸！ZACK批「臺灣審核太寬鬆」：2成新青安淪房奴 accessed:20261204\n  https://house.udn.com/house/story/123589/9919507\n• [S6] 即時新聞首頁（2026-07-15）：力挺新青安3.0！第一金：逾5成申貸人「用不到寬限期」看房市將回歸剛需 accessed:20261204\n  https://news.cnyes.com/news/id/6537120\n• [S7] 即時新聞首頁（2026-07-15）：新青安3.0不當房價助燃劑！阮清華：三限＋信用管制 房市將「量縮價平」 accessed:20261204\n  https://news.cnyes.com/news/id/6537068\n• [S8] 工商時報（2026-11-30）：學生租補領取率僅4成...立委籲公益出租人享10％土增稅率 卓榮泰：租稅須兼顧公平 accessed:20261204\n  https://www.ctee.com.tw/news/20261201701209-430101\n• [S9] TVBS新聞網（2026-07-07）：租金補貼反推高房價？專家揭「兩極化現象」：逼民眾去買房 accessed:20261204\n  https://news.tvbs.com.tw/money/3248851\n• [S10] 天下雜誌（2026-06-10）：月薪5萬元沒房可租，租金補貼剝削白領青年？「政府就是逼你去買房子」 accessed:20261204\n  https://www.cw.com.tw/article/5141535\n• [S11] 三立新聞網（2026-07-14）：獨家／租金連漲56個月！租金補貼是幫兇？專家一原因指「根本搞錯了」 accessed:20261204\n  https://www.setn.com/news/1872464\n• [S12] TVBS新聞網（2026-08-29）：補貼利息追不上房價！新青安成「助燃劑」 全臺房價創新高 accessed:20261204\n  https://news.tvbs.com.tw/life/4012621\n• [S13] TVBS新聞網（2026-08-29）：新青安寬限期結束「月繳翻倍」 專家嘆：幫的是本來就買得起的人 accessed:20261204\n  https://news.tvbs.com.tw/life/4014139\n• [S14] Newtalk新聞（2026-10-30）：首批新青安寬限期將屆引熱議 王婉諭提3解方改善住宅市場失衡 accessed:20261204\n  https://newtalk.tw/news/view/2026-10-30/1068267\n• [S15] 好房網News（2026-09-03）：新青安寬限期恐釀斷頭潮？他曬0.04％逾放率反問：真的這麼危險？ accessed:20261204\n  https://news.housefun.com.tw/news/article/782001488836.html\n\n#刺蝟不買單 #租金補貼 #新青安 #房租指數 #租屋黑市 #寬限期 #房價\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《撒300億補貼租客，房租還創新高？新青安推寬限期，為何連央行都警示？租屋黑市沒透明，納稅錢進了誰口袋？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] 自由財經（2026-11-18）：300億租金補貼上路至今 租金漲幅不到10％ accessed:20261204\n  https://ec.ltn.com.tw/article/breakingnews/5644784\n• [S2] 三立新聞網（2023-07-14）：最多月領8千！「300億擴大租金補貼」11天新申請破10萬戶 accessed:20261204\n  https://www.setn.com/news/1322721\n• [S3] 華視（2026-10-08）：9月居住CPI漲幅擴大 房仲：房租漲勢趨緩生活開支齊漲 accessed:20261204\n  https://news.cts.com.tw/cna/money/202610/202610083087636.html\n• [S4] 聯合新聞網房地產頻道（2026-12-03）：新青安斷頭靠父母撐腰？前7月預售資料打臉：半年解約3066件 accessed:20261204\n  https://house.udn.com/house/story/123589/9919543\n• [S5] 聯合新聞網房地產頻道（2026-12-03）：月薪8萬銀行竟認定能扛4.8萬房貸！ZACK批「臺灣審核太寬鬆」：2成新青安淪房奴 accessed:20261204\n  https://house.udn.com/house/story/123589/9919507\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

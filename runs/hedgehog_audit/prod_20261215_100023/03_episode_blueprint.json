@@ -1,0 +1,1379 @@
+{
+  "topic": "人均GDP超車日韓，台灣人薪水購買力卻原地踏步？從《經濟學人》點名「台灣病」看壓低匯率、低薪高房價的財富轉移真相！",
+  "pillar": "macro_housing_policy",
+  "long_cjk_chars": 3850,
+  "short_cjk_chars": 627,
+  "long_video": {
+    "title": "人均GDP超車日韓，薪水購買力卻原地踏步？壓低匯率衝高出口獲利，為何代價是低薪高房價？經濟學人點名的臺灣病誰買單？",
+    "seo_tags": [
+      "臺灣病",
+      "經濟學人",
+      "人均GDP",
+      "低薪高房價",
+      "壓低匯率",
+      "刺蝟不買單"
+    ],
+    "thumbnail_line1": "人均產值超車日韓",
+    "thumbnail_line2": "薪水購買力卻倒退嚕?",
+    "thumbnail_image_prompt": "Aerial view of Taiwanese deep-water container port with massive crimson-red and turquoise gantry cranes loading colorful stacked cargo containers onto ocean vessel against deep sapphire-blue sea",
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？你先別急著生氣啊！2026年臺灣經濟成長衝上13.28%創48年新高，購買力人均GDP達10萬3743美元超越美日韓！你沒聽錯，但超過七成勞工領不到平均月薪，錢到底去哪？",
+        "trigger_meme": true,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of New Taiwan dollar banknotes and coins next to an unbranded calculator and receipt on a wooden desk, moody contrast lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "把主計總處的GDP分配表攤開來看，數字會說話：2025年受僱人員報酬佔比跌到41.27%創歷年最低，但企業口袋裡的營業盈餘佔比卻飆到38.19%寫下新高，比1990年代的五成矮了一截。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "GDP分配兩樣情 受僱人員報酬佔比探底、營業盈餘創高",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北4日電）人工智慧（AI）熱潮帶動臺灣經濟成長率衝出亮眼表現，不過經濟果實的流向呈現兩樣情。主計總處最新資料顯示，2025年受僱人員報酬佔國內生產毛額（GDP）比重繼續探底，降至41.27%，創歷年最低，營業盈餘佔比則升至38.19%，寫下新高。",
+          "GDP可以從生產面、支出面以及分配面等不同面向觀察，分配面是將GDP分配為「生產及進口稅淨額」、「固定資本消耗」、「受僱人員報酬」以及「營業盈餘」4部分。",
+          "「受僱人員報酬」以及「營業盈餘」可視為經濟果實的流向，「受僱人員報酬」意即多數民眾的勞務成果，「營業盈餘」則為企業放在口袋的獲利。",
+          "回顧臺灣受僱人員報酬佔GDP比重變化，1990年代初期曾站在50%，而後緩步下滑，過去20年間，多落在43%至46%的區間。近年雖在美中貿易戰後，臺商大舉迴流，充實國內投資動能，經濟體質轉變之下，也拉高經濟成長率，但受僱人員報酬比重仍下滑，2024年受僱人員報酬佔GDP比重下探至43.03%的歷史新低，2025年再次破底、降至41.27%。"
+        ],
+        "red_underline_quote": "營業盈餘佔比則升至38.19%，寫下新高",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "主計總處還澄清低於平均不等於低薪，拿7月中位數三分之二算出2萬7598元，低於最低工資2萬9500元就不算低薪？誰掌握定義權，誰就能把前後20%差距6.17倍講成榮景！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "帳面榮景口徑 vs 勞工分配真相",
+          "left_title": "官方亮眼統計",
+          "left_points": [
+            "購買力人均GDP 10萬3743美元全球第十",
+            "7月中位數三分之二為2萬7598元，未落入經常性低薪門檻"
+          ],
+          "right_title": "分配結構現況",
+          "right_points": [
+            "逾七成受僱勞工領不到平均月薪",
+            "受僱報酬佔GDP降至41.27%新低，前後20%所得差距6.17倍"
+          ],
+          "delta_badge": "貧富差距 6.17 倍"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "真正戳破這場平行時空的，是《經濟學人》封面點名的「臺灣病」！報導算出經GDP調整的大麥克指數，臺幣對美元被低估55%全球最慘，央行晚間急發5點澄清反駁：拿iPhone換算反高估17.1%？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "臺幣對美金匯率被低估55%？經濟學人稱有「臺灣病」，為何等於向民眾課「隱形稅」？央行急發5點宣告",
+        "document_paragraphs": [
+          "今日出刊的《經濟學人》封面故事聚焦臺灣，而且為臺灣眼前的問題取了個名詞：臺灣病（Taiwan Disease），或福爾摩沙流感（Formosan Flu）。 財經專家、早安財經發行人沈雲驄指出，意即當一個國家的中央銀行為了保護出口競爭力、人為壓低匯率，而種下令人憂慮的經濟後遺症。這雖然不是絕症，但若不及時調整，絕不會自行好轉。 央行則在晚間發出5點澄清，指大麥克指數用來評估匯率並不洽當，更反過來以「iPhone售價」換算，新臺幣兌美元匯率反高估17.1%。央行也強調，美國財政部從未要求新臺幣升值。",
+          "經濟學人曾針對荷蘭的經濟情勢取了個「荷蘭病」的名詞，那是在1970代，荷蘭天然氣出口蓬勃導致荷盾升值，最後反而讓荷蘭經濟陷入困境。這次則是以「臺灣病」形容臺灣的經濟問題，認為新臺幣長期偏低。原因之一，是出口業給政府的強大壓力。",
+          "原因之二，是央行。多年來，臺灣央行非常擔心所謂的「荷蘭病」。因為當一個國家的出口大幅成長，通常會帶來貨幣升值（外國人需要更多該國貨幣來購買商品），也因此造成其他產業競爭力受損、經濟陷入困境。",
+          "經濟學人指出，根據GDP調整後的大麥克指數（Big Mac Index），臺幣對美金匯率被低估了55%，是全球最被低估的貨幣。"
+        ],
+        "red_underline_quote": "臺幣對美金匯率被低估了55%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我只是把數字排出來而已，怎麼越排越怪？前10個月貿易順差高達1886億美元，大廠賣匯也增近五成，臺幣卻貶破32.9元成最弱亞幣，今年超額儲蓄衝9.37兆，明年更上看11.68兆！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of an automated semiconductor manufacturing cleanroom and shipping containers in golden hour light, clean unbranded industrial surfaces, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "每天吃大麥克嫌貴的人，拿iPhone算高估17.1%就會變有錢嗎？金融保險業生產毛額大增27.5%，受薪族購買力卻受損、房價攀升，這究竟是維持動態穩定，還是變相向民眾課隱形稅？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿明不加薪-tw",
+            "time": "1天前",
+            "text": "人均十萬美金我分到多少？我連七成平均線都摸不到，原來是幫大家墊高分母用的",
+            "likes": 842
+          },
+          {
+            "user": "@臺北租屋遊牧族",
+            "time": "18小時前",
+            "text": "用iPhone算匯率高估真的太神了，原來我們每天三餐都是抱著手機啃，難怪不用看物價",
+            "likes": 695
+          },
+          {
+            "user": "@竹科小螺絲釘",
+            "time": "12小時前",
+            "text": "順差1886億美元臺幣還貶破32.9，出口廠笑哈哈，我買進口牛奶跟機票直接多繳一筆隱形稅",
+            "likes": 531
+          },
+          {
+            "user": "@數學不會背叛我",
+            "time": "9小時前",
+            "text": "把低薪門檻設在27598元低於基本工資，瞬間消滅月薪低薪族，這招定義權我給滿分",
+            "likes": 478
+          },
+          {
+            "user": "@中南部社畜日常",
+            "time": "5小時前",
+            "text": "超額儲蓄明年破11兆結果受僱報酬佔比只剩41.27%，錢全部卡在上面跟房市裡面空轉",
+            "likes": 364
+          },
+          {
+            "user": "@晚安福爾摩沙",
+            "time": "2小時前",
+            "text": "企業營業盈餘創38.19%新高，勞工分到的餅創歷年新低，這就叫經濟亮眼體感貧窮",
+            "likes": 289
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "你問央行怎麼接招？攤開第196號回應與八點致函，官方搬出1989年4月實施的管理浮動匯率，強調匯率由市場供需與跨境資本移動決定，無法針對特定產業調整，更絕未刻意壓低，長期呈現雙向波動且走升。",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "對「《經濟學人》(The Economist)：臺灣榮景的潛藏風險(The hidden risks in Taiwan’s boom) 」報導之回應",
+        "document_paragraphs": [
+          "<網址：https：//www.cbc.gov.tw> (114)新聞發布第196號",
+          "對「《經濟學人》(The Economist)：臺灣榮景的潛藏風險(The hidden risks in Taiwan’s boom) 」報導之回應",
+          "本(14)日《經濟學人》報導引用其編製之大麥克指數指稱，央行長期壓低新臺幣匯率，導致臺灣經濟金融產生多項問題，如國人購買力受損、房價攀升、累積金融風險等。本行澄清說明如下：",
+          "一、影響匯率的因素眾多，匯率係由外匯市場供需決定，並非單一商品價格所能衡量；金融自由化以來，跨境資本移動係影響新臺幣匯率升值或貶值的重要因素。"
+        ],
+        "red_underline_quote": "影響匯率的因素眾多，匯率係由外匯市場供需決定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "如果一切真是自由供需，為何今年國民儲蓄衝上18.32兆、儲蓄率破五成，國內投資卻只有8.95兆？景氣連亮11個月紅燈，全時員工卻還有126萬人低薪，IMF更估明年人均再輸南韓，這到底是防荷蘭病還是養出臺灣病？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "國民儲蓄 18.32兆 - 國內投資 8.95兆 = 超額儲蓄 9.37兆",
+            "highlight": "9.37兆",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "明年儲蓄率 53.85% ｜ 投資 9.73兆 ｜ 差額飆 11.68兆",
+            "highlight": "11.68兆",
+            "highlight_color": "red"
+          },
+          {
+            "text": "OECD低薪族 = 126萬人 (16.8%) ｜ 景氣紅燈 11個月",
+            "highlight": "126萬人",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "好吧認真來說，主計總處本身沒訂低薪標準，而是參考OECD兩原則：看全時員工，取中位數三分之二。7月經常性薪資中位數4萬1397元，乘三分之二剩2萬7598元，居然低於最低工資2萬9500元！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "主計總處｜低薪定義原則與薪資中位數統計說明",
+        "document_paragraphs": [
+          "AI重點 主計總處澄清，低於平均薪資不等於低薪。 依OECD標準，本國全時員工低薪率約16.8% 2024年約126萬人落入全年總薪資低薪門檻。",
+          "主計總處上月公佈，今年上半年全體員工經常性薪資低於平均數的比率首度突破七成，引發外界對低薪問題的討論。主計總處14日強調，若參考經濟合作暨發展組織（OECD）方式，2024年本國員工低薪比例僅16.8%，約126萬人。",
+          "主計總處國勢普查處副處長譚文玲表示，部分媒體將「低於平均薪資」直接解讀為低薪並不精確，主計總處本身雖無訂定低薪標準，但若參考OECD定義，主要有兩項原則，一是觀察全時員工，二是以薪資中位數的三分之二作為門檻，而非平均數。",
+          "以今年7月為例，本國籍全時員工經常性薪資中位數為4萬1,397元，三分之二約為2萬7,598元，然而目前我國最低工資已達2萬9,500元，因此，若單純以每月經常性薪資衡量，在最低工資制度保障下，便不會落入這項低薪門檻。"
+        ],
+        "red_underline_quote": "主計總處本身雖無訂定低薪標準",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an official government statistical portal on a clean monitor in an office, unbranded desk, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "把低薪線畫在2萬9500元以下再用經常性月薪去套，帳面當然通通及格！你們說低於平均不算低薪，可一旦改看全年總薪資，2024年16.8%、約126萬名本國全時員工照樣落榜，這算哪門子過關？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "主計總處｜全年總薪資低薪率統計資料",
+        "document_paragraphs": [],
+        "red_underline_quote": "2024年約126萬人落入全年總薪資低薪門檻",
+        "kinetic_lines": [
+          {
+            "text": "經常性月薪門檻 27,598元 < 29,500元",
+            "highlight": "27,598元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "全年總薪資低薪率 = 16.8% (約126萬人)",
+            "highlight": "126萬人",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked Taiwanese banknotes and coins on a dark matte desk, moody studio lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "翻開GDP分配面四項官方科目：生產及進口稅淨額、固定資本消耗、受僱人員報酬跟營業盈餘。1990年代初期勞工曾佔50%，過去20年穩守43%到46%，2024年跌至43.03%創低後竟又破底！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "主計總處｜GDP分配面四項統計構成與歷年比重",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北4日電）人工智慧（AI）熱潮帶動臺灣經濟成長率衝出亮眼表現，不過經濟果實的流向呈現兩樣情。主計總處最新資料顯示，2025年受僱人員報酬佔國內生產毛額（GDP）比重繼續探底，降至41.27%，創歷年最低，營業盈餘佔比則升至38.19%，寫下新高。",
+          "GDP可以從生產面、支出面以及分配面等不同面向觀察，分配面是將GDP分配為「生產及進口稅淨額」、「固定資本消耗」、「受僱人員報酬」以及「營業盈餘」4部分。",
+          "「受僱人員報酬」以及「營業盈餘」可視為經濟果實的流向，「受僱人員報酬」意即多數民眾的勞務成果，「營業盈餘」則為企業放在口袋的獲利。",
+          "回顧臺灣受僱人員報酬佔GDP比重變化，1990年代初期曾站在50%，而後緩步下滑，過去20年間，多落在43%至46%的區間。近年雖在美中貿易戰後，臺商大舉迴流，充實國內投資動能，經濟體質轉變之下，也拉高經濟成長率，但受僱人員報酬比重仍下滑，2024年受僱人員報酬佔GDP比重下探至43.03%的歷史新低，2025年再次破底、降至41.27%。"
+        ],
+        "red_underline_quote": "1990年代初期曾站在50%，而後緩步下滑",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of official printed statistical ledger pages under a reading lamp, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "官方解釋「超額儲蓄」的定義很單純，就是國民儲蓄毛額減國內投資毛額。明年預估國民儲蓄飆上21.41兆、佔GNI高達53.85%，減掉9.73兆國內投資，還有11.68兆卡在帳上，錢到底流去哪？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "主計總處｜國民儲蓄毛額與超額儲蓄定義公式",
+        "document_paragraphs": [],
+        "red_underline_quote": "超額儲蓄（儲蓄毛額減投資毛額）",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot inside a high-tech automated semiconductor factory corridor, clean industrial lighting, unbranded equipment, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "攤開央行正式口徑：基於法定職責於必要時調節匯市、維持新臺幣動態穩定，長期也呈雙向波動且走升，順差主因是國外需求與供應鏈調整，更明講PPP與大麥克指數不適合拿來衡量均衡匯率，字面上無可挑剔。",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "中央銀行新聞稿｜管理浮動匯率制度與八點說明",
+        "document_paragraphs": [
+          "（中央社記者 趙敏雅 臺北30日電）經濟學人日前撰文論述指稱臺灣央行長期壓低新臺幣匯率，導致「臺灣病」。中央銀行今天表示，已致函經濟學人編輯說明，使用PPP以及大麥克指數，衡量均衡匯率並不適合，央行無法也不能針對特定產業進行調整匯率，臺灣貿易順差擴大，主要受惠於國外需求成長與全球供應鏈調整等，匯率並非主要影響因素。",
+          "經濟學人（The Economist）11月間以「臺灣榮景的潛藏風險（The hidden risks in Taiwan’s boom） 」論述臺灣經濟問題，報導引用其編製的大麥克指數，指稱臺灣央行長期壓低新臺幣匯率，導致臺灣經濟金融產生多項問題，如國人購買力受損、房價攀升、累積金融風險等。",
+          "央行今天發布新聞稿表示，已就此文章提出相關回應，並致函經濟學人編輯說明，期盼外界能對臺灣經濟結構的現況與韌性，有更完整的瞭解。",
+          "央行致函內容共有8大重點，首先，在新臺幣匯率及購買力平價（PPP）議題。央行指出，央行自1989年4月實施管理浮動匯率制度，基於法定職責於必要時進場調節匯市，維持新臺幣匯率的動態穩定，未刻意壓低新臺幣匯率，長期觀察，新臺幣呈雙向波動，且為走升趨勢。"
+        ],
+        "red_underline_quote": "基於法定職責於必要時進場調節匯市",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a formal central bank policy document on a polished wooden table, clean unbranded layout, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "真是神邏輯！第196號新聞稿才講單一商品不能算匯率，轉頭就拿iPhone喊高估17.1%；一面嫌PPP不準，可名目4萬3951美元換算成PPP變10萬3743美元時，怎麼又不嫌它失真了？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "央行新聞稿與IMF購買力平價（PPP）雙重標準對照",
+        "document_paragraphs": [],
+        "red_underline_quote": "新臺幣兌美元匯率反高估17.1%",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "匯率衡量尺度的雙重對照",
+          "left_title": "批評外媒引用的指標",
+          "left_points": [
+            "稱單一商品不能衡量匯率",
+            "指大麥克指數與PPP不適合"
+          ],
+          "right_title": "實際採用的對比數字",
+          "right_points": [
+            "用iPhone售價反推高估 17.1%",
+            "PPP人均 103,743 美元排名第十"
+          ],
+          "delta_badge": "PPP 為名目 2.36 倍"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a sleek unbranded smartphone next to a burger on a stainless tray, stark studio contrast, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "每套官方定義照規矩都合規，但結果呢？前後20%家庭所得差距衝上6.17倍寫14年新高，納保法基本生活費加7千元才到22萬元，明年IMF更預估人均GDP將再被南韓超車，這筆帳究竟算誰頭上？",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "主計總處與IMF｜家庭所得差距、基本生活費與人均預測",
+        "document_paragraphs": [],
+        "red_underline_quote": "前20％家庭所得是後20％的6.17倍",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary twilight shot of dense high-rise urban apartment towers in Taiwan seen from a commuter overpass, moody lighting, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "別急著被數字繞暈，我們把官方和IMF帳本並排看：主計總處8月原估明年人均4萬9874美元，11月把今年成長率上修到13.28%後，明年人均喊上5萬779美元；可IMF估臺灣明年只有4萬7414美元，落後南韓直到2030年才翻盤。",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "IMF世界經濟展望與主計總處｜人均GDP跨國預測差異",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺灣明年人均GDP將再次被南韓超越",
+        "kinetic_lines": [
+          {
+            "text": "主計總處 2027人均：49,874 → 50,779 美元",
+            "highlight": "50,779 美元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "IMF 2027人均：臺灣 47,414 < 南韓 49,277 美元",
+            "highlight": "47,414",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of financial data charts and currency conversion tables on a dark matte screen, moody studio lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "再拆主計總處動能指標：第二季美元出口年增43.73%，光國外淨需求就貢獻成長5.63個百分點，失業率降到3.34%創26年新低；同時官方估明年物價年增1.96%，回落2%通膨警戒線以下，這帳面到底反映誰的真實生活？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "主計總處｜國民所得出口貢獻度與CPI通膨預測",
+        "document_paragraphs": [
+          "主計總處 今（14）日公佈最新國民所得統計及經濟預測，受惠人工智慧（ AI ）熱潮、高效能運算與雲端服務需求持續強勁，大幅上修今年全年 經濟成長 率預測至 11.05%，較 5 月底預測增加 1.41 個百分點，創 39 年來最高水準；2027 年則預估成長 6.04%。",
+          "從上半年表現來看，今年首季 GDP 年增率由原先 14.55% 上修至 15.43%，第二季實質 GDP 年增率初步統計則達 12.93%，較 5 月預測的 10.83% 高出 2.1 個百分點， 帶動上半年經濟成長率高達 14.15%。",
+          "展望下半年，主計總處預估第三、四季 GDP 分別年增 11.42%、5.37%，全年 GDP 規模可望達 1 兆 536 億美元，人均 GDP 進一步升至 45,332 美元；明（2027）年人均 GDP 更有望逼近 5 萬美元、來到 49,874 美元。",
+          "推升經濟成長的最大動能仍來自 AI。第二季按美元計價商品出口年增 43.73%，受惠 AI、高效能運算（HPC）及雲端服務需求擴增，電子資通產品出貨明顯升溫；剔除物價因素後，商品及服務輸出實質成長 21.24%，國外淨需求對經濟成長貢獻達 5.63 個百分點。"
+        ],
+        "red_underline_quote": "對經濟成長貢獻達 5.63 個百分點",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean government economic dashboard screen on a wooden office desk, soft natural lighting, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，央行擔心1970年代荷蘭天然氣推升匯率的「荷蘭病」，加上連賢明點出臺灣接連錯過dot com、電商與電動車，政策更得顧就業與亞鄰匯率；但為了保出口競爭力，金融保險業毛額暴增27.5%，難道就要受薪族繳隱形稅來買單嗎？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "荷蘭病與臺灣產業結構｜央行匯率考量與金融成長對比",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺灣央行非常擔心所謂的「荷蘭病」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary wide shot of cargo shipping containers stacked at a bustling industrial port in Taiwan at dusk, dramatic sky, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "那保護出口競爭力到底保出什麼結果？今年出口成長率逼近50%，前十個月貿易順差達1886億美元，前三十大出口商淨賣匯更暴增近五成！照理早該升值結果匯率卻貶破32.9元，這是市場供需還是誰在硬壓？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of stacked shipping containers at an industrial cargo port at dusk, moody documentary lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "cargo port"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "你們還在護航匯率全靠市場自然波動嗎？臺幣今年累計重貶1.5元跌幅4.58%，11月月線連三黑淪為最弱亞幣！晶片與伺服器讓景氣連亮11個月紅燈創1984年來最長紀錄，幣值卻趴在地上，這算哪門子正常？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "人均GDP破4.6萬美元超車日韓、臺幣卻成最弱亞幣！揭密臺灣「經濟亮眼、體感貧窮」的K型結構雙面鏡",
+        "document_paragraphs": [
+          "2026年底臺灣政經舞臺正上演一場令民眾既驕傲又困惑的「經濟平行時空」，成為近期國內外財經媒體流量與社群討論度最高的焦點！一方面，根據行政院主計總處與國際貨幣基金（IMF）最新預測，受惠於全球AI算力狂潮，臺灣2026年經濟成長率創半個世紀以來新高，每人平均GDP更衝上 4.39萬至4.67萬美元 ，連續超車日本與韓國；但另一方面，新臺幣匯率卻在第四季重挫逾1元、貶破32.9元關卡淪為「最弱亞幣」，同時有高達 超過七成受僱勞工領不到平均月薪 。究竟為何臺灣貿易順差創高、臺幣卻一路走弱？亮麗GDP背後又藏著什麼樣的貧富差距真相？",
+          "依照傳統經濟學邏輯，一國出口強勁、貿易順差擴大，貨幣理應升值；然而今年前10個月臺灣商品貿易順差高達 1,886億美元 （年增近6成），前30大出口廠商淨賣匯金額也大增近5成，新臺幣今年以來卻累計重貶1.5元（跌幅達4.58%），11月更出現月線連三黑。",
+          "中央銀行於11月30日罕見發布長文剖析匯率走弱的兩大核心原因，打破市場「全因臺美利差」的迷思：",
+          "在匯率走弱之外，更引發社會深層焦慮的是「經濟果實分配極度不均」。結合臺灣主計總處與《2026年世界不平等報告》（WID）、安聯集團（Allianz）等國際權威機構資料，臺灣貧富差距持續擴大的結構原因可歸納為三大斷層："
+        ],
+        "red_underline_quote": "新臺幣今年以來卻累計重貶1.5元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "翻開GDP分配明細：今年規模估達1兆536億美元，金融保險業上半年大增27.5%創1991年最高，臺股挑戰五萬點；可2025年受僱報酬佔比探底至41.27%，企業營業盈餘卻升至38.19%！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "臺灣經濟帳面表現 vs GDP分配背面真相",
+          "left_title": "表面榮景宣傳口徑",
+          "left_points": [
+            "全年GDP規模估達1兆536億美元",
+            "出口成長近50%創半世紀最高",
+            "上半年金融保險業成長27.5%"
+          ],
+          "right_title": "分配面真實流向",
+          "right_points": [
+            "2025受僱報酬佔比探底剩41.27%",
+            "企業營業盈餘升至38.19%新高",
+            "上半年逾七成受僱者領不到平均薪"
+          ],
+          "delta_badge": "勞工佔比創低・企業創新高"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "我不否認企業也要扛資本支出與風險，可這筆帳越算越怪！今年超額儲蓄9.37兆元明年將飆11.68兆元，國民儲蓄今年更暴增5.28兆元，就像便當盒換更大卻把主菜越切越薄，到底是誰把好料夾走了？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "受僱報酬佔比：2024 43.03% → 2025 41.27%",
+            "highlight": "41.27%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "企業營業盈餘佔比：2025 升至 38.19% 新高",
+            "highlight": "38.19%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "超額儲蓄：今年 9.37 兆元 → 明年 11.68 兆元",
+            "highlight": "11.68 兆元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "更狠的隱形價差藏在匯率裡！GDP調整後大麥克指數顯示臺幣對美金被低估55%居全球之最，這正是經濟學人點名的臺灣病：到底是供應鏈自然調整，還是保護出口競爭力順便向全體民眾又課了一層隱形稅？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "臺幣對美金匯率被低估55%？經濟學人稱有「臺灣病」，為何等於向民眾課「隱形稅」？央行急發5點宣告 - 今週刊",
+        "document_paragraphs": [
+          "今日出刊的《經濟學人》封面故事聚焦臺灣，而且為臺灣眼前的問題取了個名詞：臺灣病（Taiwan Disease），或福爾摩沙流感（Formosan Flu）。 財經專家、早安財經發行人沈雲驄指出，意即當一個國家的中央銀行為了保護出口競爭力、人為壓低匯率，而種下令人憂慮的經濟後遺症。這雖然不是絕症，但若不及時調整，絕不會自行好轉。 央行則在晚間發出5點澄清，指大麥克指數用來評估匯率並不洽當，更反過來以「iPhone售價」換算，新臺幣兌美元匯率反高估17.1%。央行也強調，美國財政部從未要求新臺幣升值。",
+          "經濟學人曾針對荷蘭的經濟情勢取了個「荷蘭病」的名詞，那是在1970代，荷蘭天然氣出口蓬勃導致荷盾升值，最後反而讓荷蘭經濟陷入困境。這次則是以「臺灣病」形容臺灣的經濟問題，認為新臺幣長期偏低。原因之一，是出口業給政府的強大壓力。",
+          "原因之二，是央行。多年來，臺灣央行非常擔心所謂的「荷蘭病」。因為當一個國家的出口大幅成長，通常會帶來貨幣升值（外國人需要更多該國貨幣來購買商品），也因此造成其他產業競爭力受損、經濟陷入困境。",
+          "經濟學人指出，根據GDP調整後的大麥克指數（Big Mac Index），臺幣對美金匯率被低估了55%，是全球最被低估的貨幣。"
+        ],
+        "red_underline_quote": "臺幣對美金匯率被低估了55%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "匯率一換口徑，榜單馬上變魔術！IMF購買力平價今年讓臺灣衝上全球第十、緊追卡達10.38萬美元贏過美日韓；可換回名目美元，明年韓國4萬9277美元反超臺灣4萬7414美元，2030年才重奪回！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of New Taiwan dollar banknotes and US dollar bills arranged beside an electronic financial trading monitor, shallow depth of field, documentary style, no legible text",
+        "wikimedia_query": "stock exchange"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "官方看物價像童話：今年CPI估2.07%明年降到1.96%低於2%警戒線；前三季成長飆15.44%、13.31%與14.39%，可上半年經常性薪資低於平均數比率首度破七成，這榮景到底算誰的？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot inside a bright supermarket aisle, consumer pushing a half-empty shopping cart past unbranded grocery shelves, cool natural lighting, no text, no labels",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "把這條金流鏈串起來就全懂了：出口成長近五成前十個月順差1886億美元，企業營業盈餘升至38.19%創高，臺幣卻重貶成最弱亞幣；那明年高達11.68兆元的超額儲蓄，最後到底全湧進哪個市場？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿宏工程師-hsinchu",
+            "time": "1天前",
+            "text": "公司賺到營業盈餘創38.19%新高，結果我跟同事還是那七成領不到平均薪的人，笑死",
+            "likes": 642
+          },
+          {
+            "user": "@中和租屋小資",
+            "time": "2天前",
+            "text": "臺幣貶破32.9被說全球最被低估，出國換匯跟買進口貨痛到爆，原來是在幫出口商付隱形稅",
+            "likes": 518
+          },
+          {
+            "user": "@永和老實人",
+            "time": "2天前",
+            "text": "主計總處說CPI才2.07%明年1.96%，是活在平行時空還是把我們買便當的物價分開算",
+            "likes": 439
+          },
+          {
+            "user": "@林口通勤族",
+            "time": "3天前",
+            "text": "受僱人員報酬掉到41.27%歷年最低，難怪人均GDP喊到五萬美元我存款還是原地踏步",
+            "likes": 387
+          },
+          {
+            "user": "@高雄傳產小職員",
+            "time": "3天前",
+            "text": "明年超額儲蓄11.68兆元但大家還是低薪，這些錢不進薪水袋，不用猜也知道又拿去炒什麼了",
+            "likes": 315
+          },
+          {
+            "user": "@板橋韭菜觀察員",
+            "time": "4天前",
+            "text": "PPP排全球第十贏美日韓，拿著貶值的臺幣在國內吃飯當然看起來很強啊，出了海關就現形",
+            "likes": 274
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "答案全寫在資金流向裡。今年儲蓄率首度飆破五成達51.14%，官員也坦言國內投資不及貿易順差擴張；大批資金在資本市場裡應外合，讓臺股從不到三萬點升破四萬，總市值擠進全球第四到第七名！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "展望2027總經 臺灣人均GDP將登5萬美元",
+        "document_paragraphs": [
+          "臺灣經濟過去都以2000年為分水嶺，此前是高成長，低失業，此後是低成長、高失業，但今年不一樣，經濟成長前三季達14.2％，寫下半個世紀最高的紀錄，失業率3.34％也創下最近26年最低，顯示臺灣又重返高成長、低失業的年代。更引人矚目的是，據主計總處最新估計，明年每人GDP將登上5萬美元。",
+          "讓臺灣經濟如此強勁的原因就是出口。近年來，全球AI雲端服務業者投入資料中心的建置，臺灣由於邏輯晶片獨步全球，伺服器的訂單紛至沓來，使得今年出口強勁成長，這個接近50％的出口成長率，也創下半個世紀最高。在產業關聯帶動下，生產、銷售扶搖直上，景氣亮出1984年以來的最長紅燈期，長達11個月，這是年初所未曾料到的。",
+          "影響所及，股市由年初不到三萬點，連連升破三萬點、四萬點，甚至挑戰五萬點，其中雖有波折，但在強勁的總體經濟支撐下，屢退屢進。長期而言，總體經濟與資本市場桴鼓相應，生產力帶動資本市場的活力，資本市場又供應生產、投資充足的資金，裡應外合，今年以來臺股的總市值世界排名後來居上，雖有起落，總在全球第四到第七間的領先群。",
+          "很明顯的，這一波AI帶動半導體、電腦生產活動的經濟效益，連帶外溢到資本市場，使得上半年金融保險業的生產毛額大幅成長27.5％，這個成長率也寫下1991年以來最高。"
+        ],
+        "red_underline_quote": "臺股的總市值世界排名後來居上",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "商品及服務輸出實質成長21.24%，更推升高所得家庭薪資、擴大產業景氣分化！經濟學人直指背後是出口業給政府的強大壓力，這場福爾摩沙流感若不調整絕不會自行好轉，難道永遠叫大眾買單？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of sleek financial office towers overlooking modest older apartment blocks at dusk, moody documentary lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "經濟學人拿大麥克指數點破臺灣病後，央行晚間急發五點澄清反擊，改用「iPhone售價」反算新臺幣竟然高估17.1%！你們還在護航匯率完全正常的人，你回答我，受薪階級每天吃飯繳房租，難道是靠啃iPhone過活嗎？",
+        "trigger_meme": true,
+        "citation_id": "S14",
+        "document_heading": "臺幣對美金匯率被低估55%？央行急發5點宣告",
+        "document_paragraphs": [],
+        "red_underline_quote": "新臺幣兌美元匯率反高估17.1%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a silver smartphone beside a plain ceramic plate and local banknotes on a dark desk, moody documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "currency exchange"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "先不站隊，我們攤開兩邊的國際基準對照：1843年創刊、週發行量144萬份的經濟學人，曾用荷蘭天然氣事件定義貨幣升值陷阱；央行則在八點致函強調自1989年4月採管理浮動匯率，美國財政部也從未要求升值。",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "經濟學人稱壓低匯率致「臺灣病」 央行8點致函反駁",
+        "document_paragraphs": [
+          "（中央社記者 趙敏雅 臺北30日電）經濟學人日前撰文論述指稱臺灣央行長期壓低新臺幣匯率，導致「臺灣病」。中央銀行今天表示，已致函經濟學人編輯說明，使用PPP以及大麥克指數，衡量均衡匯率並不適合，央行無法也不能針對特定產業進行調整匯率，臺灣貿易順差擴大，主要受惠於國外需求成長與全球供應鏈調整等，匯率並非主要影響因素。",
+          "經濟學人（The Economist）11月間以「臺灣榮景的潛藏風險（The hidden risks in Taiwan’s boom） 」論述臺灣經濟問題，報導引用其編製的大麥克指數，指稱臺灣央行長期壓低新臺幣匯率，導致臺灣經濟金融產生多項問題，如國人購買力受損、房價攀升、累積金融風險等。",
+          "央行今天發布新聞稿表示，已就此文章提出相關回應，並致函經濟學人編輯說明，期盼外界能對臺灣經濟結構的現況與韌性，有更完整的瞭解。",
+          "央行致函內容共有8大重點，首先，在新臺幣匯率及購買力平價（PPP）議題。央行指出，央行自1989年4月實施管理浮動匯率制度，基於法定職責於必要時進場調節匯市，維持新臺幣匯率的動態穩定，未刻意壓低新臺幣匯率，長期觀察，新臺幣呈雙向波動，且為走升趨勢。"
+        ],
+        "red_underline_quote": "自1989年4月實施管理浮動匯率制度",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot inside a modern central bank financial briefing hall with muted glass walls and sleek desks, serious documentary tone, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "central bank"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "等等，央行自己在新聞稿明明強調「並非單一商品價格所能衡量」，轉頭卻拿單一商品iPhone售價反嗆大麥克指數！這就像嫌體重計不準所以改用鞋碼算體脂，難道誰掌握指標定義權，誰就能把購買力落差直接變不見嗎？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "中央銀行對《經濟學人》報導回應新聞稿",
+        "document_paragraphs": [],
+        "red_underline_quote": "國人購買力受損、房價攀升、累積金融風險",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "同日宣告原則 vs 實戰反擊尺規",
+          "left_title": "央行第一點宣告原則",
+          "left_points": [
+            "匯率由外匯市場供需與跨境資本決定",
+            "明確寫出「並非單一商品價格所能衡量」"
+          ],
+          "right_title": "央行五點澄清反例",
+          "right_points": [
+            "否定大麥克指數與購買力平價（PPP）",
+            "卻改用單一「iPhone售價」算出高估17.1%"
+          ],
+          "delta_badge": "低估55% vs 高估17."
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a metal balance scale holding a plain burger model on one side and a sleek dark smartphone on the other, studio lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "把國際低薪尺規搬出來比就現形！OECD規定兩項原則，看全時員工並取薪資中位數三分之二當門檻，2024年本國員工低薪比例仍達16.8%、約126萬人；反觀主計總處卻沒自訂低薪標準，只敢拿國際門檻來打太極。",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "低於平均不等於低薪？主計總處：低薪族約126萬人",
+        "document_paragraphs": [
+          "AI重點 主計總處澄清，低於平均薪資不等於低薪。 依OECD標準，本國全時員工低薪率約16.8% 2024年約126萬人落入全年總薪資低薪門檻。",
+          "主計總處上月公佈，今年上半年全體員工經常性薪資低於平均數的比率首度突破七成，引發外界對低薪問題的討論。主計總處14日強調，若參考經濟合作暨發展組織（OECD）方式，2024年本國員工低薪比例僅16.8%，約126萬人。",
+          "主計總處國勢普查處副處長譚文玲表示，部分媒體將「低於平均薪資」直接解讀為低薪並不精確，主計總處本身雖無訂定低薪標準，但若參考OECD定義，主要有兩項原則，一是觀察全時員工，二是以薪資中位數的三分之二作為門檻，而非平均數。",
+          "以今年7月為例，本國籍全時員工經常性薪資中位數為4萬1,397元，三分之二約為2萬7,598元，然而目前我國最低工資已達2萬9,500元，因此，若單純以每月經常性薪資衡量，在最低工資制度保障下，便不會落入這項低薪門檻。"
+        ],
+        "red_underline_quote": "約126萬人落入全年總薪資低薪門檻",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial scene of an office worker reviewing printed payroll spreadsheets under cold fluorescent light late at night, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "官方拿門檻2萬7,598元對比最低工資2萬9,500元，就喊月薪不低薪！這就像把及格線往下移再慶祝全員及格，可前兩成家庭所得是後兩成的6.17倍、創14年最大差距，基本生活費僅加7千到22萬，你吞得下去嗎？",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "主計總處：去年前20％家庭所得是後20％的6.17倍",
+        "document_paragraphs": [],
+        "red_underline_quote": "前20％家庭所得是後20％的6.17倍",
+        "kinetic_lines": [
+          {
+            "text": "41,397 × 2/3 = 27,598 元 ＜ 最低工資 29,500 元",
+            "highlight": "29,500 元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "前20%家庭所得 ÷ 後20% = 6.17 倍 (14年新高)",
+            "highlight": "6.17 倍",
+            "highlight_color": "red"
+          },
+          {
+            "text": "基本生活費 +7,000 元 = 220,000 元",
+            "highlight": "220,000 元",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a dark mechanical calculator and ledger book on a black table with sharp dramatic side lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "再看IMF對臺韓的長線比較：臺灣去年好不容易睽違廿多年追過南韓，但2028年估計5萬685美元又將落後南韓5萬2,100美元，得等到2030年才勉強翻盤；偏偏國內受僱報酬佔GDP從九零年代五成跌破43.03%，勞動紅利持續被稀釋。",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "IMF世界經濟展望：臺灣與南韓人均GDP預測對照",
+        "document_paragraphs": [],
+        "red_underline_quote": "IMF預期臺灣明年人均GDP將再次被南韓超越",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic aerial editorial view of an industrial container port and towering cranes operating at dusk, symbolizing East Asian export competition, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "container port"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "把世界不平等報告跟安聯集團資料放進來更諷刺：明年國內儲蓄率估飆到53.85%，PPP榜單上看齊瑞士10.69萬美元，結果央行只拿iPhone說沒低估、主計總處拿最低工資算沒低薪，難怪臺灣網友直接炸鍋，誰買單這套數字魔術？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "揭密臺灣「經濟亮眼、體感貧窮」的K型結構雙面鏡",
+        "document_paragraphs": [],
+        "red_underline_quote": "超過七成受僱勞工領不到平均月薪",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of high-rise apartment buildings towering behind old walk-up apartments in a dense city skyline at twilight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "我們不站隊，直接把公開紀錄排在一起：央行致函說新臺幣長期呈雙向波動且走升，匯率非順差主因；可第四季匯率才剛貶破32.9元，十一月三十日央行長文更親口打破全因臺美利差的迷思！",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "經濟學人稱壓低匯率致「臺灣病」 央行8點致函反駁",
+        "document_paragraphs": [
+          "（中央社記者 趙敏雅 臺北30日電）經濟學人日前撰文論述指稱臺灣央行長期壓低新臺幣匯率，導致「臺灣病」。中央銀行今天表示，已致函經濟學人編輯說明，使用PPP以及大麥克指數，衡量均衡匯率並不適合，央行無法也不能針對特定產業進行調整匯率，臺灣貿易順差擴大，主要受惠於國外需求成長與全球供應鏈調整等，匯率並非主要影響因素。",
+          "經濟學人（The Economist）11月間以「臺灣榮景的潛藏風險（The hidden risks in Taiwan’s boom） 」論述臺灣經濟問題，報導引用其編製的大麥克指數，指稱臺灣央行長期壓低新臺幣匯率，導致臺灣經濟金融產生多項問題，如國人購買力受損、房價攀升、累積金融風險等。",
+          "央行今天發布新聞稿表示，已就此文章提出相關回應，並致函經濟學人編輯說明，期盼外界能對臺灣經濟結構的現況與韌性，有更完整的瞭解。",
+          "央行致函內容共有8大重點，首先，在新臺幣匯率及購買力平價（PPP）議題。央行指出，央行自1989年4月實施管理浮動匯率制度，基於法定職責於必要時進場調節匯市，維持新臺幣匯率的動態穩定，未刻意壓低新臺幣匯率，長期觀察，新臺幣呈雙向波動，且為走升趨勢。"
+        ],
+        "red_underline_quote": "長期觀察，新臺幣呈雙向波動，且為走升趨勢",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked foreign and local banknotes beside a financial report sheet on a dark glass desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "再對照最終的分配照妖鏡：今年經濟成長多出2.23個百分點衝上13.28%創48年新高，美中貿易戰後臺商大舉迴流，明年國內投資估達9.73兆元；可受僱報酬卻從過往43%到46%探底至41.27%，這筆繁榮帳單到底算在誰頭上？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "GDP分配兩樣情 受僱人員報酬佔比探底、營業盈餘創高",
+        "document_paragraphs": [],
+        "red_underline_quote": "2025年再次破底、降至41.27%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of an automated semiconductor factory assembly floor with workers exiting at dusk, moody documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "還在護航說不守匯率會重演1970年代荷蘭病、害慘臺灣就業的人，你回答我！今年失業率創26年最低只剩3.34%，第二季美元出口年增43.73%，景氣紅燈連亮11個月、金融保險業上半年毛額大漲27.5%，出口早就強到破紀錄，到底誰還在裝窮？",
+        "trigger_meme": true,
+        "citation_id": "S2",
+        "document_heading": "展望2027總經 臺灣人均GDP將登5萬美元",
+        "document_paragraphs": [],
+        "red_underline_quote": "這個接近50％的出口成長率，也創下半個世紀最高",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked shipping containers at a busy commercial port at dusk, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "cargo ship port"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "我不站隊也不針對個人，只看公開紀錄。央行196號新聞稿與致函強調，自1989年4月起採管理浮動匯率，不能為特定產業調匯；但大麥克指數卻指臺幣低估55%、今年累計重貶4.58%，不知是跨境資本衝擊，還是長期慣性所致，這得交給時間檢驗！",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "中央銀行(114)新聞發布第196號：對「《經濟學人》：臺灣榮景的潛藏風險」報導之回應",
+        "document_paragraphs": [
+          "<網址：https：//www.cbc.gov.tw> (114)新聞發布第196號",
+          "對「《經濟學人》(The Economist)：臺灣榮景的潛藏風險(The hidden risks in Taiwan’s boom) 」報導之回應",
+          "本(14)日《經濟學人》報導引用其編製之大麥克指數指稱，央行長期壓低新臺幣匯率，導致臺灣經濟金融產生多項問題，如國人購買力受損、房價攀升、累積金融風險等。本行澄清說明如下：",
+          "一、影響匯率的因素眾多，匯率係由外匯市場供需決定，並非單一商品價格所能衡量；金融自由化以來，跨境資本移動係影響新臺幣匯率升值或貶值的重要因素。"
+        ],
+        "red_underline_quote": "外匯市場供需決定，並非單一商品價格所能衡量",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of official financial policy documents and eyeglasses on a dark wooden desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "central bank building"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "還有人護航說今年CPI才2.07%、明年降到1.96%，而且國民儲蓄創高代表全民富裕！直接攤開帳本算：今年儲蓄18.32兆減投資8.95兆，明年21.41兆減9.73兆；但受僱報酬佔GDP卻從1990年代初期50%摔到41.27%，這筆錢根本沒分給多數勞工！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "出口狂飆、經常帳順差擴大 明年超額儲蓄估破11兆 創新高",
+        "document_paragraphs": [],
+        "red_underline_quote": "今年國民儲蓄毛額十八．三二兆元",
+        "kinetic_lines": [
+          {
+            "text": "2026 儲蓄 18.32兆 - 投資 8.95兆 = 超額 9.37兆",
+            "highlight": "9.37兆",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "2027 儲蓄 21.41兆 - 投資 9.73兆 = 超額 11.68兆",
+            "highlight": "11.68兆",
+            "highlight_color": "red"
+          },
+          {
+            "text": "受僱報酬佔GDP：1990s初 50% → 2025年 41.27%",
+            "highlight": "41.27%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "CPI物價年增：2026年 2.07% / 2027年估 1.96%",
+            "highlight": "2.07%",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of financial ledger sheets and a metallic pen on a black slate table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "accounting calculator"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "難道豬肉為了好賣就能標成牛肉嗎？長年把弱勢匯率當免費補貼，就是懲罰肯給高薪的良心企業、劣幣驅逐良幣！連賢明就點破，臺灣2000年沒趕上dot com、2010年錯過手機App和電商、2020年沒趕上電動車，誰還願意轉型升級？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "評臺灣病 連賢明：產業景氣分化政府財經政策困難",
+        "document_paragraphs": [],
+        "red_underline_quote": "隨著近年產業景氣分化嚴重，政府財經政策更為困難",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an industrial manufacturing assembly line beside an empty modern retail storefront, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "還在拿PPP人均10萬3743美元全球第10、明年人均5萬779美元自嗨的人，你回答我！7月全時員工薪資中位數才4萬1,397元、超過七成領不到平均，基本生活費多7千元到22萬就想打發基層，難怪網友整排炸鍋開酸！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "臺灣購買力超越美日韓！全球人均GDP榜單揭曉",
+        "document_paragraphs": [],
+        "red_underline_quote": "以購買力平價（PPP）計算的人均GDP榜單顯示",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a glowing smartphone screen held by commuter hands inside a crowded city subway train, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "別一被質疑就把基層就業推出來當擋箭牌！對外高喊今年GDP規模1兆536億美元、人均直奔4.6萬美元，卻讓受僱佔比探底41.27%；正如沈雲驄提醒，這雖非絕症，但若不及時調整絕不會自行好轉！誰掌握定義權，誰就能繼續掩蓋失衡？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "臺幣對美金匯率被低估55%？經濟學人稱有「臺灣病」",
+        "document_paragraphs": [],
+        "red_underline_quote": "這雖然不是絕症，但若不及時調整，絕不會自行好轉",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "護航大內宣口徑 vs 公開統計結構代價",
+          "left_title": "護航常見說詞",
+          "left_points": [
+            "不守匯率會像荷蘭病毀掉就業",
+            "CPI 2.07%代表物價溫和穩定",
+            "PPP 10.37萬美元超越美日韓"
+          ],
+          "right_title": "公開統計對照真相",
+          "right_points": [
+            "受僱報酬佔比探底至41.27%",
+            "營業盈餘38.19%創高、儲蓄11.68兆",
+            "大麥克指數顯示臺幣低估55%"
+          ],
+          "delta_badge": "分配失衡 K型斷層"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a high-rise apartment construction site towering behind an old modest neighborhood street, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "還護航順差全靠全球供應鏈調整、與匯率無關？今年前兩季成長率衝上15.44%與13.31%，國外淨需求貢獻5.63個百分點；但IMF估2027年臺灣4萬7414美元又將被南韓4萬9277美元反超，只拚出口衝量誰買單？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "臺灣人均GDP明年恐再遭韓超車 突破6萬美元關卡時間曝光",
+        "document_paragraphs": [
+          "【編譯林文彬／綜合外電】國際貨幣基金（IMF）資料顯示，臺灣人均國內生產毛額（GDP）去年時隔20多年首度超越南韓後，明年將再次被南韓超越，但2030年就會奪回領先地位。",
+          "根據IMF 10月世界經濟展望資料庫，臺灣去年人均GDP為3萬9512美元，高於南韓的3萬6408美元，是臺灣人均GDP 2002年以來首次追過南韓。IMF預估臺灣今年人均GDP仍將高於南韓，但差距大幅縮小。臺灣今年人均GDP預估將達到4萬3951美元，南韓估為4萬3512美元。",
+          "展望未來，IMF預期臺灣明年人均GDP將再次被南韓超越，但3年後就會再度追過南韓。根據IMF資料庫，臺灣2027至2030年人均GDP分別估為4萬7414、5萬685、5萬3762及5萬7151美元，南韓分別估為4萬9277、5萬2100、5萬4604和5萬7112美元。",
+          "IMF預期臺灣2031年人均GDP將達到6萬48美元，突破6萬美元大關；南韓2031年人均GDP估為5萬9919美元，也逼近6萬美元關卡。"
+        ],
+        "red_underline_quote": "臺灣明年人均GDP將再次被南韓超越",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of automated semiconductor wafer trays inside a cleanroom laboratory, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "semiconductor factory"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "還怕升值害業者活不下去？選手靠止痛藥硬撐，難道老實轉型的廠商活該淘汰嗎？我不針對個人：臺股挑戰五萬點、市值排全球第四到第七，11月匯率卻月線連三黑，究竟是資本移動還是匯率成癮，全攤在陽光下！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "展望2027總經 臺灣人均GDP將登5萬美元",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺股的總市值世界排名後來居上",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stock market candlestick reflections on a glass office tower beside empty street stalls at dusk, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "financial district"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "想自保別只看人均數字，直接查主計總處國民所得分配面！盯緊兩個關鍵字：受僱報酬佔比從1990年代五成，一路掉到43.03%再破底剩41.27%，營業盈餘卻升至38.19%寫下新高！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "GDP分配兩樣情 受僱人員報酬佔比探底、營業盈餘創高",
+        "document_paragraphs": [],
+        "red_underline_quote": "營業盈餘佔比則升至38.19%，寫下新高",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "總經招牌正面 vs 分配帳本背面",
+          "left_title": "官方宣傳看這些",
+          "left_points": [
+            "人均GDP預估突破5萬美元",
+            "經濟成長率上修至13.28%"
+          ],
+          "right_title": "實際查核看這裡",
+          "right_points": [
+            "受僱報酬佔GDP探底剩41.27%",
+            "營業盈餘佔比升至38.19%新高"
+          ],
+          "delta_badge": "分配比重一路探底"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of financial ledger sheets and a magnifying glass on a dark wooden desk, clean unbranded surface, moody studio lighting, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "還在拿低薪率16.8%、約126萬人洗地的人，你回答我！全時中位數三分之二約2萬7,598元，被最低工資2萬9,500元蓋過，低薪就消失了嗎？前20%家庭所得可是後20%的6.17倍！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "低於平均不等於低薪？主計總處：低薪族約126萬人",
+        "document_paragraphs": [],
+        "red_underline_quote": "參考OECD定義，主要有兩項原則",
+        "kinetic_lines": [
+          {
+            "text": "全時中位數 41,397 × 2/3 = 27,598 元",
+            "highlight": "27,598 元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "最低工資 29,500 元 > 門檻 27,598 元",
+            "highlight": "29,500 元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "前20%家庭所得 ÷ 後20% = 6.17 倍",
+            "highlight": "6.17 倍",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic overhead shot of a sleek black desk with a silver calculator and crisp white paper sheets under dramatic spotlight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "第二招查證管道：把央行長文跟外匯順差排在一起看！今年前10個月貿易順差高達1,886億美元、年增近六成，前30大出口商淨賣匯增近五成，臺幣今年卻反而重貶1.5元、跌幅4.58%！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "人均GDP破4.6萬美元超車日韓、臺幣卻成最弱亞幣！",
+        "document_paragraphs": [
+          "2026年底臺灣政經舞臺正上演一場令民眾既驕傲又困惑的「經濟平行時空」，成為近期國內外財經媒體流量與社群討論度最高的焦點！一方面，根據行政院主計總處與國際貨幣基金（IMF）最新預測，受惠於全球AI算力狂潮，臺灣2026年經濟成長率創半個世紀以來新高，每人平均GDP更衝上 4.39萬至4.67萬美元 ，連續超車日本與韓國；但另一方面，新臺幣匯率卻在第四季重挫逾1元、貶破32.9元關卡淪為「最弱亞幣」，同時有高達 超過七成受僱勞工領不到平均月薪 。究竟為何臺灣貿易順差創高、臺幣卻一路走弱？亮麗GDP背後又藏著什麼樣的貧富差距真相？",
+          "依照傳統經濟學邏輯，一國出口強勁、貿易順差擴大，貨幣理應升值；然而今年前10個月臺灣商品貿易順差高達 1,886億美元 （年增近6成），前30大出口廠商淨賣匯金額也大增近5成，新臺幣今年以來卻累計重貶1.5元（跌幅達4.58%），11月更出現月線連三黑。",
+          "中央銀行於11月30日罕見發布長文剖析匯率走弱的兩大核心原因，打破市場「全因臺美利差」的迷思：",
+          "在匯率走弱之外，更引發社會深層焦慮的是「經濟果實分配極度不均」。結合臺灣主計總處與《2026年世界不平等報告》（WID）、安聯集團（Allianz）等國際權威機構資料，臺灣貧富差距持續擴大的結構原因可歸納為三大斷層："
+        ],
+        "red_underline_quote": "新臺幣今年以來卻累計重貶1.5元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic aerial documentary shot of a busy international container port at dusk with cranes and cargo ships lined up, clean natural colors, no text, no letters",
+        "wikimedia_query": "port"
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "第三招更關鍵：看懂單品比價的遮羞布！拿iPhone售價就能算出臺幣高估17.1%，難道買一支手機就能蓋掉整套民生開銷嗎？上半年金融保險業毛額大增27.5%，這波紅利究竟進了誰的口袋？",
+        "trigger_meme": true,
+        "citation_id": "S14",
+        "document_heading": "臺幣對美金匯率被低估55%？經濟學人稱有「臺灣病」",
+        "document_paragraphs": [],
+        "red_underline_quote": "這雖然不是絕症，但若不及時調整",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a sleek unbranded black smartphone resting next to stacked currency bills and a metallic coin on a dark slate table, sharp shallow depth of field, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把帳本攤開更諷刺：今年儲蓄率飆破51.14%，明年國民儲蓄上看21.41兆、超額儲蓄估達11.68兆元；反觀納保法基本生活費只調高7千元到22萬元，難怪受薪族看著經濟紅利滿腹怨氣！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "出口狂飆、經常帳順差擴大 明年超額儲蓄估破11兆 創新高",
+        "document_paragraphs": [],
+        "red_underline_quote": "明年超額儲蓄將飆至11.68兆元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of densely packed urban apartment buildings under an overcast sky in Taiwan, muted cinematic tones, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L51",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "就算2031年人均GDP衝上6萬48美元、超車南韓5萬9,919美元，正如沈雲驄提醒，臺灣病不是絕症卻不會自己好轉。誰掌握定義權就掌握分配權，還要讓受薪階級為這場帳面榮景買單多久？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "臺灣人均GDP明年恐再遭韓超車 突破6萬美元關卡時間曝光",
+        "document_paragraphs": [],
+        "red_underline_quote": "2031年人均GDP將達到6萬48美元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic slow-moving night cityscape of a modern East Asian financial district with office tower lights glowing against a dark sky, cold documentary atmosphere, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L52",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "讀公文更要追問沒寫的事！央行196號新聞稿把匯價推給跨境資本移動，並強調美國財政部從未要求升值；對照1984年來最長11個月紅燈、近五成出口成長，主計總處卻連低薪標準都沒訂，這套制度替誰把關？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "中央銀行(114)新聞發布第196號：對《經濟學人》報導之回應",
+        "document_paragraphs": [
+          "<網址：https：//www.cbc.gov.tw> (114)新聞發布第196號",
+          "對「《經濟學人》(The Economist)：臺灣榮景的潛藏風險(The hidden risks in Taiwan’s boom) 」報導之回應",
+          "本(14)日《經濟學人》報導引用其編製之大麥克指數指稱，央行長期壓低新臺幣匯率，導致臺灣經濟金融產生多項問題，如國人購買力受損、房價攀升、累積金融風險等。本行澄清說明如下：",
+          "一、影響匯率的因素眾多，匯率係由外匯市場供需決定，並非單一商品價格所能衡量；金融自由化以來，跨境資本移動係影響新臺幣匯率升值或貶值的重要因素。"
+        ],
+        "red_underline_quote": "跨境資本移動係影響新臺幣匯率升值或貶值",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an official financial report folder and metallic pen on a dark conference table, clean unbranded surface, moody studio lighting, no text, no letters",
+        "wikimedia_query": "bank"
+      },
+      {
+        "scene_id": "L53",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "從1992年破一萬美元、花近20年才到兩萬，到如今臺股挑戰五萬點、購買力緊追卡達10.38萬美元。指標衝越快，體感卻越落越遠，這套只算總量不算分配的制度，還要讓多數人繼續買單嗎？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "AI紅利臺灣人均GDP加速超車 主計總處估明年將破5萬美元",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺灣人均GDP自1992年突破1萬美元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic cinematic wide shot of a lone commuter standing at a dusk city crosswalk in East Asia with glowing office skyscrapers in the distance, cold documentary atmosphere, no text, no letters",
+        "wikimedia_query": "city"
+      }
+    ],
+    "thumbnail_style": "wide_taiwan_cityscape",
+    "thumbnail_color_polarity": "white_top"
+  },
+  "short_video": {
+    "title": "人均超車日韓，為何薪水卻買不起房？ #臺灣病 #經濟學人 #刺蝟不買單",
+    "top_hook_line1": "人均產值超車日韓",
+    "top_hook_line2": "薪水卻全被房價吃光",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "人均GDP",
+      "七成",
+      "均薪"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些天天拿人均GDP超車日韓說嘴的人，你回答我！今年經濟成長上看13.28%，明年人均要破五萬美元，怎麼超過七成受僱勞工連平均月薪都領不到？是大家不夠努力，還是這座島的經濟真的生病了？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "經濟學人直接點名這叫臺灣病！按大麥克指數算，臺幣被低估55%全球第一，結果你猜央行怎麼回？竟然拿iPhone售價反算，說臺幣高估17.1%！我只是把兩邊口徑排一起而已，怎麼越看越像在硬凹？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺幣對美金匯率被低估了55%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "來對一下主計總處算盤！2025年受僱人員報酬佔GDP跌到41.27%創最低，營業盈餘卻衝上38.19%新高！前十個月貿易順差1886億美元，臺幣卻貶破32.9元成最弱亞幣，這筆帳你怎麼算？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "AI紅利臺灣人均GDP加速超車 主計總處估明年將破5萬美元",
+        "document_paragraphs": [
+          "AI紅利推升臺灣經濟成長，也帶動人均GDP接連跨越新門檻。主計總處今（27）日公佈最新經濟預測，估今年經濟成長率達13.28%，明年在高基期下仍可成長6.51%；人均GDP則於今年突破4萬美元後，明年再跨越5萬美元關卡，寫下新的里程碑。",
+          "回顧歷史資料，臺灣人均GDP自1992年突破1萬美元大關後，2011年才登上2萬美元關卡，2021年飛越3萬美元後，主計總處預測2026年將突破4萬美元大關，直奔4.6萬美元。",
+          "由於AI需求超乎預期強勁，催動臺灣出口、投資雙引擎，主計總處最新預測顯示，2027年臺灣人均GDP將突破5萬美元大關，達5萬779美元。",
+          "主計總處綜合統計處處長蔡鈺泰直言，臺灣的人均GDP從1萬到2萬美元花費近20年，時間最長，而後慢慢縮短，但突破4萬美元後，接連再破5萬美元，「以過去時程來講，這次確實比較快一點」。"
+        ],
+        "red_underline_quote": "AI紅利推升臺灣經濟成長，也帶動人均GD",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航說穩定匯率是為了保護出口與就業的人，你回答我！前20%家庭所得已是後20%的6.17倍創14年新高，誰在跟你共享紅利？不要一被點破就拿出口當無敵星星，讓臺灣基層勞工當接盤俠！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "財經專家都點破了，為保出口壓低匯率等於向民眾課隱形稅！出口賺厚厚美金，你拿貶值臺幣扛物價跟高房價，連明年超額儲蓄都要飆破11.68兆創歷史新高，難怪留言區全炸鍋，誰還吞這套漂亮數字大內宣！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "我不站隊也不針對個人，我們只看公開資料！一家超級大公司賺翻天，員工薪資佔比卻跌到史上最低，還能吹成全員發大財嗎？在你天天沒苦硬吃的同時，一定有人拿你吃苦的成果去吃香喝辣，這批人又會是誰呢？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "我不站隊也不針對個人",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "我們只看公開資料",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "S07",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "答案就藏在定義遊戲裡！主計總處沒訂低薪標準，拿4萬1,397元中位數的三分之二、2萬7,598元畫線，剛好低於2萬9,500元最低工資！一邊是金融保險業上半年大漲27.5%、景氣連亮11個月紅燈，一邊靠換尺就把基層的貧窮感直接消音！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "主計總處本身雖無訂定低薪標準",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S08",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些說匯率沒刻意壓低、1989年以來都是動態穩定的人，你回答我！前30大出口商淨賣匯大增近5成，臺幣11月卻連三黑，明年儲蓄率更飆破53.85%！誰掌握定義權，誰就掌握割韭菜的權力，這塊遮羞布我今天就撕下來放到檯面上講！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "money"
+      }
+    ]
+  },
+  "long_description": "人均GDP超車日韓，薪水購買力卻原地踏步？壓低匯率衝高出口獲利，為何代價是低薪高房價？經濟學人點名的臺灣病誰買單？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「人均GDP超車日韓，台灣人薪水購買力卻原地踏步？從《經濟學人》點名「台灣病」看壓低匯率、低薪高房價的財富轉移真相！」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「護航」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片討論之社會住宅興辦進度（含新建、規劃中與包租代管）、租金補貼、房價所得比、匯率購買力及吉尼係數（Gini），分別引用內政部、中央銀行、主計總處、財政部及《經濟學人》、OECD、IMF 等公開資料；不同機構之抽樣母體、稅務資料範圍與推估模型各有差異，應依原始發布口徑理解。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] PChome Online新聞（2025-11-18）：評臺灣病 連賢明：產業景氣分化政府財經政策困難 accessed:20261215\n  https://news.pchome.com.tw/finance/cna/20251118/index-17634609715164418003.html\n• [S2] 工商時報（2026-12-06）：展望2027總經 臺灣人均GDP將登5萬美元 accessed:20261215\n  https://www.ctee.com.tw/news/20261207700262-439901\n• [S3] 三立新聞網（2026-11-27）：AI紅利臺灣人均GDP加速超車 主計總處估明年將破5萬美元 accessed:20261215\n  https://www.setn.com/news/1946016\n• [S4] 華視新聞網（2026-12-04）：GDP分配兩樣情 受僱人員報酬佔比探底、營業盈餘創高 accessed:20261215\n  https://news.cts.com.tw/cna/money/202612/202612043108496.html\n• [S5] 自由財經（2026-11-29）：出口狂飆、經常帳順差擴大 明年超額儲蓄估破11兆 創新高 accessed:20261215\n  https://ec.ltn.com.tw/article/paper/1780438\n• [S6] 自由財經（2026-12-07）：臺灣購買力超越美日韓！全球人均GDP榜單揭曉 accessed:20261215\n  https://ec.ltn.com.tw/article/breakingnews/5665240\n• [S7] 臺灣新聞雲（2026-12-05）：人均GDP破4.6萬美元超車日韓、臺幣卻成最弱亞幣！揭密臺灣「經濟亮眼、體感貧窮」的K型結構雙面鏡 accessed:20261215\n  https://886.news/archives/376734\n• [S8] Yahoo奇摩新聞（2026-10-14）：臺灣人均GDP明年恐再遭韓超車 突破6萬美元關卡時間曝光 accessed:20261215\n  https://tw.news.yahoo.com/%E5%8F%B0%E7%81%A3%E4%BA%BA%E5%9D%87gdp%E6%98%8E%E5%B9%B4%E6%81%90%E5%86%8D%E9%81%AD%E9%9F%93%E8%B6%85%E8%BB%8A-%E7%AA%81%E7%A0%B46%E8%90%AC%E7%BE%8E%E5%85%83%E9%97%9C%E5%8D%A1%E6%99%82%E9%96%93%E6%9B%9D%E5%85%89-094600826.html\n• [S9] 經濟日報（2026-09-14）：低於平均不等於低薪？主計總處：低薪族約126萬人 accessed:20261215\n  https://money.udn.com/money/story/10869/9754045\n• [S10] Newtalk新聞（2026-11-27）：創48年新高！主計總處估今年經濟成長率「破13%」、明年人均GDP破5萬美元 accessed:20261215\n  https://newtalk.tw/news/view/2026-11-27/1074129\n• [S11] Newtalk新聞（2026-08-14）：太猛了！主計總處上修臺灣GDP至11.05%創39年最高 明年人均逼5萬美元 accessed:20261215\n  https://newtalk.tw/news/view/2026-08-14/1053465\n• [S12] 中時新聞網（2026-08-14）：主計總處：今年經濟成長上修至11.05％ accessed:20261215\n  https://www.chinatimes.com/newspapers/20260815000175-260202\n• [S13] 中央銀行（2026-12-15）：中央銀行-中文版-最新訊息-新聞稿-對「《經濟學人》 (The Economist)：臺灣榮景的潛藏風險 (The hidden risks in Taiwan ... accessed:20261215\n  https://www.cbc.gov.tw/tw/cp-302-187366-4d210-1.html\n• [S14] businesstoday.com.tw（2026-12-15）：臺幣對美金匯率被低估55%？經濟學人稱有「臺灣病」，為何等於向民眾課「隱形稅」？央行急發5點宣告 - 今週刊 accessed:20261215\n  https://www.businesstoday.com.tw/article/category/183017/post/202511140022/\n• [S15] 中央社 CNA（2026-12-15）：經濟學人稱壓低匯率致「臺灣病」 央行8點致函反駁 | 產經 | 中央社 Cna accessed:20261215\n  https://www.cna.com.tw/news/afe/202512300274.aspx\n\n#臺灣病 #經濟學人 #人均GDP #低薪高房價 #壓低匯率 #刺蝟不買單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《人均GDP超車日韓，薪水購買力卻原地踏步？壓低匯率衝高出口獲利，為何代價是低薪高房價？經濟學人點名的臺灣病誰買單？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] PChome Online新聞（2025-11-18）：評臺灣病 連賢明：產業景氣分化政府財經政策困難 accessed:20261215\n  https://news.pchome.com.tw/finance/cna/20251118/index-17634609715164418003.html\n• [S2] 工商時報（2026-12-06）：展望2027總經 臺灣人均GDP將登5萬美元 accessed:20261215\n  https://www.ctee.com.tw/news/20261207700262-439901\n• [S3] 三立新聞網（2026-11-27）：AI紅利臺灣人均GDP加速超車 主計總處估明年將破5萬美元 accessed:20261215\n  https://www.setn.com/news/1946016\n• [S4] 華視新聞網（2026-12-04）：GDP分配兩樣情 受僱人員報酬佔比探底、營業盈餘創高 accessed:20261215\n  https://news.cts.com.tw/cna/money/202612/202612043108496.html\n• [S5] 自由財經（2026-11-29）：出口狂飆、經常帳順差擴大 明年超額儲蓄估破11兆 創新高 accessed:20261215\n  https://ec.ltn.com.tw/article/paper/1780438\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

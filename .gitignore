@@ -8,9 +8,13 @@ venv/
 .pytest_cache/
 .ruff_cache/
 
-# Local B850M CosyVoice3 runtime & weights (provisioned on B850M)
+# Local B850M CosyVoice3 / BreezyVoice / G2PW runtime & weights (provisioned on B850M)
 cosyvoice_repo/
 Fun-CosyVoice3-0.5B-2512/
+breezyvoice_repo/
+BreezyVoice-300M/
+G2PWModel/
+breezy_prompt_5050.wav
 
 # OS / Editor / Sync locks
 .DS_Store
@@ -47,4 +51,6 @@ runs/*/*/frames/
 runs/*/*/audio/
 runs/*/*/visuals/
 runs/*/*/output/*.mp4
+runs/*/breezy_ab_samples/
+runs/*/voice_ab_samples/
 logs/

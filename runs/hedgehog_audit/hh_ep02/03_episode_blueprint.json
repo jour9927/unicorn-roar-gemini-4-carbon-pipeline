@@ -1,0 +1,1162 @@
+{
+  "topic": "保護國產車60年，結果車價比國外貴一倍、自製率還要政府出手救？拆解台灣「關稅＋貨物稅＋營業稅」連扒三層皮的稅制真相！",
+  "pillar": "industry_policy",
+  "long_cjk_chars": 3766,
+  "short_cjk_chars": 633,
+  "long_video": {
+    "title": "保護國產車60年，竟要政府出手救自製率？17.5%關稅疊加貨物稅連扒三層皮，車價貴一倍到底在保護組裝廠還是割韭菜？",
+    "seo_tags": [
+      "國產車",
+      "汽車關稅",
+      "貨物稅",
+      "自製率",
+      "臺灣車價",
+      "刺蝟不買單"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？你先別急著生氣啊！一臺進口三百萬名車，課稅竟然高達兩百二十九萬元。但你先別只罵車價太貴，從一九五零年代保護汽車工業七十年，到頭來國產車為什麼反而快守不住一半市佔率了？",
+        "trigger_meme": true,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a sleek imported passenger car parked inside a dimly lit modern showroom, dramatic rim lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "automobile"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "你沒聽錯！攤開今年截至八月底的新車銷量，全臺累計二十七萬輛，進口車已經佔了百分之四十九點三，三月五月六月跟八月更是單月過半，臺灣一般小客車早轉向了，國產車五成防線全靠商用車硬撐。",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「小客車早已轉向」 進口車年銷量恐首超國產車",
+        "document_paragraphs": [
+          "臺灣車市銷售版圖今年恐改寫，全年 進口車 銷售佔比有機會超越 國產車 ，國產車也面臨全年五成保衛戰，進口車產品、價格與動力選擇愈來愈完整，國產車面臨的壓力愈來愈大，全年過半優勢告急。",
+          "累計至八月底，今年臺灣新車總市場累計銷售量為廿七萬輛，其中進口車累計約佔百分之四十九點三，國產車則佔百分之五十點七，差距都相當小。值得注意的是，今年的三月、五月、六月與八月，進口車比重都超過五成。",
+          "對於進口車是否會全面超越國產車， 和泰車 表示，九月至十二月仍有傳統車市促銷，旺季尚待發酵，以目前時間點無法預測全年進口車比例；中華車也說，今年國產與進口車市場結構預估約各佔五成，整體仍呈現接近均衡態勢，但年底部分進口品牌若大量交車，則全年進口車佔比可能略為提高，最終佔比仍須視第四季實際領牌表現而定。",
+          "事實上，臺灣人買小客車早已偏向進口車，國產車之所以還能在整體新車市場維持五成左右，主要是靠商用車撐住，但若今年全車市進口比例超越國產，那等同於是國產車全面敗退，進口與國產的差距徹底拉開。"
+        ],
+        "red_underline_quote": "其中進口車累計約佔百分之四十九點三",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "我只是把時間線排出來而已，怎麼越排越怪？號稱扶植汽車工業七十年，關稅還卡在百分之十七點五，結果二零二四年八月還得緊急推出自製率新規，規定二零二六年後才至少要三成五，這不是反手打臉嗎？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "保護七十年論述 vs 自製率與市佔現實",
+          "left_title": "官方保護牆主張",
+          "left_points": [
+            "1950年代起長期扶植汽車工業",
+            "維持17.5%小客車進口關稅防線"
+          ],
+          "right_title": "新規與市場實況",
+          "right_points": [
+            "2024年8月緊急上路國產自製率新規",
+            "2026年後才要求至少達到35%"
+          ],
+          "delta_badge": "國產僅剩 50.7%"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "你們還在拿八萬人飯碗和六百億稅損當擋箭牌的人，你回答我！立法院七月二十九日排審七項海關進口稅則草案，討論降到零或一成以下，財政與經濟部卻說尚不宜推動，難怪立委痛批演演演算法根本有問題！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌",
+        "document_paragraphs": [
+          "買房阿元認為，財政部與經濟部均主張「現階段尚不宜推動」整車關稅調降，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。示意圖，與新聞個案無關。（資料照，洪煜勛攝）",
+          "​臺灣進口小客車關稅維持17.5%，為何喊了多年仍降不下來？立法院財政委員會7月29日排審7項《海關進口稅則》修正草案，內容包括將整車關稅降至0%、2.5%，以及降至8%至10%並搭配汽車零元件降稅等版本，但當天僅完成詢答，並未進入表決。財政部與經濟部均主張「現階段尚不宜推動」，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。",
+          "房產YouTuber「買房阿元」在影片《保護國產車70年，為什麼還不能停？》中，則把問題拉回保護政策本身，追問「70年後我們換到什麼？」從1950年代扶植汽車工業，到今天進口車與國產車競爭日趨激烈，爭議核心已不再只是要不要讓進口車變便宜，而是臺灣是否仍有充分理由，繼續以17.5%的關稅維持現行產業結構。",
+          "嚴格來說，17.5%的小客車關稅並不是維持了70年。臺灣2002年加入世界貿易組織（WTO）後，依關稅減讓承諾，先將小客車關稅降至29%，再分10年逐步調降至17.5%，此後才維持至今。因此，「保護70年」指的是臺灣扶植汽車產業的整體政策脈絡，而非同一稅率原封不動存在70年。"
+        ],
+        "red_underline_quote": "財政部與經濟部均主張「現階段尚不宜推動」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "不要一出事就把八萬個飯碗推出來擋，拿保護國產當無敵星星，把買車的消費者當成提款機！扶植七十年如果還得靠高關稅撐腰，難道要大家繼續幫著養下一個七十年嗎？難怪整排留言區直接酸爆！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿豪愛開車-tw",
+            "time": "1天前",
+            "text": "300萬進口車要課229萬稅金，買一臺車等於順便幫國庫買快一臺，太狠了",
+            "likes": 482
+          },
+          {
+            "user": "@中壢修車阿伯",
+            "time": "2天前",
+            "text": "從1950年代扶植70年還在保護，人家小孩都變阿公了還沒斷奶喔",
+            "likes": 395
+          },
+          {
+            "user": "@林小美Mei",
+            "time": "2天前",
+            "text": "8/1急著推自製率新規說2026年後才至少35%，那前幾十年到底在國產什麼意思的",
+            "likes": 310
+          },
+          {
+            "user": "@大安區通勤族",
+            "time": "3天前",
+            "text": "每次喊降17.5%關稅就搬出600億稅損跟8萬人飯碗，怎麼不問消費者荷包損失多少",
+            "likes": 276
+          },
+          {
+            "user": "@高雄貨車司機",
+            "time": "3天前",
+            "text": "小客車都快被進口車超車了，靠我們商用車硬撐五成還敢說保護很成功笑死",
+            "likes": 218
+          },
+          {
+            "user": "@JasonWu-889",
+            "time": "4天前",
+            "text": "排審7項草案結果財經兩部一樣卡關，看來這600億演演算法比車子還難拆解",
+            "likes": 164
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "但問題真的只有百分之十七點五的關稅嗎？錯了！二零零二年入會分十年調降的關稅只是第一層，後面還疊著貨物稅條例等層層稅負，才會讓三百萬名車課稅兩百二十九萬，整套稅制究竟怎麼層層堆疊？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked customs tariff documents, a dark metal calculator, and folded banknotes on a shadowy wooden desk, moody documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "好吧認真來說，攤開財政部說明才看懂法規門檻卡在哪！當年依入會承諾先降到百分之二十九並分十年調降到十七點五。條文更點明只要自發調降關稅，依最惠國待遇不歧視原則將一體適用所有會員國無法獨厚單方。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "汽車關稅是否調降？財部最新回應",
+        "document_paragraphs": [
+          "有關汽車關稅部分，財政部則說，汽車關稅稅率是依我國2002年加入世界貿易組織 (WTO)的關稅減讓承諾訂定，入會第一年稅率調降至29%，並分10年逐年調降至17.5%，稅率維持迄今。依據WTO最惠國待遇原則（不歧視原則），對進口貨物自發性調降關稅稅率，該稅率將一體適用於所有WTO會員國。由於關稅稅率涉及產業發展問題，未來我國是否調降汽車關稅，財政部將與產業主管機關經濟部共同研議。"
+        ],
+        "red_underline_quote": "該稅率將一體適用於所有WTO會員國",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of printed customs tariff schedule documents on a wooden desk, warm studio lighting, clean surface, no text, no letters",
+        "wikimedia_query": "customs border"
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "那修法到底卡在哪裡？細看立法院草案其實除了降到零關稅，還有降至百分之二點五或百分之八至十搭配汽車零元件降稅！偏偏當天僅完成詢答未表決，部會搬出國庫稅收與產業鏈加上對外談判籌碼究竟想換誰讓步？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "立法院財政委員會《海關進口稅則》修正草案審查",
+        "document_paragraphs": [
+          "買房阿元認為，財政部與經濟部均主張「現階段尚不宜推動」整車關稅調降，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。示意圖，與新聞個案無關。（資料照，洪煜勛攝）",
+          "​臺灣進口小客車關稅維持17.5%，為何喊了多年仍降不下來？立法院財政委員會7月29日排審7項《海關進口稅則》修正草案，內容包括將整車關稅降至0%、2.5%，以及降至8%至10%並搭配汽車零元件降稅等版本，但當天僅完成詢答，並未進入表決。財政部與經濟部均主張「現階段尚不宜推動」，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。",
+          "房產YouTuber「買房阿元」在影片《保護國產車70年，為什麼還不能停？》中，則把問題拉回保護政策本身，追問「70年後我們換到什麼？」從1950年代扶植汽車工業，到今天進口車與國產車競爭日趨激烈，爭議核心已不再只是要不要讓進口車變便宜，而是臺灣是否仍有充分理由，繼續以17.5%的關稅維持現行產業結構。",
+          "嚴格來說，17.5%的小客車關稅並不是維持了70年。臺灣2002年加入世界貿易組織（WTO）後，依關稅減讓承諾，先將小客車關稅降至29%，再分10年逐步調降至17.5%，此後才維持至今。因此，「保護70年」指的是臺灣扶植汽車產業的整體政策脈絡，而非同一稅率原封不動存在70年。"
+        ],
+        "red_underline_quote": "當天僅完成詢答，並未進入表決",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a quiet legislative assembly chamber with empty seats and microphone desks, documentary lighting, no text, no letters",
+        "wikimedia_query": "parliament taiwan"
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "我們直接按計算機最清楚！就算拿三百萬乘以百分之十七點五關稅也才五十二點五萬，距離兩百二十九萬總稅額還足足差了一百七十六點五萬！剩下全靠關稅以外層層疊加，難怪政府估稅損六百億連演演演算法都被質疑。",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "進口300萬名車與229萬稅負拆解",
+        "document_paragraphs": [],
+        "red_underline_quote": "進口300萬名車要課稅229萬",
+        "kinetic_lines": [
+          {
+            "text": "300萬 × 17.5% 關稅 = 52.5萬",
+            "highlight": "52.5萬",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "229萬總稅額 - 52.5萬 = 176.5萬 (關稅外稅負)",
+            "highlight": "176.5萬",
+            "highlight_color": "red"
+          },
+          {
+            "text": "官方零關稅估損 = 600億 (演演算法遭質疑)",
+            "highlight": "600億",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a dark mechanical calculator and metal ruler on a slate table, dramatic side lighting, no text, no letters",
+        "wikimedia_query": "calculator finance"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "接著看剛一讀的貨物稅條例修正案，一點零升以下車款調降而三點零升以上卻調高稅率。大排氣量加稅補貼小車聽起來很合理對吧？但基礎關稅一毛不降只拿排氣量切一刀，究竟是真讓利還是換個名目繼續重課車主？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "《貨物稅條例》修正案一讀",
+        "document_paragraphs": [],
+        "red_underline_quote": "1.0升以下車款稅率調降、3.0升以上調高",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean metallic automotive engine block in a sunlit workshop, shallow depth of field, no logos, no text, no letters",
+        "wikimedia_query": "car engine"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "更耐人尋味的是國產車的官方定義！二零二四年七月底經濟部才公佈國產車組裝在地化供應鏈比重，八月上路要求二零二六年後自製率至少百分之三十五來堵中國車，難怪過去沒有這道門檻就能合規當國產賣給你。",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "經濟部「國產車組裝在地化供應鏈比重」新制",
+        "document_paragraphs": [
+          "「國產車自製率」8月上路！2026年後至少要35％"
+        ],
+        "red_underline_quote": "2026年後至少要35％",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary wide shot of an automotive assembly line with unpainted steel car frames and robotic arms, industrial lighting, no logos, no text, no letters",
+        "wikimedia_query": "automobile factory"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "但你反過來算啊！二零二六年後自製率門檻只要百分之三十五，不就代表高達百分之六十五都能靠進口件組裝？就像雞腿便當只放三成五雞腿照樣掛名賣全額高價一樣荒謬，難道誰掌握定義權就掌握割韭菜的權力嗎？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "國產車保護宣稱 vs 法規自製率門檻",
+        "document_paragraphs": [],
+        "red_underline_quote": "「國產車自製率」8月上路",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "保護政策宣稱 vs 法規定義實況",
+          "left_title": "官方口徑與保護理由",
+          "left_points": [
+            "1950年代起扶植汽車工業70年",
+            "國庫稅收、產業鏈與對外談判籌碼",
+            "顧及8萬人生計與600億稅損評估"
+          ],
+          "right_title": "條文門檻與實務拆解",
+          "right_points": [
+            "2024年8月才緊急設自製率新規",
+            "2026年後自製率門檻僅要求35%",
+            "剩餘65%零元件仍可依賴進口組裝"
+          ],
+          "delta_badge": "2026年門檻 35%"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic overhead shot of neatly arranged unassembled metallic automotive components on a clean factory inspection table, neutral lighting, no text, no letters",
+        "wikimedia_query": "car assembly"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更別說國際早就風雲變色！美國二零二五年四月三日起對進口汽車徵收百分之二十五關稅，對臺灣也課百分之二十。別人拿關稅打對外談判戰，我們卻靠高關稅疊萬萬稅關門墊高車價究竟保護了誰的荷包？",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "美國進口汽車25%關稅與對等關稅衝擊",
+        "document_paragraphs": [],
+        "red_underline_quote": "所有進口到美國汽車徵收25%的關稅",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic aerial documentary shot of rows of newly imported vehicles parked at a concrete maritime shipping port next to cranes, overcast daylight, no logos, no text, no letters",
+        "wikimedia_query": "cargo ship port"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "別被帳面五成市佔率給騙了！為什麼進口車價格被稅金層層墊高，國產陣營卻還是天天喊苦？問題全藏在供應鏈最深處的結構默契裡。一般小客車買氣早就全面轉向，那臺灣市場硬撐住國產帳面的究竟是誰？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a busy urban highway with sleek modern passenger sedans and delivery trucks passing by at dusk, shallow depth of field, clean unbranded vehicles, no text, no letters",
+        "wikimedia_query": "highway traffic"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "翻開最新車市資料直接破功！國產車之所以還能在整體市場勉強維持五成左右，其實主要是靠商用車硬撐住！連和泰車與中華車都坦言，全年比例還得看九至十二月傳統促銷與年底進口交車表現才能定案。",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「小客車早已轉向」 進口車年銷量恐首超國產車",
+        "document_paragraphs": [
+          "臺灣車市銷售版圖今年恐改寫，全年 進口車 銷售佔比有機會超越 國產車 ，國產車也面臨全年五成保衛戰，進口車產品、價格與動力選擇愈來愈完整，國產車面臨的壓力愈來愈大，全年過半優勢告急。",
+          "累計至八月底，今年臺灣新車總市場累計銷售量為廿七萬輛，其中進口車累計約佔百分之四十九點三，國產車則佔百分之五十點七，差距都相當小。值得注意的是，今年的三月、五月、六月與八月，進口車比重都超過五成。",
+          "對於進口車是否會全面超越國產車， 和泰車 表示，九月至十二月仍有傳統車市促銷，旺季尚待發酵，以目前時間點無法預測全年進口車比例；中華車也說，今年國產與進口車市場結構預估約各佔五成，整體仍呈現接近均衡態勢，但年底部分進口品牌若大量交車，則全年進口車佔比可能略為提高，最終佔比仍須視第四季實際領牌表現而定。",
+          "事實上，臺灣人買小客車早已偏向進口車，國產車之所以還能在整體新車市場維持五成左右，主要是靠商用車撐住，但若今年全車市進口比例超越國產，那等同於是國產車全面敗退，進口與國產的差距徹底拉開。"
+        ],
+        "red_underline_quote": "新車市場維持五成左右，主要是靠商用車撐住",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of commercial cargo vans lined up inside a logistics yard, clean unbranded surfaces, overcast daylight, no text, no letters",
+        "wikimedia_query": "commercial truck"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在替國產五成市佔率拍手叫好的人，你回答我！把商用車業績灌進總市場裡充當門面，就像拿卡車銷量包裝房車買氣一樣荒謬，消費者買單高價組裝車，卻換不到真正落地生根的零件供應鏈！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "國產車「五成市佔」表面口徑 vs 供應鏈真相",
+          "left_title": "表面市場口徑",
+          "left_points": [
+            "累計至八月底國產仍佔 50.7%",
+            "寄望九至十二月促銷穩住五成",
+            "宣稱撐起八萬人產業鏈生計"
+          ],
+          "right_title": "結構與供應鏈真相",
+          "right_points": [
+            "一般小客車買氣早已偏向進口車",
+            "全市場五成主要靠商用車撐住",
+            "二零二六年後自製率門檻僅 35%"
+          ],
+          "delta_badge": "65% 仍可仰賴進口件"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of automotive steel parts and assembly bolts on an industrial workbench, clean unbranded metal surfaces, no text, no letters",
+        "wikimedia_query": "auto assembly"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "我只是把供應鏈時間線排出來，怎麼越看越奇怪？一九五零年代就喊扶植汽車工業，結果二零二四年八月一日還要緊急祭出在地化比重來堵中國車！如果本土供應鏈真的夠強，幹嘛怕外來零件一夕衝擊？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "堵中國車經濟部國產自製率新規8月上路，這些車恐直接遭受衝擊？",
+        "document_paragraphs": [
+          "堵中國車經濟部國產自製率新規8月上路，這些車恐直接遭受衝擊？"
+        ],
+        "red_underline_quote": "堵中國車經濟部國產自製率新規8月上路",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of robotic welding arms inside a car assembly factory floor, sparks flying in dramatic industrial lighting, clean unbranded machinery, no text, no letters",
+        "wikimedia_query": "car factory"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "再往上游拆解造車成本結構更殘酷！傳統燃油車必須配齊導油管、油泵、排氣系統、冷卻與變速箱離合器；電動機卻完全省下這些輔助零件，靠電池規模經濟把成本壓低，整車售價已能與燃油車持平甚至更低。",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up comparing a complex internal combustion engine block beside a sleek minimalist electric motor housing in a bright studio, clean unbranded parts, no text, no letters",
+        "wikimedia_query": "car engine"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "看這組工業效率對比有多驚人！汽油車轉換效率僅百分之十四到三十三，柴油車二十八到四十二，電動車卻高達八成六以上！二零二三年電動車已佔全球銷量近五分之一，海外靠規模降本，我們卻死守關稅牆。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "汽油車轉換效率 14%~33% vs 柴油車 28%~42%",
+            "highlight": "14%~33%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "電動車轉換效率 86%+（2023全球銷量近五分之一）",
+            "highlight": "86%+",
+            "highlight_color": "green"
+          },
+          {
+            "text": "臺灣小客車關稅 17.5%（WTO入會29%→10年調降）",
+            "highlight": "17.5%",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an electric vehicle lithium-ion battery pack module on a clean laboratory table, no text, no letters",
+        "wikimedia_query": "electric car battery"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "更諷刺的是政府說降到零關稅會損失六百億，連立委都直接痛批這個演演演算法根本有問題！追根究底，關稅這個詞在歷史語源裡本來就是設定價格的意思。當誰掌握稅則定義權，誰就能幫高車價找盡各種藉口！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "臺灣進口車零關稅仍卡關？政府估損失 600 億！立委：演演算法根本有問題",
+        "document_paragraphs": [
+          "臺灣進口車零關稅仍卡關？政府估損失 600 億！立委：演算法根本有問題"
+        ],
+        "red_underline_quote": "零關稅仍卡關？政府估損失 600 億",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked customs tariff ledgers, a calculator, and brass balance weights on a dark wooden desk, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我不敢斷言這是刻意抬價，不知道是組裝規模太小真的壓不低成本，還是高關稅替定價撐起了一把保護傘，這得交給主管機關查核！但讓消費者長期替保護傘買單，這套業界默契究竟還藏了多少筆稅算暗帳？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of shipping containers stacked at an international seaport terminal beside rows of newly imported vehicles waiting for customs clearance at sunset, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "shipping port"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "這把高額保護傘撐了幾十年，官方竟還說關稅是對外談判籌碼？二零零二年入會時，臺灣早就把關稅從二成九分十年降到百分之十七點五，凍結至今卻拿世貿不歧視原則當擋箭牌，誰準你們把臺灣消費者當談判人質？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "汽車關稅是否調降？財部最新回應",
+        "document_paragraphs": [],
+        "red_underline_quote": "該稅率將一體適用於所有WTO會員國",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of imported vehicles lined up at an ocean cargo terminal dock at dawn, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "cargo ship port"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "攤開世貿最惠國待遇原則，自發降稅會一體適用所有會員國。立院財委會七月二十九日排審七項海關進口稅則草案，從零關稅到百分之十版本都有，最後竟僅詢答未表決，放任進口三百萬名車繼續課稅兩百二十九萬！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "立法院財政委員會《海關進口稅則》修正草案排審紀錄",
+        "document_paragraphs": [
+          "買房阿元認為，財政部與經濟部均主張「現階段尚不宜推動」整車關稅調降，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。示意圖，與新聞個案無關。（資料照，洪煜勛攝）",
+          "​臺灣進口小客車關稅維持17.5%，為何喊了多年仍降不下來？立法院財政委員會7月29日排審7項《海關進口稅則》修正草案，內容包括將整車關稅降至0%、2.5%，以及降至8%至10%並搭配汽車零元件降稅等版本，但當天僅完成詢答，並未進入表決。財政部與經濟部均主張「現階段尚不宜推動」，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。",
+          "房產YouTuber「買房阿元」在影片《保護國產車70年，為什麼還不能停？》中，則把問題拉回保護政策本身，追問「70年後我們換到什麼？」從1950年代扶植汽車工業，到今天進口車與國產車競爭日趨激烈，爭議核心已不再只是要不要讓進口車變便宜，而是臺灣是否仍有充分理由，繼續以17.5%的關稅維持現行產業結構。",
+          "嚴格來說，17.5%的小客車關稅並不是維持了70年。臺灣2002年加入世界貿易組織（WTO）後，依關稅減讓承諾，先將小客車關稅降至29%，再分10年逐步調降至17.5%，此後才維持至今。因此，「保護70年」指的是臺灣扶植汽車產業的整體政策脈絡，而非同一稅率原封不動存在70年。"
+        ],
+        "red_underline_quote": "僅完成詢答，並未進入表決",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot inside an empty legislative committee chamber with leather desks and microphones, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "parliament building"
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "再看國際怎麼打關稅實戰。美國二零二五年四月三日對進口汽車課百分之二十五，卻無限期豁免美墨加協定商品；加拿大與歐盟立刻宣佈反關稅。反觀臺灣被美國徵收兩成關稅，對自家消費者卻還緊抱萬萬稅不放！",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "美國2025年對等關稅與美墨加協定豁免規範",
+        "document_paragraphs": [],
+        "red_underline_quote": "所有進口到美國汽車徵收25%的關稅",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "美歐區域談判機制 vs 臺灣現行關稅結構",
+          "left_title": "美國與貿易夥伴實戰機制",
+          "left_points": [
+            "2025年4月3日對進口車課25%關稅",
+            "符合USMCA美墨加協定商品無限期豁免",
+            "加拿大、歐盟與中國隨即啟動反關稅"
+          ],
+          "right_title": "臺灣對內對外稅制處境",
+          "right_points": [
+            "被美國課徵20%關稅衝擊",
+            "維持17.5%關稅疊加貨物與營業稅",
+            "進口300萬名車課稅高達229萬"
+          ],
+          "delta_badge": "區域互免 vs 層層課稅"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of stacked international shipping containers at a busy freight customs yard, clean unbranded metal surfaces, no text, no letters",
+        "wikimedia_query": "customs port containers"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我不站隊也不針對個人，只看經濟部長龔明鑫喊降稅不容易，官方動輒拿六百零一億稅損與八萬人生計當擋箭牌，連王世堅都轟胡說八道、財政部淪為小弟。你們回答我！每次要動關稅就把基層推出來當無敵星星嗎？",
+        "trigger_meme": true,
+        "citation_id": "S5",
+        "document_heading": "臺灣進口車零關稅仍卡關？政府估損失 600 億！立委：演演算法根本有問題",
+        "document_paragraphs": [],
+        "red_underline_quote": "政府估損失 600 億！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a sleek modern car showroom floor with overhead spotlights reflecting on polished floors, clean unbranded vehicle silhouette, no text, no letters",
+        "wikimedia_query": "car dealership"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "那別國怎麼扶植車業？挪威、芬蘭等歐洲國家以及美國、中國大陸，直接給現金補貼、低息貸款與無償土地建廠，同步蓋充電樁與加氫站並立法淘汰化石燃料車，才拼出規模讓部分電動車售價與燃油車持平甚至更低！",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "國際新能源車政策支援與規模經濟背景",
+        "document_paragraphs": [],
+        "red_underline_quote": "包括現金補貼、低息貸款、無償土地建廠",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of public electric vehicle fast-charging stations along an urban street at dusk, clean unbranded charger housings, no text, no letters",
+        "wikimedia_query": "electric vehicle charging"
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "反觀臺灣車市時間線更打臉！累計至八月底新車總銷量二十七萬輛，進口車已經佔到百分之四十九點三，三月、五月、六月跟八月更是全部突破五成！關稅與萬萬稅根本沒擋住買氣，只苦了硬著頭皮買單的臺灣車主！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「小客車早已轉向」 進口車年銷量恐首超國產車",
+        "document_paragraphs": [
+          "臺灣車市銷售版圖今年恐改寫，全年 進口車 銷售佔比有機會超越 國產車 ，國產車也面臨全年五成保衛戰，進口車產品、價格與動力選擇愈來愈完整，國產車面臨的壓力愈來愈大，全年過半優勢告急。",
+          "累計至八月底，今年臺灣新車總市場累計銷售量為廿七萬輛，其中進口車累計約佔百分之四十九點三，國產車則佔百分之五十點七，差距都相當小。值得注意的是，今年的三月、五月、六月與八月，進口車比重都超過五成。",
+          "對於進口車是否會全面超越國產車， 和泰車 表示，九月至十二月仍有傳統車市促銷，旺季尚待發酵，以目前時間點無法預測全年進口車比例；中華車也說，今年國產與進口車市場結構預估約各佔五成，整體仍呈現接近均衡態勢，但年底部分進口品牌若大量交車，則全年進口車佔比可能略為提高，最終佔比仍須視第四季實際領牌表現而定。",
+          "事實上，臺灣人買小客車早已偏向進口車，國產車之所以還能在整體新車市場維持五成左右，主要是靠商用車撐住，但若今年全車市進口比例超越國產，那等同於是國產車全面敗退，進口與國產的差距徹底拉開。"
+        ],
+        "red_underline_quote": "今年臺灣新車總市場累計銷售量為廿七萬輛",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of rows of new passenger sedans parked inside a bright indoor automotive exhibition hall, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "car showroom"
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "連聯邦準備制度與經合組織都因關稅戰下調成長預測，美國海關也在四月發生豁免系統故障，全球早看清保護主義的代價。臺灣網友留言早炸鍋，保護七十年卻換來萬萬稅與組裝車，這筆保護費我們還要乖乖繳幾年？",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "川普第二任期關稅衝擊與國際經濟機構預測",
+        "document_paragraphs": [],
+        "red_underline_quote": "聯邦準備制度和經濟合作暨發展組織",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@林阿豪-k3m",
+            "time": "1天前",
+            "text": "別人簽協定都在談互免，我們簽完WTO十幾年過去還在17.5%，每次問降稅就搬出八萬人當擋箭牌，真的把車主當盤子。",
+            "likes": 842
+          },
+          {
+            "user": "@老車修到變廠長",
+            "time": "1天前",
+            "text": "三百萬的車要課兩百二十九萬的稅，這不是保護國產車，是保護國庫跟車價天花板吧？",
+            "likes": 619
+          },
+          {
+            "user": "@臺北通勤不買車",
+            "time": "18小時前",
+            "text": "難怪七月二十九日財委會排審七個版本也是隻詢答不表決，演戲給誰看大家都懂。",
+            "likes": 475
+          },
+          {
+            "user": "@算術沒及格過",
+            "time": "12小時前",
+            "text": "一直喊零關稅會少六百零一億稅收，啊車價降下來買氣跟換車潮增加的營業稅牌照稅怎麼不算進去？",
+            "likes": 538
+          },
+          {
+            "user": "@關稅繳到吐血",
+            "time": "9小時前",
+            "text": "進口車都快賣贏國產車了，三月五月六月八月全部過半，臺灣人寧願多繳稅也要買進口車，還看不出問題在哪嗎？",
+            "likes": 391
+          },
+          {
+            "user": "@路邊看戲的工程師",
+            "time": "5小時前",
+            "text": "人家歐洲美國補貼建廠、蓋充電樁拚規模經濟，臺灣保護七十年還在煩惱自製率有沒有35%，越保護越回去。",
+            "likes": 284
+          }
+        ],
+        "image_prompt": "Photorealistic editorial shot of dense evening highway traffic tail lights stretching across an urban overpass in Taiwan, clean unbranded vehicles, no text, no letters",
+        "wikimedia_query": "highway traffic"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "再看全球關稅戰的真實帳單：美國第一屆課約三千八百億美元，第二屆至二零二五年四月預計破一點四兆美元；鋼鋁課二成五、汽車零部件也預計同步課徵，連被引用的經濟學家都直言公式不合邏輯。",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "川普第二任期關稅總額與經濟學家公式爭議",
+        "document_paragraphs": [],
+        "red_underline_quote": "其政府的公式和目標是簡單化和不合邏輯的",
+        "kinetic_lines": [
+          {
+            "text": "第1屆關稅 ≈ 3,800億美元 → 第2屆預估 > 1.4兆美元",
+            "highlight": "1.4兆美元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "全球鋼鋁 25% + 進口汽車與零部件 25%",
+            "highlight": "25%",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of steel coils and automotive metal parts stacked in an industrial warehouse under dramatic lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "steel factory"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "國外德系與韓系車廠正加速轉型電動車，迎戰特斯拉與比亞迪等新勢力；反觀臺灣，進口車產品、價格與動力選擇愈來愈完整，若年底大量交車讓第四季領牌超車，國產車全面敗退後誰還要替這套高稅買單？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「小客車早已轉向」 進口車年銷量恐首超國產車",
+        "document_paragraphs": [],
+        "red_underline_quote": "最終佔比仍須視第四季實際領牌表現而定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of an automated modern automobile assembly line with robotic arms welding unbranded car frames, no text, no letters",
+        "wikimedia_query": "car factory"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "護航仔總愛說，大家都知道這只是折衷，管太嚴八萬人生計怎麼辦？你回答我！豬肉能為了好賣標成牛肉嗎？河馬難道是馬嗎？從一九五零年代扶植臺灣汽車工業至今整整七十年，別再拿基層當無敵星星，這究竟換到什麼成果？",
+        "trigger_meme": true,
+        "citation_id": "S3",
+        "document_heading": "進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌",
+        "document_paragraphs": [],
+        "red_underline_quote": "從1950年代扶植汽車工業",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a car assembly factory floor with robotic arms and unfinished metal car frames under industrial lighting, no text, no letters, no brand logos",
+        "wikimedia_query": "automobile factory"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "把時間線排出來，怎麼越排越怪？二零二四年八月經濟部急推國產車在地化供應鏈比重與自製率新制堵中國車，規定二零二六年後才須達三成五。我不站隊也不針對特定車廠，不知是零件受限還是組裝省事，得交由主管機關認定！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "「國產車自製率」8月上路！2026年後至少要35％",
+        "document_paragraphs": [
+          "「國產車自製率」8月上路！2026年後至少要35％"
+        ],
+        "red_underline_quote": "8月上路！2026年後至少要35％",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of mechanical engine parts and automotive chassis components lined up on a clean metallic inspection table inside a manufacturing plant, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "這就是制度養出的劣幣驅逐良幣！進口三百萬名車得課稅兩百二十九萬，十七點五趴關稅再疊加兩成五到三成貨物稅與營業稅；若低比例組裝就能躲進這道保護高牆，那些老實砸錢拚在地化研發的良心車廠，豈不成了大冤種？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "「進口300萬名車要課稅229萬」 綠委揭臺灣萬萬稅 除了關稅還有這些稅",
+        "document_paragraphs": [],
+        "red_underline_quote": "進口300萬名車要課稅229萬",
+        "kinetic_lines": [
+          {
+            "text": "進口 300 萬名車 → 累計課稅 229 萬",
+            "highlight": "課稅 229 萬",
+            "highlight_color": "red"
+          },
+          {
+            "text": "關稅 17.5% + 貨物稅 25%~30% + 營業稅",
+            "highlight": "25%~30%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "2026年後國產自製率門檻：35%",
+            "highlight": "35%",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of shipping containers and luxury vehicles parked at an international customs seaport terminal at dusk, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "cargo port"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "看市場反手一巴掌有多響！今年國產車佔比雖勉強維持百分之五十點七，但買小客車早已偏向進口，全靠商用車撐住。和泰車與中華車都說須看第四季領牌表現，十月貨物稅條例一讀卻僅微調一點零與三點零升排氣量級距稅率！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "「小客車早已轉向」 進口車年銷量恐首超國產車",
+        "document_paragraphs": [
+          "臺灣車市銷售版圖今年恐改寫，全年 進口車 銷售佔比有機會超越 國產車 ，國產車也面臨全年五成保衛戰，進口車產品、價格與動力選擇愈來愈完整，國產車面臨的壓力愈來愈大，全年過半優勢告急。",
+          "累計至八月底，今年臺灣新車總市場累計銷售量為廿七萬輛，其中進口車累計約佔百分之四十九點三，國產車則佔百分之五十點七，差距都相當小。值得注意的是，今年的三月、五月、六月與八月，進口車比重都超過五成。",
+          "對於進口車是否會全面超越國產車， 和泰車 表示，九月至十二月仍有傳統車市促銷，旺季尚待發酵，以目前時間點無法預測全年進口車比例；中華車也說，今年國產與進口車市場結構預估約各佔五成，整體仍呈現接近均衡態勢，但年底部分進口品牌若大量交車，則全年進口車佔比可能略為提高，最終佔比仍須視第四季實際領牌表現而定。",
+          "事實上，臺灣人買小客車早已偏向進口車，國產車之所以還能在整體新車市場維持五成左右，主要是靠商用車撐住，但若今年全車市進口比例超越國產，那等同於是國產車全面敗退，進口與國產的差距徹底拉開。"
+        ],
+        "red_underline_quote": "維持五成左右，主要是靠商用車撐住",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of modern passenger cars and commercial vans moving along an elevated urban highway in overcast daylight, clean unbranded vehicles, no text, no letters",
+        "wikimedia_query": "highway traffic"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "難怪網路留言區直接炸鍋！大家不是反對扶植本土，而是受夠官方拿照顧八萬人生計當無敵星星，讓低門檻組裝擠掉老實研發，最後卻要臺灣車主替這套層層疊加的萬萬稅買單，活生生被當成七十年的永久提款機跟接盤俠！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "經濟部公佈「國產車組裝在地化供應鏈比重」新制，8/1上路",
+        "document_paragraphs": [],
+        "red_underline_quote": "國產車組裝在地化供應鏈比重",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a person holding a glowing smartphone displaying blurred online comment threads inside a dim office, no readable text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "誰掌握國產的定義權，誰就握有收割定價的權力！國際車廠靠規模經濟壓低電池與部件成本，部分電動車售價早已與燃油車持平甚至更低；我們只看公開資料本身，當關稅保護傘只養出依賴症，這筆保護帳還打算繼續混過去嗎？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "電動汽車（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "部分整車售價已可與燃油車持平",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a sleek modern electric vehicle charging at a clean glass-and-concrete charging station at twilight, unbranded car body, no text, no letters",
+        "wikimedia_query": "electric vehicle"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "護航派常恐嚇降稅會毀掉產業鏈，但排審草案早就有整車降至百分之二點五，或降到八至十趴並搭配汽車零元件降稅！減零件稅明明能幫老實廠牌降成本，不知是誰怕沒保護牆，這得讓國會公開交代！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌",
+        "document_paragraphs": [],
+        "red_underline_quote": "降至8%至10%並搭配汽車零元件降稅",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "漸進降稅版本 vs 國會卡關現況",
+          "left_title": "立院折衷修法版本",
+          "left_points": [
+            "整車關稅降至2.5%或8%~10%",
+            "同步搭配汽車零元件降稅降成本"
+          ],
+          "right_title": "7月29日審議結果",
+          "right_points": [
+            "財政與經濟部主張現階段不宜",
+            "7項修正草案僅詢答未進入表決"
+          ],
+          "delta_badge": "改革卡關"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of precision steel automotive components and gears arranged neatly on a dark workshop bench under crisp studio lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "automotive parts"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "別再扯車價本來就貴了！亨利福特當年都懂靠大量生產平價汽車普及市場，現代電動機更省去導油管、油泵與排氣系統，電費成本也遠低於石油工業轉嫁成本；抱死重商主義關稅牆，不就是懲罰創新嗎？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "電動汽車（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "不需要導油管、油泵和排氣系統等輔助系統",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean copper-wound electric vehicle motor stator resting on a modern laboratory workbench, shallow depth of field, no text, no letters, no logos",
+        "wikimedia_query": "electric motor"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "罵完制度，明天走進展示間該怎麼自保？別再只聽業務喊國產優惠或年底促銷，第一步先學會看懂你買的車，到底把多少錢交給了關稅、貨物稅，又有多少零件真正出自臺灣組裝線！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "「進口300萬名車要課稅229萬」 綠委揭臺灣萬萬稅 除了關稅還有這些稅",
+        "document_paragraphs": [],
+        "red_underline_quote": "「進口300萬名車要課稅229萬」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up inside a modern car showroom, consumer inspecting vehicle specification sheet beside a sleek sedan, clean unbranded surfaces, dramatic natural lighting, no text, no letters",
+        "wikimedia_query": "car"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "買車前先把三項公開指標攤開比對：第一看排氣量，貨物稅條例修正案一讀已區分一點零升以下調降、三點零升以上調高；第二查經濟部在地化供應鏈比重，分清楚誰是真研發還是低門檻組裝。",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "小排氣量車受惠、《貨物稅條例》修正案一讀，1.0升以下車款稅率調降、3.0升以上調高",
+        "document_paragraphs": [],
+        "red_underline_quote": "1.0升以下車款稅率調降、3.0升以上調高",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "展間行銷話術 vs 買車自保查核指標",
+          "left_title": "表面話術與迷思",
+          "left_points": [
+            "只看年底促銷折價或國產口號",
+            "誤把低門檻組裝當成全本土研發"
+          ],
+          "right_title": "公開條例與自保核對",
+          "right_points": [
+            "對照貨物稅條例一讀1.0升以下調降、3.0升以上調高",
+            "查核經濟部國產車組裝在地化供應鏈比重達35%門檻"
+          ],
+          "delta_badge": "稅負與自製率雙查核"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of an automotive assembly factory floor with robotic arms and car chassis frames, clean industrial lighting, no logos, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "第三別被車價單騙了，算清楚動力轉換效率！汽油車僅百分之十四到三十三，柴油車百分之二十八到四十二，電動車卻高達八成六以上；高稅負疊加高油耗，才是養車最隱形的雙重剝皮！",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "電動車與傳統內燃機汽車引擎能量轉換效率資料",
+        "document_paragraphs": [],
+        "red_underline_quote": "汽油車輛的能量轉換效率在14~33%",
+        "kinetic_lines": [
+          {
+            "text": "汽油車轉換效率 14%~33% vs 柴油車 28%~42%",
+            "highlight": "14%~33%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "電動車轉換效率 > 86%",
+            "highlight": "> 86%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "17.5% 關稅 + 1.0L↓ / 3.0L↑ 貨物稅調整",
+            "highlight": "17.5% 關稅",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist studio close-up of a precision metallic car engine piston beside a clean lithium battery module on a dark slate surface, moody editorial lighting, no text, no letters",
+        "wikimedia_query": "highway"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "想知道法案何時過？別等車商施捨，直接盯緊立法院財政委員會審議紀錄！七月二十九日排審七項海關進口稅則草案，當天竟只詢答未表決；拿世貿最惠國待遇當擋箭牌，卻連表決都不敢！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "立法院財政委員會7月29日排審7項《海關進口稅則》修正草案",
+        "document_paragraphs": [
+          "買房阿元認為，財政部與經濟部均主張「現階段尚不宜推動」整車關稅調降，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。示意圖，與新聞個案無關。（資料照，洪煜勛攝）",
+          "​臺灣進口小客車關稅維持17.5%，為何喊了多年仍降不下來？立法院財政委員會7月29日排審7項《海關進口稅則》修正草案，內容包括將整車關稅降至0%、2.5%，以及降至8%至10%並搭配汽車零元件降稅等版本，但當天僅完成詢答，並未進入表決。財政部與經濟部均主張「現階段尚不宜推動」，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。",
+          "房產YouTuber「買房阿元」在影片《保護國產車70年，為什麼還不能停？》中，則把問題拉回保護政策本身，追問「70年後我們換到什麼？」從1950年代扶植汽車工業，到今天進口車與國產車競爭日趨激烈，爭議核心已不再只是要不要讓進口車變便宜，而是臺灣是否仍有充分理由，繼續以17.5%的關稅維持現行產業結構。",
+          "嚴格來說，17.5%的小客車關稅並不是維持了70年。臺灣2002年加入世界貿易組織（WTO）後，依關稅減讓承諾，先將小客車關稅降至29%，再分10年逐步調降至17.5%，此後才維持至今。因此，「保護70年」指的是臺灣扶植汽車產業的整體政策脈絡，而非同一稅率原封不動存在70年。"
+        ],
+        "red_underline_quote": "但當天僅完成詢答，並未進入表決",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of formal legislative chamber desks and bound statutory folders in warm ambient lighting, shallow depth of field, no readable text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更該追查的，是政府估計零關稅損失六百億的演演演算法！連立委都質疑算式有問題，我只看公開資料本身：當美方對臺課兩成、對汽車課二成五，繼續把高關稅捏在手裡，究竟是談判籌碼還是自縛手腳？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "臺灣進口車零關稅仍卡關？政府估損失 600 億！立委：演演算法根本有問題",
+        "document_paragraphs": [],
+        "red_underline_quote": "政府估損失 600 億！立委：演演算法根本有問題",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary aerial view of a commercial shipping port terminal packed with rows of newly imported vehicles waiting near cargo cranes at dusk, moody overcast sky, no logos, no text",
+        "wikimedia_query": "port"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "關稅的語源，本意就是替商品設定價格。當二零零二年承諾分十年降到一成七五後便原地踏步，面對七十年後換到什麼的追問，如果高牆只護住價格而非競爭力，下一代還要繼續買單嗎？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "關稅制度詞源考：從設定價格到現代貿易保護政策",
+        "document_paragraphs": [],
+        "red_underline_quote": "源自義大利語「tariffa」，意為「收取價格」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic cinematic wide shot of an empty multi-lane urban highway at twilight with glowing red tail lights stretching into the distance, cool blue tones, contemplative atmosphere, no text, no letters",
+        "wikimedia_query": "money"
+      }
+    ],
+    "thumbnail_line1": "保護國產車60年 車價貴一倍",
+    "thumbnail_line2": "關稅加貨物稅 連扒你三層皮?",
+    "thumbnail_image_prompt": "Real automotive showroom photo, lower-half close-up of gleaming white compact SUV and silver sedan front hood and LED headlights parked on polished floor, upper-half soft out-of-focus bright dealership ceiling lights bokeh, natural commercial lighting, Sony A7C 35mm f/2.8"
+  },
+  "short_video": {
+    "title": "保護國產車60年車價卻貴一倍，連扒三層皮到底在保護誰？ #國產車 #汽車關稅 #刺蝟不買單",
+    "top_hook_line1": "臺灣車價貴一倍？",
+    "top_hook_line2": "原來連扒了三層皮！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "70年",
+      "遮羞布"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些護航說關稅不能降、要保護本土產業的人，你回答我！從1950年代保護到現在70年了，臺灣人買臺車還要吞關稅加貨物稅，結果到底保護出什麼？消費者沒苦硬吃70年，換來的是這種成績單嗎？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我只是把公開數字排出來而已，怎麼越看越離譜？2002年加入世界貿易組織，關稅從29%分十年降到17.5%就凍結至今；進口300萬的車竟然課稅229萬，你們告訴我這是正常課稅還是在剝皮？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "進口300萬名車要課稅229萬",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的是時間線排出來直接打臉！7月29日立法院才剛排審降稅草案，財政部跟經濟部馬上喊不宜推動；不要一出事就拿600億稅損跟8萬人飯碗當擋箭牌，連立委都直接質疑這套演演演算法根本有問題！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌",
+        "document_paragraphs": [
+          "買房阿元認為，財政部與經濟部均主張「現階段尚不宜推動」整車關稅調降，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。示意圖，與新聞個案無關。（資料照，洪煜勛攝）",
+          "​臺灣進口小客車關稅維持17.5%，為何喊了多年仍降不下來？立法院財政委員會7月29日排審7項《海關進口稅則》修正草案，內容包括將整車關稅降至0%、2.5%，以及降至8%至10%並搭配汽車零元件降稅等版本，但當天僅完成詢答，並未進入表決。財政部與經濟部均主張「現階段尚不宜推動」，背後牽涉的不只是車價，而是國庫稅收、汽車產業鏈及對外談判籌碼三大問題。",
+          "房產YouTuber「買房阿元」在影片《保護國產車70年，為什麼還不能停？》中，則把問題拉回保護政策本身，追問「70年後我們換到什麼？」從1950年代扶植汽車工業，到今天進口車與國產車競爭日趨激烈，爭議核心已不再只是要不要讓進口車變便宜，而是臺灣是否仍有充分理由，繼續以17.5%的關稅維持現行產業結構。",
+          "嚴格來說，17.5%的小客車關稅並不是維持了70年。臺灣2002年加入世界貿易組織（WTO）後，依關稅減讓承諾，先將小客車關稅降至29%，再分10年逐步調降至17.5%，此後才維持至今。因此，「保護70年」指的是臺灣扶植汽車產業的整體政策脈絡，而非同一稅率原封不動存在70年。"
+        ],
+        "red_underline_quote": "買房阿元認為，財政部與經濟部均主張「現階",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "嘴上整天喊扶植國產，我問你們，你們自己信嗎？2024年8月經濟部還要推自製率新制，要求2026年後至少35％；結果今年截至8月底賣27萬輛，進口車佔49.3％，國產竟主要靠商用車撐住！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "難怪網友全炸鍋！哪家補習班學生補了70年還考不及格，老師不檢討教法，反而叫全班繳三層學費陪跑？現在連貨物稅一讀修法都只敢降1.0升以下，3.0升以上照樣調高，你說這不是把你當盤子敲嗎！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "別再拿保護產業當擋箭牌！自製率35％還要政府救，誰掌握定義權誰就掌握割韭菜的權力；你沒苦硬吃的時候，一定有人拿你吃苦的成果吃香喝辣，這又會是誰呢？我就喜歡把這遮羞布撕下來放檯面上講！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "自製率35％還要政府救",
+            "highlight": "35",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "S07",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們還敢吹國產車很有競爭力？把今年三月、五月、六月跟八月攤開來看，進口車佔比全數衝破五成，國產車只勉強維持百分之五十點七，小客車早就轉向進口車，連和泰車與中華車都要緊盯第四季領牌，你告訴我這不是全面敗退是什麼？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺灣人買小客車早已偏向進口車",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S08",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更別提7月29日排審7項海關進口稅則草案，僅完成詢答根本沒進入表決！一邊搬出WTO最惠國待遇當對外談判籌碼，一邊為了堵中國車才急推在地化新規，你們拿全臺灣車主當無敵星星跟接盤俠，究竟是誰在背後穩賺這筆帳？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "office"
+      }
+    ]
+  },
+  "long_description": "保護國產車60年，竟要政府出手救自製率？17.5%關稅疊加貨物稅連扒三層皮，車價貴一倍到底在保護組裝廠還是割韭菜？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「保護國產車60年，結果車價比國外貴一倍、自製率還要政府出手救？拆解台灣「關稅＋貨物稅＋營業稅」連扒三層皮的稅制真相！」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「護航」、「割韭菜」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片引用之關稅稅率、進口到岸價、產地收購價、政策預算及審計檢討報告，均取自農業部、經濟部、財政部、審計部及公開產業年報。本片旨在從公共利益角度檢視產業保護政策、資源配置效率與末端消費價格結構，不針對任何個別基層農漁酪農戶。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] PChome Online新聞（2026-03-31）：汽車關稅是否調降？財部最新回應 accessed:20261203\n  https://news.pchome.com.tw/finance/nownews/20260331/index-77495468693367207003.html\n• [S2] 聯合新聞網（2026-09-25）：「小客車早已轉向」 進口車年銷量恐首超國產車 accessed:20261203\n  https://udn.com/news/story/7241/9778070\n• [S3] Yahoo奇摩新聞（2026-09-01）：進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌 accessed:20261203\n  https://tw.news.yahoo.com/%E9%80%B2%E5%8F%A3%E8%BB%8A%E9%97%9C%E7%A8%85%E7%82%BA%E4%BD%95%E4%B8%8D%E9%99%8D-600%E5%84%84%E7%A8%85%E6%90%8D-8%E8%90%AC%E4%BA%BA%E9%A3%AF%E7%A2%97%E4%B9%8B%E5%A4%96-%E5%8F%B0%E7%81%A3%E9%82%84%E5%8D%A1%E8%91%97-%E5%BC%B5%E9%97%9C%E9%8D%B5%E7%89%8C-151139724.html\n• [S4] 人間福報（2026-09-25）：進口車年銷量 恐首度超越國產車 accessed:20261203\n  https://www.merit-times.com.tw/NewsPage.aspx?unid=943190\n• [S5] electrify.tw（2026-08-03）：臺灣進口車零關稅仍卡關？政府估損失 600 億！立委：演算法根本有問題 accessed:20261203\n  https://electrify.tw\n• [S6] U-CAR新聞（2026-10-09）：小排氣量車受惠、《貨物稅條例》修正案一讀，1.0升以下車款稅率調降、3.0升以上調高 accessed:20261203\n  https://news.u-car.com.tw\n• [S7] Storm.mg（2025-04-24）：「進口300萬名車要課稅229萬」 綠委揭臺灣萬萬稅 除了關稅還有這些稅 | 張大任 | 新聞 accessed:20261203\n  https://www.storm.mg\n• [S8] 動區動趨（2025-08-05）：美對臺徵20%》那你知道臺灣又對美國課多少關稅嗎？可能沒你想的低| 動區動趨-最具影響力的區塊鏈新聞媒體 accessed:20261203\n  https://www.blocktempo.com\n• [S9] Yahoo - 汽機車（2024-07-30）：經濟部公佈「國產車組裝在地化供應鏈比重」新制，8/1上路 accessed:20261203\n  https://autos.yahoo.com.tw\n• [S10] 8891新車（2024-07-30）：「國產車自製率」8月上路！2026年後至少要35％ accessed:20261203\n  https://c.8891.com.tw\n• [S11] 地球黃金線（2024-08-02）：堵中國車經濟部國產自製率新規8月上路，這些車恐直接遭受衝擊？ accessed:20261203\n  https://cars.tvbs.com.tw\n• [S12] 維基百科公開條目（2026-12-03）：汽车（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E6%B1%BD%E8%BD%A6\n• [S13] 維基百科公開條目（2026-12-03）：电动汽车（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E7%94%B5%E5%8A%A8%E6%B1%BD%E8%BD%A6\n• [S14] 維基百科公開條目（2026-12-03）：关税（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E5%85%B3%E7%A8%8E\n• [S15] 維基百科公開條目（2026-12-03）：特朗普第二届任期关税（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E7%89%B9%E6%9C%97%E6%99%AE%E7%AC%AC%E4%BA%8C%E5%B1%8A%E4%BB%BB%E6%9C%9F%E5%85%B3%E7%A8%8E\n\n#國產車 #汽車關稅 #貨物稅 #自製率 #臺灣車價 #刺蝟不買單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《保護國產車60年，竟要政府出手救自製率？17.5%關稅疊加貨物稅連扒三層皮，車價貴一倍到底在保護組裝廠還是割韭菜？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] PChome Online新聞（2026-03-31）：汽車關稅是否調降？財部最新回應 accessed:20261203\n  https://news.pchome.com.tw/finance/nownews/20260331/index-77495468693367207003.html\n• [S2] 聯合新聞網（2026-09-25）：「小客車早已轉向」 進口車年銷量恐首超國產車 accessed:20261203\n  https://udn.com/news/story/7241/9778070\n• [S3] Yahoo奇摩新聞（2026-09-01）：進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌 accessed:20261203\n  https://tw.news.yahoo.com/%E9%80%B2%E5%8F%A3%E8%BB%8A%E9%97%9C%E7%A8%85%E7%82%BA%E4%BD%95%E4%B8%8D%E9%99%8D-600%E5%84%84%E7%A8%85%E6%90%8D-8%E8%90%AC%E4%BA%BA%E9%A3%AF%E7%A2%97%E4%B9%8B%E5%A4%96-%E5%8F%B0%E7%81%A3%E9%82%84%E5%8D%A1%E8%91%97-%E5%BC%B5%E9%97%9C%E9%8D%B5%E7%89%8C-151139724.html\n• [S4] 人間福報（2026-09-25）：進口車年銷量 恐首度超越國產車 accessed:20261203\n  https://www.merit-times.com.tw/NewsPage.aspx?unid=943190\n• [S5] electrify.tw（2026-08-03）：臺灣進口車零關稅仍卡關？政府估損失 600 億！立委：演算法根本有問題 accessed:20261203\n  https://electrify.tw\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

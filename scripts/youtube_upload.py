@@ -148,7 +148,9 @@ def main() -> None:
     p_th = sub.add_parser("thumbnail", help="生成或重新生成指定集數的 16:9 高點擊 YouTube 封面縮圖 (1280x720)")
     p_th.add_argument("--brand", default=None, help="品牌 ID（留空自動偵測）")
     p_th.add_argument("--run-dir", type=Path, required=True, help="集數目錄")
-    p_th.add_argument("--force", action="store_true", help="強制重新生成覆蓋既有封面")
+    p_th.add_argument("--force", action="store_true", help="強制重新合成覆蓋既有封面")
+    p_th.add_argument("--force-hero", action="store_true", help="強制重新渲染 RealVisXL V5.0 封面底圖")
+    p_th.add_argument("--set-youtube", action="store_true", help="生成後若該集已上傳 YouTube，立即呼叫 thumbnails.set 更新線上封面")
     p_th.add_argument("--local", action="store_true", help="在目前主機執行")
 
     # upload
@@ -281,16 +283,82 @@ def main() -> None:
                 fwd += ["--brand", resolve_brand_id(args.brand)]
             if args.force:
                 fwd.append("--force")
+            if args.force_hero:
+                fwd.append("--force-hero")
+            if args.set_youtube:
+                fwd.append("--set-youtube")
             raise SystemExit(_dispatch_b850(fwd))
+        from unicorn_roar.delivery.youtube_uploader import (
+            QUOTA_THUMBNAIL_SET,
+            _ensure_quota_available,
+            _load_youtube_service_and_verify,
+            _upload_video_thumbnail,
+            get_brand_youtube_settings,
+            load_schedule_ledger,
+            record_quota_usage,
+            save_schedule_ledger,
+        )
         from unicorn_roar.visuals.thumbnail_gen import generate_episode_thumbnail
 
-        out_p = generate_episode_thumbnail(args.run_dir, brand=args.brand, force=bool(args.force))
+        out_p = generate_episode_thumbnail(
+            args.run_dir,
+            brand=args.brand,
+            force=bool(args.force or args.force_hero),
+            force_hero=bool(args.force_hero),
+        )
+        yt_set_info: dict | None = None
+        if args.set_youtube:
+            run_path = args.run_dir.resolve()
+            sum_f = run_path / "06_run_summary.json"
+            sum_d = json.loads(sum_f.read_text(encoding="utf-8")) if sum_f.is_file() else {}
+            bid = resolve_brand_id(args.brand or sum_d.get("brand"))
+            settings = get_brand_youtube_settings(bid)
+            ledger = load_schedule_ledger(settings)
+            ep_rec = (ledger.get("episodes") or {}).get(run_path.name) or {}
+            yt_rec_file = run_path / "07_youtube_upload.json"
+            yt_rec = json.loads(yt_rec_file.read_text(encoding="utf-8")) if yt_rec_file.is_file() else {}
+            vid = ((ep_rec.get("long") or {}).get("video_id") or (yt_rec.get("long") or {}).get("video_id") or "").strip()
+            if not vid:
+                yt_set_info = {"ok": False, "skipped": True, "reason": "no_uploaded_long_video_id"}
+            else:
+                _ensure_quota_available(settings, QUOTA_THUMBNAIL_SET, f"thumbnails.set:{run_path.name}")
+                youtube, _ = _load_youtube_service_and_verify(settings)
+                th_resp = _upload_video_thumbnail(youtube, video_id=vid, thumbnail_path=out_p)
+                q_state = record_quota_usage(settings, QUOTA_THUMBNAIL_SET, f"thumbnails.set:{run_path.name}")
+                items = th_resp.get("items") or [{}]
+                best = (items[0].get("maxres") or items[0].get("high") or items[0].get("default") or {})
+                if isinstance(ep_rec.get("long"), dict):
+                    ep_rec["long"]["thumbnail_status"] = "uploaded"
+                    ep_rec["long"]["thumbnail_file"] = out_p.name
+                    if best.get("url"):
+                        ep_rec["long"]["thumbnail_url"] = best["url"]
+                    save_schedule_ledger(settings, ledger)
+                if yt_rec_file.is_file() and isinstance(yt_rec.get("long"), dict):
+                    yt_rec["long"]["thumbnail_status"] = "uploaded"
+                    yt_rec["long"]["thumbnail_file"] = out_p.name
+                    if best.get("url"):
+                        yt_rec["long"]["thumbnail_url"] = best["url"]
+                    yt_rec_file.write_text(json.dumps(yt_rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+                yt_set_info = {
+                    "ok": True,
+                    "video_id": vid,
+                    "thumbnail_url": best.get("url"),
+                    "quota_used": q_state["used_units"],
+                    "quota_remaining": q_state["remaining_units"],
+                }
+
+        meta_p = out_p.parent / "thumbnail_meta.json"
+        meta_d = json.loads(meta_p.read_text(encoding="utf-8")) if meta_p.is_file() else {}
         print(
             json.dumps(
                 {
                     "ok": True,
                     "thumbnail_path": str(out_p),
                     "size_kb": round(out_p.stat().st_size / 1024, 1),
+                    "archetype": meta_d.get("archetype"),
+                    "color_polarity": meta_d.get("color_polarity"),
+                    "font_size": meta_d.get("font_size"),
+                    "youtube_set": yt_set_info,
                     "host": "b850" if is_b850_host() else "local",
                 },
                 ensure_ascii=False,

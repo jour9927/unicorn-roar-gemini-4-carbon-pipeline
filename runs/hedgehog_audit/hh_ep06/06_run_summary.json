@@ -1,0 +1,77 @@
+{
+  "ok": true,
+  "brand": "hedgehog_audit",
+  "channel_name": "刺蝟不買單",
+  "channel_handle": "@hedgehog-audit",
+  "run_id": "hh_ep06",
+  "run_dir": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep06",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "industry_policy",
+    "proposed_title": "納稅錢撥補幾千億台電還是虧、民生電價繼續漲？說是國際燃料害的，為何國際煤氣跌回來了帳還是算不平？翻開審計部報告算總帳！",
+    "short_hook_question": "撥補幾千億還要漲電價？翻開台電財報與審計部報告看錢去哪了！",
+    "core_contradiction": "官方將虧損歸咎俄烏戰爭燃料飆漲與凍漲吸收，但燃料回落後購電結構成本與工業低電價補貼出口的交叉補貼爭議仍由全民承擔",
+    "search_queries": [
+      "台電 財報 虧損 撥補 電價 審議會 經濟部",
+      "審計部 台電 購電 成本 燃料 檢討報告",
+      "台灣 工業電價 住宅電價 OECD 出口 補貼"
+    ],
+    "seed_headlines": [
+      "借鑒歐洲，臺灣綠電交易市場將加速發展| 安永臺灣",
+      "審計部發現臺電經營疏失造成損失121億",
+      "【解析】為什麼你家電費漲了，卻還買不到綠電？臺灣直轉供交易爆發的背後",
+      "解約規則敲定 三家綠電已與臺電分手！ 躉購費率高於2.7754元可直接解約"
+    ],
+    "anchor_entities": [
+      "121億",
+      "審計部",
+      "2.7754元",
+      "資產",
+      "7704億",
+      "2825億"
+    ],
+    "is_live_event": false,
+    "score": 85.74
+  },
+  "citations_count": 15,
+  "long_cjk_chars": 3880,
+  "short_cjk_chars": 582,
+  "long_scene_count": 50,
+  "short_scene_count": 6,
+  "long_title": "納稅錢撥補幾千億臺電還是虧，民生電價還要漲？國際煤氣跌回來為何帳仍算不平？工業低電價補貼出口要全民買單？臺電 審計部",
+  "short_title": "國際煤氣跌回來了，為何臺電帳還算不平還要漲民生電價？ #臺電 #電價 #刺蝟不買單",
+  "outputs": {
+    "long_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep06/output/long_episode_1080p.mp4",
+    "long_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep06/output/long_episode.zh-TW.srt",
+    "long_duration_sec": 871.47,
+    "short_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep06/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep06/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 118.3
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 871.47,
+      "duration_min": 14.52,
+      "size_mb": 788.55
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 118.3,
+      "duration_min": 1.97,
+      "size_mb": 106.02
+    }
+  },
+  "thumbnail_line1": "撥補幾千億台電還虧 又漲電價?",
+  "thumbnail_line2": "工業低電價 憑什麼全民買單!"
+}

@@ -1,0 +1,79 @@
+{
+  "ok": true,
+  "brand": "hedgehog_audit",
+  "channel_name": "刺蝟不買單",
+  "channel_handle": "@hedgehog-audit",
+  "run_id": "hh_ep02",
+  "run_dir": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep02",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "industry_policy",
+    "proposed_title": "保護國產車60年，結果車價比國外貴一倍、自製率還要政府出手救？拆解台灣「關稅＋貨物稅＋營業稅」連扒三層皮的稅制真相！",
+    "short_hook_question": "買一台車被連課三層稅！保護國產車60年到底保護出什麼 回答我！",
+    "core_contradiction": "進口關稅17.5%疊加25%~30%貨物稅與累進稅基計算，長期以高關稅保護組裝廠，消費者卻承受高車價與組裝自製率爭議",
+    "search_queries": [
+      "台灣 汽車 關稅 17.5% 貨物稅 完稅價格 財政部 經濟部",
+      "國產車 自製率 新制 經濟部 產發署 車價",
+      "台灣 進口車 國產車 價格 國際比較 立法院 檢討"
+    ],
+    "seed_headlines": [
+      "進口車17.5%關稅能調降？經濟部長龔明鑫回應「不容易」曝考量",
+      "進口車零關稅衝擊稅損601億元、8萬人生計？王世堅批「危言聳聽」",
+      "進口車關稅降到0反而競爭更好！王世堅砲轟經濟部「胡說八道」、財政部淪為小弟",
+      "進口車關稅為何不降？600億稅損、8萬人飯碗之外 臺灣還卡著一張關鍵牌 | 蕭宥宸 | 新聞"
+    ],
+    "anchor_entities": [
+      "不容易",
+      "17.5%",
+      "經濟部",
+      "危言聳聽",
+      "601億",
+      "8萬",
+      "胡說八道",
+      "財政部"
+    ],
+    "is_live_event": false,
+    "score": 94.81
+  },
+  "citations_count": 15,
+  "long_cjk_chars": 3766,
+  "short_cjk_chars": 633,
+  "long_scene_count": 44,
+  "short_scene_count": 8,
+  "long_title": "保護國產車60年，竟要政府出手救自製率？17.5%關稅疊加貨物稅連扒三層皮，車價貴一倍到底在保護組裝廠還是割韭菜？",
+  "short_title": "保護國產車60年車價卻貴一倍，連扒三層皮到底在保護誰？ #國產車 #汽車關稅 #刺蝟不買單",
+  "outputs": {
+    "long_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep02/output/long_episode_1080p.mp4",
+    "long_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep02/output/long_episode.zh-TW.srt",
+    "long_duration_sec": 888.66,
+    "short_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep02/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep02/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 159.78
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 888.66,
+      "duration_min": 14.81,
+      "size_mb": 864.43
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 159.78,
+      "duration_min": 2.66,
+      "size_mb": 159.95
+    }
+  },
+  "thumbnail_line1": "保護國產車60年 車價貴一倍",
+  "thumbnail_line2": "關稅加貨物稅 連扒你三層皮?"
+}

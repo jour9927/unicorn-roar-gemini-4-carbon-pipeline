@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "brand": "hedgehog_audit",
+  "channel_name": "刺蝟不買單",
+  "channel_handle": "@hedgehog-audit",
+  "run_id": "hh_ep05",
+  "run_dir": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep05",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "macro_housing_policy",
+    "proposed_title": "撒300億發租金補貼、推新青安寬限期，結果房租指數跟房價雙雙創歷史新高？拿納稅錢補貼租客，最後都進了誰的口袋？",
+    "short_hook_question": "政府發租金補貼，房租指數卻創歷史新高？這筆錢到底補貼了誰！",
+    "core_contradiction": "在供給受限且租屋黑市未透明化前提下，大規模需求端現金補貼與超長寬限期信貸被經濟學者與央行警示反而推升房價與租金地板",
+    "search_queries": [
+      "主計總處 房租指數 歷史新高 300億擴大租金補貼 內政部",
+      "新青安 房價 央行 信用管制 寬限期 統計",
+      "租金補貼 轉嫁 房東 租屋黑市 台灣 學術 檢討"
+    ],
+    "seed_headlines": [
+      "詐領租金補貼頻傳　專家：恐造成房客更大壓力",
+      "租補催生「買不起租不到」困境！月薪5萬成政策孤兒：房東漲租金又賺優惠稅率",
+      "租屋族福音！「房租漲幅天花板」擬入法 房東若禁租補、入戶籍將開罰 | 鍾秉哲 | 新聞",
+      "2027 租金補貼會取消、減半嗎？內政部最新回應：明年中央續負擔，93.7 萬戶不會直接砍半"
+    ],
+    "anchor_entities": [
+      "買不起租不到",
+      "5萬",
+      "房租漲幅天花板",
+      "內政部",
+      "這1縣市",
+      "4.9萬",
+      "300億"
+    ],
+    "is_live_event": false,
+    "score": 89.64
+  },
+  "citations_count": 15,
+  "long_cjk_chars": 4104,
+  "short_cjk_chars": 538,
+  "long_scene_count": 50,
+  "short_scene_count": 6,
+  "long_title": "撒300億補貼租客，房租還創新高？新青安推寬限期，為何連央行都警示？租屋黑市沒透明，納稅錢進了誰口袋？",
+  "short_title": "撒300億租金補貼、推新青安寬限期，房租房價竟雙創新高？ #租金補貼 #新青安 #刺蝟不買單",
+  "outputs": {
+    "long_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep05/output/long_episode_1080p.mp4",
+    "long_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep05/output/long_episode.zh-TW.srt",
+    "long_duration_sec": 791.02,
+    "short_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep05/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep05/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 109.29
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 791.02,
+      "duration_min": 13.18,
+      "size_mb": 651.78
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 109.29,
+      "duration_min": 1.82,
+      "size_mb": 85.79
+    }
+  },
+  "thumbnail_line1": "撒300億救租客 房租卻創新高",
+  "thumbnail_line2": "租屋黑市沒管 錢進誰口袋?"
+}

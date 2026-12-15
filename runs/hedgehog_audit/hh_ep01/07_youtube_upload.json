@@ -1,0 +1,28 @@
+{
+  "run_dir": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/hh_ep01",
+  "long": {
+    "video_id": "3qwT7VTnALQ",
+    "url": "https://youtu.be/3qwT7VTnALQ",
+    "studio_url": "https://studio.youtube.com/video/3qwT7VTnALQ/edit",
+    "title": "北市抽驗105件食用容器，11項標示違規？全聯TRITAN杯、三商炸雞盒都被點名？為何現行品名標準還是讓消費者買錯？",
+    "privacy_status": "private",
+    "publish_at_taipei": "2026-12-14T19:00:00+08:00",
+    "publish_at_utc": "2026-12-14T11:00:00Z",
+    "uploaded_at": "2026-12-14T13:03:11+08:00",
+    "thumbnail_status": "failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=3qwT7VTnALQ&alt=json&uploadType=media returned \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\". Details: \"[{'message': \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\", 'domain': 'youtube.thumbnail', 'reason': 'forbidden', 'location': 'Authorization', 'locationType': 'header'}]\">",
+    "caption_id": "AUieDabGE-BABj5rTlE0iWUzNmrmuOVuHoH8kx-1pZ5499MgRLI8Q3me2S31fMOzJ9-0uA",
+    "caption_status": "uploaded"
+  },
+  "short": {
+    "video_id": "C85JZkT21H4",
+    "url": "https://youtu.be/C85JZkT21H4",
+    "studio_url": "https://studio.youtube.com/video/C85JZkT21H4/edit",
+    "title": "北市抽驗105件容器11項違規？為何照現行品名標準還是買錯？ #食用容器 #標示違規 #刺蝟不買單",
+    "privacy_status": "private",
+    "publish_at_taipei": "2026-12-14T21:00:00+08:00",
+    "publish_at_utc": "2026-12-14T13:00:00Z",
+    "uploaded_at": "2026-12-14T13:03:47+08:00",
+    "caption_id": "AUieDabTYLpBL2KED0jtQr2VakM-BXb_MRbTMTlbi2MDAJqxRECX0F5ubM4zvKUfuBpWzw",
+    "caption_status": "uploaded"
+  }
+}

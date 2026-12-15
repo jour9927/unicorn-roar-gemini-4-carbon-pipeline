@@ -1,0 +1,15 @@
+{
+  "run_id": "hh_ep06",
+  "pillar": "industry_policy",
+  "archetype": "dark_moody_contrast",
+  "subject_key": "high_voltage_pylons_twilight",
+  "color_grade": "dark_moody",
+  "text_band": "upper",
+  "color_polarity": "white_top",
+  "font_size": 122,
+  "y1_top": 52,
+  "y2_top": 204,
+  "line1": "撥補幾千億台電還在虧",
+  "line2": "工業低電價全民買單?",
+  "hero_prompt": "Towering steel high-voltage electric transmission pylons and power lines silhouetted against deep cobalt-blue twilight sky above glowing amber-orange Taiwanese city lights, dramatic dark twilight blue and glowing amber high-contrast documentary photography, deep rich shadows, crisp metallic and industrial silhouettes, 35mm f/2.8, cinematic clarity"
+}

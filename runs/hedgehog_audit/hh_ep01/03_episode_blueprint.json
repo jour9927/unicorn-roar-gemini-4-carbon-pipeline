@@ -1,0 +1,1253 @@
+{
+  "topic": "北市抽驗105件食用容器，11項標示違規？官方抽驗點名背後：為什麼現行品名標示標準還是讓消費者買錯？",
+  "pillar": "food_labeling",
+  "long_cjk_chars": 3841,
+  "short_cjk_chars": 509,
+  "long_video": {
+    "title": "北市抽驗105件食用容器，11項標示違規？全聯TRITAN杯、三商炸雞盒都被點名？為何現行品名標準還是讓消費者買錯？",
+    "seo_tags": [
+      "刺蝟不買單",
+      "北市抽驗",
+      "食用容器",
+      "標示違規",
+      "全聯TRITAN杯",
+      "三商炸雞盒",
+      "品名標示"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？你先別急著生氣啊！北市抽驗105件食用容器，有11項標示違規，全聯TRITAN杯、三商炸雞盒都被點名。但重點不是少印幾行字，而是貨架上那些包裝品名，到底讓多少消費者看錯買錯？",
+        "trigger_meme": true,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clear plastic beverage tumbler and a paper takeout box on a stainless steel counter under sharp supermarket lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "105件食用容器抽驗出11項標示違規，連知名連鎖通路跟炸雞盒都上榜。不知道是上游包材廠出貨就漏標、通路進貨照單全收，還是末端簡化了品名細節，這得交給主管機關查核認定，可市場早就賣成一團。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+        "document_paragraphs": [
+          "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名"
+        ],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of assorted unbranded plastic food containers and disposable boxes stacked on a retail shelf, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "plastic packaging"
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的是材質品名遊戲！三聚氰胺跟甲醛聚合的熱固性塑膠，在市場上卻能依行銷策略改叫美耐皿、仿瓷或科學瓷。難道塑膠加上科學兩個字就變陶瓷了嗎？誰掌握品名定義權，誰就掌握讓你買錯的權力！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "行銷品名包裝 vs 實際材質真相",
+          "left_title": "市場行銷美名",
+          "left_points": [
+            "依行銷策略稱作「仿瓷」或「科學瓷」",
+            "俗稱「美耐皿」弱化合成塑膠聯想"
+          ],
+          "right_title": "真實聚合成分",
+          "right_points": [
+            "三聚氰胺與甲醛聚合之熱固性聚合物",
+            "高溫高壓壓模製成之塑膠餐具材料"
+          ],
+          "delta_badge": "品名與材質落差"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial macro comparison of glossy white melamine resin bowls beside raw synthetic polymer pellets on a clean neutral studio desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "tableware"
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "我只是把抽驗時間線排出來，怎麼越排越怪？2021年11月容器標示才點名全聯，2026年9月北市衛生局抽驗51件蔬果竟有16件違規，全聯文山萬年店小白菜跟晶華酒店洋香瓜又上榜，到底把關在哪？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規",
+        "document_paragraphs": [
+          "北市衛生局今（23）日公佈公佈「115年7月生鮮蔬果抽驗結果」，抽驗51件蔬果產品中，有16件不符規定，其中包括晶華國際酒店股份有限公司的「洋香瓜」、全聯福利中心文山萬年店的「小白菜」驗出加保利等農藥違規，北市衛生局已命抽驗地點下架不得販售。來源廠商可處份新臺幣6萬元以上2億元以下罰鍰。",
+          "為維護民眾食用生鮮蔬果之安全，北市衛生局定期至北市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年7月共計抽驗51件蔬果產品，檢驗結果16件產品不符規定。",
+          "北市衛生局食藥科長林冠蓁說明，此次抽驗不符規定產品，違規原因為「荔枝」4件；「小白菜」3件；「豌豆」2件；「九層塔」、「青江菜」、「青江白菜」、「油菜」、「洋香瓜」、「白蘿蔔」、「香菜」各1件，各檢出1-7項殘留農藥不符「農藥殘留容許量標準」規定。",
+          "其中，晶華國際酒店股份有限公司的「洋香瓜」，驗出殺蟲劑Carbaryl加保利0.07ppm(標準：不得檢出)，批發來源共有2家(南投縣草屯鎮/雲林 縣崙背鄉)、全聯福利中心文山萬年店的「小白菜」，驗出殺菌劑Boscalid白克列5.5ppm（標準：4.0ppm以 下） 殺蟲劑Tolfenpyrad脫芬瑞1.70ppm（標準： 0.5ppm以下），來源廠商為李O銓/雲林縣。北市衛生局已命抽驗地點下架不得販售，經追查產品來源屬外縣市者，已移請所轄衛生局處辦；來源屬北市者，經調查確認違規屬實，則依違反食品安全衛生管理法之規定處辦。"
+        ],
+        "red_underline_quote": "抽驗51件蔬果產品中，有16件不符規定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of fresh bok choy and cantaloupe in a supermarket produce aisle under inspection lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "grocery store"
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "還在護航說標示小瑕疵或只有單店出包的人，你回答我！從杯子標示、塑膠改名仿瓷到小白菜農藥超標，每次都喊已命下架、依法最高罰2億，結果過幾年照樣上榜，難道消費者天生該當最後一道品管嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿明愛喝湯",
+            "time": "1天前",
+            "text": "買個杯子跟炸雞盒還要先拿放大鏡看標示，我們是去消費還是去當稽查員？",
+            "likes": 482
+          },
+          {
+            "user": "@臺北租屋小資",
+            "time": "18小時前",
+            "text": "把塑膠取名叫做仿瓷跟科學瓷真的超誤導，長輩看到瓷字還以為能直接進電鍋",
+            "likes": 395
+          },
+          {
+            "user": "@夜市吃貨日常",
+            "time": "14小時前",
+            "text": "105件就11件違規，這比例擺在貨架上誰敢閉著眼睛拿？",
+            "likes": 267
+          },
+          {
+            "user": "@天天逛賣場",
+            "time": "10小時前",
+            "text": "容器被點名完換小白菜被驗出農藥超標，同一家通路每次都只看到已命下架四個字",
+            "likes": 614
+          },
+          {
+            "user": "@看穿公關話術",
+            "time": "6小時前",
+            "text": "罰鍰寫6萬到2億聽起來很嚇人，結果名單上還是常看到熟面孔",
+            "likes": 318
+          },
+          {
+            "user": "@老實買菜人",
+            "time": "3小時前",
+            "text": "從2013年吵虛偽標示到現在，法規永遠在後面追，消費者永遠在前面踩雷",
+            "likes": 241
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of a smartphone displaying blurred dark comment feeds on a kitchen table beside plastic food containers, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "回頭看2013年食安風暴，早就查出一堆違法新增物與過期食品虛偽標示，法條明明都寫在食品安全衛生管理法裡，結果十幾年過去，容器標示跟市場品名照樣讓消費者踩雷，這套標準到底卡在哪裡？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a food packaging production line and stainless steel inspection table inside a dimly lit processing plant, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "food factory"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把抽驗細項攤開看更嚇人：小白菜檢出殺菌劑白克列5.5ppm、殺蟲劑脫芬瑞1.70ppm，遠超4.0與0.5以下標準；洋香瓜有不得檢出的加保利0.07ppm，荔枝四件、豌豆兩件都超標，外縣市來源還得移請所轄衛生局處辦！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "白克列：5.5 ppm（標準 4.0 以下）",
+            "highlight": "5.5 ppm",
+            "highlight_color": "red"
+          },
+          {
+            "text": "脫芬瑞：1.70 ppm（標準 0.5 以下）",
+            "highlight": "1.70 ppm",
+            "highlight_color": "red"
+          },
+          {
+            "text": "加保利：0.07 ppm（標準 不得檢出）",
+            "highlight": "不得檢出",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of laboratory pesticide residue testing vials and fresh green vegetables on a stainless steel bench, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "對外這麼嚴，對內標準在哪？當年國貿局擬將粄條、肉圓等八大類納入出口專案，新加坡更要求出口得附證明；回頭看國內，跟科技泡棉同源的餐具樹脂卻能叫科學瓷，這套品名標準到底在保護誰？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "2013年臺灣食品安全問題事件（制度定義與國際背景）",
+        "document_paragraphs": [
+          "2013年臺灣食品安全問題事件，臺灣自2013年起調查發現食品產業諸多廠商各式違法事件，其中包含2013年臺灣食用油油品事件、2013年臺灣毒澱粉事件為最大宗，引起社會輿論對食品安全問題普遍關注。包括查出其他工業用有害原料流入食品加工等違法食品新增物事件，以及查出「過期食品」等商品虛偽標示事件。",
+          "2013年在臺灣發生一系列重大食品安全問題事件，主要為官方食品安全主管單位主動檢驗，或接獲檢舉發現不肖食品業者可能涉嫌長期使用未經核准在案之食品新增物或販售過期食品牟利，甚至波及常見的許多民生必需品，致使民眾健康可能隱然受損、進而影響全體民眾（包括相關國外進出口商與消費者）對臺灣食品安全的信賴度而引起社會高度關注。",
+          "國貿局表示，目前擬將粄條、肉圓、黑輪、粉圓、豆花、粉粿、芋圓、地瓜圓等8大類食品納入出口需檢附證明的專案，但還需與衛生署、財政部等相關單位就稅則號列等進一步討論後確定。",
+          "目前新加坡已要求臺灣在出口至新加坡時需出具相關證明，同時也希望瞭解臺灣對這類產品的最新措施。"
+        ],
+        "red_underline_quote": "出口至新加坡時需出具相關證明",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of sealed food export crates alongside white melamine resin bowls and foam sponges on an inspection table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "plastics"
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "好吧認真來說，北市105件食用容器抽驗出11項標示違規，真正癥結就在材質定義與品名落差！三聚氰胺又稱蜜胺或密胺，與甲醛聚合成熱固性聚合物，明明不同於尿素甲醛樹脂，卻能依商家營銷策略換品名。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器標示違規暨三聚氰胺－甲醛樹脂定義",
+        "document_paragraphs": [
+          "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名"
+        ],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of white polymer tableware and plastic resin pellets on a stainless steel inspection desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你回答我！把樹脂原料預熱硬化再放進模具高溫高壓交聯塑形，這套塑膠製程做出來的廚具餐具，怎麼換個行銷稱呼就真的能當瓷賣？難道河馬算馬、鯨魚算魚嗎？105件抽驗出11項標示違規到底是誰放行上架的？",
+        "trigger_meme": true,
+        "citation_id": "S5",
+        "document_heading": "熱固性聚合物壓模製程與容器標示稽查",
+        "document_paragraphs": [],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot inside an industrial molding factory with heated metal presses forming plastic bowls and utensils, dramatic lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "攤開食藥署公文更明白，115年3月13日早就發函要求藥商及醫療院所加強GLP-1受體促效劑安全監測通報。門檻白紙黑字寫明是醫師處方藥，我國口服僅核准1種產品共6種不同劑量治療第二型糖尿病。",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "衛生福利部食品藥物管理署115年3月13日發函與藥品許可證規範",
+        "document_paragraphs": [
+          "（中央社記者 陳婕翎 臺北8日電）瘦瘦針當心誤用沒效又傷身，食藥署今年接獲63件疑似使用GLP-1藥品減重不良反應通報案件，最常見的不良事件並非罕見副作用，是以腸胃疾病、低血糖、噁心等為主。",
+          "衛生福利部食品藥物管理署透過全國藥物不良反應通報系統，持續監測GLP-1受體促效劑注射劑，俗稱瘦瘦針，用於減重的上市後安全性，並已於115年3月13日發函，要求藥商及醫療院所加強安全監測與通報。食藥署今天公佈最新統計，今年共計接獲63件疑似不良反應通報案件。",
+          "根據食藥署統計，63件疑似不良反應通報案件裡，其中用於減重共39件，通報症狀如腸胃疾病，含腹痛、腸阻塞、胰臟炎，另外還有低血糖、噁心、嘔吐、注射部位不適等。食藥署提醒GLP-1受體促效劑注射劑屬醫師處方藥，民眾應經醫師診察及專業評估後，依處方及醫囑使用。",
+          "食藥署透過文字向媒體再次呼籲，使用瘦瘦針的民眾用藥期間如發生藥品不良反應，應立即尋求醫療協助。將持續透過多元宣導管道，加強宣導民眾於減重時，使用GLP-1受體促效劑注射劑正確觀念。"
+        ],
+        "red_underline_quote": "要求藥商及醫療院所加強安全監測與通報",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of sterile glass medication vials and blank prescription blister packs on a clinical pharmacy counter, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "但算術一攤開卻很離譜！3月發函後通報從63件爬到11月25日的68件，其中口服佔4件。把68件拆開算，糖尿病22件與體重控制18件之外，竟有28件無法判定適應症，等於超過四成連用途都查不清。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "全國藥物不良反應通報系統GLP-1藥品統計細項",
+        "document_paragraphs": [],
+        "red_underline_quote": "糖尿病22件、無法判定適應症為28件",
+        "kinetic_lines": [
+          {
+            "text": "通報件數：63件 → 11月25日增至 68件（含口服 4件）",
+            "highlight": "68件",
+            "highlight_color": "red"
+          },
+          {
+            "text": "適應症分佈：糖尿病 22件 + 體重控制 18件 + 無法判定 28件",
+            "highlight": "無法判定 28件",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "無法判定佔比 = 28 ÷ 68 ≈ 41.2%（逾四成）",
+            "highlight": "41.2%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic minimalist dark studio shot of a magnifying glass resting beside blank statistical ledger sheets, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "這就是臺灣最荒謬的文字魔術！明明官方早就發函，醫師杜思德仍憂心無需冷鏈的口服處方藥淪為減重糖果，跟塑膠樹脂依營銷策略改名簡直如出一轍。誰掌握定義權，誰就掌握割韭菜並把法規門檻變隱形的權力！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "口服GLP-1處方藥管理與減重糖果亂象警告",
+        "document_paragraphs": [],
+        "red_underline_quote": "適應症為治療第二型糖尿病，藥品屬於處方用藥",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of brightly colored capsules scattered next to sleek glossy polymer bowls under harsh overhead retail lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "再看執法條文更諷刺，食品安全衛生管理法罰鍰寫6萬到2億元，上下限差逾三千倍！結果115年7月51件抽驗竟有16件違規，光荔枝就4件，各檢出1到7項農藥，來源屬外縣市還得移請所轄衛生局處辦。",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "食品安全衛生管理法罰鍰區間與115年7月生鮮蔬果抽驗結果",
+        "document_paragraphs": [],
+        "red_underline_quote": "依違反食品安全衛生管理法之規定處辦",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "法規條文門檻 vs 稽查與市場實況",
+          "left_title": "官方條文與許可定義",
+          "left_points": [
+            "食品安全衛生管理法罰鍰6萬元至2億元",
+            "農藥殘留容許量標準明定檢出上限",
+            "處方藥許可證適應症寫明第二型糖尿病"
+          ],
+          "right_title": "抽驗結果與市場落差",
+          "right_points": [
+            "51件抽驗16件違規，各檢出1至7項農藥",
+            "先命抽驗點下架，外縣市移請所轄處辦",
+            "樹脂容器與藥品仍能依行銷稱呼流通"
+          ],
+          "delta_badge": "罰鍰上下限差逾 3000 倍"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of fresh lychee and leafy greens in a testing laboratory tray next to precision inspection tools, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "回看2013年違法新增物與過期食品虛偽標示，國貿局推出口專案得跟衛生署、財政部討論稅則號列才能確定。連出口都要把號列跟證明盯死，為什麼國內貨架的容器品名與標示標準，至今還讓消費者一再買錯？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "2013年臺灣食品安全問題事件與國貿局出口稅則號列專案",
+        "document_paragraphs": [],
+        "red_underline_quote": "就稅則號列等進一步討論後確定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of shipping port customs inspection files and sealed cargo containers in moody overcast daylight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "因為同一種三聚氰胺甲醛樹脂，就能叫密胺樹脂、聚脲樹脂、密胺、美耐皿、仿瓷或科學瓷，品名直接分身六種！從2013年食用油油品到毒澱粉事件早波及民生必需品，漏洞沒補齊，貨架當然照樣亂！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "2013年臺灣食品安全問題事件與樹脂別名對照",
+        "document_paragraphs": [],
+        "red_underline_quote": "2013年臺灣毒澱粉事件為最大宗",
+        "kinetic_lines": [
+          {
+            "text": "單一聚合物：三聚氰胺－甲醛樹脂 = 1 種原料",
+            "highlight": "1 種原料",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "市場名稱：密胺樹脂 / 聚脲樹脂 / 密胺 / 美耐皿 / 仿瓷 / 科學瓷 = 6 種稱呼",
+            "highlight": "6 種稱呼",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic dark studio shot of white polymer tableware pieces arranged beside raw white chemical resin granules on a black slate surface, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "不只容器玩名稱魔術！食藥署今年63件通報裡有39件用於減重，症狀還包含腹痛、腸阻塞與胰臟炎。連吳孟修都明講須經醫師評估開處方，如果不加強稽查，民眾不就照樣誤當一般減肥產品吞下肚？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "食藥署GLP-1受體促效劑減重不良反應通報與處方用藥規範",
+        "document_paragraphs": [
+          "（中央社記者 陳婕翎 臺北8日電）瘦瘦針當心誤用沒效又傷身，食藥署今年接獲63件疑似使用GLP-1藥品減重不良反應通報案件，最常見的不良事件並非罕見副作用，是以腸胃疾病、低血糖、噁心等為主。",
+          "衛生福利部食品藥物管理署透過全國藥物不良反應通報系統，持續監測GLP-1受體促效劑注射劑，俗稱瘦瘦針，用於減重的上市後安全性，並已於115年3月13日發函，要求藥商及醫療院所加強安全監測與通報。食藥署今天公佈最新統計，今年共計接獲63件疑似不良反應通報案件。",
+          "根據食藥署統計，63件疑似不良反應通報案件裡，其中用於減重共39件，通報症狀如腸胃疾病，含腹痛、腸阻塞、胰臟炎，另外還有低血糖、噁心、嘔吐、注射部位不適等。食藥署提醒GLP-1受體促效劑注射劑屬醫師處方藥，民眾應經醫師診察及專業評估後，依處方及醫囑使用。",
+          "食藥署透過文字向媒體再次呼籲，使用瘦瘦針的民眾用藥期間如發生藥品不良反應，應立即尋求醫療協助。將持續透過多元宣導管道，加強宣導民眾於減重時，使用GLP-1受體促效劑注射劑正確觀念。"
+        ],
+        "red_underline_quote": "其中用於減重共39件，通報症狀如腸胃疾病",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unmarked glass injection pens and clinical warning folders on a stainless steel medical inspection table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你真以為貨架上寫著科學瓷，裡頭裝的就是高價瓷土嗎？把整條供應鏈拆開來看，上游工廠拿的是三聚氰胺跟甲醛聚合的粉狀或固狀樹脂，放進模具高溫高壓塑形，跟清潔用的科技泡棉根本同一套工業化工邏輯！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of raw white synthetic resin powder next to a heavy industrial metal compression mold in a dimly lit factory, dramatic shadows, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "北市抽驗105件食用容器，直接點名11項標示違規，連全聯TRITAN杯跟三商炸雞盒都在名單內。不知道是上游包材廠出貨漏標、通路採購照單全收，還是末端門市簡化品名，這得交給主管機關查核認定！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+        "document_paragraphs": [
+          "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名"
+        ],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unbranded clear plastic drinkware and takeout paper food boxes lined up on a stainless steel inspection table, clean surface, no text, no letters",
+        "wikimedia_query": "packaging"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航說『仿瓷、科學瓷只是業界約定俗成』的人，你回答我！明明看準這種塑膠原料耐熱、抗腐蝕又絕緣才高溫壓模量產，難道印上個瓷字，工業樹脂就會自動長出陶瓷的骨頭嗎？誰在跟你約定俗成？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "工業樹脂原料 vs 貨架餐具話術",
+          "left_title": "上游化工與製程實態",
+          "left_points": [
+            "三聚氰胺與甲醛聚合熱固性樹脂",
+            "粉固狀原料進模具高溫高壓塑形",
+            "同源材料亦用於壓製科技泡棉"
+          ],
+          "right_title": "末端零售營銷包裝",
+          "right_points": [
+            "依營銷策略改稱美耐皿或仿瓷",
+            "主打耐熱抗腐蝕包裝成科學瓷",
+            "品名分身六種淡化塑膠材料印象"
+          ],
+          "delta_badge": "1 種樹脂 6 種命名"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial side-by-side studio shot of an unbranded melamine-style bowl next to a block of porous white cleaning foam on dark slate, clean surface, no text, no letters",
+        "wikimedia_query": "plastic"
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "把鏡頭轉向生鮮供應鏈更顯赤裸：晶華酒店洋香瓜出自南投草屯跟雲林崙背兩家批發商，全聯文山萬年店小白菜源頭也在雲林縣。抽驗抓到農藥超標，門市只需下架停賣，罰責卻還得跨縣市移交地方衛生機關接手！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of fresh green leafy vegetables and netted melons packed in wholesale plastic crates at an early morning produce distribution dock, moody lighting, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把這幾條供應鏈漏洞攤上黑板算清楚：北市生鮮抽驗五十一件抓到十六件違規，比率超過三成一；食用容器一百零五件也有十一項標示違規；藥品不良通報六十八件裡，竟然還有二十八件逾四成一無法判定適應症！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "北市生鮮抽驗：16件違規 / 51件總數 = 31.4%",
+            "highlight": "31.4%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "食用容器抽驗：11項違規 / 105件總數 = 10.5%",
+            "highlight": "10.5%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "GLP-1通報：28件無法判定 / 68件總數 = 41.2%",
+            "highlight": "41.2%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of dark laboratory glass vials and official audit folders arranged on a black desk under a sharp spotlight, no text, no letters",
+        "wikimedia_query": "statistics"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "儲存門檻一降低，處方藥的流向立刻失控！傳統針劑還得受限嚴格儲存條件，偏偏國內唯一核准的口服劑型無需冷鏈又攜帶更方便。難道不用冰、好攜帶，治療第二型糖尿病的處方用藥就能在網路上當糖果賣嗎？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "口服瘦瘦藥醫憂成減重糖果新亂象 食藥署：已有通報4件不良反應",
+        "document_paragraphs": [
+          "瘦瘦針持續風靡，除傳統施打針劑型，目前國內僅核准一款GLP-1 口服劑型藥品，醫憂心口服劑型無需冷鏈，攜帶更方便，恐出現「減重糖果」亂象。食藥署統計，目前我國藥物不良反應通報系統共計接獲68件，其中4件為使用口服劑型，通報症狀如噁心、嘔吐、胃痛、頭痛等。",
+          "食藥署藥品組副組長吳孟修表示，我國目前僅核准1種產品共6種不同劑量口服GLP-1 RA藥品許可證，主要成分為「Semaglutide」適應症為治療第二型糖尿病，藥品屬於處方用藥，須經醫師專業醫療評估開立處方。",
+          "食藥署統計，截至11月25日止，全國藥物不良反應通報系統共計接獲68件疑似使用GLP-1受體促效劑類藥品不良反應通報案件。其中4件為使用口服劑型，通報症狀如噁心、嘔吐、胃痛、頭痛等；依據通報案件描述，用藥目的為體重控制18件、糖尿病22件、無法判定適應症為28件。",
+          "彰化基督教醫院內分泌新陳代謝科主治醫師杜思德表示，口服藥物恐在網路上氾濫，因為服用方便、取得門檻可能降低，更容易讓民眾誤以為是一般減肥產品，甚至當成「減肥糖果」使用，主管機關更應強管理及稽查。"
+        ],
+        "red_underline_quote": "醫憂心口服劑型無需冷鏈，攜帶更方便",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unbranded blister-pack tablets next to an insulated cold-chain medical box on a pharmacy counter, crisp depth of field, no text, no letters",
+        "wikimedia_query": "pharmacy"
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "我只是把內外銷標準排出來而已，怎麼越排越怪？新加坡要求出口檢附證明，國貿局馬上把粄條、肉圓、黑輪、粉圓等八大類抓去對稅則號列；怎麼輪到國內貨架市場，連飲料杯跟炸雞盒都能直接出現標示違規？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "外銷出口規範 vs 內銷貨架現況",
+          "left_title": "外銷新加坡專案規格",
+          "left_points": [
+            "新加坡要求出口須出具相關證明",
+            "國貿局納粄條肉圓等8大類食品",
+            "會同衛生署財政部對齊稅則號列"
+          ],
+          "right_title": "國內消費市場抽驗",
+          "right_points": [
+            "105件食用容器抓出11項標示違規",
+            "51件生鮮蔬果有16件農藥不符規定",
+            "違規批發來源需跨縣市移交處辦"
+          ],
+          "delta_badge": "外嚴內鬆雙軌制"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial view of stacked shipping containers at a commercial harbor terminal under overcast skies, documentary tone, no text, no letters",
+        "wikimedia_query": "cargo ship"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，這就是整條供應鏈從頭到腳的默契！上游壓低冷鏈與檢驗門檻，中游把批發違規責任往外縣市推，末端再用營銷話術把化工樹脂捧成科學瓷。只要沒被抽驗點名，這套低成本高溢價的劇本就永遠演不完！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of New Taiwan Dollar banknotes stacked beside an unbranded glossy white plastic tableware bowl on a dark metal scale, dramatic lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "這就是最刺眼的雙重標準！2013年食用油、毒澱粉與過期食品虛偽標示連環爆，影響國外進出口商對臺灣食安的信賴度。新加坡要求出口附證明還緊盯最新措施，為何國內貨架反倒要消費者自己拿著放大鏡猜？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "2013年臺灣食品安全問題事件（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "出口至新加坡時需出具相關證明",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of shipping containers stacked at a commercial port terminal under overcast sky, clean surfaces, no text, no letters",
+        "wikimedia_query": "port"
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "看懂國內把關流程才真的荒謬！北市衛生局定期到市場、零售業者、超市與餐飲店抽驗，抓到違規先命抽驗地點下架不得販售；來源屬外縣市再移請所轄衛生局處辦，等確認違規屬實才開罰，商品早就先賣過一輪了！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規",
+        "document_paragraphs": [
+          "北市衛生局今（23）日公佈公佈「115年7月生鮮蔬果抽驗結果」，抽驗51件蔬果產品中，有16件不符規定，其中包括晶華國際酒店股份有限公司的「洋香瓜」、全聯福利中心文山萬年店的「小白菜」驗出加保利等農藥違規，北市衛生局已命抽驗地點下架不得販售。來源廠商可處份新臺幣6萬元以上2億元以下罰鍰。",
+          "為維護民眾食用生鮮蔬果之安全，北市衛生局定期至北市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年7月共計抽驗51件蔬果產品，檢驗結果16件產品不符規定。",
+          "北市衛生局食藥科長林冠蓁說明，此次抽驗不符規定產品，違規原因為「荔枝」4件；「小白菜」3件；「豌豆」2件；「九層塔」、「青江菜」、「青江白菜」、「油菜」、「洋香瓜」、「白蘿蔔」、「香菜」各1件，各檢出1-7項殘留農藥不符「農藥殘留容許量標準」規定。",
+          "其中，晶華國際酒店股份有限公司的「洋香瓜」，驗出殺蟲劑Carbaryl加保利0.07ppm(標準：不得檢出)，批發來源共有2家(南投縣草屯鎮/雲林 縣崙背鄉)、全聯福利中心文山萬年店的「小白菜」，驗出殺菌劑Boscalid白克列5.5ppm（標準：4.0ppm以 下） 殺蟲劑Tolfenpyrad脫芬瑞1.70ppm（標準： 0.5ppm以下），來源廠商為李O銓/雲林縣。北市衛生局已命抽驗地點下架不得販售，經追查產品來源屬外縣市者，已移請所轄衛生局處辦；來源屬北市者，經調查確認違規屬實，則依違反食品安全衛生管理法之規定處辦。"
+        ],
+        "red_underline_quote": "來源屬外縣市者，已移請所轄衛生局處辦",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a government office desk with official inspection folders and brass pen, clean surfaces, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "把材質本名跟行銷話術排進對照表最諷刺！同一種熱固性聚合物，壓模能做廚具餐具，也能做成清潔用科技泡棉。你回答我！有人會把用來刷鍋的科技泡棉叫做科學瓷嗎？那為什麼壓成餐具就敢大剌剌標成仿瓷呢？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+        "document_paragraphs": [],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "容器市場行銷名稱 vs 化學成分實質",
+          "left_title": "貨架行銷包裝名",
+          "left_points": [
+            "美耐皿、仿瓷、科學瓷",
+            "品名夾帶瓷字營造陶瓷觀感"
+          ],
+          "right_title": "塑膠原料本質",
+          "right_points": [
+            "三聚氰胺－甲醛樹脂（熱固性聚合物）",
+            "同類材料亦壓模製成廚具與科技泡棉"
+          ],
+          "delta_badge": "同材質 6 種稱呼"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unbranded white melamine bowls next to white cleaning foam sponges on a stainless laboratory table, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "把檢驗數值攤開看更驚人！五星飯店洋香瓜驗出加保利0.07ppm，標準根本是不得檢出；連鎖超市小白菜檢出白克列5.5ppm，標準是4.0以下，脫芬瑞更達1.70ppm，超過0.5上限三倍多！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規",
+        "document_paragraphs": [
+          "北市衛生局今（23）日公佈公佈「115年7月生鮮蔬果抽驗結果」，抽驗51件蔬果產品中，有16件不符規定，其中包括晶華國際酒店股份有限公司的「洋香瓜」、全聯福利中心文山萬年店的「小白菜」驗出加保利等農藥違規，北市衛生局已命抽驗地點下架不得販售。來源廠商可處份新臺幣6萬元以上2億元以下罰鍰。",
+          "為維護民眾食用生鮮蔬果之安全，北市衛生局定期至北市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年7月共計抽驗51件蔬果產品，檢驗結果16件產品不符規定。",
+          "北市衛生局食藥科長林冠蓁說明，此次抽驗不符規定產品，違規原因為「荔枝」4件；「小白菜」3件；「豌豆」2件；「九層塔」、「青江菜」、「青江白菜」、「油菜」、「洋香瓜」、「白蘿蔔」、「香菜」各1件，各檢出1-7項殘留農藥不符「農藥殘留容許量標準」規定。",
+          "其中，晶華國際酒店股份有限公司的「洋香瓜」，驗出殺蟲劑Carbaryl加保利0.07ppm(標準：不得檢出)，批發來源共有2家(南投縣草屯鎮/雲林 縣崙背鄉)、全聯福利中心文山萬年店的「小白菜」，驗出殺菌劑Boscalid白克列5.5ppm（標準：4.0ppm以 下） 殺蟲劑Tolfenpyrad脫芬瑞1.70ppm（標準： 0.5ppm以下），來源廠商為李O銓/雲林縣。北市衛生局已命抽驗地點下架不得販售，經追查產品來源屬外縣市者，已移請所轄衛生局處辦；來源屬北市者，經調查確認違規屬實，則依違反食品安全衛生管理法之規定處辦。"
+        ],
+        "red_underline_quote": "殺蟲劑Carbaryl加保利0.07ppm",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of fresh green leafy vegetables and melon in a supermarket produce aisle under bright overhead lighting, no text, no labels",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我只是把時間線排出來而已，怎麼越排越怪？食藥署早在115年3月13日就發函，要求藥商與醫療院所加強安全監測通報；結果截至11月25日的68件裡，竟有28件無法判定適應症，比糖尿病22件還多！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用",
+        "document_paragraphs": [],
+        "red_underline_quote": "於115年3月13日發函，要求藥商",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a sterile pharmacy laboratory counter with unbranded blister packs and glass vials, clean surfaces, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把數字攤開：68件扣除22件糖尿病與18件體重控制，竟有28件無法判定，口服劑型也通報4件。口服許可證僅核准1種產品6種劑量、限治療第二型糖尿病，究竟哪個環節失守，得交給主管機關稽查認定！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "口服瘦瘦藥醫憂成減重糖果新亂象 食藥署：已有通報4件不良反應",
+        "document_paragraphs": [],
+        "red_underline_quote": "僅核准1種產品共6種不同劑量口服",
+        "kinetic_lines": [
+          {
+            "text": "22件(糖尿病) + 18件(體重控制) + 28件(無法判定) = 68件",
+            "highlight": "28件(無法判定)",
+            "highlight_color": "red"
+          },
+          {
+            "text": "國內核准口服GLP-1許可證 = 1種產品 × 6種劑量（口服通報 4件）",
+            "highlight": "1種產品 × 6種劑量",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unbranded white pharmaceutical tablets scattered beside paper currency on a dark matte desk, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "連醫師杜思德都警告，口服處方藥恐被當成減肥糖果！從化工樹脂被叫成科學瓷，到藥品在網路氾濫，誰掌握定義權，誰就掌握割韭菜的權力！別再叫民眾自己帶放大鏡翻背面，不把正面標示與稽查補齊，誰敢買單？",
+        "trigger_meme": true,
+        "citation_id": "S4",
+        "document_heading": "口服瘦瘦藥醫憂成減重糖果新亂象 食藥署：已有通報4件不良反應",
+        "document_paragraphs": [],
+        "red_underline_quote": "甚至當成「減肥糖果」使用，主管機關更應",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a shopper holding an unbranded packaged food container under bright supermarket fluorescent lights, inspecting the back surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "林冠蓁說明的清單更驚人！從市場、蔬果零售業者到賣場與餐飲店，除了前面幾項，豌豆二件，還有九層塔、青江菜、青江白菜、油菜、白蘿蔔與香菜通通中標。難道非得等出事調查確認，才能換來一句處辦嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規",
+        "document_paragraphs": [
+          "北市衛生局今（23）日公佈公佈「115年7月生鮮蔬果抽驗結果」，抽驗51件蔬果產品中，有16件不符規定，其中包括晶華國際酒店股份有限公司的「洋香瓜」、全聯福利中心文山萬年店的「小白菜」驗出加保利等農藥違規，北市衛生局已命抽驗地點下架不得販售。來源廠商可處份新臺幣6萬元以上2億元以下罰鍰。",
+          "為維護民眾食用生鮮蔬果之安全，北市衛生局定期至北市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年7月共計抽驗51件蔬果產品，檢驗結果16件產品不符規定。",
+          "北市衛生局食藥科長林冠蓁說明，此次抽驗不符規定產品，違規原因為「荔枝」4件；「小白菜」3件；「豌豆」2件；「九層塔」、「青江菜」、「青江白菜」、「油菜」、「洋香瓜」、「白蘿蔔」、「香菜」各1件，各檢出1-7項殘留農藥不符「農藥殘留容許量標準」規定。",
+          "其中，晶華國際酒店股份有限公司的「洋香瓜」，驗出殺蟲劑Carbaryl加保利0.07ppm(標準：不得檢出)，批發來源共有2家(南投縣草屯鎮/雲林 縣崙背鄉)、全聯福利中心文山萬年店的「小白菜」，驗出殺菌劑Boscalid白克列5.5ppm（標準：4.0ppm以 下） 殺蟲劑Tolfenpyrad脫芬瑞1.70ppm（標準： 0.5ppm以下），來源廠商為李O銓/雲林縣。北市衛生局已命抽驗地點下架不得販售，經追查產品來源屬外縣市者，已移請所轄衛生局處辦；來源屬北市者，經調查確認違規屬實，則依違反食品安全衛生管理法之規定處辦。"
+        ],
+        "red_underline_quote": "食藥科長林冠蓁說明，此次抽驗不符規定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of assorted fresh green vegetables including bok choy, radish, and herbs arranged on a metal market counter, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "看看那套雙標有多徹底！出口連豆花、粉粿、芋圓與地瓜圓都得跨部會盤點，滿足海外對最新措施的要求；回到國內監測瘦瘦針上市後安全性，卻還停在發文字呼籲與多元宣導管道，到底把誰當防線？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用",
+        "document_paragraphs": [],
+        "red_underline_quote": "將持續透過多元宣導管道，加強宣導民眾於減重時",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of unbranded medical vials and official paper documents side by side under cold fluorescent laboratory lighting, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航「大家都知道那是行銷名稱」的人，你回答我！河馬是馬嗎？豬肉能為了好賣標成牛肉嗎？北市抽驗105件食用容器，就有11項標示違規，連全聯TRITAN杯、三商炸雞盒都被點名，誰在跟你行銷話術！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of plastic food containers and beverage cups stacked on a brightly lit supermarket shelf, shallow depth of field, documentary style, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "先講清楚，我不針對單一品牌或門市。這批被點名的杯盒與蔬果，不知道是上游供應端出貨就寫錯、還是末端通路照單全收沒把關，這得交給主管機關依食品安全衛生管理法查核認定，違規來源廠商依法可罰6萬元到2億元！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "北市抽驗違規處辦與食安法罰鍰規定",
+        "document_paragraphs": [
+          "北市衛生局今（23）日公佈公佈「115年7月生鮮蔬果抽驗結果」，抽驗51件蔬果產品中，有16件不符規定，其中包括晶華國際酒店股份有限公司的「洋香瓜」、全聯福利中心文山萬年店的「小白菜」驗出加保利等農藥違規，北市衛生局已命抽驗地點下架不得販售。來源廠商可處份新臺幣6萬元以上2億元以下罰鍰。",
+          "為維護民眾食用生鮮蔬果之安全，北市衛生局定期至北市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年7月共計抽驗51件蔬果產品，檢驗結果16件產品不符規定。",
+          "北市衛生局食藥科長林冠蓁說明，此次抽驗不符規定產品，違規原因為「荔枝」4件；「小白菜」3件；「豌豆」2件；「九層塔」、「青江菜」、「青江白菜」、「油菜」、「洋香瓜」、「白蘿蔔」、「香菜」各1件，各檢出1-7項殘留農藥不符「農藥殘留容許量標準」規定。",
+          "其中，晶華國際酒店股份有限公司的「洋香瓜」，驗出殺蟲劑Carbaryl加保利0.07ppm(標準：不得檢出)，批發來源共有2家(南投縣草屯鎮/雲林 縣崙背鄉)、全聯福利中心文山萬年店的「小白菜」，驗出殺菌劑Boscalid白克列5.5ppm（標準：4.0ppm以 下） 殺蟲劑Tolfenpyrad脫芬瑞1.70ppm（標準： 0.5ppm以下），來源廠商為李O銓/雲林縣。北市衛生局已命抽驗地點下架不得販售，經追查產品來源屬外縣市者，已移請所轄衛生局處辦；來源屬北市者，經調查確認違規屬實，則依違反食品安全衛生管理法之規定處辦。"
+        ],
+        "red_underline_quote": "來源廠商可處份新臺幣6萬元以上2億元以下罰鍰",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an official government regulatory document folder and inspection checklist on a desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "還有人護航說管太嚴業者怎麼生存？把公開數字排出來看！容器105件就有11項標示違規，蔬果51件有16件農藥不符規定，瘦瘦針63件通報更有39件用於減重，這叫偶發失誤，還是整個制度放水成常態？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "食用容器抽驗 105 件 → 標示違規 11 項",
+            "highlight": "11 項",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "生鮮蔬果抽驗 51 件 → 農藥違規 16 件",
+            "highlight": "16 件",
+            "highlight_color": "red"
+          },
+          {
+            "text": "瘦瘦針不良通報 63 件 → 用於減重 39 件",
+            "highlight": "39 件",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a dark matte slate surface with stark inspection counter tags and brass weights, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "老實業者乖乖花錢送檢、寫出三聚氰胺與甲醛聚合的密胺樹脂，另一邊卻換成仿瓷或科學瓷漂亮上架！資訊不對稱哪叫保護產業，根本是變相懲罰守法者，難怪留言區直接炸鍋，痛罵整條貨架劣幣驅逐良幣！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿宏的便當盒",
+            "time": "1天前",
+            "text": "照護航仔的邏輯，以後三聚氰胺樹脂都能叫科學瓷，那豬肉改叫牛肉也沒差囉？",
+            "likes": 482
+          },
+          {
+            "user": "@小資不踩雷",
+            "time": "2天前",
+            "text": "每次出事就推給上游批發或外縣市，老實標示成本比較高的廠商根本被當盤子。",
+            "likes": 319
+          },
+          {
+            "user": "@藥師路過嘆氣",
+            "time": "18小時前",
+            "text": "連處方藥都能被搞成減肥糖果，守規矩等醫師開藥的診所跟藥局看了真的心寒。",
+            "likes": 275
+          },
+          {
+            "user": "@媽媽只看成分表",
+            "time": "3天前",
+            "text": "105件抽驗就有11項違規，標示不清還要消費者自己當柯南，到底誰該負責？",
+            "likes": 540
+          },
+          {
+            "user": "@夜市擺攤阿伯",
+            "time": "1天前",
+            "text": "罰則寫6萬到2億很大聲，但常常先下架再移轉，難怪投機的根本沒在怕。",
+            "likes": 412
+          },
+          {
+            "user": "@認真做生意的廠商",
+            "time": "9小時前",
+            "text": "我們花錢送檢又照實印材質被嫌貴，隔壁貼個好聽的行銷名賣超好，真的劣幣驅逐良幣。",
+            "likes": 628
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of molded melamine tableware and raw resin pellets side by side in a workshop, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "我不站隊也不針對個人，我們只看公開資料與規則本身！照規矩得經醫師評估開立Semaglutide處方、餐具寫清樹脂本名，守法者扛下所有成本；若模糊標示只要下架就沒事，老實做生意的憑什麼撐下去？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "護航話術投機操作 vs 守法業者真實成本",
+          "left_title": "模糊標示／推責套路",
+          "left_points": [
+            "把樹脂包裝成仿瓷或科學瓷",
+            "違規僅先下架並推給上游批發",
+            "處方藥淪為網路減肥糖果"
+          ],
+          "right_title": "老實標示／法遵代價",
+          "right_points": [
+            "明寫三聚氰胺與甲醛聚合材質",
+            "承受食安法6萬至2億元罰鍰風險",
+            "Semaglutide須經醫師專業評估"
+          ],
+          "delta_badge": "守法者反被懲罰"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a balance scale comparing a sealed laboratory test vial and a generic plastic food tray on a clean studio table, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "嘴上喊著大家都知道、只是行銷名稱，結果連醫師都急籲主管機關加強管理及稽查！如果市場真能靠業者自律與消費者通靈，2013年食安危機怎麼會連環爆？掀開這套話術後，消費者還能握緊哪幾條紅線？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of food safety inspection laboratory glassware and sample jars on a stainless steel bench, cool clinical lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "再有人說只是行銷包裝無傷大雅，看看真實通報！瘦瘦針症狀包含腹痛、腸阻塞、胰臟炎與低血糖，口服劑型也有胃痛與頭痛；蔬果更檢出一到七項殘留農藥。模糊名稱哪是小事，風險全由買單的人扛！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用",
+        "document_paragraphs": [
+          "（中央社記者 陳婕翎 臺北8日電）瘦瘦針當心誤用沒效又傷身，食藥署今年接獲63件疑似使用GLP-1藥品減重不良反應通報案件，最常見的不良事件並非罕見副作用，是以腸胃疾病、低血糖、噁心等為主。",
+          "衛生福利部食品藥物管理署透過全國藥物不良反應通報系統，持續監測GLP-1受體促效劑注射劑，俗稱瘦瘦針，用於減重的上市後安全性，並已於115年3月13日發函，要求藥商及醫療院所加強安全監測與通報。食藥署今天公佈最新統計，今年共計接獲63件疑似不良反應通報案件。",
+          "根據食藥署統計，63件疑似不良反應通報案件裡，其中用於減重共39件，通報症狀如腸胃疾病，含腹痛、腸阻塞、胰臟炎，另外還有低血糖、噁心、嘔吐、注射部位不適等。食藥署提醒GLP-1受體促效劑注射劑屬醫師處方藥，民眾應經醫師診察及專業評估後，依處方及醫囑使用。",
+          "食藥署透過文字向媒體再次呼籲，使用瘦瘦針的民眾用藥期間如發生藥品不良反應，應立即尋求醫療協助。將持續透過多元宣導管道，加強宣導民眾於減重時，使用GLP-1受體促效劑注射劑正確觀念。"
+        ],
+        "red_underline_quote": "通報症狀如腸胃疾病，含腹痛、腸阻塞、胰臟炎",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of prescription medication vials and fresh produce inspection samples placed beside regulatory lab report sheets, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "hospital"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "同一種樹脂能叫美耐皿、密胺也能叫聚脲樹脂，偏偏跟尿素甲醛樹脂根本不同！高溫高壓壓模的化工材質全被行銷話術蓋過，難道守法標示的廠商只能認賠？不想當資訊落差的接盤俠，下一幕拆解自保紅線！",
+        "trigger_meme": true,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of colorful compression-molded resin bowls and raw polymer granules on a stainless steel inspection table, moody documentary lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "warehouse"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "以後買食用容器別再看正面行銷大字！翻到背面緊盯材質欄，只要出現美耐皿、仿瓷或科學瓷，都要核對是否為三聚氰胺與甲醛聚合的密胺或聚脲樹脂，別和尿素甲醛樹脂搞混，看清標示才不買錯。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+        "document_paragraphs": [],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "餐具行銷名稱 vs 實際樹脂材質",
+          "left_title": "表面行銷宣稱",
+          "left_points": [
+            "標榜「美耐皿」「仿瓷」「科學瓷」",
+            "105 件抽驗出現 11 項標示違規"
+          ],
+          "right_title": "成分本名與核對重點",
+          "right_points": [
+            "三聚氰胺與甲醛聚合（密胺／聚脲樹脂）",
+            "須區分於「尿素甲醛樹脂」"
+          ],
+          "delta_badge": "105 件中 11 項違規"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a matte plastic bowl turned upside down showing blank clean bottom molding under studio light, no text, no letters",
+        "wikimedia_query": "kitchenware"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "第二招學會自己核對官方底帳！買生鮮蔬果前先查北市衛生局定期抽驗結果與農藥殘留容許量標準；看到標榜體重控制的口服商品，先確認是否含處方成分Semaglutide，未經醫師評估千萬別碰。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "口服瘦瘦藥醫憂成減重糖果新亂象 食藥署：已有通報4件不良反應",
+        "document_paragraphs": [],
+        "red_underline_quote": "藥品屬於處方用藥，須經醫師專業醫療評估",
+        "kinetic_lines": [
+          {
+            "text": "洋香瓜 加保利 0.07 ppm > 標準 0 ppm（不得檢出）",
+            "highlight": "0.07 ppm",
+            "highlight_color": "red"
+          },
+          {
+            "text": "小白菜 白克列 5.5 ppm（標準 4.0 以下）；脫芬瑞 1.70 ppm（標準 0.5 以下）",
+            "highlight": "1.70 ppm",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "口服 GLP-1 核准 ＝ 1 種產品（成分 Semaglutide，限第二型糖尿病）",
+            "highlight": "Semaglutide",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of unbranded laboratory glass vials and fresh green vegetables on a stainless steel inspection table, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "第三招保留單據直接檢舉！疑涉容器標示或農藥違規，交由衛生局依食品安全衛生管理法查辦，可處六萬至兩億元罰鍰；用藥不適更要填全國藥物不良反應通報系統，別讓監管停在呼籲。",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規",
+        "document_paragraphs": [
+          "北市衛生局今（23）日公佈公佈「115年7月生鮮蔬果抽驗結果」，抽驗51件蔬果產品中，有16件不符規定，其中包括晶華國際酒店股份有限公司的「洋香瓜」、全聯福利中心文山萬年店的「小白菜」驗出加保利等農藥違規，北市衛生局已命抽驗地點下架不得販售。來源廠商可處份新臺幣6萬元以上2億元以下罰鍰。",
+          "為維護民眾食用生鮮蔬果之安全，北市衛生局定期至北市市場、蔬果零售業者、超市、賣場、餐飲店等處抽驗生鮮蔬果檢驗殘留農藥，115年7月共計抽驗51件蔬果產品，檢驗結果16件產品不符規定。",
+          "北市衛生局食藥科長林冠蓁說明，此次抽驗不符規定產品，違規原因為「荔枝」4件；「小白菜」3件；「豌豆」2件；「九層塔」、「青江菜」、「青江白菜」、「油菜」、「洋香瓜」、「白蘿蔔」、「香菜」各1件，各檢出1-7項殘留農藥不符「農藥殘留容許量標準」規定。",
+          "其中，晶華國際酒店股份有限公司的「洋香瓜」，驗出殺蟲劑Carbaryl加保利0.07ppm(標準：不得檢出)，批發來源共有2家(南投縣草屯鎮/雲林 縣崙背鄉)、全聯福利中心文山萬年店的「小白菜」，驗出殺菌劑Boscalid白克列5.5ppm（標準：4.0ppm以 下） 殺蟲劑Tolfenpyrad脫芬瑞1.70ppm（標準： 0.5ppm以下），來源廠商為李O銓/雲林縣。北市衛生局已命抽驗地點下架不得販售，經追查產品來源屬外縣市者，已移請所轄衛生局處辦；來源屬北市者，經調查確認違規屬實，則依違反食品安全衛生管理法之規定處辦。"
+        ],
+        "red_underline_quote": "依違反食品安全衛生管理法之規定處辦",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic overhead shot of a clean magnifying glass resting over unbranded official paper folders on an office desk, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "但說到底，自保招式再多都只是止痛藥！你只是去買個便當和餐具，憑什麼得先背完化學樹脂名詞，還要自己上官網比對農藥標準？那些喊消費者自己看清楚的人，怎麼不問制度為何放行？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+        "document_paragraphs": [],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of a shopper standing in a brightly lit supermarket aisle holding a plain unbranded food container under cool fluorescent light, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "看看這套規則真正的荒謬處！貨物賣到新加坡，跨部會就要盤點稅則號列與檢附證明；回到國內貨架，卻能靠模糊品名先賣再說，等衛生局抽驗揪出違規才要求下架，這算哪門子事前把關？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "2013年臺灣食品安全問題事件（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "就稅則號列等進一步討論後確定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of shipping containers stacked at a misty commercial seaport terminal under overcast sky, no text, no letters",
+        "wikimedia_query": "shipping"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "當現行品名標示標準依然容許行銷詞蓋過真實材質，當主管機關的把關永遠追在違規上架之後，每一次你我買錯的代價，究竟是消費者不夠聰明，還是這套制度從頭到尾都在替資訊不透明護航？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名",
+        "document_paragraphs": [],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic wide editorial shot of an empty modern supermarket checkout lane at dusk with cool moody lighting and deep shadows, no text, no letters",
+        "wikimedia_query": "supermarket"
+      }
+    ],
+    "thumbnail_line1": "全聯水杯 連鎖炸雞盒都違規?",
+    "thumbnail_line2": "標示全合格 照樣讓你買錯!",
+    "thumbnail_image_prompt": "Real commercial product photo, lower-half close-up of clear unbranded Tritan plastic water tumbler cups and plain white paper takeout food boxes on bright wooden counter, upper-half soft out-of-focus supermarket aisle bokeh, bright natural daylight, Sony A7C 35mm f/2.8, sharp texture"
+  },
+  "short_video": {
+    "title": "北市抽驗105件容器11項違規？為何照現行品名標準還是買錯？ #食用容器 #標示違規 #刺蝟不買單",
+    "top_hook_line1": "全聯三商都被點名？",
+    "top_hook_line2": "現行標準照樣買錯！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "違規",
+      "遮羞布"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些每天拿著塑膠碗盤、外帶盒，還覺得「標示寫什麼都沒差」的人，你回答我！買一個吃進嘴裡的容器，連自己買到的是陶瓷還是塑膠都搞不清楚，這到底是在買餐具，還是在開盲盒？誰在跟你「消費者自己會看」？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "直接攤開抽驗紀錄來看：北市抽驗105件食用容器，竟然就有11項標示違規，連全聯TRITAN杯、三商炸雞盒都被點名！不知道是上游包材就這樣印、通路照單全收，還是末端簡化標示，這得交給主管機關查核認定！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "北市抽驗105件食用容器，11項標示違規",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "抽驗一百零五件就抓出十一項違規，問題到底卡在哪？你去翻材料分類就懂了！像三聚氰胺與甲醛聚合的熱固性聚合物，本質明明是塑膠材料，光正式與通用別名就有密胺樹脂、聚脲樹脂、密胺，一進市場卻能隨便換臉！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用",
+        "document_paragraphs": [
+          "（中央社記者 陳婕翎 臺北8日電）瘦瘦針當心誤用沒效又傷身，食藥署今年接獲63件疑似使用GLP-1藥品減重不良反應通報案件，最常見的不良事件並非罕見副作用，是以腸胃疾病、低血糖、噁心等為主。",
+          "衛生福利部食品藥物管理署透過全國藥物不良反應通報系統，持續監測GLP-1受體促效劑注射劑，俗稱瘦瘦針，用於減重的上市後安全性，並已於115年3月13日發函，要求藥商及醫療院所加強安全監測與通報。食藥署今天公佈最新統計，今年共計接獲63件疑似不良反應通報案件。",
+          "根據食藥署統計，63件疑似不良反應通報案件裡，其中用於減重共39件，通報症狀如腸胃疾病，含腹痛、腸阻塞、胰臟炎，另外還有低血糖、噁心、嘔吐、注射部位不適等。食藥署提醒GLP-1受體促效劑注射劑屬醫師處方藥，民眾應經醫師診察及專業評估後，依處方及醫囑使用。",
+          "食藥署透過文字向媒體再次呼籲，使用瘦瘦針的民眾用藥期間如發生藥品不良反應，應立即尋求醫療協助。將持續透過多元宣導管道，加強宣導民眾於減重時，使用GLP-1受體促效劑注射劑正確觀念。"
+        ],
+        "red_underline_quote": "（中央社記者 陳婕翎 臺北8日電）瘦瘦針",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "為了營銷策略，塑膠器皿直接改叫美耐皿、仿瓷、科學瓷！你們這些護航說「大家都知道那是行銷名稱」的人，你回答我：豬肉能為了好賣標成牛肉嗎？把塑膠兩個字藏起來，偷渡一個瓷字進去，你是打算騙誰買單？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "從二〇一三年食安風暴抓虛偽標示到現在，每次抽驗出包，就有人把基層店員跟消費者推出來擋，說大家不懂才買錯！拜託，連壓模廚具跟科技泡棉同源的材料都能叫科學瓷，這難道是消費者的閱讀理解有問題嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "當一百零五件抽驗裡還能冒出十一項違規，當塑膠可以靠改名穿上瓷器的外衣，誰掌握了品名的定義權，誰就掌握讓消費者買錯的權力！在你老實看著包裝卻還是買錯的時候，究竟是誰拿這塊遮羞布去吃香喝辣呢？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "當一百零五件抽驗裡還能冒出十一項違規",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "當塑膠可以靠改名穿上瓷器的外衣",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "factory"
+      }
+    ]
+  },
+  "long_description": "北市抽驗105件食用容器，11項標示違規？全聯TRITAN杯、三商炸雞盒都被點名？為何現行品名標準還是讓消費者買錯？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「北市抽驗105件食用容器，11項標示違規？官方抽驗點名背後：為什麼現行品名標示標準還是讓消費者買錯？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「護航」、「割韭菜」、「話術」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片引用的官方歷史公告、公開新聞、商品頁面與受訪發言，均依擷取當時（見畫面左上角 accessed 日期）之公開紀錄整理。歷史抽驗紀錄或單一通路資訊不等同於現行每一批商品之原料規格證明；本片亦未對所有個別業者的現售商品逐批進行實驗室採樣、DNA 或成分檢驗。影片所討論的品名與成分標示是否違反《食品安全衛生管理法》第 22 條、第 28 條或相關標示規範，應由衛生福利部食品藥物管理署及地方衛生主管機關依實際投入原料、完整標示與具體銷售情境調查認定。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] 今日新聞（2026-09-23）：北市抽驗蔬果「16件農藥超標」！晶華酒店、全聯上榜 accessed:20261203\n  https://www.nownews.com/news/6877402\n• [S2] 三立新聞網（2026-09-23）：北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規 accessed:20261203\n  https://www.setn.com/news/1911582\n• [S3] 中央社（2026-11-08）：食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用 accessed:20261203\n  https://www.cna.com.tw/news/ahel/202611080124.aspx\n• [S4] 聯合新聞網（2026-12-02）：口服瘦瘦藥醫憂成減重糖果新亂象 食藥署：已有通報4件不良反應 accessed:20261203\n  https://udn.com/news/story/7266/9915246\n• [S5] 食力 foodNEXT（2021-11-01）：北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名 accessed:20261203\n  https://www.foodnext.net\n• [S6] 維基百科公開條目（2026-12-03）：陳明義 (1967年)（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E9%99%B3%E6%98%8E%E7%BE%A9%20%281967%E5%B9%B4%29\n• [S7] 維基百科公開條目（2026-12-03）：2013年臺灣食品安全問題事件（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/2013%E5%B9%B4%E8%87%BA%E7%81%A3%E9%A3%9F%E5%93%81%E5%AE%89%E5%85%A8%E5%95%8F%E9%A1%8C%E4%BA%8B%E4%BB%B6\n• [S8] 維基百科公開條目（2026-12-03）：政策島（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E6%94%BF%E7%AD%96%E5%B3%B6\n\n#刺蝟不買單 #北市抽驗 #食用容器 #標示違規 #全聯TRITAN杯 #三商炸雞盒 #品名標示\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《北市抽驗105件食用容器，11項標示違規？全聯TRITAN杯、三商炸雞盒都被點名？為何現行品名標準還是讓消費者買錯？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] 今日新聞（2026-09-23）：北市抽驗蔬果「16件農藥超標」！晶華酒店、全聯上榜 accessed:20261203\n  https://www.nownews.com/news/6877402\n• [S2] 三立新聞網（2026-09-23）：北市抽驗蔬果「16件農藥超標」！五星飯店洋香瓜、連鎖超市小白菜都違規 accessed:20261203\n  https://www.setn.com/news/1911582\n• [S3] 中央社（2026-11-08）：食藥署：瘦瘦針疑不良反應通報達63件 非罕見副作用 accessed:20261203\n  https://www.cna.com.tw/news/ahel/202611080124.aspx\n• [S4] 聯合新聞網（2026-12-02）：口服瘦瘦藥醫憂成減重糖果新亂象 食藥署：已有通報4件不良反應 accessed:20261203\n  https://udn.com/news/story/7266/9915246\n• [S5] 食力 foodNEXT（2021-11-01）：北市抽驗105件食用容器，11項標示違規！全聯TRITAN杯、三商炸雞盒被點名 accessed:20261203\n  https://www.foodnext.net\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

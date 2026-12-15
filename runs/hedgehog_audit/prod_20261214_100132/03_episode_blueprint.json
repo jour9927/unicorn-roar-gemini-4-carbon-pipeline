@@ -1,0 +1,1254 @@
+{
+  "topic": "買了外送會員號稱免運，菜單單價卻比店內貴30%？平台抽成、店家轉嫁與「假免運真溢價」的三方算盤怎麼打的？",
+  "pillar": "consumer_pricing",
+  "long_cjk_chars": 4057,
+  "short_cjk_chars": 542,
+  "long_video": {
+    "title": "付了月費買外送免運，選單卻比店內貴30%？平臺抽成逾30%全灌進菜價，免運到底免了什麼？只是付月費再買隱形溢價嗎？",
+    "seo_tags": [
+      "刺蝟不買單",
+      "外送平臺",
+      "外送會員",
+      "假免運真溢價",
+      "平臺抽成",
+      "店內外價差",
+      "外送選單"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "買外送會員號稱省運費，結果同一家冰店四碗冰，兩大平臺價格竟相差近一百六十元！你生氣嗎？你先別急著生氣啊，有人買了會員點鍋貼照樣比別家貴，甚至還要付外送費，這張帳單到底誰在當冤大頭？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "獨家／外送平臺價差陷阱？！ 同間店同品項竟相差160元",
+        "document_paragraphs": [],
+        "red_underline_quote": "在兩大外送平臺下單，價格竟相差近160元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a person holding a smartphone over a wooden dining table with takeout food boxes and paper receipt, moody natural lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "food delivery"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "你沒聽錯！同一間餐廳烤肉飯，店裡只要九十九元，叫外送竟賣你一百三十五元！消基會抽查五家平臺更發現，有業者直接標示店內價卻比實際貴，到底是誰偷加料？律師直指恐涉廣告不實，最高可罰三十萬元！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "標示店內價比實際貴 外送業者恐違法",
+        "document_paragraphs": [
+          "外送平臺正夯，消基會針對五家外送平臺業者進行抽查，發現很多外送平臺的APP，餐點標示價格都高於店內價，更誇張的是FOOD PANDA標示出店內價，但這個店內價、也比實際價格高，恐涉及廣告不實，最高可能遭開罰30萬。",
+          "很多人會使用外送平臺幫忙送餐，餐點價格就標示在APP上，但其實這個價格和餐廳賣的可能不一樣。華視記者 連珮貝：「來自同一間餐廳的烤肉飯，你從餐廳裡購買只要99元，但如果是透過外送平臺，卻要賣你135元，消費者知情嗎？」民眾：「沒有先明講的話就會有受騙的感覺吧」、「消費者當然希望不要加價」。",
+          "消基會抽查五家外送平臺業者發現，普遍都有高於店內價的狀況，但比較誇張的是FOOD PANDA，已標示店內價，但卻還是比實際價格貴。律師 張琬萍：「它標示店內價，但事實上，它所呈現的價格卻不是真正的店內價，導致消費者有誤認或是誤判，而去做消費的狀況，主管機關可以開罰業者3-30萬的罰鍰。」",
+          "對此FOOD PANDA發表宣告回應，價格都由店家提供，如果消費者有疑問，可隨時來信他們會進行調查並調整，民眾訂餐前記得查清楚，以免被收了服務費又買貴被剝兩層皮。"
+        ],
+        "red_underline_quote": "已標示店內價，但卻還是比實際價格貴",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a Taiwanese roasted pork rice bento box next to an empty receipt paper on a metal restaurant counter, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "restaurant kitchen"
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "先別急著只罵餐廳黑心，翻開公文跟抽成比例才看懂門道！平臺向店家抽成落在三成到三成五，過去更有業者強制餐廳採用店內價，反遭公平會依公平交易法重罰兩百萬元，店家只能把成本轉進外送定價！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "為什麼外送餐點比較貴？揭開平臺抽成與店家定價的真實內幕",
+        "document_paragraphs": [],
+        "red_underline_quote": "抽成比例通常落在 30% 至 35%",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "平臺對外說法 vs 商業抽成結構",
+          "left_title": "平臺公開回應口徑",
+          "left_points": [
+            "商品價格由商家自行訂定",
+            "外送費依距離與供需浮動"
+          ],
+          "right_title": "店家面對的抽成現實",
+          "right_points": [
+            "平臺抽成比例達 30% 至 35%",
+            "強制店內價曾遭公平會罰 200 萬元"
+          ],
+          "delta_badge": "抽成逾 30%"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a busy small restaurant kitchen counter with printed order tickets and stainless steel cookware, warm documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "cash register"
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "我只是把時間線排出來而已！七月二十一日外送專法才上路，八月服務費馬上調整、每單多約一成，結果會員過了免運門檻竟然還被多收一筆費用！一邊收月費一邊換名目加價，難怪網友怒轟根本把臺灣當提款機！",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "Uber Eats服務費為何暴漲？平臺全說了 就算免外送費還是要付這筆錢",
+        "document_paragraphs": [
+          "外送平臺Uber eats自外送專法上路後已調漲多項費用，包括Uber One訂閱費、商家服務費以及消費者服務費，未料網友近期發現Uber One訂餐過免外送費門檻後，還會被多收一筆「費用」，對此，Uber eats今(17)日再次說明該筆「費用」如何產生。",
+          "近期有網友在Threads發文指出，Uber One會員下單金額過免外送費門檻後，還會被多收一筆「費用」，質疑Uber eats變相漲價，氣罵「 Uber Eats 是把臺灣市場當提款機嗎？」",
+          "商品費用：商品價格由商家合作夥伴自行設定，可能採取與店內相同定價，或依其營運考量訂定不同價格。",
+          "外送費：用以支付外送合作夥伴的部分報酬：依訂購商家、所在地區、距離等因素浮動，即時需求量高於附近外送合作夥伴數量時可能較高。"
+        ],
+        "red_underline_quote": "Uber Eats 是把臺灣市場當提款機",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of hands holding a smartphone displaying a blurred checkout screen with credit cards on a desk, dramatic contrast lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "smartphone"
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "那些護航說圖方便本來就該多付錢的人，你回答我！訂閱會員預設自動續約卻不事先通知，超過七天還不給比例退費，餐點溢價推給店家自訂，過了免運門檻照樣多收費用，消費者付這筆月費到底買到了什麼？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身",
+        "document_paragraphs": [],
+        "red_underline_quote": "預設自動續約扣款，且終止契約無比例退費機制",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿宏不吃虧",
+            "time": "1天前",
+            "text": "真的笑死，買會員免運結果點四個便當比自己走去買貴兩百多，到底誰免誰的運？",
+            "likes": 842
+          },
+          {
+            "user": "@臺北社畜日常",
+            "time": "1天前",
+            "text": "最扯的是寫『店內價』結果去店裡看明明便宜三十塊，當大家都不會出門買飯嗎",
+            "likes": 519
+          },
+          {
+            "user": "@Lin_Pei0912",
+            "time": "2天前",
+            "text": "專法上路之後費用直接變多，過免運門檻還多一筆服務費，上個月氣到直接退訂",
+            "likes": 436
+          },
+          {
+            "user": "@便當研究員",
+            "time": "2天前",
+            "text": "平臺抽店家三成多，店家當然灌回選單啊，最後三方裡面只有消費者在當提款機",
+            "likes": 389
+          },
+          {
+            "user": "@Momo_tw",
+            "time": "3天前",
+            "text": "自動續約扣款前真的完全沒提醒！忘記按取消就又被扣一個月，還不能比例退費",
+            "likes": 274
+          },
+          {
+            "user": "@騎車買飯比較香",
+            "time": "3天前",
+            "text": "現在外送只拿來當選單比價用，看一看自己騎車去買，一餐省下來的錢夠加滿油",
+            "likes": 615
+          }
+        ],
+        "image_prompt": "Photorealistic editorial photo of stacked Taiwanese takeaway paper bags and plastic soup bowls on an apartment entryway table, cool natural lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "takeout"
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "說穿了，這根本不是單一店家的問題，而是兩大平臺合計市佔高達九成八的結構困局！當平臺抽成逾三成、店家轉嫁選單價、消費者卻在免運標籤下多付隱形溢價，這盤三方算帳究竟怎麼打，馬上一筆筆算清楚！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "98％市佔恐遭外送雙雄壟斷 綠委轟公平會：附條件放行就是放水",
+        "document_paragraphs": [],
+        "red_underline_quote": "兩大外送平臺合併後市佔率將達98％",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of delivery scooters parked along a Taipei city street at dusk with warm streetlamps, documentary style, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "好吧認真來說，餐廳外送賣得比店內貴，真的只是老闆想多賺嗎？錯！只要攤開公平會裁罰紀錄與三成以上抽成結構，店家不漲價根本做白工，更諷刺的是，平臺當年硬逼合作餐廳賣店內價，居然反而先吃罰單！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "為什麼外送餐點比較貴？揭開平臺抽成與店家定價的真實內幕",
+        "document_paragraphs": [],
+        "red_underline_quote": "收取的抽成比例通常落在 30% 至 35%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a restaurant kitchen counter with packaged takeout meal boxes and an unbranded paper receipt under warm tungsten light, shallow depth of field, documentary style, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "直接看公平交易法第20條第5款！富胖達當年強制合作餐廳採用店內價，遭公平會認定限制競爭、衝擊定價自主權，開罰新臺幣兩百萬元。這條法律保住餐廳定價自由，卻也從此開啟外送選單合法加價的大門！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "外送平臺強制「店內價」合法嗎？公平交易法如何認定限制競爭行為與保障餐廳定價自主權？",
+        "document_paragraphs": [
+          "本文解析foodpanda因要求合作餐廳強制採用「店內價」，遭公平會依公平交易法第20條第5款裁罰新臺幣200萬元的完整法律分析，涵蓋限制競爭認定標準、對餐廳定價自主權的衝擊，以及餐廳與消費者的法律救濟途徑。"
+        ],
+        "red_underline_quote": "遭公平會依公平交易法第20條第5款裁罰",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of printed legal statute pages on a dark wooden desk with soft natural window light, documentary journalism aesthetic, no readable text, no letters",
+        "wikimedia_query": "courthouse"
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "算術一攤開最殘酷！店內九十九元的餐點，外送標一百三十五元、已經貴了三成六；可按平臺抽成三成到三成五來算，直接抽走四十點五到四十七點三元，店家實拿只剩八十七點八到九十四點五元，反而比店內虧！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "標示店內價比實際貴 外送業者恐違法",
+        "document_paragraphs": [],
+        "red_underline_quote": "購買只要99元，但如果是透過外送平臺",
+        "kinetic_lines": [
+          {
+            "text": "店內價 99元 vs 外送價 135元 (+36.4%)",
+            "highlight": "135元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "135元 × 30%~35% 抽成 = 40.5元 ~ 47.3元",
+            "highlight": "40.5元 ~ 47.3元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "餐廳實收 = 87.8元 ~ 94.5元 (< 店內價99元)",
+            "highlight": "87.8元 ~ 94.5元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist studio macro shot of New Taiwan Dollar coins stacked beside a blank metal scale on a dark slate background, sharp dramatic lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "那付月費買的訂閱制總該有法管吧？攤開臺北市政府法務局新聞稿，消保官白紙黑字寫明，外送平臺定型化契約條款目前尚無明確法令規範，只能函請行政院消保處指定目的事業主管機關，並建議增訂契約規範！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "臺北市政府法務局-新聞稿-外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身",
+        "document_paragraphs": [
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。 消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。 消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。 消保官說明，針對外送平臺業者使用之定型化契約條款，目前尚無明確法令規範，臺北市政府法務局除已函請行政院消費者保護處指定外送平臺服務業目的事業主管機關外，並建議增訂定型化契約應記載及不得記載事項，就外送平臺業者推出訂閱制提供服務之消費型態，明確予以規範，包括揭露會員重要權利義務事項、自動續約之提醒機制及消費者得終止契約請求比例退費之權利。 消保官呼籲外送平臺業者，於推行訂閱制商務模式時，應清楚標示自動續約條款，並於調整價格或變更契約內容時，取得消費者明確同意，在法規尚未訂定前，從消費者之立場出發，提供更友善之退費機制及服務措施，建立與訂閱制使用者間之信賴關係，構築雙贏。 如有消費疑義，可上 臺北市政府法務局消保網 查詢相關訊息，若有任何消費上之爭議，可撥打消費者服務專線「1950」或「1999」轉7812詢問，臺北市政府法務局將提供諮詢，以維護消費者權益。消費者如欲提出申訴，可透過 行政院消費者保護會線上申訴系統 向各縣市提出。",
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。",
+          "消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。",
+          "消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。"
+        ],
+        "red_underline_quote": "定型化契約條款，目前尚無明確法令規範",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a government office desk with official folders and a brass lamp in cool daylight, Taipei administrative building atmosphere, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些還在護航說『是你自己按同意』的人，你回答我！條款曾寫一律不退費、保留修改優惠權利，發函才刪霸王條款給消保法七天猶豫期；可只要超過七天或用過優惠就不比例退費，誰掌握定義權誰就割韭菜！",
+        "trigger_meme": true,
+        "citation_id": "S9",
+        "document_heading": "臺北市政府法務局-新聞稿-外送平臺訂閱制條款藏陷阱",
+        "document_paragraphs": [],
+        "red_underline_quote": "未提供終止契約時依比例退費之選項",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a finger tapping a blank glowing smartphone screen above a credit card on a dark cafe table, moody high-contrast editorial lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "再看勞動部《外送員權益保障及外送平臺管理法》的報酬規定！疊單時重疊時間須分別計入各單報酬，那誰該吞下這筆成本？平臺減少合送後，一邊喊會員免外送費，一邊拆出服務費跟會員平臺費，這算哪門子免運？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？",
+        "document_paragraphs": [],
+        "red_underline_quote": "兩單配送重疊的時間會分別計入各單報酬",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "外送專法疊單與收費帳單對照",
+          "left_title": "表面宣稱與法規文字",
+          "left_points": [
+            "會員門檻標榜免外送費",
+            "專法要求疊單分別計入報酬"
+          ],
+          "right_title": "實際結帳與費用拆分",
+          "right_points": [
+            "減少合送、每單費用增約一成",
+            "拆出服務費與會員每單平臺費"
+          ],
+          "delta_badge": "每單費用 +約1成"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of two insulated food delivery bags strapped onto scooters parked along a rainy Taipei street at dusk, cinematic documentary style, no text, no logos",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "標示店內價卻比較貴呢？律師張琬萍點破，這恐涉廣告不實，最高可罰三十萬！平臺只回價格由店家提供，不知道是商家填錯、還是把關失靈，這得交給主管機關查核，可別一邊收服務費一邊讓民眾被剝兩層皮！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "標示店內價比實際貴 外送業者恐違法",
+        "document_paragraphs": [],
+        "red_underline_quote": "主管機關可以開罰業者3-30萬的罰鍰",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of a consumer checking an unbranded paper takeout bag at an apartment doorway under warm hallway light, shallow depth of field, no text, no letters",
+        "wikimedia_query": "apartment"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "為何平臺敢接連拆帳收費？看公平會審查就知道！Grab砸六億美元想買富胖達卻遭封殺，只因Uber持有約一成三股份，如今更擬併購母公司，公平會明言只要納入臺灣就算域外結合照樣介入！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "Uber全球收購案牽動外送市場 公平會關注臺灣業務",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北30日電）公平會禁止Grab併foodpanda後，Uber全球整併計畫仍持續，擬收購foodpanda母公司Delivery Hero，外界關注對於臺灣外送板塊的影響。公平會代理主委陳志民今天表示，如果收購計畫納入臺灣市場，即便是域外結合，公平會仍有執法空間。",
+          "東南亞叫車與外送龍頭Grab擬併購foodpanda（富胖達公司）一案，公平會10月下旬宣佈禁止結合，主因是UberEats的母公司Uber持有Grab約13.1%的股份，Uber執行長過去還曾長期擔任Grab董事，雙方在其他市場有密切的互動及商業合作，公平會認為Grab與Uber之間的股權連結、董事兼充及商業合作歷史，將降低Grab未來與UberEats在臺灣市場競爭的誘因與能力，產生限制競爭效果。",
+          "公平會今天赴立法院經濟委員會進行報告，國民黨立委謝衣鳯指出，公平會當初以Uber持有Grab部分股份，可能有限制競爭疑慮等因素，駁回結合案，但Uber收購foodpanda母公司Delivery Hero計畫進行中，如果收購成功，是否也將影響臺灣外送市場，公平會是否具有管轄權。",
+          "陳志民說明，公平會有請Uber說明臺灣業務是否在收購計畫當中，如果涵蓋其中，此案將與公平會2024年底決議禁止Uber Eats併購foodpanda臺灣外送事業一案產生衝突，「這是我們可以介入的地方」。"
+        ],
+        "red_underline_quote": "如果收購計畫納入臺灣市場，即便是域外結合",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a modern regulatory commission hearing room in Taipei with dark wood tables, leather chairs, and glass windows, natural daylight, documentary style, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "專法過後更精采，十二月起連pandapro付費會員每單平臺費也調整，外送費還能依即時需求浮動，加上自動續約扣款前零通知，在定型化契約應記載事項補齊前，難怪網友氣罵把臺灣當提款機！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？",
+        "document_paragraphs": [],
+        "red_underline_quote": "從12月1日起調整付費會員的每單平臺費",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a glowing smartphone beside an unbranded paper takeout bag and coins on a kitchen table at night, moody documentary lighting, no readable text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "別只盯著訂閱退費，我們直接往下挖整套成本結構的底牌：同一家冰店、同一間鍋貼，為什麼進了手機介面身價就暴漲？難道外送保溫袋會把平價小吃變高階料理嗎？拆開這條供應鏈，我們現在直接來對帳！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "獨家／外送平臺價差陷阱？！ 同間店同品項竟相差160元",
+        "document_paragraphs": [],
+        "red_underline_quote": "點選相同4碗冰，在兩大外送平臺下單",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of thermal food delivery bags stacked beside a restaurant counter, warm indoor lighting, shallow depth of field, no text, no logos",
+        "wikimedia_query": "food delivery"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "同一家冰店點四碗冰，兩大平臺竟差近一百六十元！連買了Uber Eats會員點鍋貼，照樣比別家貴還要付外送費。平臺只甩一句「商品價格由商家自行訂定」，那你抽三成多時怎麼不讓店家自訂？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "獨家／外送平臺價差陷阱？！ 同間店同品項竟相差160元",
+        "document_paragraphs": [
+          "叫外送圖方便，結帳前卻可能得先比價！有民眾發現，同一家冰店，點選相同4碗冰，在兩大外送平臺下單，價格竟相差近160元。另一名民眾則指出，即使購買Uber Eats會員，點同一家鍋貼店，價格仍比其他平臺貴，甚至還要支付外送費。對於平臺價差問題，Uber Eats回應，商品價格由商家自行訂定。"
+        ],
+        "red_underline_quote": "在兩大外送平臺下單，價格竟相差近160元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a smartphone screen showing a blurred food order receipt next to bowls of shaved ice on a wooden table, no readable text",
+        "wikimedia_query": "smartphone"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "攤開整條成本鏈更清楚！平臺向店家抽成三成到三成五，新簽約或小店甚至更高。專法上路後，Uber Eats還同步調漲訂閱費、商家服務費與消費者服務費，把單筆成本拆成好幾層名目照樣收！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "為什麼外送餐點比較貴？揭開平臺抽成與店家定價的真實內幕",
+        "document_paragraphs": [],
+        "red_underline_quote": "抽成比例通常落在 30% 至 35% 之間",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "免運會員表面話術 vs 實際三端抽血結構",
+          "left_title": "消費者看到的表面",
+          "left_points": [
+            "付月費標榜免外送費",
+            "價格宣稱由合作商家訂定"
+          ],
+          "right_title": "供應鏈實際拆分",
+          "right_points": [
+            "店家遭抽 30%～35%（小店更高）",
+            "訂閱費、商家與消費服務費齊漲"
+          ],
+          "delta_badge": "三端同步加收"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial view of a busy restaurant kitchen pass with paper order tickets and takeaway boxes lined up under warm lamps, no readable text",
+        "wikimedia_query": "restaurant kitchen"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "時間線排開更刺眼！Uber Eats八月十二日公告疊單、十四日調服務費，十二月三日說每單多約一成卻未列細項變動；富胖達十一月先調一般戶，隔月一號照樣調會員平臺費，各家會員誰都跑不掉！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？",
+        "document_paragraphs": [],
+        "red_underline_quote": "未列出服務費、外送費等各項費用的變動幅度",
+        "kinetic_lines": [
+          {
+            "text": "7/21 專法施行 -> 8/14 調服務費 -> 12/3 每單增約 1 成",
+            "highlight": "增約 1 成",
+            "highlight_color": "red"
+          },
+          {
+            "text": "9/23 喊漲 -> 11/10 一般戶平臺費 -> 12/1 會員平臺費",
+            "highlight": "12/1 會員平臺費",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "12/3 說明會：服務費與外送費變動幅度 = 未列出",
+            "highlight": "未列出",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist dark studio shot of a glowing digital calculator and paper receipts scattered on a matte black desk, dramatic side light, no text",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "這就是業界不說的默契！消基會抽查五家平臺普遍貴過現場，富胖達更曾標了店內價卻比實際貴。不知道是店家填錯還是平臺沒把關，被拆穿只回價格由店家提供，難道「店內」是指平行時空的店內嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "標示店內價比實際貴 外送業者恐違法",
+        "document_paragraphs": [],
+        "red_underline_quote": "已標示店內價，但卻還是比實際價格貴",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a small eatery menu board on a wall next to packaged takeout meals ready for pickup, documentary lighting, no readable letters",
+        "wikimedia_query": "receipt"
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "那多付的錢總該進外送員口袋吧？平臺自己寫明，外送費只支付外送夥伴「部分報酬」，還會隨即時需求調高。可前立委高嘉瑜直接點破：外送員頂著風雨奔波，送單報酬卻持續遭壓縮，錢到底流去哪？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "98％市佔恐遭外送雙雄壟斷 綠委轟公平會：附條件放行就是放水",
+        "document_paragraphs": [
+          "針對東南亞外送龍頭Grab擬收購foodpanda臺灣外送業務一案，公平交易委員會預計27日前作成審查決定。全國外送產業工會等多個民團與民進黨民代12日集結公平會門口抗議，立委王世堅、前立委高嘉瑜及新北市議員戴瑋姍到場聲援，痛批兩大外送平臺合併後市佔率將達98％，本質上就是「左手換右手」的假競爭真壟斷，要求公平會依法直接駁回併購案，絕不能以「附條件放行」掩護財團過關。",
+          "王世堅指出，兩大平臺合併後市佔率高達98％，完全扼殺市場競爭，他透露，3個月前便交付資策會科技法律研究所的研究報告給公平會主委，報告明載該結合案對競爭的限制遠大於整體經濟利益，公平會理應第一時間駁回。",
+          "王世堅質疑，Uber不僅是Grab最大股東，Grab背後更牽涉中國主權基金、滴滴出行及與華為地圖的技術合作；並提到有收到內部訊息指稱，公平會內部對本案意見呈現拉鋸，2名委員希望透過，另外2名傾向不透過，而主委恐有意投下「附條件透過」的關鍵票，王世堅強調「附條件透過就是透過」，若主管機關執意放行，相關首長就必須準備下臺負責。",
+          "高嘉瑜表示，Uber持有Grab約13％股權，表面上有兩個招牌，背後卻是同一批股東與同一個口袋，消費者與外送員根本沒有第二種選擇，她直言，外送員頂著烈日風雨奔波，送單報酬卻持續遭壓縮，消費者也被各種名目加收運費，印尼過去就曾因Grab與Uber的壟斷問題引發數千名外送員上街抗議，臺灣絕不能重蹈覆轍。"
+        ],
+        "red_underline_quote": "頂著烈日風雨奔波，送單報酬卻持續遭壓縮",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of a delivery scooter parked on a rainy Taipei street at dusk with headlights reflecting on wet asphalt, no logos, no text",
+        "wikimedia_query": "scooter"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我不站隊只看公開資料！表面兩家招牌競爭，背後Uber早握有Grab約一成三股份、三點七趴表決權，執行長還曾任董事，連一百九十三億併購案都被點出有兄弟分餅疑慮，難怪漲價步調這麼齊！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "Uber全球收購案牽動外送市場 公平會關注臺灣業務",
+        "document_paragraphs": [],
+        "red_underline_quote": "Uber持有Grab約13.1%的股份",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a modern glass corporate office building interior with two parallel escalators converging at the top floor, moody lighting, no text",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "難怪過了免運門檻還被多收一筆費用時，網友在Threads直接炸鍋痛罵「把臺灣市場當提款機嗎？」當平臺拆帳加價成了業界默契，連定型化契約都還沒指定主管機關，這場三方遊戲到底誰能喊停？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "Uber Eats服務費為何暴漲？平臺全說了 就算免外送費還是要付這筆錢",
+        "document_paragraphs": [],
+        "red_underline_quote": "過免外送費門檻後，還會被多收一筆「費用」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿宅外送觀察員",
+            "time": "1天前",
+            "text": "買了會員過免運門檻還多收一筆費用，真的把臺灣人當提款機在刷嗎",
+            "likes": 482
+          },
+          {
+            "user": "@便當店苦主小陳",
+            "time": "2天前",
+            "text": "抽成三成到三成五誰撐得住，小店不調高外送選單價格根本在做白工",
+            "likes": 365
+          },
+          {
+            "user": "@臺北社畜想省錢",
+            "time": "2天前",
+            "text": "同一家冰店四碗差快一百六真的誇張，現在點餐前都要先算現場價",
+            "likes": 294
+          },
+          {
+            "user": "@法規邊緣人",
+            "time": "3天前",
+            "text": "標了店內價還比現場貴，平臺一句價格店家提供就想閃過也太好賺",
+            "likes": 218
+          },
+          {
+            "user": "@風雨無阻跑單王",
+            "time": "3天前",
+            "text": "客人被收一堆名目、我們送單報酬也縮水，中間差額到底進了誰口袋",
+            "likes": 410
+          },
+          {
+            "user": "@市場經濟看門狗",
+            "time": "4天前",
+            "text": "兩家市佔九成八背後股權還牽在一起，難怪調會員平臺費都這麼有默契",
+            "likes": 176
+          }
+        ],
+        "image_prompt": "Photorealistic editorial shot of commuters holding smartphones while waiting outside a bright restaurant storefront at night, shallow depth of field, no readable text",
+        "wikimedia_query": "smartphone"
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "以為合併喊卡就安全了？十月下旬才封殺收購，Uber轉頭就擬直接吞下富胖達母公司Delivery Hero！公平會代理主委陳志民在立院挑明，只要涵蓋臺灣市場，就算域外結合一樣能執法，否則直接撞上二零二四年底禁令！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "Uber全球收購案牽動外送市場 公平會關注臺灣業務",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北30日電）公平會禁止Grab併foodpanda後，Uber全球整併計畫仍持續，擬收購foodpanda母公司Delivery Hero，外界關注對於臺灣外送板塊的影響。公平會代理主委陳志民今天表示，如果收購計畫納入臺灣市場，即便是域外結合，公平會仍有執法空間。",
+          "東南亞叫車與外送龍頭Grab擬併購foodpanda（富胖達公司）一案，公平會10月下旬宣佈禁止結合，主因是UberEats的母公司Uber持有Grab約13.1%的股份，Uber執行長過去還曾長期擔任Grab董事，雙方在其他市場有密切的互動及商業合作，公平會認為Grab與Uber之間的股權連結、董事兼充及商業合作歷史，將降低Grab未來與UberEats在臺灣市場競爭的誘因與能力，產生限制競爭效果。",
+          "公平會今天赴立法院經濟委員會進行報告，國民黨立委謝衣鳯指出，公平會當初以Uber持有Grab部分股份，可能有限制競爭疑慮等因素，駁回結合案，但Uber收購foodpanda母公司Delivery Hero計畫進行中，如果收購成功，是否也將影響臺灣外送市場，公平會是否具有管轄權。",
+          "陳志民說明，公平會有請Uber說明臺灣業務是否在收購計畫當中，如果涵蓋其中，此案將與公平會2024年底決議禁止Uber Eats併購foodpanda臺灣外送事業一案產生衝突，「這是我們可以介入的地方」。"
+        ],
+        "red_underline_quote": "即便是域外結合，公平會仍有執法空間",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a formal legislative hearing room table with microphones and legal folders, cool documentary lighting, no readable text",
+        "wikimedia_query": "courthouse"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "把視野拉到海外更驚悚！資策會科技法律研究所報告早點明，該結合案對競爭的限制遠大於整體經濟利益；印尼更曾因Grab與Uber壟斷問題引發數千名外送員上街抗議。當市場沒了第二種選擇，漲價就成了默契！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "98％市佔恐遭外送雙雄壟斷 綠委轟公平會：附條件放行就是放水",
+        "document_paragraphs": [],
+        "red_underline_quote": "對競爭的限制遠大於整體經濟利益",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary photograph of dozens of delivery scooters lined up along a busy urban street under overcast skies, muted editorial tones, no logos, no text",
+        "wikimedia_query": "traffic"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把鏡頭拉到海外外送市場，平臺整併跟費用拆帳早就是硬戰！2020年Uber對美國第二大平臺Grubhub提收購要約，最後由荷蘭商Just Eat Takeaway以73億美元買下；國外連小費跟法規衍生附加費都攤在檯面上，怎麼臺灣法規卻慢半拍？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a commercial shipping port and city financial district skyline at dusk, documentary film look, clean framing, no text, no letters, no logos",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "先看跨國併購這條線！Grab想買foodpanda被擋後，Uber竟擬直接收購其德商母公司Delivery Hero。公平會代理主委陳志民講得很白：只要納入臺灣市場，即便是域外結合，公平會仍有執法空間，絕不容許繞道推翻2024年底禁止兩家結合的決議！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "Uber全球收購案牽動外送市場 公平會關注臺灣業務",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北30日電）公平會禁止Grab併foodpanda後，Uber全球整併計畫仍持續，擬收購foodpanda母公司Delivery Hero，外界關注對於臺灣外送板塊的影響。公平會代理主委陳志民今天表示，如果收購計畫納入臺灣市場，即便是域外結合，公平會仍有執法空間。",
+          "東南亞叫車與外送龍頭Grab擬併購foodpanda（富胖達公司）一案，公平會10月下旬宣佈禁止結合，主因是UberEats的母公司Uber持有Grab約13.1%的股份，Uber執行長過去還曾長期擔任Grab董事，雙方在其他市場有密切的互動及商業合作，公平會認為Grab與Uber之間的股權連結、董事兼充及商業合作歷史，將降低Grab未來與UberEats在臺灣市場競爭的誘因與能力，產生限制競爭效果。",
+          "公平會今天赴立法院經濟委員會進行報告，國民黨立委謝衣鳯指出，公平會當初以Uber持有Grab部分股份，可能有限制競爭疑慮等因素，駁回結合案，但Uber收購foodpanda母公司Delivery Hero計畫進行中，如果收購成功，是否也將影響臺灣外送市場，公平會是否具有管轄權。",
+          "陳志民說明，公平會有請Uber說明臺灣業務是否在收購計畫當中，如果涵蓋其中，此案將與公平會2024年底決議禁止Uber Eats併購foodpanda臺灣外送事業一案產生衝突，「這是我們可以介入的地方」。"
+        ],
+        "red_underline_quote": "即便是域外結合，公平會仍有執法空間",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "好，跨國併購公平會敢喊卡，那進到每天點餐的價格法規呢？這才是整套制度最荒謬的地方！foodpanda曾因要求餐廳強制採用「店內價」，被公平會依公平交易法第20條第5款重罰200萬元；可轉頭標了「店內價」卻比現場賣更貴，法律竟然怎麼罰？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a busy Asian restaurant kitchen counter with steaming bento boxes being packed, warm tungsten lighting, documentary style, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "把兩組數字排在一起才荒謬！烤肉飯店內99元、平臺賣135元，足足差36元；律師張琬萍點出恐涉廣告不實，罰鍰僅3到30萬。強制店內價罰200萬，標了店內價賣更貴最高只罰30萬，那些護航自由定價的人你回答我，這罰則到底在保護誰？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "烤肉飯店內 99 元 vs 外送平臺 135 元（價差 +36 元）",
+            "highlight": "價差 +36 元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "強制店內價（公平法第20條第5款）= 裁罰 200 萬元",
+            "highlight": "200 萬元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "標示店內價卻賣更貴（廣告不實）= 罰鍰 3 至 30 萬元",
+            "highlight": "3 至 30 萬元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "satire_punch",
+        "narration": "價格夠歪，訂閱條款更離譜！臺北市政府法務局點破：外送平臺定型化契約「目前尚無明確法令規範」，連目的事業主管機關都沒有！業者曾寫「一律無法退費」跟「保留修改優惠權利」，消保官發函才依消費者保護法第19條給7日猶豫期。",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "臺北市政府法務局-新聞稿-外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身",
+        "document_paragraphs": [
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。 消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。 消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。 消保官說明，針對外送平臺業者使用之定型化契約條款，目前尚無明確法令規範，臺北市政府法務局除已函請行政院消費者保護處指定外送平臺服務業目的事業主管機關外，並建議增訂定型化契約應記載及不得記載事項，就外送平臺業者推出訂閱制提供服務之消費型態，明確予以規範，包括揭露會員重要權利義務事項、自動續約之提醒機制及消費者得終止契約請求比例退費之權利。 消保官呼籲外送平臺業者，於推行訂閱制商務模式時，應清楚標示自動續約條款，並於調整價格或變更契約內容時，取得消費者明確同意，在法規尚未訂定前，從消費者之立場出發，提供更友善之退費機制及服務措施，建立與訂閱制使用者間之信賴關係，構築雙贏。 如有消費疑義，可上 臺北市政府法務局消保網 查詢相關訊息，若有任何消費上之爭議，可撥打消費者服務專線「1950」或「1999」轉7812詢問，臺北市政府法務局將提供諮詢，以維護消費者權益。消費者如欲提出申訴，可透過 行政院消費者保護會線上申訴系統 向各縣市提出。",
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。",
+          "消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。",
+          "消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。"
+        ],
+        "red_underline_quote": "定型化契約條款，目前尚無明確法令規範",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "對照表撕開所有遮羞布！業者預設自動續約扣款零通知、用過優惠或逾7日就無比例退費，還有「價格由商家訂」擋箭牌；消費者卻得自己盯扣款日、比對店內價，出事還得等行政院消保處指定主管機關！誰掌握法規空白，誰就掌握收割權力！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "外送平臺條款雙重標準核對表",
+          "left_title": "平臺端免責保護傘",
+          "left_points": [
+            "「價格由商家訂定」免責擋箭牌",
+            "預設自動續約且扣款前無通知",
+            "逾7日或已用優惠即無比例退費"
+          ],
+          "right_title": "消費者端維權放大鏡",
+          "right_points": [
+            "點餐前須自行比對實際店內價",
+            "須自記續訂扣款日防被動扣款",
+            "定型化契約尚無目的事業主管機關"
+          ],
+          "delta_badge": "法規真空：尚未納管"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "最諷刺的法規落差就在這！2026年7月21日《外送員權益保障及外送平臺管理法》施行、疊單報酬分開算，平臺隨即調費；反觀保護消費者的定型化契約應記載及不得記載事項，至今仍在建議增訂階段，這制度缺口難道永遠要消費者吞？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked legal binders and blank contract pages on a wooden government office desk under dramatic side lighting, documentary photography, no readable text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "把標準排開看才諷刺！併購案7月22日才公告延長60個工作日審查，10月12日工會一陳情，Grab立刻承諾臺灣資料只存臺灣與新加坡、不放中港澳，連華為花瓣地圖合作都排除臺灣；怎麼面對每天點餐的隱形溢價，法規卻能放著空轉？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "Grab砸6億美元買foodpanda遭封殺!公平會否決併購原因曝光 Uber持股是關鍵爭點？",
+        "document_paragraphs": [
+          "東南亞外送龍頭平臺Grab斥資6億美元（約新臺幣193億元），原定收購德商Delivery Hero旗下foodpanda臺灣外送業務， ​ 根據《中央社》報導， 公平會今天考量此案限制競爭的不利益大於整體經濟利益， 不透過結合案 。該 筆交易自今年3月宣佈後，歷經結合申報、市場競爭評估及審議期限延長，外送市場是否因併購進一步集中，以及Uber持有Grab股權會不會削弱平臺間的競爭誘因，恐有 「兄弟分餅」等疑慮， 都是審查焦點；而公平會7月22日曾公告，因涉及雙佔市場及股權結構等待評估事項，決議將審議期限延長至10月27日。",
+          "Grab與foodpanda母公司Delivery Hero於3月23日宣佈達成收購協議，Grab將以現金6億美元買下foodpanda臺灣外送業務。Grab於3月27日向公平會提出結合申報，6月16日提交完整申報資料，公平會隨後正式受理。Grab原先規劃，若交易獲準，將於2026年下半年完成收購，並逐步把foodpanda使用者、合作商家及外送夥伴轉移至Grab App。Grab也表示，收購目的是拓展臺灣市場，但交易仍須取得主管機關核准。",
+          "公平會7月22日公告，原定審查期限為7月29日，但因案件涉及外送平臺市場結構及股權關係等問題，決議依法延長60個工作日，將審議期限訂為10月27日。公平會指出，Grab與foodpanda結合後，市場仍可能維持由兩大平臺主導的結構；其中，Uber持有Grab約13%股份、3.7%表決權，是否影響Grab與Uber Eats之間的競爭誘因及能力，仍須進一步分析。公平會也曾澄清，審查結果可能包括禁止結合、不禁止結合，或附加負擔及條件後不禁止結合，並沒有預設立場。",
+          "除了競爭問題，外送員、合作餐廳及消費者權益也成為外界關注焦點。全國外送產業工會、臺灣外送產業權益協進聯盟等團體10月12日赴公平會陳情，主張併購恐削弱市場競爭，並提出個資、地理資訊及資安疑慮，呼籲駁回交易。Grab則於10月12日發布宣告，表示理解臺灣社會對交易的疑慮，並強調公司將持續與各界溝通；對於資料安全，Grab承諾臺灣使用者資料將儲存於臺灣及新加坡，不會存放在中國、香港或澳門，並稱與華為花瓣地圖的合作不涵蓋臺灣。"
+        ],
+        "red_underline_quote": "臺灣使用者資料將儲存於臺灣及新加坡",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "反觀日本大創1977年為了省貼標籤，乾脆把高成本商品全統一定價100日圓；到了臺灣外送，北市消保官還得公開呼籲調價應取得明確同意，消費者遇爭議只能自己打1950或1999轉7812申訴。透明標價很難嗎，還是故意留模糊空間？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a blank paper receipt next to coins and retail price tags on a clean wooden counter, documentary style, dramatic side lighting, no readable text, no letters, no logos",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "一定有護航仔跳出來說：大家都知道外送比較貴，價格本來就是店家自己訂的啊！你回答我！豬肉能為了好賣就標成牛肉嗎？消基會抽查五家平臺，竟有標出『店內價』卻還賣更貴；連同店四碗冰都能差近160元，誰跟你大家都知道！",
+        "trigger_meme": true,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of takeaway food containers and iced dessert bowls on a plain stainless steel counter, moody natural daylight, unbranded packaging, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "面對質疑，平臺統一推給價格由店家提供、有疑問可來信調整。我不站隊也不針對個人，不知道是店家報價沒更新，還是平臺端簡化標示，這得交給主管機關認定；但會員過免運門檻還被多收一筆費用，這難道也是店家按錯？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "標示店內價比實際貴 外送業者恐違法",
+        "document_paragraphs": [
+          "外送平臺正夯，消基會針對五家外送平臺業者進行抽查，發現很多外送平臺的APP，餐點標示價格都高於店內價，更誇張的是FOOD PANDA標示出店內價，但這個店內價、也比實際價格高，恐涉及廣告不實，最高可能遭開罰30萬。",
+          "很多人會使用外送平臺幫忙送餐，餐點價格就標示在APP上，但其實這個價格和餐廳賣的可能不一樣。華視記者 連珮貝：「來自同一間餐廳的烤肉飯，你從餐廳裡購買只要99元，但如果是透過外送平臺，卻要賣你135元，消費者知情嗎？」民眾：「沒有先明講的話就會有受騙的感覺吧」、「消費者當然希望不要加價」。",
+          "消基會抽查五家外送平臺業者發現，普遍都有高於店內價的狀況，但比較誇張的是FOOD PANDA，已標示店內價，但卻還是比實際價格貴。律師 張琬萍：「它標示店內價，但事實上，它所呈現的價格卻不是真正的店內價，導致消費者有誤認或是誤判，而去做消費的狀況，主管機關可以開罰業者3-30萬的罰鍰。」",
+          "對此FOOD PANDA發表宣告回應，價格都由店家提供，如果消費者有疑問，可隨時來信他們會進行調查並調整，民眾訂餐前記得查清楚，以免被收了服務費又買貴被剝兩層皮。"
+        ],
+        "red_underline_quote": "價格都由店家提供，如果消費者有疑問",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "又有人喊：管太嚴，平臺跟店家怎麼生存？把公開資料排開看！主流平臺向餐廳抽成落在30%到35%，小店甚至更高；7月21日專法上路後，業者接力調漲服務費與會員平臺費，自稱每單費用增約一成，卻不列各項費用漲幅明細！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "主流平臺抽成 = 30% ~ 35%（小店恐更高）",
+            "highlight": "30% ~ 35%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "7/21 專法上路 -> 8/14、12/1 接力調費",
+            "highlight": "接力調費",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "Uber Eats 自稱每單費用 +10%（未列細項）",
+            "highlight": "+10%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "這才是最荒謬的制度漏洞：北市消保官早點破，外送至今沒訂定型化契約應記載及不得記載事項，連調價要取得明確同意都還只能用呼籲！一邊不準強制守店內價，另一邊帳目又不拆明，制度根本在獎勵把抽成灌進選單！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身",
+        "document_paragraphs": [
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。 消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。 消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。 消保官說明，針對外送平臺業者使用之定型化契約條款，目前尚無明確法令規範，臺北市政府法務局除已函請行政院消費者保護處指定外送平臺服務業目的事業主管機關外，並建議增訂定型化契約應記載及不得記載事項，就外送平臺業者推出訂閱制提供服務之消費型態，明確予以規範，包括揭露會員重要權利義務事項、自動續約之提醒機制及消費者得終止契約請求比例退費之權利。 消保官呼籲外送平臺業者，於推行訂閱制商務模式時，應清楚標示自動續約條款，並於調整價格或變更契約內容時，取得消費者明確同意，在法規尚未訂定前，從消費者之立場出發，提供更友善之退費機制及服務措施，建立與訂閱制使用者間之信賴關係，構築雙贏。 如有消費疑義，可上 臺北市政府法務局消保網 查詢相關訊息，若有任何消費上之爭議，可撥打消費者服務專線「1950」或「1999」轉7812詢問，臺北市政府法務局將提供諮詢，以維護消費者權益。消費者如欲提出申訴，可透過 行政院消費者保護會線上申訴系統 向各縣市提出。",
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。",
+          "消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。",
+          "消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。"
+        ],
+        "red_underline_quote": "建議增訂定型化契約應記載及不得記載事項",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "劣幣驅逐良幣就這樣發生！老實維持店內價的餐廳，每單硬吞30%到35%抽成直接做白工；反觀把抽成灌進單價再掛免運的活得更滋潤。資訊不透明懲罰的永遠是老實業者！買了會員還被剝兩層皮，這就是你們要的自由定價？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a small restaurant kitchen worker checking paper receipts beside packed takeout boxes under warm overhead light, unbranded, no text, no letters",
+        "wikimedia_query": "kitchen"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "難怪留言區直接炸鍋！一邊喊價格全交給市場競爭，一邊連原本想收購的對手背後都有同業約13.1%持股，兩強整併更曾被點破恐達98%市佔！當左手換右手都快成真，被剝兩層皮的民眾還能退去哪？下一段拆解！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "以為買了付費會員就高枕無憂？業者11月10日才說明先調一般使用者平臺費，12月1日立刻輪到付費會員！外送費還依距離與即時供需浮動，難怪民眾買了會員點鍋貼，依然比他家貴還照付外送費！",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "會員宣稱紅利 vs 帳單實際結構",
+          "left_title": "表面訂閱誘因",
+          "left_points": [
+            "主打會員享免外送費門檻",
+            "宣稱訂閱更划算省運費"
+          ],
+          "right_title": "實際收費現實",
+          "right_points": [
+            "11/10調一般戶、12/1調會員平臺費",
+            "外送費浮動且同店鍋貼仍比他家貴"
+          ],
+          "delta_badge": "會員照樣多付費"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "當市場動輒談的是6億美元、約新臺幣193億元的整併版圖，連目的事業主管機關都還沒指定，只靠消保官發函呼籲業者自律！護航仔還敢嫌管太嚴？制度不補洞，最後只剩老實餐廳跟民眾集體買單！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a pile of paper restaurant receipts and coins beside an unbranded delivery bag on a dark wooden table, dramatic side lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "不想繼續當提款機，結帳前先做兩件事！第一，對照店家原價！同一份烤肉飯現場賣99元，外送卻賣135元；同一家冰店點4碗冰，兩大平臺價差更近160元，先比完單品再下單！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "標示店內價比實際貴 外送業者恐違法",
+        "document_paragraphs": [],
+        "red_underline_quote": "透過外送平臺，卻要賣你135元",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "下單前實價核對清單",
+          "left_title": "表面標示與行銷印象",
+          "left_points": [
+            "APP 頁面標示「店內價」",
+            "訂閱會員主打免外送費"
+          ],
+          "right_title": "實測比對帳面真相",
+          "right_points": [
+            "烤肉飯現場 99元 vs 平臺 135元",
+            "同店 4碗冰 兩平臺差近 160元"
+          ],
+          "delta_badge": "單份價差 +36元"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a freshly packed lunchbox meal on a clean stainless steel restaurant counter, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "帳單上的免運兩個字最好笑！過了免外送費門檻還是會被多收一筆費用，標「店內價」卻賣得比現場貴！想止血就核對結帳頁餐點小計與各項費用，標示不實可罰3至30萬元！",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "Uber Eats服務費為何暴漲？平臺全說了 就算免外送費還是要付這筆錢",
+        "document_paragraphs": [],
+        "red_underline_quote": "過免外送費門檻後，還會被多收一筆「費用」",
+        "kinetic_lines": [
+          {
+            "text": "免外送費門檻 + 額外費用 = 照樣加價",
+            "highlight": "照樣加價",
+            "highlight_color": "red"
+          },
+          {
+            "text": "假「店內價」涉廣告不實 = 可罰 3至30萬元",
+            "highlight": "3至30萬元",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a hand holding a smartphone showing an unbranded dark checkout screen interface on a wooden table, no text, no letters",
+        "wikimedia_query": "smartphone"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "買會員前你真的看過條款嗎？兩平臺8月、12月接力調費，Uber Eats稱每單費用增約一成，卻未列出各項變動幅度！不想被自動續約坑殺，訂完先檢查取消期限與扣款日！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？",
+        "document_paragraphs": [
+          "（ 媒角抵加 ／林承志綜合報導） 外送專法7月21日上路 後，Uber Eats在 12月3日對外說明 ，消費者每筆訂單支付的相關費用較上路前增加約一成。這是Uber Eats的營運比較，消費者要查這一餐多花多少，可核對結帳頁的餐點小計、各項費用與折扣。Uber Eats已 自8月14日調整服務費 ， foodpanda則從12月1日起調整付費會員的每單平臺費 。",
+          "主圖為AI生成情境示意，呈現消費者在住家門口接過外送餐點。",
+          "勞動部公告 指出，《外送員權益保障及外送平臺管理法》自2026年7月21日施行。 勞動部的報酬說明 提到，同一名外送員仍可同時接多張訂單，各單基本報酬分別計算。Uber Eats在 8月12日公告 說明，依主管機關對疊單的解釋，兩單配送重疊的時間會分別計入各單報酬。平臺也在這份公告說明8月14日起的消費者服務費調整。",
+          "Uber Eats在 12月3日公佈的營運觀察 中表示，上路後減少由同一位外送員合送的安排，並稱消費者訂單的相關費用增加約一成。這次對外說明未列出服務費、外送費等各項費用的變動幅度。foodpanda則在 11月10日向媒體說明 ，先調整一般使用者的平臺費，之後才調整pandapro會員的平臺費。兩家業者公佈的日期與收費專案各自適用於自家訂單。"
+        ],
+        "red_underline_quote": "未列出服務費、外送費等各項費用的變動幅度",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a printed paper receipt and a ballpoint pen on a clean white desk under soft studio light, no text, no letters",
+        "wikimedia_query": "receipt"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "真遇到價差或退訂爭議，管道直接給你！依消費者保護法第19條，7日內未用優惠可解約；留存結帳與店內價截圖，撥1950、1999轉7812，或上行政院消保會線上申訴系統！",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "臺北市政府全球資訊網-市府新聞稿-外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身",
+        "document_paragraphs": [
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。 消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。 消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。 消保官說明，針對外送平臺業者使用之定型化契約條款，目前尚無明確法令規範，臺北市政府法務局除已函請行政院消費者保護處指定外送平臺服務業目的事業主管機關外，並建議增訂定型化契約應記載及不得記載事項，就外送平臺業者推出訂閱制提供服務之消費型態，明確予以規範，包括揭露會員重要權利義務事項、自動續約之提醒機制及消費者得終止契約請求比例退費之權利。 消保官呼籲外送平臺業者，於推行訂閱制商務模式時，應清楚標示自動續約條款，並於調整價格或變更契約內容時，取得消費者明確同意，在法規尚未訂定前，從消費者之立場出發，提供更友善之退費機制及服務措施，建立與訂閱制使用者間之信賴關係，構築雙贏。 如有消費疑義，可上 臺北市政府法務局消保網 查詢相關訊息，若有任何消費上之爭議，可撥打消費者服務專線「1950」或「1999」轉7812詢問，臺北市政府法務局將提供諮詢，以維護消費者權益。消費者如欲提出申訴，可透過 行政院消費者保護會線上申訴系統 向各縣市提出。",
+          "臺北市政府法務局今（28）日發布消費訊息，針對二大外送平臺foodpanda及ubereats之訂閱條款皆預設自動續約扣款，且終止契約無比例退費機制，北市消保官已要求兩家業者改善，也提醒消費者訂閱前應確認取消訂閱之期限及方式，訂閱後注意業者有無調整訂閱方案及費用，若未使用優惠內容，欲解約應把握7日猶豫期取消訂閱。",
+          "消保官表示，foodpanda及ubereats推出訂閱制以來，持續衍生「取消訂閱無法退費」及「自動續約扣款」等爭議，經檢視foodpanda及ubereats訂閱制條款發現，兩家業者皆約定「訂閱一律無法退費」及「保留業者在訂閱期間修改優惠內容之權利」等限制或剝奪消費者權益之條款。為維護消費者權益，消保官日前發函促請業者改善，現兩家業者已提供消費者依消費者保護法第19條之規定，享有7日內解除契約權利，並刪除「保留修改優惠內容權利」之霸王條款。",
+          "消保官另指出，兩家業者之訂閱模式皆預設為自動續約且扣款前無通知機制，提醒消費者留意續訂扣款日期，定時檢視業者有無調整訂閱方案或費用以便即時取消訂閱。此外，兩家業者對於訂閱超過7日或已使用訂閱優惠之消費者，皆未提供終止契約時依比例退費之選項，建議消費者訂閱前評估是否符合自身需求，訂閱後7日內未使用優惠內容，如欲解約可把握7日猶豫期取消訂閱。"
+        ],
+        "red_underline_quote": "可撥打消費者服務專線「1950」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean government office desk with blank official folders and a desk telephone, natural window light, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "別再拿「商品價格由商家自訂」當擋箭牌！我不針對任何一家餐廳，也不知道是店家沒改價還是平臺顯示延遲；但當免運變會員誘餌、成本被拆成服務費與平臺費，你敢說這算透明嗎？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "獨家／外送平臺價差陷阱？！ 同間店同品項竟相差160元",
+        "document_paragraphs": [],
+        "red_underline_quote": "在兩大外送平臺下單，價格竟相差近160元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an insulated food delivery bag resting on a scooter seat beside a blurred city street at dusk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "delivery"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "最荒謬的從來不是漲價，而是誰掌握定價與拆費的定義權！一邊是平臺曾因強制店內價被罰200萬元，另一邊消費契約規範卻還空白；當便利只能靠資訊不透明換來，這筆帳還要誰買單？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "外送平臺強制「店內價」合法嗎？公平交易法如何認定限制競爭行為與保障餐廳定價自主權？",
+        "document_paragraphs": [],
+        "red_underline_quote": "第20條第5款裁罰新臺幣200萬元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of scattered coins and paper bills next to a dimly lit smartphone on a dark slate table, dramatic moody shadows, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "別以為這場算盤打完了！東南亞龍頭才剛被駁回，Uber仍擬收購富胖達母公司；公平會代理主委陳志民更直言，只要涵蓋臺灣市場，域外結合一樣有執法空間，因為這直接衝突2024年底禁止結合案！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "Uber全球收購案牽動外送市場 公平會關注臺灣業務",
+        "document_paragraphs": [
+          "（中央社記者潘姿羽臺北30日電）公平會禁止Grab併foodpanda後，Uber全球整併計畫仍持續，擬收購foodpanda母公司Delivery Hero，外界關注對於臺灣外送板塊的影響。公平會代理主委陳志民今天表示，如果收購計畫納入臺灣市場，即便是域外結合，公平會仍有執法空間。",
+          "東南亞叫車與外送龍頭Grab擬併購foodpanda（富胖達公司）一案，公平會10月下旬宣佈禁止結合，主因是UberEats的母公司Uber持有Grab約13.1%的股份，Uber執行長過去還曾長期擔任Grab董事，雙方在其他市場有密切的互動及商業合作，公平會認為Grab與Uber之間的股權連結、董事兼充及商業合作歷史，將降低Grab未來與UberEats在臺灣市場競爭的誘因與能力，產生限制競爭效果。",
+          "公平會今天赴立法院經濟委員會進行報告，國民黨立委謝衣鳯指出，公平會當初以Uber持有Grab部分股份，可能有限制競爭疑慮等因素，駁回結合案，但Uber收購foodpanda母公司Delivery Hero計畫進行中，如果收購成功，是否也將影響臺灣外送市場，公平會是否具有管轄權。",
+          "陳志民說明，公平會有請Uber說明臺灣業務是否在收購計畫當中，如果涵蓋其中，此案將與公平會2024年底決議禁止Uber Eats併購foodpanda臺灣外送事業一案產生衝突，「這是我們可以介入的地方」。"
+        ],
+        "red_underline_quote": "即便是域外結合，公平會仍有執法空間",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a sleek modern glass conference room overlooking a rainy city skyline, empty leather chairs around a dark wooden table, moody daylight, no text, no letters",
+        "wikimedia_query": "courthouse"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "歷史早給過警訊！印尼曾因壟斷引發數千名外送員抗議；臺灣業者雖刪了修改優惠霸王條款，但當同業握有對手3.7%表決權、費用又能拆項重組，在這場免運算局裡，究竟誰才握有平臺規則的最終解釋權？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "Grab砸6億美元買foodpanda遭封殺!公平會否決併購原因曝光 Uber持股是關鍵爭點？",
+        "document_paragraphs": [],
+        "red_underline_quote": "持有Grab約13%股份、3.7%表決權",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial night shot of a quiet Taiwanese urban street corner under warm streetlights, wet asphalt reflecting city lights and distant traffic bokeh, no text, no letters",
+        "wikimedia_query": "street"
+      }
+    ],
+    "thumbnail_line1": "買外送免運菜單貴30%",
+    "thumbnail_line2": "這叫免運還是剝兩層皮?",
+    "thumbnail_image_prompt": "High-angle street close-up looking into an open magenta-pink and teal-green insulated thermal delivery cube bag on a scooter rack over dark rain-wet asphalt, packed inside with steaming Taiwanese takeout braised-pork bento boxes and soup bowls, dark blurred street asphalt background",
+    "thumbnail_style": "vivid_street_market",
+    "thumbnail_color_polarity": "yellow_top"
+  },
+  "short_video": {
+    "title": "買了外送會員號稱免運，點開選單卻比店內貴30%？這叫免運還是隱形溢價？ #外送平臺 #免運陷阱 #刺蝟不買單",
+    "top_hook_line1": "付月費買外送免運？",
+    "top_hook_line2": "每道菜照貴30%！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "免運",
+      "兩層皮"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些還在護航說「外送買貴是因為店家自己要調價」的人，你回答我！同一家冰店四碗冰在兩大平臺竟能差到近一百六十元，同一間烤肉飯現場賣九十九，叫外送卻賣你一百三十五！你跟我說這叫會員免運省到錢？誰在跟你省錢！",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更離譜的是什麼？消基會抽查五家平臺，不只普遍比店裡貴，居然還有平臺掛出「店內價」招牌，結果結帳還是比實際價格貴！被抓包就推給店家提供價格，拜託，難道是店家半夜自己爬進你的系統，把店內價標籤貼上去的嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "它所呈現的價格卻不是真正的店內價",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "算盤攤開你就懂了！餐飲業者早講過，主流平臺抽成動輒百分之三十到三十五。九十九元的烤肉飯平臺賣一百三十五，直接多出三十六元；加上七月外送專法上路後，平臺再調服務費跟會員費，自己都認每單平均再漲約一成！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？",
+        "document_paragraphs": [
+          "（ 媒角抵加 ／林承志綜合報導） 外送專法7月21日上路 後，Uber Eats在 12月3日對外說明 ，消費者每筆訂單支付的相關費用較上路前增加約一成。這是Uber Eats的營運比較，消費者要查這一餐多花多少，可核對結帳頁的餐點小計、各項費用與折扣。Uber Eats已 自8月14日調整服務費 ， foodpanda則從12月1日起調整付費會員的每單平臺費 。",
+          "主圖為AI生成情境示意，呈現消費者在住家門口接過外送餐點。",
+          "勞動部公告 指出，《外送員權益保障及外送平臺管理法》自2026年7月21日施行。 勞動部的報酬說明 提到，同一名外送員仍可同時接多張訂單，各單基本報酬分別計算。Uber Eats在 8月12日公告 說明，依主管機關對疊單的解釋，兩單配送重疊的時間會分別計入各單報酬。平臺也在這份公告說明8月14日起的消費者服務費調整。",
+          "Uber Eats在 12月3日公佈的營運觀察 中表示，上路後減少由同一位外送員合送的安排，並稱消費者訂單的相關費用增加約一成。這次對外說明未列出服務費、外送費等各項費用的變動幅度。foodpanda則在 11月10日向媒體說明 ，先調整一般使用者的平臺費，之後才調整pandapro會員的平臺費。兩家業者公佈的日期與收費專案各自適用於自家訂單。"
+        ],
+        "red_underline_quote": "（ 媒角抵加 ／林承志綜合報導） 外送專",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "一邊喊買會員免運好划算，結果過了門檻照樣多收服務費；一邊把訂閱預設自動續約還不通知，用過優惠解約也沒比例退費！甚至過去強制店家用店內價還被公平會罰兩百萬，現在標示不實最多才罰三十萬，你告訴我誰怕？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "難怪網友直接在網路上炸鍋，過了免運門檻照樣被多收一筆費，怒轟根本把臺灣市場當提款機！你們每次喊漲就把成本跟合作店家推出來擋，結果八月才剛調服務費，十二月又調會員費，真當大家都不看帳單嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "買了會員以為免運，結果選單貴三成、結帳再加服務費，想退訂還沒比例退費，自己走去買明明只要九十九！你就繼續以為自己省到運費沒關係，在你被剝兩層皮的時候，一定有人正拿著你多付的錢去吃香喝辣——這又會是誰呢？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "買了會員以為免運",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "結果選單貴三成、結帳再加服務費",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "money"
+      }
+    ]
+  },
+  "long_description": "付了月費買外送免運，選單卻比店內貴30%？平臺抽成逾30%全灌進菜價，免運到底免了什麼？只是付月費再買隱形溢價嗎？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「買了外送會員號稱免運，菜單單價卻比店內貴30%？平台抽成、店家轉嫁與「假免運真溢價」的三方算盤怎麼打的？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「護航」、「割韭菜」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片涉及之商品售價、份量規格、客製化收費規則、企業公開財報及媒體實測結果，均依影片製作時可取得之公開資料整理；不同門市、時段或促銷方案可能存在實際差異。相關定價拆分、容量變更或行銷標示是否涉及《消費者保護法》或《公平交易法》第 21 條等規範，應由消保官及公平交易委員會依具體個案事實認定。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] Yahoo奇摩新聞（2026-11-30）：獨家／外送平臺價差陷阱？！ 同間店同品項竟相差160元 accessed:20261214\n  https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0%E5%83%B9%E5%B7%AE%E9%99%B7%E9%98%B1-%E5%90%8C%E9%96%93%E5%BA%97%E5%90%8C%E5%93%81%E9%A0%85%E7%AB%9F%E7%9B%B8%E5%B7%AE160%E5%85%83-134900305.html\n• [S2] 華視新聞網（2026-11-30）：Uber全球收購案牽動外送市場 公平會關注臺灣業務 accessed:20261214\n  https://news.cts.com.tw/cna/money/202611/202611303106739.html\n• [S3] 蕃新聞（2026-12-04）：外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？ accessed:20261214\n  https://n.yam.com/Article/20261204184162\n• [S4] tw.news.yahoo.com（2026-12-14）：美食外送平臺標店內價 實測不符 - Yahoo奇摩新聞 accessed:20261214\n  https://tw.news.yahoo.com/%E7%BE%8E%E9%A3%9F%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0%E6%A8%99%E5%BA%97%E5%85%A7%E5%83%B9-%E5%AF%A6%E6%B8%AC%E4%B8%8D%E7%AC%A6-160000463--finance.html\n• [S5] tw.news.yahoo.com（2026-12-14）：標示店內價比實際貴 外送業者恐違法 - Yahoo奇摩新聞 accessed:20261214\n  https://tw.news.yahoo.com/%E6%A8%99%E7%A4%BA%E5%BA%97%E5%85%A7%E5%83%B9%E6%AF%94%E5%AF%A6%E9%9A%9B%E8%B2%B4-%E5%A4%96%E9%80%81%E6%A5%AD%E8%80%85%E6%81%90%E9%81%95%E6%B3%95-114600811.html\n• [S6] lawyerchen.com.tw（2026-12-14）：外送平臺強制「店內價」合法嗎？公平交易法如何認定限制競爭行為與保障餐廳定價自主權？ - 陳哲瑋律師事務所 accessed:20261214\n  https://lawyerchen.com.tw/%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0%E5%BC%B7%E5%88%B6%E3%80%8C%E5%BA%97%E5%85%A7%E5%83%B9%E3%80%8D%E5%90%88%E6%B3%95%E5%97%8E%EF%BC%9F%E5%85%AC%E5%B9%B3%E4%BA%A4%E6%98%93%E6%B3%95%E5%A6%82%E4%BD%95/\n• [S7] ctee.com.tw（2026-12-14）：98％市佔恐遭外送雙雄壟斷 綠委轟公平會：附條件放行就是放水 accessed:20261214\n  https://www.ctee.com.tw/news/20261012700990-430503\n• [S8] app.storm.mg（2026-12-14）：Grab砸6億美元買foodpanda遭封殺!公平會否決併購原因曝光 Uber持股是關鍵爭點？ accessed:20261214\n  https://app.storm.mg/article/11174490\n• [S9] legalaffairs.gov.taipei（2026-12-14）：臺北市政府法務局-新聞稿-外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身 accessed:20261214\n  https://legalaffairs.gov.taipei/News_Content.aspx?n=9DCD6AAC1B9B2ACB&sms=72544237BBE4C5F6&s=E0D98D0BDB514E8A\n• [S10] tbkc.gov.tw（2026-12-14）：消費者保護-外送平臺訂閱制條款藏陷阱，簽約後恐難抽身 accessed:20261214\n  https://www.tbkc.gov.tw/AboutUs/Ethics/IntegrityPromotion?id=379a09b8-edf2-438c-bf89-2fe366994afd\n• [S11] gov.taipei（2026-12-14）：臺北市政府全球資訊網-市府新聞稿-外送平臺訂閱制條款藏陷阱 北市消保官提醒：簽約後恐難抽身 accessed:20261214\n  https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&sms=72544237BBE4C5F6&s=E0D98D0BDB514E8A\n• [S12] uptogo.com.tw（2026-12-14）：為什麼外送餐點比較貴？揭開平臺抽成與店家定價的真實內幕 accessed:20261214\n  https://uptogo.com.tw/%E7%A7%91%E6%8A%80/%E8%BB%9F%E9%AB%94%E5%92%8Capp/%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0/%E7%82%BA%E4%BB%80%E9%BA%BC%E5%A4%96%E9%80%81%E9%A4%90%E9%BB%9E%E6%AF%94%E8%BC%83%E8%B2%B4%EF%BC%9F/\n• [S13] tw.news.yahoo.com（2026-12-14）：Uber Eats服務費為何暴漲？平臺全說了 就算免外送費還是要付這筆錢 - Yahoo奇摩新聞 accessed:20261214\n  https://tw.news.yahoo.com/uber-eats%E6%9C%8D%E5%8B%99%E8%B2%BB%E7%82%BA%E4%BD%95%E6%9A%B4%E6%BC%B2-%E5%B9%B3%E5%8F%B0%E5%85%A8%E8%AA%AA%E4%BA%86-%E5%B0%B1%E7%AE%97%E5%85%8D%E5%A4%96%E9%80%81%E8%B2%BB%E9%82%84%E6%98%AF%E8%A6%81%E4%BB%98%E9%80%99%E7%AD%86%E9%8C%A2-043600812.html\n• [S14] mirrormedia.mg（2026-12-14）：Uber Eats服務費為何暴漲？平臺全說了 - 鏡週刊 Mirror Media accessed:20261214\n  https://www.mirrormedia.mg/external/setn_1908452\n• [S15] 中時新聞網（2026-09-23）：外送專法衝擊 foodpanda喊漲 accessed:20261214\n  https://www.chinatimes.com\n\n#刺蝟不買單 #外送平臺 #外送會員 #假免運真溢價 #平臺抽成 #店內外價差 #外送選單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《付了月費買外送免運，選單卻比店內貴30%？平臺抽成逾30%全灌進菜價，免運到底免了什麼？只是付月費再買隱形溢價嗎？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] Yahoo奇摩新聞（2026-11-30）：獨家／外送平臺價差陷阱？！ 同間店同品項竟相差160元 accessed:20261214\n  https://tw.news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0%E5%83%B9%E5%B7%AE%E9%99%B7%E9%98%B1-%E5%90%8C%E9%96%93%E5%BA%97%E5%90%8C%E5%93%81%E9%A0%85%E7%AB%9F%E7%9B%B8%E5%B7%AE160%E5%85%83-134900305.html\n• [S2] 華視新聞網（2026-11-30）：Uber全球收購案牽動外送市場 公平會關注臺灣業務 accessed:20261214\n  https://news.cts.com.tw/cna/money/202611/202611303106739.html\n• [S3] 蕃新聞（2026-12-04）：外送專法過關 Uber Eats：每單平均漲1成，帳單怎麼看？ accessed:20261214\n  https://n.yam.com/Article/20261204184162\n• [S4] tw.news.yahoo.com（2026-12-14）：美食外送平臺標店內價 實測不符 - Yahoo奇摩新聞 accessed:20261214\n  https://tw.news.yahoo.com/%E7%BE%8E%E9%A3%9F%E5%A4%96%E9%80%81%E5%B9%B3%E5%8F%B0%E6%A8%99%E5%BA%97%E5%85%A7%E5%83%B9-%E5%AF%A6%E6%B8%AC%E4%B8%8D%E7%AC%A6-160000463--finance.html\n• [S5] tw.news.yahoo.com（2026-12-14）：標示店內價比實際貴 外送業者恐違法 - Yahoo奇摩新聞 accessed:20261214\n  https://tw.news.yahoo.com/%E6%A8%99%E7%A4%BA%E5%BA%97%E5%85%A7%E5%83%B9%E6%AF%94%E5%AF%A6%E9%9A%9B%E8%B2%B4-%E5%A4%96%E9%80%81%E6%A5%AD%E8%80%85%E6%81%90%E9%81%95%E6%B3%95-114600811.html\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

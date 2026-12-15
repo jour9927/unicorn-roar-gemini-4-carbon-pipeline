@@ -1,0 +1,15 @@
+{
+  "run_id": "hh_ep05",
+  "pillar": "macro_housing_policy",
+  "archetype": "wide_taiwan_cityscape",
+  "subject_key": "taipei_skyline_mountains_aerial",
+  "color_grade": "skyline_clarity",
+  "text_band": "center_sky",
+  "color_polarity": "yellow_top",
+  "font_size": 128,
+  "y1_top": 116,
+  "y2_top": 275,
+  "line1": "撒300億救租客",
+  "line2": "房租卻飆破歷史新高?",
+  "hero_prompt": "High-angle aerial drone view over Taipei urban skyline with modern high-rise residential towers, tree-lined avenues, lush emerald mountain ridge and vivid blue sky with white clouds, elevated aerial wide-angle Taiwan urban panorama under vivid blue sky and white clouds with lush green mountains, 24mm f/8 deep focus across entire frame, crisp documentary architectural clarity"
+}

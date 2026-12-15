@@ -1,0 +1,1271 @@
+{
+  "topic": "納稅錢撥補幾千億台電還是虧、民生電價繼續漲？說是國際燃料害的，為何國際煤氣跌回來了帳還是算不平？翻開審計部報告算總帳！",
+  "pillar": "industry_policy",
+  "long_cjk_chars": 3880,
+  "short_cjk_chars": 582,
+  "long_video": {
+    "title": "納稅錢撥補幾千億臺電還是虧，民生電價還要漲？國際煤氣跌回來為何帳仍算不平？工業低電價補貼出口要全民買單？臺電 審計部",
+    "seo_tags": [
+      "臺電虧損",
+      "電價調漲",
+      "審計部報告",
+      "交叉補貼",
+      "購電結構",
+      "刺蝟不買單"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？你先別急著生氣啊！立法院才剛一毛未刪通過撥補臺電711億元，結果10月夏月電價一結束，臺電單月照樣虧掉107億元，負債比飆上92.1%，光今年利息就要燒掉300億！",
+        "trigger_meme": true,
+        "citation_id": "S2",
+        "document_heading": "夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳",
+        "document_paragraphs": [],
+        "red_underline_quote": "全年利息費用約為300億元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a spinning residential electricity meter and power distribution cables on a concrete wall at dusk, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "electricity meter"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "你以為這711億是為了救民生？原本臺電研議針對半導體跟AI資料中心等用電大戶調漲15%到20%電價，落實使用者付費；結果撥補711億一到手，這波大戶漲價竟然跟著先行暫緩！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "臺電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？",
+        "document_paragraphs": [
+          "今（2026）年以來中東戰爭影響，國際油氣價格飆漲，立法院在九合一選舉前通過臺電711億元撥補，對臺電財務猶如及時雨。經濟部將在12月再次召開電價費率審議會，臺電表示，將在電價審議會上仍如實提報燃料成本；經濟部已表態支持民生電價凍漲；另據瞭解，針對半導體及AI資料中心電價調整也會擱置。",
+          "據瞭解，隨著夏月電價結束，臺電電費收入轉而減少，加上電業天然氣價11月仍上調，臺電第4季虧損將持續擴大。若以前9月財務來看，臺電售電仍低於發電成本，若沒有撥補，加上合理利率，電價須調整8.36%。截至今年前9月臺電稅前虧損160億元，累積虧損3,668億元。",
+          "經濟部今年9月召開電價費率審議預留伏筆，決議待臺電711億元預算撥補定案後，再討論是否調整電價。而今，立法院一毛未刪通過711億元撥補，雖未補足臺電天然氣價格大漲致增加成本1700億元，但已有望舒緩臺電立即性財務壓力。",
+          "先前，臺電擔憂財務狀況，加上民生調漲不易，爭取撥補也不樂觀，一度研議針對半導體及AIDC年用電量介於5,000萬度至5億度以上等「超級用電大戶」，調漲電價約15%～20%，落實使用者付費原則。現因撥補已順利到手，據悉，半導體及AIDC電價調漲也會先行暫緩。"
+        ],
+        "red_underline_quote": "調漲電價約15%～20%，落實使用者付費",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot inside a modern industrial high-voltage substation and server cooling facility, moody lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "power plant"
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的還在後面！工總拿半導體出口佔比高達85.8%、傳產低迷當擋箭牌，喊出既然納稅錢已經撥補了，12月乾脆連工業電價也全面凍漲！等一下，全體納稅人掏錢補洞，結果賺外銷的也要一起免費搭便車？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "臺電、中油撥補一毛未刪 工總：將主張全面凍漲電價",
+        "document_paragraphs": [],
+        "red_underline_quote": "在今年12月的電價審議會中主張全面凍漲電價",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "工商團體主張 vs 臺電帳本壓力",
+          "left_title": "對外話術與凍漲主張",
+          "left_points": [
+            "711億撥補已紓緩臺電財務",
+            "半導體出口佔85.8%、傳產有待復甦",
+            "主張12月連工業電價也全面凍漲"
+          ],
+          "right_title": "實際財務與成本缺口",
+          "right_points": [
+            "天然氣價格大漲致增加成本1,700億元",
+            "沒有撥補加合理利率，電價原須漲8.36%",
+            "全年即便獲撥補仍可能出現虧損"
+          ],
+          "delta_badge": "納稅人買單 711 億"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of automated factory machinery and glowing industrial power control panels in a manufacturing plant, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "把帳本攤開來看就懂了：臺電每度發電成本4.09元、平均只賣3.92元，根本賣一度虧一度；民生每度僅2.89元、全年吸收逾760億元，難怪每次漲價或撥補都拿照顧民生當無敵星星！",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "民生電價今年吸收逾760億元 12月電價怎調？臺電曝1原則",
+        "document_paragraphs": [],
+        "red_underline_quote": "平均售價3.92元，還是多賣多虧的狀態",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacks of paper utility bills, a calculator, and metal coins on a wooden desk under warm lamp light, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "等一下，虧損真的全怪戰爭燃料跟民生凍漲嗎？翻開審計部報告直接打臉！臺電離岸風電一期連4年發電沒達標，電網分攤缺失讓108.45億元收不回來，二期合約漏洞再被追加12.85億元！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "致108.45億元建置成本無法回收",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial aerial shot of offshore wind turbines standing in grey ocean waves under overcast skies, clean natural scenery, no text, no letters",
+        "wikimedia_query": "offshore wind"
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "一邊拿納稅錢711億填帳、暫緩調漲超級大戶，另一邊連自家風電電網與合約都漏掉百億，到底是國際燃料害的，還是整個補貼與採購制度根本算不平？底下一排苦主早看穿，今天直接翻開帳本算總帳！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳",
+        "document_paragraphs": [],
+        "red_underline_quote": "累積虧損為3774億元，負債比率92.1%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿宏工程師",
+            "time": "2天前",
+            "text": "左手拿納稅人711億補貼，右手把用電大戶漲價擱置，然後跟我說這是為了照顧民生？我書讀得少你別騙我",
+            "likes": 642
+          },
+          {
+            "user": "@臺北租屋族",
+            "time": "1天前",
+            "text": "房東一度照樣跟我收6塊，結果稅金還要拿去幫半導體跟AIDC凍漲電價，根本雙重剝削笑死",
+            "likes": 518
+          },
+          {
+            "user": "@電費焦慮中",
+            "time": "2天前",
+            "text": "負債比92.1%、一年光利息就要300億，結果風電合約漏洞隨便就追加12.85億，誰家公司這樣開不會倒？",
+            "likes": 439
+          },
+          {
+            "user": "@高雄傳產小廠",
+            "time": "3天前",
+            "text": "工總喊全面凍漲的時候怎麼沒順便問問，那108億收不回來的電網成本是誰該負責？",
+            "likes": 387
+          },
+          {
+            "user": "@算數不唬爛",
+            "time": "1天前",
+            "text": "七八九月好不容易小賺，十月夏月一結束馬上虧107億，這已經不是燃料問題，是結構根本算不平吧",
+            "likes": 312
+          },
+          {
+            "user": "@路過納稅人",
+            "time": "4天前",
+            "text": "每次要錢都拿民生電價2.89元出來哭窮，結果撥補一過關馬上幫超級大戶踩煞車，劇本都寫好的",
+            "likes": 274
+          }
+        ],
+        "image_prompt": "Photorealistic editorial shot of printed financial audit documents, ledgers, and folders piled on a stark conference table, dramatic overhead lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "燒錢的不只臺電一家！攤開立院三讀的追加預算，除了臺電711億，經濟部統計中油更拿下1,014億撥補與2,338億增資才免於破產重整，連同桶裝瓦斯補貼合計燒掉4,147億，黑洞到底誰來買單？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "立院通過撥補臺電711億 經濟部：12月電價審議會「保障民生用電不漲價」",
+        "document_paragraphs": [],
+        "red_underline_quote": "可解除中油公司瀕臨破產重整之危機",
+        "kinetic_lines": [
+          {
+            "text": "臺電撥補 711億 + 中油撥補 1,014億 + 增資 2,338億",
+            "highlight": "2,338億",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "油電瓦斯追加補助合計 = 4,147億元",
+            "highlight": "4,147億元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a dark matte slate surface with financial ledger columns, steel ruler, and brass weight under dramatic side lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "oil refinery"
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "更諷刺的是，立院決議將500度以下民生電價凍漲到2028年，但中油氣價從18.5949元漲破23元，官方內部更研議若戰事未停，明年4月工商業電價恐補漲！這筆帳怎麼算都不平，我們立刻逐條開箱！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "民生電價明年凍漲 戰爭若持續 4月工商電價恐補漲",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺電仍會提出工商業電價調漲方案",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a liquefied natural gas terminal with massive silver storage tanks and industrial pipelines at twilight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "natural gas"
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "好吧認真來說，我們不站隊也不針對個人，只看公開質詢白紙黑字。卓榮泰答詢遊顥時明言國營事業要達到法定經營目標，卻又兼負穩定物價任務，財務不足就靠公務預算去填平，可這個大黑洞究竟怎麼滾出來的？",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "立法院質詢與國營事業政策目標答詢紀錄",
+        "document_paragraphs": [
+          "外界關注，2026年度追加預算，預計撥補 臺電 711億元，是否確保2027年 電價 不漲。行政院長 卓榮泰 指出，如果讓臺電先前的虧損有所弭平，並稍稍支撐未來的財政體質，那未來電價審議委員會在審議時，也會以民生穩定、物價穩定為優先考量。",
+          "立委遊顥質詢談及，今年度追加預算，預計撥補臺電711億元；他質疑，臺電身為一個國營事業，存在目標是盈利，既要配合特定任務，也要承擔相關損失？",
+          "卓榮泰答詢表示，任何一個國營事業，當然有它自己管理、效率上的要求，必須達到其法定經營目標。但是，國營事業就是要為國家的民生穩定、物價穩定出力，要兼負此等政策目標。政府一再要求臺電配合開源節流的政策，盼穩定物價。",
+          "卓榮泰說，同時，政府必須在臺電營運、財務有所不足時，透過公務預算的方式來填平。不僅是填平過去政策目標的使用，也對於未來整體營運，給予一個更好的財政體質。"
+        ],
+        "red_underline_quote": "國營事業就是要為國家的民生穩定、物價穩定出力",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of official legislative transcript documents with printed budget tables on a dark wooden desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "先把加減乘除算清楚，臺電天然氣大漲新增成本1700億元，711億撥補連一半都補不到！前九月累虧3668億，沒撥補加合理利率須調8.36%，8月提報應有調幅達12.83%、每度4.2675元。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "臺電燃料成本增量與電價費率審議會應有調幅試算",
+        "document_paragraphs": [],
+        "red_underline_quote": "天然氣價格大漲致增加成本1700億元",
+        "kinetic_lines": [
+          {
+            "text": "天然氣大漲新增成本 1,700億元 vs 立院撥補 711億元",
+            "highlight": "1,700億元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "前9月累積虧損 3,668億元 ｜ 未撥補合理調幅 +8.36%",
+            "highlight": "+8.36%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "8月提報應有調幅 +12.83% ｜ 應有電價 4.2675元/度",
+            "highlight": "4.2675元/度",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist dark matte financial calculation board with sharp lighting on grid paper, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更扯的在資產負債表！9月才小賺43億，夏月一停就破功，連臺電都認拿撥補全年還可能小虧。前10月虧267億裡光利息就佔246億，扛1兆8650億借款全年利息約300億，虧的幾乎全在繳利息！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "臺電10月財報與長短期借款利息結構",
+        "document_paragraphs": [],
+        "red_underline_quote": "全年利息費用約為300億元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of thick financial balance sheets, stacked loan ledgers, and power grid schematics in a dimly lit office, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "那究竟誰說了算？立院三讀追加6076.32億元，主決議要求2028年1月底前凍漲油電，連小商家1500度以下都鎖住；可經濟部強調調價歸審議會職責，12月照開！一邊收錢一邊不認帳嗎？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "115年度追加預算三讀與電價費率審議會權責",
+        "document_paragraphs": [
+          "經濟部感謝立法院全數通過2026年中央政府總預算追加6076.32億元。（記者林菁樺攝）",
+          "〔記者林菁樺／臺北報導〕立法院院會今（20日）三讀通過「115年度中央政府總預算追加預算案」，其中有關中油增資2338億元、撥補1014億元與臺電撥補711億元，補貼桶裝瓦斯84億元，合計4147億元，有條件通過。",
+          "經濟部晚間對立法院通過追加預算案表達感謝，此外，在野黨團要求到2028年1月前凍漲油電，但電價調整為電價費率審議會職責，12月如期召開電價審議會，因為臺電獲得711億元的撥補後，財務狀況將獲得很大幅改善，經濟部將會在審議委員會中表達「保障民生用電不漲價」的立場，臺電也回應，未來電價費率審議會召開時，將如實提報燃料成本、立法院追加預算審議結果及相關主決議內容，供電價費率審議會綜合考量。",
+          "經濟部說明，我國油氣進口依存度高，自今年2月底中東衝突發生以來，政府以「量足、價穩」為目標，中油藉由分散來源、現貨市場搶貨、靈活排程等措施，已規劃到2027年第1季採購、排程安排；為避免國際能源價格上漲直接轉嫁民眾，政府積極協調中油、臺電及液化石油氣生產業者配合穩定物價政策，中油汽柴油價格持續維持亞鄰最低價，較戰前僅上漲13.9%，遠低於國際油價64.7%的漲幅。"
+        ],
+        "red_underline_quote": "電價調整為電價費率審議會職責，12月如期召開",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a government budget portal printout beside a gavel and utility bill envelope, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "再看誰拿傳產當擋箭牌！工總稱半導體出口從84.2%升至85.8%、傳產低迷，主張工業電價全凍漲。你回答我！傳產困境，跟年用5000萬到5億度大戶原擬漲15%到20%有何關係？全被一起暫緩！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "工商團體全面凍漲主張 vs 超級用電大戶原訂調幅",
+        "document_paragraphs": [],
+        "red_underline_quote": "在12月的電價審議會中主張全面凍漲電價",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "工總全面凍漲說帖 vs 臺電原訂大戶方案",
+          "left_title": "工商團體主張全面凍漲",
+          "left_points": [
+            "半導體出口比重從84.2%升至85.8%",
+            "以傳統產業待復甦主張工業電價一併凍漲"
+          ],
+          "right_title": "711億入袋後暫緩的方案",
+          "right_points": [
+            "年用5,000萬至5億度以上大戶原擬漲15%~20%",
+            "納稅錢撥補到位後超級用電大戶調漲先行擱置"
+          ],
+          "delta_badge": "15%~20% 調幅暫緩"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of high-voltage industrial power transformers outside a modern semiconductor plant, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "翻開審計部2025年審核報告逐條看！離岸一期259.51億蓋21部機組，目標3.56億度實際僅2.97到3.30億度；電網分攤估算竟漏列實際併網容量，運維中心也逾期2年未驗收啟用！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部2025年中央政府總決算審核報告：離岸一期與電網分攤",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "估算基礎「未納入」案場實際併網裝置容量",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an official government audit report resting on an offshore wind grid engineering map, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "更誇張的是二期工程，統包商請求追加106.9億元，當中12.85億竟源於合約定義不清！政府一邊壓中油只漲13.9%遠低國際64.7%，一邊條文漏洞讓廠商能追加，最後全算在納稅人頭上嗎？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "離岸風電二期契約追加爭議與油氣政策吸收機制",
+        "document_paragraphs": [],
+        "red_underline_quote": "因合約條文規範內容或定義不清，衍生多項履約爭議",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of offshore wind turbines under construction along an overcast coast beside industrial port cranes, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "面對審計部檢討，臺電澄清已依法接管二期船機拚年底併網，一期風場可用率也升到92.83%；但報告白紙黑字點出彰化漁港南北護岸仍在施工，地方政府暫未開放運維港，風機維運照樣卡關。",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "臺電離岸風電一期可用率澄清與二期船機接管進度",
+        "document_paragraphs": [
+          "針對審計部指出臺電推動離岸風電及電網工程相關問題，以及外界關注的離岸風電建置進度與爭議，臺電今(2)日發布說明強調，離岸風電一期風場透過裝置最佳化，可用率已逐年攀升至92.83%；針對 ..."
+        ],
+        "red_underline_quote": "可用率已逐年攀升至92.83%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an online news report beside offshore wind turbine engineering blueprints and port construction photos on a desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "結果定價邏輯更荒謬！臺電副總蔡志孟親口坦言，產業電價每度4.27元，能力強又多數外銷的產業確實可多負擔，民生牽動逾千萬戶、高用電度數優先討論；偏偏選前撥補一過照樣擱置，前面都在演哪齣？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "臺電民生與產業電價脫鉤結構及高用電度數討論原則",
+        "document_paragraphs": [],
+        "red_underline_quote": "能力強的產業使用國內能源，但多數外銷",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of industrial high-voltage transmission towers beside glowing residential apartment buildings at dusk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "我只是把時間線排出來而已，怎麼越排越怪？八月九號先放話要穩住選前物價、十月預料凍漲爭取撥補，九月審議會再留伏筆把決定往後押，整個劇本是不是早就在等選舉前這七百一十一億上桌？",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "挺住臺電！經部表態爭取政府撥補、穩定選前物價 今年10月電價還漲？",
+        "document_paragraphs": [
+          "挺住臺電！經部表態爭取政府撥補、穩定選前物價 今年10月電價還漲？"
+        ],
+        "red_underline_quote": "爭取政府撥補、穩定選前物價",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "這就是業界不說的默契！原本為了落實使用者付費，臺電連半導體跟AI資料中心等超級用電大戶都研議調漲一成五到兩成；結果選前七百一十一億一到手，這筆漲幅直接轉彎擱置，憑什麼全民買單？",
+        "trigger_meme": true,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a semiconductor manufacturing complex and high-voltage power substation at dusk, cool metallic tones, documentary style, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把每度電價成本拆開來看更清楚！臺電統計到八月底，每度電價成本四點零九元，平均售價只有三點九二元；其中民生每度二點八九元，全年估計吸收逾七百六十億元，連七百一十一億撥補都還沒填平！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "每度成本 4.09元 vs 平均售價 3.92元 (-0.17元)",
+            "highlight": "-0.17元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "民生電價 2.89元 vs 產業電價 4.27元",
+            "highlight": "2.89元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "全年民生吸收 > 760億元 vs 撥補 711億元",
+            "highlight": "760億元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，這跟標籤正面寫高階原料、背面卻換成低價公式一樣！你們把照顧民生與傳產當作無敵星星擺在最前面，結果真正跟著免漲受惠的，卻是原本該多負擔的超級大戶，這叫哪門子公平？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "官方凍漲看板 vs 真實帳本結構",
+          "left_title": "表面政策宣稱",
+          "left_points": [
+            "保障500度以下民生不漲價",
+            "體恤傳統產業避免衝擊物價",
+            "撥補711億元舒緩立即財務壓力"
+          ],
+          "right_title": "實際帳本真相",
+          "right_points": [
+            "民生全年吸收逾760億元仍未填滿",
+            "半導體與AIDC原擬漲15%～20%擱置",
+            "納稅錢先替超級用電大戶擋掉漲幅"
+          ],
+          "delta_badge": "大戶 15%～20% 漲幅歸"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "更深層的成本陷阱在財務結構！才過一個月，臺電累虧就從三千六百六十八億跳上三千七百七十四億，負債比衝破百分之九十二點一；表面維持亞鄰最低油價、民生電價凍漲，背後全是稅金硬扛的假象！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of stacked financial ledgers, calculator, and banknotes on a dark wooden desk under dramatic side lighting, documentary editorial style, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "而且上游成本還有多少灌水空間？審計部抓包首座離岸風電運維中心逾期兩年還沒驗收，電網分攤漏列實際併網容量飛掉一百零八點四五億，加上合約漏洞追加十二點八五億，超過一百二十一億算誰的？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "首座離岸風電運維中心逾期2年，仍未完成驗收",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "不知道是估算基礎太天真、合約審核把關失靈，還是為了政策指標搶快照單全收？難道運維中心逾期兩年、分攤公式漏寫欄位，也是俄烏戰爭害的嗎？誰掌握定義權，誰就能把疏失跟補貼塞進同一本帳！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of offshore wind turbines and unfinished coastal port seawall construction under overcast sky, documentary style, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "更扯的迴圈還在明年！官方內部研議，只要戰事到第一季還沒結束、國際氣價沒降，四月仍會提出工商業補漲；等於先用四千一百四十七億補貼幫大戶擋過選前十二月，明年四月再回頭算帳，誰吞得下去？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@竹科輪班星人-tw",
+            "time": "1天前",
+            "text": "原本說要漲用電大戶15%到20%，結果711億一過就擱置，稅金真香",
+            "likes": 642
+          },
+          {
+            "user": "@高雄小傳產",
+            "time": "1天前",
+            "text": "不要每次都拿傳產跟民生當盾牌好不好，出口85.8%都是誰在賺大家心裡有數",
+            "likes": 518
+          },
+          {
+            "user": "@會計系路過看熱鬧",
+            "time": "2天前",
+            "text": "負債比92.1%還在靠借錢跟撥補撐，光10個月利息就246億是要怎麼還",
+            "likes": 475
+          },
+          {
+            "user": "@彰化海風吹",
+            "time": "2天前",
+            "text": "運維中心逾期兩年沒驗收、電網漏算飛掉108億，這也能推給國際燃料？",
+            "likes": 389
+          },
+          {
+            "user": "@便利商店夜班員",
+            "time": "3天前",
+            "text": "說凍漲結果11月電費還是靠稅金補，左口袋掏出來放右口袋當作沒漲價",
+            "likes": 312
+          },
+          {
+            "user": "@繳稅提款機",
+            "time": "3天前",
+            "text": "12月演完凍漲戲碼，明年4月再喊戰事沒停要補漲，劇本都寫好幾年了",
+            "likes": 284
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "上游中油一樣撐不住！十月產業夏月電價只剩半個月、臺電立刻轉虧，中油單月也虧七十九億元，十一月電業天然氣價還繼續調漲；一邊現貨搶貨排到二〇二七年第一季，一邊第四季繼續擴虧，帳本到底算給誰看？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳",
+        "document_paragraphs": [
+          "臺電公司今（30）日公佈10月財報，因民生夏月電價結束、產業用電夏月電價只半個月， 10月虧損107億元， 結束此前連3個月賺錢； 累計1-10月稅前虧損則為267億元。",
+          "至於立法院通過的711億元電價撥補追加預算，總統令上週五已火速生效，臺電表示，預計可在12月財報顯示，非夏月電價期間，即便已獲撥補全年仍可能會小小虧損。",
+          "臺電繼7月、8月「有賺錢」後，9月再小賺43億元，但10月轉為虧損107億元。截至今年10月底，臺電稅前虧損為267億元，其中 利息費用已達246億元 ；臺電日前預估，全年利息費用約為300億元。",
+          "從資產負債表來看，臺電須付息的 長短期借款為1兆8650億元，累積虧損為3774億元，負債比率92.1%。"
+        ],
+        "red_underline_quote": "因民生夏月電價結束、產業用電夏月電價只半個月",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "說到底，官方把撥補包裝成增加採購議價能力、提高國際信用評等，卻連十二月財報入帳後都預告全年仍可能小虧；一邊要求油價不高於二〇二六年，一邊預留俄烏跟美伊戰事伏筆，這套帳還要掩蓋什麼？",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a dimly lit corporate finance office with stacked audit binders and glowing spreadsheets on monitors, cool documentary tones, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "講到國際標準我就納悶！國際油價飆漲百分之六十四點七，正常早就落實使用者付費；偏偏臺灣硬守亞鄰最低價只漲百分之十三點九，搞到中油瀕臨破產重整，再砸三千三百多億稅金來填平，這難道就叫真便宜嗎？",
+        "trigger_meme": false,
+        "citation_id": "S13",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a coastal oil refinery and fuel storage tanks at dusk under moody overcast skies, clean unbranded industrial surfaces, documentary photography, no text, no letters",
+        "wikimedia_query": "oil refinery"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "hook_question",
+        "narration": "制度最矛盾的地方，國會質詢早就一語道破！立委遊顥追問臺電法定目標明明是盈利，為何要扛政策損失？行政院長卓榮泰親口承認，國營事業要兼負穩定物價任務，財務不足再靠公務預算填平，公私帳全混在一起！",
+        "trigger_meme": false,
+        "citation_id": "S12",
+        "document_heading": "追加預算擬撥補臺電711億…承諾2027年電價凍漲？卓榮泰回應",
+        "document_paragraphs": [
+          "外界關注，2026年度追加預算，預計撥補 臺電 711億元，是否確保2027年 電價 不漲。行政院長 卓榮泰 指出，如果讓臺電先前的虧損有所弭平，並稍稍支撐未來的財政體質，那未來電價審議委員會在審議時，也會以民生穩定、物價穩定為優先考量。",
+          "立委遊顥質詢談及，今年度追加預算，預計撥補臺電711億元；他質疑，臺電身為一個國營事業，存在目標是盈利，既要配合特定任務，也要承擔相關損失？",
+          "卓榮泰答詢表示，任何一個國營事業，當然有它自己管理、效率上的要求，必須達到其法定經營目標。但是，國營事業就是要為國家的民生穩定、物價穩定出力，要兼負此等政策目標。政府一再要求臺電配合開源節流的政策，盼穩定物價。",
+          "卓榮泰說，同時，政府必須在臺電營運、財務有所不足時，透過公務預算的方式來填平。不僅是填平過去政策目標的使用，也對於未來整體營運，給予一個更好的財政體質。"
+        ],
+        "red_underline_quote": "透過公務預算的方式來填平",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把帳本翻到背面更嚇人！一到十月臺電稅前虧損兩百六十七億，光利息費用就佔了兩百四十六億，全年預估更達三百億；因為它背著一兆八千六百五十億付息借款，七百一十一億撥補連一千七百億氣價增幅都補不滿！",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "1-10月稅前虧損 267億 ｜ 利息費用 246億",
+            "highlight": "246億",
+            "highlight_color": "red"
+          },
+          {
+            "text": "付息長短期借款 = 1兆8,650億元",
+            "highlight": "1兆8,650億元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "氣價增幅成本 1,700億 - 撥補 711億 = 缺口 989億",
+            "highlight": "缺口 989億",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "這就像瓶身正面印著照顧民生四個大字，背面卻藏滯後公式！下半年算電價還用七月氣價十八點五九四九元，實價早破二十三元；明明半導體出口佔比已達八成五八，工總照樣把大戶打包喊全面凍漲，這虧損誰吞？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "凍漲招牌正面 vs 成本帳本背面",
+          "left_title": "正面大字宣稱",
+          "left_points": [
+            "亞鄰最低價與民生電價凍漲",
+            "工總主張全面凍漲含工業電價"
+          ],
+          "right_title": "背面算式真相",
+          "right_points": [
+            "採7月氣價18.5949元，現已破23元",
+            "半導體出口佔85.8%，應有電價4.2675元"
+          ],
+          "delta_badge": "應有調幅 12.83%"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "你們這些護航說臺電只差燃料補貼的人，你回答我！一期離岸風電砸兩百五十九點五一億，二二到二五年實發只有二點九七到三點三億度，年年沒達三點五六億度目標；二期又請求追加一百零六點九億，是誰在把關？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "請求增加106.9億元契約金額",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "帳單沒寫出來的那行小字，網友早就替你算清了！一邊拿住宅五百度、小商家一千五百度當凍漲招牌，一邊把幾千億撥補跟三百億年息全部刷進納稅人帳上；這種拿全民當接盤俠的戲碼，難怪底下留言區直接炸鍋！",
+        "trigger_meme": true,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "說白了，沒撥補加合理利率電價早該調百分之八點三六，應有水準更達每度四點二六七五元。當真實成本被凍漲到二〇二八年一月的主決議蓋住，究竟是估算失準還是政策把關失靈，這得交給審計與公開帳本檢驗！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a high-voltage power plant transmission substation with transformers and steel towers under dramatic daylight, clean documentary look, no text, no letters",
+        "wikimedia_query": "power plant"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "帳本最荒謬的還不只大虧，而是季節數字照樣能當遮羞布！七、八月才剛有賺錢，九月小賺四十三億，夏月電價一結束，十月立刻虧一百零七億；連換季都撐不住，誰敢講體質健全？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳",
+        "document_paragraphs": [
+          "臺電公司今（30）日公佈10月財報，因民生夏月電價結束、產業用電夏月電價只半個月， 10月虧損107億元， 結束此前連3個月賺錢； 累計1-10月稅前虧損則為267億元。",
+          "至於立法院通過的711億元電價撥補追加預算，總統令上週五已火速生效，臺電表示，預計可在12月財報顯示，非夏月電價期間，即便已獲撥補全年仍可能會小小虧損。",
+          "臺電繼7月、8月「有賺錢」後，9月再小賺43億元，但10月轉為虧損107億元。截至今年10月底，臺電稅前虧損為267億元，其中 利息費用已達246億元 ；臺電日前預估，全年利息費用約為300億元。",
+          "從資產負債表來看，臺電須付息的 長短期借款為1兆8650億元，累積虧損為3774億元，負債比率92.1%。"
+        ],
+        "red_underline_quote": "9月再小賺43億元，但10月轉為虧損",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，別國是拿硬規則把廠商合約與大戶管死，我們卻靠六千零七十六點三二億總預算追加把帳面壓平！連年用電五千萬度到五億度以上的AI資料中心都能暫緩調價，這筆帳究竟誰買單？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a modern hyperscale data center exterior and cooling facility at dusk, clean unbranded industrial architecture, documentary photography, no text, no letters",
+        "wikimedia_query": "data center"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "有人護航說凍漲是為了照顧逾千萬戶民生，不補貼業者怎麼活？你回答我，豬肉能為了好賣貼成牛肉價嗎？賣一度電成本四點零九元、均價卻三點九二元，這種多賣多虧的帳，誰在跟你照顧民生？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "民生電價今年吸收逾760億元 12月電價怎調？臺電曝1原則",
+        "document_paragraphs": [],
+        "red_underline_quote": "每度電價成本為4.09元，但平均售價3.92元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an industrial electric meter and power cables inside a dim utility room, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "power plant"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "先把算術攤在黑板上！天然氣價大漲讓成本暴增一千七百億元，七百一十一億撥補根本補不平；累積虧損已達三千七百七十四億元，負債比率衝上百分之九十二點一，應有電價調幅早該到百分之十二點八三！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "臺電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？",
+        "document_paragraphs": [],
+        "red_underline_quote": "天然氣價格大漲致增加成本1700億元",
+        "kinetic_lines": [
+          {
+            "text": "氣價增成本 1,700 億 vs 撥補 711 億",
+            "highlight": "1,700 億",
+            "highlight_color": "red"
+          },
+          {
+            "text": "累積虧損 3,774 億 / 負債比率 92.1%",
+            "highlight": "92.1%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "8月提報電價應有調幅 = +12.83%",
+            "highlight": "+12.83%",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of dark financial ledgers and currency notes under stark overhead spotlight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "還有人幫腔說管太嚴工程推不動？翻開審計部總決算報告就露餡！電網分攤漏算併網容量讓一百零八點四五億無法回收，二期合約漏洞再讓廠商追加十二點八五億，運維中心還逾期兩年，這算哪門子效率？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "2025年中央政府總決算審核報告",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "致108.45億元建置成本無法回收",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of thick bound government audit binders and red ink stamp on a wooden desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "我不站隊也不針對個人，只看公開資料！不知道是當初合約就這樣寫，還是執行端漏算了併網容量，這得交給主管機關認定。但原本研議調漲大戶一成五到兩成卻擱置，結果老實標價的人反倒吃虧！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "臺電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？",
+        "document_paragraphs": [],
+        "red_underline_quote": "調漲電價約15%～20%，落實使用者付費原則",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "使用者付費口號 vs 實際政策走向",
+          "left_title": "原訂檢討與大戶原則",
+          "left_points": [
+            "研議半導體及 AIDC 調漲 15%～20%",
+            "宣稱落實高耗能使用者付費原則"
+          ],
+          "right_title": "撥補後實質結果",
+          "right_points": [
+            "大戶電價調整先行擱置暫緩",
+            "108.45 億建置與虧損風險全民共擔"
+          ],
+          "delta_badge": "負債比率達 92.1%"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of high-voltage industrial substation transformers at dusk, cool metallic tones, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "這種機制最荒謬的，就是劣幣驅逐良幣！靠合約漏洞追加款照過、超級大戶暫緩漲價，守規矩算實價的反而變冤大頭。你回答我，負債比百分之九十二點一還逼全民吞下虧損，誰吞得下去？",
+        "trigger_meme": true,
+        "citation_id": "S2",
+        "document_heading": "夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳",
+        "document_paragraphs": [],
+        "red_underline_quote": "累積虧損為3774億元，負債比率92.1%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of glowing smartphone screen reflecting blurred city streetlights at night, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "electricity"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "當產業電價四點二七元跟民生二點八九元繼續脫鉤，連二期風電都被請求追加一百零六點九億元，誰還願意守規矩公開成本？說穿了，誰掌握定價與定義權，誰就掌握叫全民埋單的權力！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [],
+        "red_underline_quote": "統包商請求增加106.9億元契約金額",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of offshore wind turbines standing in overcast gray ocean water under moody sky, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "wind turbine"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的護航還在後頭！工總常務理事何語直接喊出傳產跟一般民生工業品都不好，主張連工業電價也全面凍漲。這就像菜市場硬要全面打折，前九月稅前都虧一百六十億了，還叫老實繳費的貼錢買單嗎？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "臺電、中油撥補一毛未刪 工總：將主張全面凍漲電價",
+        "document_paragraphs": [
+          "立法院日前三讀通過對臺電、中油撥補共新臺幣1,725億元，以及對中油增資2,338億等追加預算，並做成主決議，要求至2028年1月底凍漲油價、民生電價。全國工業總會今天(23日)指出，目前外銷仍是半導體一枝獨秀，傳產有待復甦，臺電財務既已舒緩，工業總會後續將串聯工商團體，在今年12月的電價審議會中主張全面凍漲電價，包含工業電價在內。",
+          "立法院已在20日三讀通過今年度追加預算，包括撥補臺電新臺幣711億400萬元、撥補中油1,014億3,100萬元，以及對中油增資2,338億元等經費，一毛未刪，全數通過。立法院也通過主決議，要求政府在2028年1月底前應全面凍漲油、電價，其中，油價應不高於2026年、住宅用電每月500度以下及小商家每月用電1,500度以下的民生電價也應凍漲，以確保民生無虞、穩定物價。",
+          "經濟部9月電價審議會時拍板10月電價暫時凍漲，留待12月再開電價審議會通盤檢討，如今外界關注12月第三次電價審議會是否會凍漲電價。",
+          "全國工業總會常務理事何語23日受訪時表示，政府是用納稅錢撥補臺電及中油，既然撥補順利，且立法院也做成凍漲決議，電價暫時沒有理由調漲，工總將串聯其他工商團體，在12月審議會中主張全面凍漲電價。他說：『(原音)到9月30號為止，半導體產業這一類的出口(比重)已經提高到85.8%了，原來是84.2%，表示整個外銷產業還是半導體相關產業一枝獨秀，其他產業都是不好，傳統產業、一般民生工業品都不好，我們工商團體當然會建議暫時都凍漲。會跟商總等工商團體聯絡好，會提出建議。』"
+        ],
+        "red_underline_quote": "主張全面凍漲電價，包含工業電價在內",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of steel manufacturing machinery and industrial power switches inside a dimly lit plant, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "manufacturing"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "就算臺電搬出風電一期可用率攀升到百分之九十二點八三來止血，但彰化芳苑外海二十一部機組，還卡在運維港沒開放，合約定義不清也持續推高行政成本。究竟是把關失靈還是規則留白，正等主管機關查明！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [],
+        "red_underline_quote": "地方政府暫未開放運維港，致影響風機維運作業",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of an unfinished coastal concrete breakwater and quiet harbor crane under gray overcast sky, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "harbor"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "別被全面凍漲四個字唬住！開啟你的電費單，先看住宅每月五百度、小商家一千五百度的凍漲紅線，超過就沒護身符；再看明年四月若氣價未降，工商電價照樣要提調漲案，這叫哪門子凍漲？",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "電價凍漲宣稱 vs 決議與門檻細節",
+          "left_title": "表面宣稱：全面凍漲穩物價",
+          "left_points": [
+            "保障民生用電不漲價",
+            "要求凍漲至2028年1月底"
+          ],
+          "right_title": "真實條件：設紅線且留伏筆",
+          "right_points": [
+            "僅限住宅500度、小商家1,500度以下",
+            "氣價若未降，明年4月仍擬提工商調漲案"
+          ],
+          "delta_badge": "有條件凍漲"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "第二招看財報別只看單月盈虧，要拆開氣價牌價跟借款科目！八月估算電價還採七月每立方公尺十八點五九四九元，十月早破二十三元；加上一兆八千六百五十億借款，撥補入帳照樣難賺錢！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "7月天然氣牌價 18.5949元 → 10月牌價 > 23元",
+            "highlight": "> 23元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "長短期借款 1兆8,650億元 ｜ 1-10月利息 246億元",
+            "highlight": "1兆8,650億元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "711億元撥補12月入帳 → 全年仍可能小小虧損",
+            "highlight": "全年仍可能小小虧損",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "第三招直接去翻審計部總決算審核報告！別只聽官方喊工程推動不易，自己對照二百五十九點五一億的一期風電，四年實際發電只有二點九七到三點三零億度，全數落後三點五六億度目標。",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "均未達預計目標 3.56億度",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "盯緊立法院追加預算跟中油財報，破綻更明顯！中油增資兩千三百三十八億、撥補一千零一十四億，十月照樣虧七十九億；一面說汽柴油維持亞鄰最低價，一面要拿四千一百四十七億填坑！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "油電瓦斯補貼到手！12月電價會議照開 經濟部表態支持民生電價不漲",
+        "document_paragraphs": [
+          "經濟部感謝立法院全數通過2026年中央政府總預算追加6076.32億元。（記者林菁樺攝）",
+          "〔記者林菁樺／臺北報導〕立法院院會今（20日）三讀通過「115年度中央政府總預算追加預算案」，其中有關中油增資2338億元、撥補1014億元與臺電撥補711億元，補貼桶裝瓦斯84億元，合計4147億元，有條件通過。",
+          "經濟部晚間對立法院通過追加預算案表達感謝，此外，在野黨團要求到2028年1月前凍漲油電，但電價調整為電價費率審議會職責，12月如期召開電價審議會，因為臺電獲得711億元的撥補後，財務狀況將獲得很大幅改善，經濟部將會在審議委員會中表達「保障民生用電不漲價」的立場，臺電也回應，未來電價費率審議會召開時，將如實提報燃料成本、立法院追加預算審議結果及相關主決議內容，供電價費率審議會綜合考量。",
+          "經濟部說明，我國油氣進口依存度高，自今年2月底中東衝突發生以來，政府以「量足、價穩」為目標，中油藉由分散來源、現貨市場搶貨、靈活排程等措施，已規劃到2027年第1季採購、排程安排；為避免國際能源價格上漲直接轉嫁民眾，政府積極協調中油、臺電及液化石油氣生產業者配合穩定物價政策，中油汽柴油價格持續維持亞鄰最低價，較戰前僅上漲13.9%，遠低於國際油價64.7%的漲幅。"
+        ],
+        "red_underline_quote": "中油增資2338億元、撥補1014億元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我不站隊也不針對特定政黨，只看公開數字！半導體相關出口比重衝上百分之八十五點八，超級用電大戶調漲卻直接擱置，朝野卻都拿穩定物價當無敵星星，把全民稅金當成免洗提款機？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a modern semiconductor industrial plant exterior at dusk with high-voltage power transmission lines and transformer substation in foreground, cool slate blue and amber lighting, no text, no logos, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "當國營事業被要求用虧損換物價穩定，國際油價漲百分之六十四點七，國內汽柴油只漲百分之十三點九，缺口全靠公務預算填平。你以為帳單上沒漲的那幾塊錢省下來了，還是只是換成稅單寄給下一代？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic moody editorial close-up of a residential glass electricity meter beside a blank unbranded paper receipt on a dark wooden table, dramatic side lighting, shallow depth of field, no text, no numbers, no letters",
+        "wikimedia_query": "electricity meter"
+      }
+    ],
+    "thumbnail_line1": "撥補幾千億台電還在虧",
+    "thumbnail_line2": "工業低電價全民買單?",
+    "thumbnail_image_prompt": "Towering steel high-voltage electric transmission pylons and power lines silhouetted against deep cobalt-blue twilight sky above glowing amber-orange Taiwanese city lights",
+    "thumbnail_style": "dark_moody_contrast",
+    "thumbnail_color_polarity": "white_top"
+  },
+  "short_video": {
+    "title": "國際煤氣跌回來了，為何臺電帳還算不平還要漲民生電價？ #臺電 #電價 #刺蝟不買單",
+    "top_hook_line1": "煤氣跌回來還虧錢？",
+    "top_hook_line2": "工業低電價全民扛！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "七百億",
+      "百億漏洞"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些整天護航說「都是燃料漲價害的、不撥補電價就撐不住」的人，你回答我！納稅錢剛透過撥補增資油電超過四千億，光臺電就分走七百一十一億，結果臺電自己都預估全年照樣可能小虧，累積虧損三千七百七十四億，誰在跟你算平？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我只是把財報數字排出來而已，怎麼越排越怪？臺電須付息的長短期借款高達一兆八千六百五十億，光今年前十個月利息就燒掉兩百四十六億，全年預估三百億！每度電成本四塊零九，平均只賣三塊九毛二，這哪叫經營，根本是借錢付利息！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "你說虧損全怪國際戰爭氣價暴漲？那審計部報告揭露離岸一期兩百五十九點五一億計畫，商轉四年發電連年沒達標，電網分攤漏算直接讓一百零八點四五億建置成本收不回來！難道是電網估算跟風機故障，也會看中東戰爭臉色嗎？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款",
+        "document_paragraphs": [
+          "【記者施智齡／臺北報導】審計部於2025年中央政府總決算審核報告揭露，臺電公司離岸風力發電第一期計畫商轉發電4年餘，發電數均未達標，甚至發電度數不增反減、故障時數增，由於臺電電網建置成本分攤機制缺失，致108.45億元建置成本無法回收；此外，二期計畫也落後，囿於疫情、俄烏戰爭因素，截至今年3月統包商請求增加106.9億元契約金額，其中的12.85億元，來自合約漏洞，讓廠商得以追加部分工程專案。",
+          "臺電配合政府發展離岸風電政策，在彰化芳苑外海辦理「離岸一期計畫」，興建21部離岸風力發電機組，裝置容量各為5.2MW，總計109.2MW，計畫金額259.51億元。審計部調查發現，因合約條文規範內容或定義不清，衍生多項履約爭議，協調多時，持續增加行政處理成本，仍有部分爭議專案未獲共識。且一期計畫已商轉發電4年餘，21部機組從 2022至2025年，實際發電度數介於2.97億度至3.30億度，均未達預計目標 3.56億度，部分風機實際發電度數不增反減或故障時數增加。",
+          "審計部指出，興建的首座離岸風電運維中心逾期2年，仍未完成驗收啟用，且彰化漁港南北護岸工程尚處施工階段，地方政府暫未開放運維港，致影響風機維運作業。",
+          "審計部說，臺電推動離岸風力電網建置成本分攤機制，有助離岸風力案場併網，惟分攤計算估算基礎「未納入」案場實際併網裝置容量，致部分離岸電網建置成本恐無法全數回收。"
+        ],
+        "red_underline_quote": "致108.45億元建置成本無法回收",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "二期風電更誇張，統包商追加一百零六點九億，裡面竟然有十二點八五億來自合約漏洞！我不知道當初是條文沒寫死、估算故意漏列，還是內部把關徹底失靈，這得交給主管機關查清楚，但你別一出事就把照顧民生推出來當無敵星星！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些拍胸脯保證「撥補七百一十一億、民生用電就不漲價」的人，你摸著良心回答我！四月只要戰爭沒停、氣價沒降，政府跟臺電還不是照樣準備調漲工商業電價？最後萬物齊漲的成本，難道不是全轉嫁到你我頭上嗎？誰在跟你真的凍漲？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "你看懂這套遮羞布戲法了嗎？前面叫納稅人掏七百一十一億填窟窿，後面審計部一查就是上百億建置成本飛了、合約漏洞還多給十二點八五億！在你咬牙吞帳單的時候，究竟誰拿你的稅金在裡面吃香喝辣，我就喜歡把這塊遮羞布撕下來放到檯面上講！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "你看懂這套遮羞布戲法了嗎",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "前面叫納稅人掏七百一十一億填窟窿",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "money"
+      }
+    ]
+  },
+  "long_description": "納稅錢撥補幾千億臺電還是虧，民生電價還要漲？國際煤氣跌回來為何帳仍算不平？工業低電價補貼出口要全民買單？臺電 審計部\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「納稅錢撥補幾千億台電還是虧、民生電價繼續漲？說是國際燃料害的，為何國際煤氣跌回來了帳還是算不平？翻開審計部報告算總帳！」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「假」、「灌水」、「護航」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片引用之關稅稅率、進口到岸價、產地收購價、政策預算及審計檢討報告，均取自農業部、經濟部、財政部、審計部及公開產業年報。本片旨在從公共利益角度檢視產業保護政策、資源配置效率與末端消費價格結構，不針對任何個別基層農漁酪農戶。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] 經濟日報（2026-11-28）：臺電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？ accessed:20261204\n  https://money.udn.com/money/story/7307/9909393\n• [S2] Yahoo奇摩新聞（2026-11-29）：夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳 accessed:20261204\n  https://tw.news.yahoo.com/%E5%A4%8F%E6%9C%88%E9%9B%BB%E5%83%B9%E7%B5%90%E6%9D%9F-%E5%8F%B0%E9%9B%BB10%E6%9C%88%E8%99%A7%E6%90%8D107%E5%84%84%E5%85%83-%E4%B8%AD%E6%B2%B9%E8%99%A7%E6%90%8D79%E5%84%84%E5%85%83-%E6%B2%B9%E9%9B%BB%E6%92%A5%E8%A3%9C12%E6%9C%88%E5%85%A5%E5%B8%B3-072806211.html\n• [S3] 自由財經（2026-11-20）：油電瓦斯補貼到手！12月電價會議照開 經濟部表態支持民生電價不漲 accessed:20261204\n  https://ec.ltn.com.tw/article/breakingnews/5647992\n• [S4] Yahoo奇摩新聞（2026-11-20）：立院通過撥補臺電711億 經濟部：12月電價審議會「保障民生用電不漲價」 accessed:20261204\n  https://tw.news.yahoo.com/%E7%AB%8B%E9%99%A2%E9%80%9A%E9%81%8E%E6%92%A5%E8%A3%9C%E5%8F%B0%E9%9B%BB711%E5%84%84-%E7%B6%93%E6%BF%9F%E9%83%A8-12%E6%9C%88%E9%9B%BB%E5%83%B9%E5%AF%A9%E8%AD%B0%E6%9C%83-%E4%BF%9D%E9%9A%9C%E6%B0%91%E7%94%9F%E7%94%A8%E9%9B%BB%E4%B8%8D%E6%BC%B2%E5%83%B9-153118221.html\n• [S5] 今日新聞（2026-10-02）：審計部檢討臺電風電效率不佳、工程延宕等損失上百億 臺電提檢討 accessed:20261204\n  https://www.nownews.com/news/6879927\n• [S6] Yahoo奇摩新聞（2026-10-01）：審計部揭臺電離岸風電疏失 108億飛了！廠商還追加12億工程款 accessed:20261204\n  https://tw.news.yahoo.com/%E5%AF%A9%E8%A8%88%E9%83%A8%E6%8F%AD%E5%8F%B0%E9%9B%BB%E9%9B%A2%E5%B2%B8%E9%A2%A8%E9%9B%BB%E7%96%8F%E5%A4%B1-108%E5%84%84%E9%A3%9B%E4%BA%86-%E5%BB%A0%E5%95%86%E9%82%84%E8%BF%BD%E5%8A%A012%E5%84%84%E5%B7%A5%E7%A8%8B%E6%AC%BE-113300510.html\n• [S7] mnews（2026-10-02）：審計部揭離岸風電損失百億新場僅兩強競爭 臺電回應了 accessed:20261204\n  https://www.mnews.tw/story/mm-20261002-181fin-123104\n• [S8] 即時新聞首頁（2026-10-02）：澄清「搶船」傳聞！臺電依法接管離岸風電二期船機 拚年底完工併網 accessed:20261204\n  https://news.cnyes.com/news/id/6620318\n• [S9] Yahoo奇摩新聞（2026-11-22）：臺電、中油撥補一毛未刪 工總：將主張全面凍漲電價 accessed:20261204\n  https://tw.news.yahoo.com/%E5%8F%B0%E9%9B%BB-%E4%B8%AD%E6%B2%B9%E6%92%A5%E8%A3%9C-%E6%AF%9B%E6%9C%AA%E5%88%AA-%E5%B7%A5%E7%B8%BD-%E5%B0%87%E4%B8%BB%E5%BC%B5%E5%85%A8%E9%9D%A2%E5%87%8D%E6%BC%B2%E9%9B%BB%E5%83%B9-031943226.html\n• [S10] 工商時報（2026-11-20）：民生電價明年凍漲 戰爭若持續 4月工商電價恐補漲 accessed:20261204\n  https://www.ctee.com.tw/news/20261120701781-430503\n• [S11] 自由財經（2026-10-22）：民生電價今年吸收逾760億元 12月電價怎調？臺電曝1原則 accessed:20261204\n  https://ec.ltn.com.tw/article/breakingnews/5615051\n• [S12] 聯合新聞網（2026-10-06）：追加預算擬撥補臺電711億…承諾2027年電價凍漲？卓榮泰回應 accessed:20261204\n  https://udn.com/news/story/7238/9798541\n• [S13] udn（2026-08-10）：穩物價…10月電價預料凍漲 經部將提追加預算撥補臺電虧損 accessed:20261204\n  https://udn.com\n• [S14] 自由財經（2026-08-11）：10月電價料凍漲 經濟部爭取撥補臺電 accessed:20261204\n  https://ec.ltn.com.tw\n• [S15] udn（2026-08-09）：挺住臺電！經部表態爭取政府撥補、穩定選前物價 今年10月電價還漲？ accessed:20261204\n  https://udn.com\n\n#臺電虧損 #電價調漲 #審計部報告 #交叉補貼 #購電結構 #刺蝟不買單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《納稅錢撥補幾千億臺電還是虧，民生電價還要漲？國際煤氣跌回來為何帳仍算不平？工業低電價補貼出口要全民買單？臺電 審計部》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] 經濟日報（2026-11-28）：臺電711億撥補到手…12月民生電價凍漲 半導體及 AIDC 電價還漲嗎？ accessed:20261204\n  https://money.udn.com/money/story/7307/9909393\n• [S2] Yahoo奇摩新聞（2026-11-29）：夏月電價結束！臺電10月虧損107億元 中油虧損79億元 油電撥補12月入帳 accessed:20261204\n  https://tw.news.yahoo.com/%E5%A4%8F%E6%9C%88%E9%9B%BB%E5%83%B9%E7%B5%90%E6%9D%9F-%E5%8F%B0%E9%9B%BB10%E6%9C%88%E8%99%A7%E6%90%8D107%E5%84%84%E5%85%83-%E4%B8%AD%E6%B2%B9%E8%99%A7%E6%90%8D79%E5%84%84%E5%85%83-%E6%B2%B9%E9%9B%BB%E6%92%A5%E8%A3%9C12%E6%9C%88%E5%85%A5%E5%B8%B3-072806211.html\n• [S3] 自由財經（2026-11-20）：油電瓦斯補貼到手！12月電價會議照開 經濟部表態支持民生電價不漲 accessed:20261204\n  https://ec.ltn.com.tw/article/breakingnews/5647992\n• [S4] Yahoo奇摩新聞（2026-11-20）：立院通過撥補臺電711億 經濟部：12月電價審議會「保障民生用電不漲價」 accessed:20261204\n  https://tw.news.yahoo.com/%E7%AB%8B%E9%99%A2%E9%80%9A%E9%81%8E%E6%92%A5%E8%A3%9C%E5%8F%B0%E9%9B%BB711%E5%84%84-%E7%B6%93%E6%BF%9F%E9%83%A8-12%E6%9C%88%E9%9B%BB%E5%83%B9%E5%AF%A9%E8%AD%B0%E6%9C%83-%E4%BF%9D%E9%9A%9C%E6%B0%91%E7%94%9F%E7%94%A8%E9%9B%BB%E4%B8%8D%E6%BC%B2%E5%83%B9-153118221.html\n• [S5] 今日新聞（2026-10-02）：審計部檢討臺電風電效率不佳、工程延宕等損失上百億 臺電提檢討 accessed:20261204\n  https://www.nownews.com/news/6879927\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

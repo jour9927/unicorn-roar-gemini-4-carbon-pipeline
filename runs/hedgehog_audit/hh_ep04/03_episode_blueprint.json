@@ -1,0 +1,1393 @@
+{
+  "topic": "2026年勞動新制上路，守護勞工不停歇？一邊喊缺工倒閉、一邊開底薪請不到人？",
+  "pillar": "wage_labor_stats",
+  "long_cjk_chars": 3866,
+  "short_cjk_chars": 599,
+  "long_video": {
+    "title": "2026勞動新制喊守護勞工不停歇，是在保護誰？一邊喊缺工快倒閉，一邊開底薪請不到人？缺的到底是工還是錢？",
+    "seo_tags": [
+      "2026勞動新制",
+      "守護勞工",
+      "缺工",
+      "底薪",
+      "勞動權益",
+      "刺蝟不買單"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？先別急著生氣啊！官方高喊2026年保薪資、顧家庭、解缺工，守護勞工不停歇，結果主計總處最新統計卻直接賞了一巴掌：全年總薪資平均80.6萬，近七成上班族卻根本領不到這個數！",
+        "trigger_meme": true,
+        "citation_id": "S9",
+        "document_heading": "【保薪資、顧家庭、助勞權、防職災、解缺工】 2026年勞動新制上路，守護勞工不停歇！",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a cluttered office desk in Taipei at night with a glowing laptop, printed payslip paper, and coffee cup, moody documentary lighting, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "你沒聽錯！全時員工年薪平均衝上80.6萬、中位數60.2萬，帳面創下新高，低於平均的人卻升到68.11%！再看9月經常性薪資中位數41,356元，扣掉物價後實質竟然只年增0.47%！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "薪資中位數創新高！主計總處：2025年全時員工年薪中位數60.2萬元 近7成低於平均",
+        "document_paragraphs": [
+          "行政院主計總處於臺灣時間11月30日下午4時發布2025年（民國114年）工業及服務業受僱員工全年總薪資中位數及分佈統計，本國籍全時受僱員工全年總薪資中位數為60.2萬元，年增2.80%；平均數為80.6萬元，年增3.88%，兩項數字都是2019年（108年）編布以來最高。不過，全年總薪資低於平均數的員工比率升至68.11%，顯示多數上班族的年薪仍落在平均線之下。"
+        ],
+        "red_underline_quote": "低於平均數的員工比率升至68.11%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "再把2026年新制排排站！婚假8天延至14天、勞退修法五大變革、產假14週也三讀通過，紙面簡直像勞工天堂；可現場一邊高喊保薪資，另一邊連最低薪資門檻都守不住，這到底在演給誰看？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "2027育兒新制》產假14週、陪產假14天、育兒假60天、育兒留停津貼6+3，申請資格、軍公教也有嗎？補助完整指南",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "官方新制宣稱 vs 勞動現場實況",
+          "left_title": "2026新制亮點",
+          "left_points": [
+            "婚假8天延至14天，10月上路",
+            "勞退修法5變革＋育兒新制三讀",
+            "宣稱保薪資、助勞權、解缺工"
+          ],
+          "right_title": "現場真實落差",
+          "right_points": [
+            "外送專法上路2週工會控被扣薪",
+            "綠能移工控合約4萬8實領時薪143",
+            "9月實質經常性薪資中位數僅增0.47%"
+          ],
+          "delta_badge": "實質僅增 0.47%"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "我只是把時間線排出來而已！8月外送專法才上路兩週，工會馬上控訴血汗錢被偷走；10月綠能商世紀能源又遭移工控訴合約載明月薪4萬8000元、實付時薪卻只有143元，勞動部到底查不查？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "控綠能公司剝削移工 勞團TIWA籲勞動部調查",
+        "document_paragraphs": [
+          "[NOWNEWS今日新聞] 「臺灣綠能剝削移工！」今（15）日臺灣國際勞工協會（TIWA）與多個移工團體，協同5名印尼籍移工，在勞動部前抗議，指控離岸風電商世紀能源裝置股份有限公司（簡稱世紀能源），合約載明月薪4萬8000元，實際支付時薪143元，呼籲勞動部介入調查。",
+          "移工反映加班費、國定假日與職災保險不足 資方嗆：不想做，就回家",
+          "2026年8月21日，立委林月琴協同多個人權團體揭露2名印尼籍技術工人以「履約」名義來臺，卻遭遇職災保障不足、被要求提前復工等爭議，NOWNEWS獨家專訪2名受害移工，製作專題「移工之島」報導點出「履約人員」的制度缺失。隨著更多工人出面申訴，境外承攬契約背後的勞動處境，也逐漸浮上檯面。",
+          "2026年9月初，臺灣移工聯盟MENT（後簡稱MENT）接獲世紀能源印尼籍移工申訴。這些印尼籍移工持有銲接專業證照，來臺從事離岸風電水下基礎裝置的安裝、組裝及技術指導，每天工作8至10小時，時薪卻僅100多元。移工反映，週六工作沒有休息日加班費，缺乏國定假日保障，沒有工作便沒有薪水；即使被要求指導藍領移工，待遇仍不如對方。向公司反映時，更被回應：「不想做，就回家。」"
+        ],
+        "red_underline_quote": "月薪4萬8000元，實際支付時薪143元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "到底是不是新制在顧勞工，還是公關海報在顧面子？整天把保護兩個字掛在嘴邊，誰掌握定義權，誰就能把0.47%的實質微幅成長包裝成德政，留下一堆年薪低於80.6萬的人只能默默懷疑人生！",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "外送專法上路僅2周 工會控「血汗錢被偷走」 Uber Eats回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@臺北社畜日常",
+            "time": "3小時前",
+            "text": "平均年薪80.6萬到底是誰在領？我跟身邊同事全部都在那68.11%裡面啦",
+            "likes": 842
+          },
+          {
+            "user": "@外送跑單阿凱",
+            "time": "5小時前",
+            "text": "專法上路兩週工會就抗議血汗錢被偷走，規則永遠寫得漂亮，跑單的自己吞",
+            "likes": 619
+          },
+          {
+            "user": "@高雄傳產小工程師",
+            "time": "1天前",
+            "text": "9月實質薪資中位數只年增0.47%，便當漲一次就全沒了，還敢寫守護勞工",
+            "likes": 530
+          },
+          {
+            "user": "@看穿大內宣",
+            "time": "1天前",
+            "text": "婚假14天、產假14週看起來很猛，問題是基層請完回來位子還在嗎？",
+            "likes": 475
+          },
+          {
+            "user": "@海風吹不動",
+            "time": "2天前",
+            "text": "合約寫月薪4萬8實付時薪143元還嗆不想做就回家，這履約名義真會玩",
+            "likes": 398
+          },
+          {
+            "user": "@算數不好但我不笨",
+            "time": "3天前",
+            "text": "一邊哭喊缺工一邊開這種條件，誰掌握定義權誰就能繼續講漂亮話",
+            "likes": 312
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "這還不是最魔幻的！一邊哭喊缺工、一邊喊明年最低工資有望破3萬，但臺灣55歲後勞參率卻掉到62.2%，比50到54歲足足少近兩成。到底是臺灣真的缺人手，還是開這種條件根本請不到人？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "55歲後就業獎勵變多！兼職可領？2026勞動部就業促進新制整理",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a quiet Taiwanese manufacturing assembly line with empty workstations under cool industrial lighting, documentary style, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "攤開九月薪資統計就露餡了！全時員工平均月薪52,522元，還得靠獎金與加班費11,347元才撐高；拿少數產業拉出來的平均數當作政績，多數基層勞工看得到卻領不到，這不是自嗨什麼才是自嗨？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "9月經常性薪資平均 = 52,522元 (中位數 41,356元)",
+            "highlight": "52,522元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "52,522元 + 獎金加班費 11,347元 = 總薪資 63,869元",
+            "highlight": "63,869元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "製造業總薪資 +7.30% vs 實質中位數 +0.47%",
+            "highlight": "+0.47%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "再看勞退修法！《勞工退休金條例施行細則》牽動1,310多萬個專戶，還特地寫明強化僱主不得拒絕自提，連舊制結算都要勞僱合意；可現場連爭取加班費都能被嗆不想做就回家，這條文到底在保護誰？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "2026勞退新制5大變革！30天猶豫期是什麼？退休金會變少嗎？",
+        "document_paragraphs": [
+          "勞退新制上路21年，將在8月迎來新變化！勞動部日前修正《勞工退休金條例施行細則》，此次修法共有5項變革，要強化僱主不得拒絕勞工自提、新增月退30天猶豫期等。據勞動部統計，擁有勞工退休金個人專戶的人數更高達1,310多萬人，牽動千萬勞工權益，《工商財經網》整理此次關鍵變革影響，勞退、勞保退休金差別，勞退月領、一次領優缺點比較，帶您掌握這項攸關權益的變革。",
+          "勞退是「勞工退休金」的簡稱，主要是為了保障勞工退休後的生活。現行勞退新制採取「個人專戶制」，僱主每月必須替適用勞工提繳「不低於每月工資6%」的退休金，存入勞工個人退休金專戶。",
+          "勞工也可以依意願，在每月工資6%範圍內自願提繳退休金，也就是俗稱的「自提6%」。",
+          "勞保則指的是「勞工保險」，屬於社會保險制度，主要是提供勞工在生育、傷病、失能、老年、死亡等情況下的保障。其中大家最常聽到的「勞保老年給付」，就是勞工退休後可能領到的老年給付。"
+        ],
+        "red_underline_quote": "要強化僱主不得拒絕勞工自提",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "好吧，認真來說，先把主計總處的統計定義看懂！九月全時員工經常性薪資中位數41,356元，名目年增3.22%，但以物價指數平減後，實質只年增0.47%，創今年各月最低，漲幅幾乎被物價吃光！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "主計總處2026年9月工業及服務業薪資統計初步結果",
+        "document_paragraphs": [
+          "本文原刊於 品傳媒 ： 主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+          "行政院主計總處於2026年11月11日下午16時公佈2026年（民國115年）9月工業及服務業薪資統計初步結果，本國籍全時受僱員工經常性薪資中位數為41,356元、年增3.22%，平均數為52,522元、年增3.14%，中位數增幅高於平均數。不過若以消費者物價指數平減，9月實質經常性薪資中位數僅年增0.47%，為今年以來各月最低，反映薄水名目成長有一大部分被物價漲幅抵銷。",
+          "重點摘要：本國籍全時員工9月經常性薪資中位數41,356元、年增3.22%，前9月中位數41,120元、實質成長1.40%。前9月累計總薪資平均數年增4.54%，製造業增7.30%、其中電子零元件製造業增11.35%最為突出。",
+          "根據主計總處新聞稿，9月本國籍全時受僱員工月底人數為753萬9千人；經常性薪資（即一般所稱「月薪」，含本薪及按月津貼、獎金）平均數為52,522元，加計獎金、紅利及加班費等非經常性薪資11,347元後，總薪資平均數為63,869元，較去年同月增加4.84%。"
+        ],
+        "red_underline_quote": "9月實質經常性薪資中位數僅年增0.47%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of government statistical charts on a matte monitor in a dimly lit room, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "白話算給你看！九月經常性薪資平均52,522元，減掉中位數41,356元就差了11,166元；再看前九月總薪資平均增4.54%，全靠電子零元件製造業飆11.35%硬拉，跟多數人根本兩碼事！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "9月經常性薪資平均 52,522元 - 中位數 41,356元 = 落差 11,166元",
+            "highlight": "11,166元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "前9月總薪資平均年增 4.54% vs 電子零元件製造業年增 11.35%",
+            "highlight": "11.35%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "9月名目中位數年增 3.22% → 物價平減後實質僅年增 0.47%",
+            "highlight": "0.47%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist dark studio surface with glowing calculator keys, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "別拿平均數當政績遮羞布！753萬9千名全時員工裡，全年總薪資有68.11%低於80.6萬平均線，九月平均還靠11,347元獎金加班費硬撐；誰掌握定義權，誰就能把多數人的苦算成新高！",
+        "trigger_meme": true,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an office worker desk late at night with coffee cup and folded documents, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "再攤開勞退規定看門檻！七月十七日起純舊制勞工雖能提前結算移入新制，但條文寫死須經「勞僱雙方合意」，還得先符合退休要件；截至九月底全臺只有666人辦成，總額近21億、每人平均約315萬元。",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "純舊制勞工提前結算並移入勞退新制個人專戶規定",
+        "document_paragraphs": [
+          "勞退舊制勞工注意了！過去，適用純舊制的勞工，退休金主要由僱主負責給付，如今有了新的選擇。 自2026年7月17日起，符合條件的純舊制勞工可以在不變更舊制身分的情況下，自願提繳退休金；若已符合退休要件，還能經勞僱雙方合意，將舊制退休金提前結算並全數移入勞退新制個人專戶。 勞動部統計，截至9月30日，已有666名勞工完成合意結算，總金額近21億元，平均每人移入約315萬元。 不過，提前結算並非所有人都能單方面要求，是否適合辦理，也與年資、平均工資、未來留任規劃及退休金運用方式有關。以下整理勞退新舊制差異、請領門檻、自提6％的節稅效果，以及純舊制勞工2026年新增的退休金選擇。",
+          "臺灣勞工退休金制度主要分為勞退新制與舊制。 新制自2005年7月1日起實施，由僱主每月至少提繳工資的6％至勞工個人專戶 ；勞工也可依自身能力，額外自願提繳最高6％。舊制則依《勞動基準法》計算，退休金由僱主負責給付，年資原則上以同一事業單位為限。",
+          "2026年7月17日起， 純舊制勞工新增自願提繳的選擇，不必因此改變原有的舊制身分。此外，已符合舊制退休要件者，若與僱主達成共識，也可提前結算舊制退休金，將款項全數移入勞退新制個人專戶，後續參與勞退基金收益分配。",
+          "這項措施的重點在於， 勞工不必等到正式離職退休 ，才開始規劃這筆退休金。不過，提前結算須經勞僱雙方合意，不能由任何一方強迫另一方接受；勞工也可以先辦理自願提繳，再評估是否與僱主協商提前結算。"
+        ],
+        "red_underline_quote": "提前結算須經勞僱雙方合意",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of official legal code pages under a desk lamp, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "你先看清楚這份大禮包的條文細節！育兒新制11月13日才三讀，目標2027年1月1日才上路；10月婚假雖從8天增為14天，但多出的6天工資與人力誰扛？自提6%更是從你月薪裡自己扣啊！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "2026勞動新制宣稱 vs 條文與時程細項",
+          "left_title": "政策宣稱大禮包",
+          "left_points": [
+            "產假14週、育兒假60天、津貼最多18個月",
+            "勞退自提6%強化僱主不得拒絕",
+            "婚假8天延至14天、10月1日上路"
+          ],
+          "right_title": "條文細項與現實門檻",
+          "right_points": [
+            "育兒新制11月13日三讀、目標2027年1月1日上路",
+            "自提6%須從勞工每月薪資自行扣繳",
+            "增加6天婚假工資給付與排程考驗現場"
+          ],
+          "delta_badge": "多數2027才上路"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a wall calendar beside a blank payroll envelope, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "更詭異的法規盲區在這！離岸風電商世紀能源遭移工控訴，合約寫月薪4萬8000元、每天做8到10小時，實付時薪卻僅143元；究竟是「境外承攬」履約制度落差，還是別有隱情？這得交給勞動部查明！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "控綠能公司剝削移工 勞團TIWA籲勞動部調查",
+        "document_paragraphs": [
+          "[NOWNEWS今日新聞] 「臺灣綠能剝削移工！」今（15）日臺灣國際勞工協會（TIWA）與多個移工團體，協同5名印尼籍移工，在勞動部前抗議，指控離岸風電商世紀能源裝置股份有限公司（簡稱世紀能源），合約載明月薪4萬8000元，實際支付時薪143元，呼籲勞動部介入調查。",
+          "移工反映加班費、國定假日與職災保險不足 資方嗆：不想做，就回家",
+          "2026年8月21日，立委林月琴協同多個人權團體揭露2名印尼籍技術工人以「履約」名義來臺，卻遭遇職災保障不足、被要求提前復工等爭議，NOWNEWS獨家專訪2名受害移工，製作專題「移工之島」報導點出「履約人員」的制度缺失。隨著更多工人出面申訴，境外承攬契約背後的勞動處境，也逐漸浮上檯面。",
+          "2026年9月初，臺灣移工聯盟MENT（後簡稱MENT）接獲世紀能源印尼籍移工申訴。這些印尼籍移工持有銲接專業證照，來臺從事離岸風電水下基礎裝置的安裝、組裝及技術指導，每天工作8至10小時，時薪卻僅100多元。移工反映，週六工作沒有休息日加班費，缺乏國定假日保障，沒有工作便沒有薪水；即使被要求指導藍領移工，待遇仍不如對方。向公司反映時，更被回應：「不想做，就回家。」"
+        ],
+        "red_underline_quote": "實際支付時薪143元，呼籲勞動部介入調查",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of industrial contract folders and a yellow hard hat on a metal table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "持銲接專業證照指導技術，難道名義換寫成「履約人員」四個字，週六休息日加班費跟國定假日就能直接歸零嗎？口號喊著2026守護勞工不停歇，現場那句「不想做，就回家」卻直接撕破這張海報！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of industrial welding equipment and steel beams at a coastal construction site at dusk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "再把全年薪資帳攤開看！去年全時員工年薪平均80.6萬、中位數僅60.2萬，雙雙創編布以來新高，卻整整差了20.4萬；今年前九月中位數實質僅成長1.40%，多數基層上班族根本沒跟上製造業漲幅！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "2025全時年薪平均 80.6萬 - 中位數 60.2萬 = 落差 20.4萬",
+            "highlight": "20.4萬",
+            "highlight_color": "red"
+          },
+          {
+            "text": "2025年薪年增：平均數 3.88% vs 中位數 2.80%",
+            "highlight": "3.88%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "2026前9月中位數 41,120元（實質+1.40%） vs 製造業總薪資 +7.30%",
+            "highlight": "1.40%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist dark studio surface with glowing financial charts and calculator keys, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的是，條文一邊寫著陪產假十四天、育兒留停放寬到子女未滿九歲，連勞退都新增月退三十天猶豫期；另一頭職災移工卻遭要求提前復工，指導別人待遇還不如對方，這套新制到底在守護誰？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿凱-x9m",
+            "time": "2天前",
+            "text": "平均80.6萬到底是誰在領？我跟同事加起來都拉低平均",
+            "likes": 412
+          },
+          {
+            "user": "@新竹工程師的肝",
+            "time": "2天前",
+            "text": "電子零元件年增11.35%直接把大家平均灌爆，服務業在旁邊哭",
+            "likes": 287
+          },
+          {
+            "user": "@小資存不到錢",
+            "time": "1天前",
+            "text": "實質中位數0.47%連便當漲價都追不上，海報倒是印得很漂亮",
+            "likes": 534
+          },
+          {
+            "user": "@工地老王-tw",
+            "time": "1天前",
+            "text": "掛個履約人員時薪剩143元，還問大家為什麼缺工笑死",
+            "likes": 369
+          },
+          {
+            "user": "@社畜日常觀察",
+            "time": "18小時前",
+            "text": "育兒假寫一堆結果2027才上路，今年是看得到吃不到嗎",
+            "likes": 195
+          },
+          {
+            "user": "@勞退自己顧",
+            "time": "9小時前",
+            "text": "舊制提前結算還要勞僱合意，老闆不點頭根本看戲用",
+            "likes": 248
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of a dark workspace desk with rolled official documents and hard hat, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你先別急著只氣單一老闆，把供應鏈成本表攤開才毛骨悚然！為什麼專業銲接技師來臺裝設離岸風電，名義不寫受僱勞工，偏要掛境外承攬與履約人員？這套業界上下游默契，到底幫誰省掉哪些法定人事成本？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide-to-close shot of industrial offshore wind turbine steel foundation assembly at a shipyard dock, overcast natural daylight, documentary style, clean unbranded metal surfaces, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "直接拿計算機按給你看！合約載明月薪4萬8000元，實付時薪卻僅143元，就算每天做滿10小時連做30天不休假，也才4萬2900元，還比合約少了5100元，週六加班費跟國定假日更是直接歸零！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "合約月薪：48,000 元",
+            "highlight": "48,000 元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "143 元 × 10 小時 × 30 天 = 42,900 元",
+            "highlight": "42,900 元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "週六加班費 + 國定假日 = 0 元",
+            "highlight": "0 元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "不知道是境外承攬分包還是現場管理縮水，這得交給勞動部查核認定！但把持有證照的銲接技師改叫履約人員就想拿掉加班費與職災保障，豬肉能為了好賣標成牛肉嗎？誰掌握定義權，誰就掌握割韭菜的權力！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "控綠能公司剝削移工 勞團TIWA籲勞動部調查",
+        "document_paragraphs": [
+          "[NOWNEWS今日新聞] 「臺灣綠能剝削移工！」今（15）日臺灣國際勞工協會（TIWA）與多個移工團體，協同5名印尼籍移工，在勞動部前抗議，指控離岸風電商世紀能源裝置股份有限公司（簡稱世紀能源），合約載明月薪4萬8000元，實際支付時薪143元，呼籲勞動部介入調查。",
+          "移工反映加班費、國定假日與職災保險不足 資方嗆：不想做，就回家",
+          "2026年8月21日，立委林月琴協同多個人權團體揭露2名印尼籍技術工人以「履約」名義來臺，卻遭遇職災保障不足、被要求提前復工等爭議，NOWNEWS獨家專訪2名受害移工，製作專題「移工之島」報導點出「履約人員」的制度缺失。隨著更多工人出面申訴，境外承攬契約背後的勞動處境，也逐漸浮上檯面。",
+          "2026年9月初，臺灣移工聯盟MENT（後簡稱MENT）接獲世紀能源印尼籍移工申訴。這些印尼籍移工持有銲接專業證照，來臺從事離岸風電水下基礎裝置的安裝、組裝及技術指導，每天工作8至10小時，時薪卻僅100多元。移工反映，週六工作沒有休息日加班費，缺乏國定假日保障，沒有工作便沒有薪水；即使被要求指導藍領移工，待遇仍不如對方。向公司反映時，更被回應：「不想做，就回家。」"
+        ],
+        "red_underline_quote": "遭遇職災保障不足、被要求提前復工",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你以為改個名詞切掉保障的戲碼，只發生在離岸風電嗎？我只是把時間線排出來怎麼越排越怪！八月外送專法才剛上路短短兩週，工會就控訴血汗錢被偷走，連Uber Eats都得回應，問題究竟卡在哪？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "外送專法上路僅2周 工會控「血汗錢被偷走」 Uber Eats回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "外送專法上路僅2周 工會控「血汗錢被偷走」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "就算沒搞外包，一般企業的薪資單也藏著同一套成本默契！因為勞退新制規定僱主每月得提繳不低於工資6%，加上婚假延長到14天、產假拉長到14週，只要拉高固定底薪，這整排法定人事支出就會跟著膨脹。",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a desk calculator beside blank spreadsheet paper and a pen in a dim corporate accounting office, shallow depth of field, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "業界玩起結構魔術！9月總薪資平均63,869元裡，11,347元靠獎金加班費硬湊；前9月製造業總薪資漲7.30%，服務業還盼最低工資破3萬，9月實質經常性薪資中位數卻僅年增0.47%！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "帳面新制與薪資光環 vs 業界成本拆解真相",
+          "left_title": "帳面政策與平均數字",
+          "left_points": [
+            "2026新制婚假14天、產假14週與育兒假擴編",
+            "9月總薪資平均63,869元、製造業年增7.30%"
+          ],
+          "right_title": "成本轉嫁與真實體感",
+          "right_points": [
+            "獎金加班費11,347元撐高總薪，本薪結構壓低",
+            "承攬化切掉加班職災，實質中位數僅增0.47%"
+          ],
+          "delta_badge": "實質僅增 0.47%"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "別誤會，我們當然保留企業正常管銷與景氣波動的空間！但11,347元浮動獎金加班費佔總薪近一成八，把固定薪資拆成浮動，再拿55歲後62.2%勞參率來喊缺工，難道工廠機臺比人更怕繳勞退嗎？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "63,869 元 - 52,522 元 = 11,347 元 (非經常性薪資)",
+            "highlight": "11,347 元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "11,347 ÷ 63,869 ≈ 17.8% (浮動獎金/加班費佔比)",
+            "highlight": "17.8%",
+            "highlight_color": "red"
+          },
+          {
+            "text": "電子零元件總薪資 +11.35% vs 實質中位數 +0.47%",
+            "highlight": "+0.47%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "別再拿約定俗成當遮羞布，把基層與移工當壓低成本的接盤俠！官方高喊守護勞工不停歇、端出18個月育兒津貼，現場一句不想做就回家，這套制度究竟保護了誰？把法規跟官方報表對起來看，破綻才剛開始！",
+        "trigger_meme": true,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of workers in safety helmets walking past heavy steel machinery inside a dimly lit manufacturing plant at shift change, moody realistic lighting, no text, no logos",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "再看資源怎麼流向頂端！舊制結算總金額近21億元，平均每人移入約315萬元，還能自提享節稅；可去年平均年薪年增3.88%，中位數卻只漲2.80%，這套福利只對有餘裕的人友善，基層根本無力跟進！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看",
+        "document_paragraphs": [
+          "勞退舊制勞工注意了！過去，適用純舊制的勞工，退休金主要由僱主負責給付，如今有了新的選擇。 自2026年7月17日起，符合條件的純舊制勞工可以在不變更舊制身分的情況下，自願提繳退休金；若已符合退休要件，還能經勞僱雙方合意，將舊制退休金提前結算並全數移入勞退新制個人專戶。 勞動部統計，截至9月30日，已有666名勞工完成合意結算，總金額近21億元，平均每人移入約315萬元。 不過，提前結算並非所有人都能單方面要求，是否適合辦理，也與年資、平均工資、未來留任規劃及退休金運用方式有關。以下整理勞退新舊制差異、請領門檻、自提6％的節稅效果，以及純舊制勞工2026年新增的退休金選擇。",
+          "臺灣勞工退休金制度主要分為勞退新制與舊制。 新制自2005年7月1日起實施，由僱主每月至少提繳工資的6％至勞工個人專戶 ；勞工也可依自身能力，額外自願提繳最高6％。舊制則依《勞動基準法》計算，退休金由僱主負責給付，年資原則上以同一事業單位為限。",
+          "2026年7月17日起， 純舊制勞工新增自願提繳的選擇，不必因此改變原有的舊制身分。此外，已符合舊制退休要件者，若與僱主達成共識，也可提前結算舊制退休金，將款項全數移入勞退新制個人專戶，後續參與勞退基金收益分配。",
+          "這項措施的重點在於， 勞工不必等到正式離職退休 ，才開始規劃這筆退休金。不過，提前結算須經勞僱雙方合意，不能由任何一方強迫另一方接受；勞工也可以先辦理自願提繳，再評估是否與僱主協商提前結算。"
+        ],
+        "red_underline_quote": "總金額近21億元，平均每人移入約315萬元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "紙上法條把按日請假從30天擴為60天育兒假，更寫明軍公教與勞工一體適用；可供應鏈一層層切開承攬外包，現場竟然沒有工作便沒有薪水，這張大餅跟真實職場的落差究竟誰在買單？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "2027育兒新制》產假14週、陪產假14天、育兒假60天、育兒留停津貼6+3，申請資格、軍公教也有嗎？補助完整指南",
+        "document_paragraphs": [],
+        "red_underline_quote": "現行30天的按日請假擴大為60天育兒假",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "你們天天高喊解缺工，把資料端去跟日韓一比怎麼就露餡了？2024年統計臺灣55歲後勞參率跌到62.2%，較50到54歲足足低了近2成且差距擴大；遠遜日韓還只怪沒人，你回答我這算哪門子解缺工？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "55歲後就業獎勵變多！兼職可領？2026勞動部就業促進新制整理",
+        "document_paragraphs": [
+          "為何臺灣55歲後還在職場的比例，遠遜日韓？ 根據勞動部2024年中高齡及高齡勞動狀況統計，臺灣55歲後勞動參與率下降至62.2%，較50到54歲年齡段足足低了將近2成，且差距隨年齡持續擴大。"
+        ],
+        "red_underline_quote": "為何臺灣55歲後還在職場的比例，遠遜日韓？",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of empty office desks beside factory floor at dusk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "多國加速調高最低工資保障生活，反觀臺灣2026年8月還在講「若明年最低工資突破3萬元，這些本國服務業勞工有望受惠」！連基本門檻都要靠「若」字許願，還怪勞工不願進場，誰買單你們這張空頭支票？",
+        "trigger_meme": false,
+        "citation_id": "S15",
+        "document_heading": "若明年最低工資突破3萬元 「這些」本國服務業勞工有望受惠",
+        "document_paragraphs": [],
+        "red_underline_quote": "若明年最低工資突破3萬元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of Taiwanese currency coins and a blank payroll envelope on a wooden table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "就像正面寫大字、背面藏小字！2026年《勞工請假規則》10月1日上路明寫適用本國籍與外國籍勞工；可8月21日才揭露的「履約」境外承攬，卻讓2名印尼籍技工職災保障不足，權益全藏在背面小字裡！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "2026勞工婚假新制14天10月上路，過渡期天數怎麼算？僱主補助怎麼申請？",
+        "document_paragraphs": [],
+        "red_underline_quote": "比照軍公教標準，2026年10月1日上路",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "法規正面大字 vs 承攬契約小字",
+          "left_title": "《勞工請假規則》正面宣稱",
+          "left_points": [
+            "2026年10月1日上路比照軍公教標準",
+            "明寫適用本國籍與外國籍勞工"
+          ],
+          "right_title": "8月21日揭露之契約實況",
+          "right_points": [
+            "以「履約」名義與境外承攬進場",
+            "2名印尼籍技工職災保障不足"
+          ],
+          "delta_badge": "法規契約落差"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a magnifying glass resting over fine print contract paper on an industrial steel desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "document"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "11月11日主計總處公佈9月統計：753萬9千名全時員工月薪中位數41,356元、名目年增3.22%，物價平減後實質只剩0.47%創今年最低；反觀電子零元件業前9月總薪資卻增11.35%！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+        "document_paragraphs": [
+          "本文原刊於 品傳媒 ： 主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+          "行政院主計總處於2026年11月11日下午16時公佈2026年（民國115年）9月工業及服務業薪資統計初步結果，本國籍全時受僱員工經常性薪資中位數為41,356元、年增3.22%，平均數為52,522元、年增3.14%，中位數增幅高於平均數。不過若以消費者物價指數平減，9月實質經常性薪資中位數僅年增0.47%，為今年以來各月最低，反映薄水名目成長有一大部分被物價漲幅抵銷。",
+          "重點摘要：本國籍全時員工9月經常性薪資中位數41,356元、年增3.22%，前9月中位數41,120元、實質成長1.40%。前9月累計總薪資平均數年增4.54%，製造業增7.30%、其中電子零元件製造業增11.35%最為突出。",
+          "根據主計總處新聞稿，9月本國籍全時受僱員工月底人數為753萬9千人；經常性薪資（即一般所稱「月薪」，含本薪及按月津貼、獎金）平均數為52,522元，加計獎金、紅利及加班費等非經常性薪資11,347元後，總薪資平均數為63,869元，較去年同月增加4.84%。"
+        ],
+        "red_underline_quote": "9月實質經常性薪資中位數僅年增0.47%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean semiconductor cleanroom factory corridor seen through glass, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "算盤一打就穿幫！9月平均數52,522元靠電子零元件增11.35%拉高，全年低於平均比率更升至68.11%，實質中位數只年增0.47%！你們拿頂端數字當大內宣遮羞布，這標題到底寫給誰看啊？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "薪資中位數創新高！主計總處：2025年全時員工年薪中位數60.2萬元 近7成低於平均",
+        "document_paragraphs": [],
+        "red_underline_quote": "總薪資低於平均數的員工比率升至68.11%",
+        "kinetic_lines": [
+          {
+            "text": "9月月薪平均數 52,522元 vs 中位數 41,356元",
+            "highlight": "52,522元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "全年總薪低於平均比率 = 68.11% | 9月實質中位數 +0.47%",
+            "highlight": "68.11%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a dark matte calculator and financial ledger on a black desk, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "再看執行力！勞退新制21年、專戶高達1,310多萬人，2026年8月修《勞工退休金條例施行細則》還得強調僱主不得拒絕自提；7月開放合意結算到9月底也僅666名勞工完成，底線全要基層自己盯！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "2026勞退新制5大變革！30天猶豫期是什麼？退休金會變少嗎？",
+        "document_paragraphs": [],
+        "red_underline_quote": "強化僱主不得拒絕勞工自提",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked archival folders in a government records hall, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "courthouse"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把時間線排出來怎麼越排越毛？2025年12月26日才喊守護勞工不停歇，2026年11月13日再三讀2027年育兒新制；條文越疊越厚，現場卻越要勞工帶放大鏡查合約，這套制度雙標到底誰在獲利？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "【保薪資、顧家庭、助勞權、防職災、解缺工】 2026年勞動新制上路，守護勞工不停歇！",
+        "document_paragraphs": [],
+        "red_underline_quote": "2026年勞動新制上路，守護勞工不停歇！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of commuters walking past illuminated office towers at twilight in Taipei, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "city"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "多國把最低工資當鐵板，臺灣卻連底線都靠抗議曝光！九月初移工聯盟接獲申訴，十月十五日五名印尼移工在勞動部前控訴週六無加班費；究竟是管理縮水還是承攬切斷認定，這得交給主管機關查核！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "控綠能公司剝削移工 勞團TIWA籲勞動部調查",
+        "document_paragraphs": [
+          "[NOWNEWS今日新聞] 「臺灣綠能剝削移工！」今（15）日臺灣國際勞工協會（TIWA）與多個移工團體，協同5名印尼籍移工，在勞動部前抗議，指控離岸風電商世紀能源裝置股份有限公司（簡稱世紀能源），合約載明月薪4萬8000元，實際支付時薪143元，呼籲勞動部介入調查。",
+          "移工反映加班費、國定假日與職災保險不足 資方嗆：不想做，就回家",
+          "2026年8月21日，立委林月琴協同多個人權團體揭露2名印尼籍技術工人以「履約」名義來臺，卻遭遇職災保障不足、被要求提前復工等爭議，NOWNEWS獨家專訪2名受害移工，製作專題「移工之島」報導點出「履約人員」的制度缺失。隨著更多工人出面申訴，境外承攬契約背後的勞動處境，也逐漸浮上檯面。",
+          "2026年9月初，臺灣移工聯盟MENT（後簡稱MENT）接獲世紀能源印尼籍移工申訴。這些印尼籍移工持有銲接專業證照，來臺從事離岸風電水下基礎裝置的安裝、組裝及技術指導，每天工作8至10小時，時薪卻僅100多元。移工反映，週六工作沒有休息日加班費，缺乏國定假日保障，沒有工作便沒有薪水；即使被要求指導藍領移工，待遇仍不如對方。向公司反映時，更被回應：「不想做，就回家。」"
+        ],
+        "red_underline_quote": "週六工作沒有休息日加班費，缺乏國定假日保障",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of industrial welding gloves and a steel hardhat resting on concrete outside a government building, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "規則再多，最後都靠勞工拿放大鏡解鎖！舊制年資原則上以同一事業單位為限，七月新規要求提前結算須經雙方合意、不得強迫；把「雙方合意」寫成正面福利，沒籌碼的基層怎麼跟資方談合意？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看",
+        "document_paragraphs": [],
+        "red_underline_quote": "年資原則上以同一事業單位為限",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "條文宣稱選擇 vs 實務協商門檻",
+          "left_title": "7月17日新規正面文字",
+          "left_points": [
+            "純舊制勞工新增自願提繳選擇",
+            "提前結算須經勞僱合意、不得強迫"
+          ],
+          "right_title": "基層面對的結構現實",
+          "right_points": [
+            "舊制年資原則上以同一事業單位為限",
+            "雙方合意不得單方要求，弱勢方難啟齒"
+          ],
+          "delta_badge": "合意門檻難跨"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of reading glasses laid across dense printed legal clauses on a wooden table, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "courthouse"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "前9月經常性薪資中位數41,120元，累計總薪資平均卻年增4.54%！4月30日盤點8個勞動新制還要你別讓權益睡著；連大企業都被質疑低於最低工資，這場低薪缺工惡性迴圈究竟誰來解？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+        "document_paragraphs": [],
+        "red_underline_quote": "前9月累計總薪資平均數年增4.54%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a worker checking a smartphone screen at a dimly lit bus stop at night, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "那些還在護航說「管太嚴業者怎麼活、這只是履約名稱」的人，你回答我！豬肉能為了好賣標成牛肉嗎？合約寫月薪4萬8000元，實付時薪剩143元，週六沒加班費，還拿「不想做就回家」當市場行情，誰在跟你名稱不同？",
+        "trigger_meme": true,
+        "citation_id": "S4",
+        "document_heading": "控綠能公司剝削移工 勞團TIWA籲勞動部調查",
+        "document_paragraphs": [],
+        "red_underline_quote": "週六工作沒有休息日加班費，缺乏國定假日保障",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a metal welding helmet resting on a dusty steel workbench inside an industrial shipyard, dramatic cool natural side lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "這裡我不站隊也不針對特定企業，我們只看制度條文！不知道是上游境外承攬就這樣寫，還是末端執行端簡化了保障，這得交給主管機關認定。依規定，僱主每月必須提繳不低於工資6%的勞退，8月修法更強化不得拒絕自提。",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "《勞工退休金條例施行細則》5項修法重點",
+        "document_paragraphs": [
+          "勞退新制上路21年，將在8月迎來新變化！勞動部日前修正《勞工退休金條例施行細則》，此次修法共有5項變革，要強化僱主不得拒絕勞工自提、新增月退30天猶豫期等。據勞動部統計，擁有勞工退休金個人專戶的人數更高達1,310多萬人，牽動千萬勞工權益，《工商財經網》整理此次關鍵變革影響，勞退、勞保退休金差別，勞退月領、一次領優缺點比較，帶您掌握這項攸關權益的變革。",
+          "勞退是「勞工退休金」的簡稱，主要是為了保障勞工退休後的生活。現行勞退新制採取「個人專戶制」，僱主每月必須替適用勞工提繳「不低於每月工資6%」的退休金，存入勞工個人退休金專戶。",
+          "勞工也可以依意願，在每月工資6%範圍內自願提繳退休金，也就是俗稱的「自提6%」。",
+          "勞保則指的是「勞工保險」，屬於社會保險制度，主要是提供勞工在生育、傷病、失能、老年、死亡等情況下的保障。其中大家最常聽到的「勞保老年給付」，就是勞工退休後可能領到的老年給付。"
+        ],
+        "red_underline_quote": "提繳「不低於每月工資6%」的退休金",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic macro close-up of official government legislative paper folders stacked on a wooden desk beside a fountain pen, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "courthouse"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "一算成本帳就知道為什麼劣幣驅逐良幣！守法僱主得付足工資、每月提繳6%勞退，還要負擔14天婚假；若有人用承攬切掉加班費與國定假日，用人成本直接少一截，老實依法給薪的良心企業反而處於劣勢，這公平嗎？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+        "document_paragraphs": [],
+        "red_underline_quote": "9月實質經常性薪資中位數僅年增0.47%",
+        "kinetic_lines": [
+          {
+            "text": "守法企業成本：足額薪資 + 6%勞退 + 婚假14天",
+            "highlight": "6%勞退 + 婚假14天",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "契約切分實付：合約48,000元 → 實付時薪143元",
+            "highlight": "時薪143元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "9月實質經常性薪資中位數年增 = +0.47%（今年最低）",
+            "highlight": "+0.47%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a brass balance scale tilted heavily to one side on a dark slate surface, moody studio lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "還有人護航說「新制磨合難免、這叫產業彈性」！外送專法上路才2周，工會就控訴血汗錢被偷走；另一邊2027年產假加到14週、育兒假擴成60天，法規寫越漂亮，老實遵守的業者越像冤大頭，這到底在懲罰誰？",
+        "trigger_meme": false,
+        "citation_id": "S14",
+        "document_heading": "外送專法上路僅2周 工會控「血汗錢被偷走」 Uber Eats回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "外送專法上路僅2周 工會控「血汗錢被偷走」",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "守法企業成本 vs 鑽漏洞轉嫁成本",
+          "left_title": "依法合規僱主",
+          "left_points": [
+            "每月提繳不低於工資6%勞退",
+            "依法給付加班費與國定假日",
+            "承擔婚假14天與產假14週成本"
+          ],
+          "right_title": "護航話術與規避端",
+          "right_points": [
+            "改用履約或外包切割勞動保障",
+            "外送專法上路2周工會控血汗錢被偷",
+            "用人成本壓低卻喊找不到本國人"
+          ],
+          "delta_badge": "守法反成劣勢"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of an empty delivery insulated bag resting next to a parked scooter on an urban Taiwan sidewalk at dusk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "delivery"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "留言區會一面倒炸鍋不是沒有原因！一邊端出80.6萬平均年薪喊沒人要做，另一邊真實中位數卻卡在60.2萬；連休假跟加班費都要靠勞工上街抗議才被看見，把基層推出來當缺工擋箭牌，這套話術誰吞得下去？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "薪資中位數創新高！主計總處：2025年全時員工年薪中位數60.2萬元 近7成低於平均",
+        "document_paragraphs": [],
+        "red_underline_quote": "全年總薪資中位數為60.2萬元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of office workers' hands typing on laptops in a dimly lit modern office late at night, cool blue monitor glow, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "說穿了，誰掌握僱傭與承攬的定義權，誰就掌握壓低成本的權力！一邊把1萬1347元非經常性薪資灌進6萬3869元的總薪資平均，一邊高喊守護勞工不停歇；當違規代價低於守法成本，接下來還有哪家良心企業撐得住？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "【保薪資、顧家庭、助勞權、防職災、解缺工】 2026年勞動新制上路，守護勞工不停歇！",
+        "document_paragraphs": [],
+        "red_underline_quote": "2026年勞動新制上路，守護勞工不停歇！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic wide editorial shot inside a quiet traditional manufacturing factory floor at dusk, warm overhead lights on rows of idle machinery, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "有人護航說這叫技術外包彈性，可攤開申訴資料，連持有銲接專業證照的技術工，每天工作8至10小時，指導藍領移工卻待遇不如對方，甚至職災保障不足還被要求提前復工，這難道也是彈性？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "控綠能公司剝削移工 勞團TIWA籲勞動部調查",
+        "document_paragraphs": [
+          "[NOWNEWS今日新聞] 「臺灣綠能剝削移工！」今（15）日臺灣國際勞工協會（TIWA）與多個移工團體，協同5名印尼籍移工，在勞動部前抗議，指控離岸風電商世紀能源裝置股份有限公司（簡稱世紀能源），合約載明月薪4萬8000元，實際支付時薪143元，呼籲勞動部介入調查。",
+          "移工反映加班費、國定假日與職災保險不足 資方嗆：不想做，就回家",
+          "2026年8月21日，立委林月琴協同多個人權團體揭露2名印尼籍技術工人以「履約」名義來臺，卻遭遇職災保障不足、被要求提前復工等爭議，NOWNEWS獨家專訪2名受害移工，製作專題「移工之島」報導點出「履約人員」的制度缺失。隨著更多工人出面申訴，境外承攬契約背後的勞動處境，也逐漸浮上檯面。",
+          "2026年9月初，臺灣移工聯盟MENT（後簡稱MENT）接獲世紀能源印尼籍移工申訴。這些印尼籍移工持有銲接專業證照，來臺從事離岸風電水下基礎裝置的安裝、組裝及技術指導，每天工作8至10小時，時薪卻僅100多元。移工反映，週六工作沒有休息日加班費，缺乏國定假日保障，沒有工作便沒有薪水；即使被要求指導藍領移工，待遇仍不如對方。向公司反映時，更被回應：「不想做，就回家。」"
+        ],
+        "red_underline_quote": "職災保障不足、被要求提前復工",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of thick leather welding gloves and a steel measuring tape resting on an industrial metal beam at a coastal shipyard, cool overcast daylight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "shipyard"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "法條把陪產檢及陪產假增為14天、育兒留停放寬到子女未滿9歲，津貼合計最多18個月。紙上福利寫得像滿漢全席，現場卻任由承攬與底薪套利，最後不就是懲罰老實合規的業者、讓劣幣把良幣趕出市場？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "2027育兒新制》產假14週、陪產假14天、育兒假60天、育兒留停津貼6+3，申請資格、軍公教也有嗎？補助完整指南",
+        "document_paragraphs": [
+          "育兒新制已在2026年11月13日三讀通過，勞動部與行政院目標2027年1月1日上路。重點內容有：產假由8週增加為14週，陪產檢及陪產假由7天增為14天，育兒留職停薪放寬到子女未滿9歲，現行30天的按日請假擴大為60天育兒假，雙親各領滿6個月育兒留停津貼後，還可各多領3個月，合計最多18個月。軍公教與勞工一體適用，育兒大禮包完整內容一次瞭解。"
+        ],
+        "red_underline_quote": "陪產檢及陪產假由7天增為14天",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic macro editorial shot of neatly bound legislative policy binders and a brass stamp on a dark wooden conference table, dramatic side lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "parliament"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "不想被紙面福利唬住，簽約先盯緊三個關鍵字！看清楚寫的是「僱傭」還是「履約承攬」，確認每月6%勞退自提僱主不得拒絕，舊制提前結算也須雙方合意、不能強迫，這三關沒過先別急著簽！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看",
+        "document_paragraphs": [],
+        "red_underline_quote": "須經勞僱雙方合意，不能由任何一方強迫",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "口頭福利宣傳 vs 契約自保關鍵",
+          "left_title": "表面好聽話術",
+          "left_points": [
+            "履約承攬更有彈性",
+            "舊制合意結算好處多"
+          ],
+          "right_title": "實戰必查條款",
+          "right_points": [
+            "確認僱傭關係與6%勞退提繳",
+            "書面合意才算數，僱主不得拒絕自提"
+          ],
+          "delta_badge": "簽約前必核對 3 關"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an employment contract paper and fountain pen on a wooden desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "contract"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "拿到薪資單別再拿平均數安慰自己！9月全時員工總薪資平均63,869元，扣掉獎金加班費等非經常性薪資11,347元，真實月薪中位數卻是41,356元，被物價吃掉後實質只微增0.47%！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22%",
+        "document_paragraphs": [],
+        "red_underline_quote": "9月實質經常性薪資中位數僅年增0.47%",
+        "kinetic_lines": [
+          {
+            "text": "63,869元 (總薪資平均) - 11,347元 (非經常性) = 52,522元",
+            "highlight": "11,347元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "經常性薪資中位數 = 41,356元｜實質年增 = 0.47%",
+            "highlight": "0.47%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a calculator and printed monthly payslip sheet on an office desk, muted lighting, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "真遇到資方嗆「不想做就回家」怎麼辦？別只吞下去！把合約、出勤與匯款紀錄留好，對照《勞工退休金條例施行細則》與30天猶豫期規定，直接送勞動部、勞保局查核，或找工會與TIWA揭露！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "2026勞退新制5大變革！30天猶豫期是什麼？退休金會變少嗎？",
+        "document_paragraphs": [
+          "勞退新制上路21年，將在8月迎來新變化！勞動部日前修正《勞工退休金條例施行細則》，此次修法共有5項變革，要強化僱主不得拒絕勞工自提、新增月退30天猶豫期等。據勞動部統計，擁有勞工退休金個人專戶的人數更高達1,310多萬人，牽動千萬勞工權益，《工商財經網》整理此次關鍵變革影響，勞退、勞保退休金差別，勞退月領、一次領優缺點比較，帶您掌握這項攸關權益的變革。",
+          "勞退是「勞工退休金」的簡稱，主要是為了保障勞工退休後的生活。現行勞退新制採取「個人專戶制」，僱主每月必須替適用勞工提繳「不低於每月工資6%」的退休金，存入勞工個人退休金專戶。",
+          "勞工也可以依意願，在每月工資6%範圍內自願提繳退休金，也就是俗稱的「自提6%」。",
+          "勞保則指的是「勞工保險」，屬於社會保險制度，主要是提供勞工在生育、傷病、失能、老年、死亡等情況下的保障。其中大家最常聽到的「勞保老年給付」，就是勞工退休後可能領到的老年給付。"
+        ],
+        "red_underline_quote": "僱主不得拒絕勞工自提、新增月退30天猶豫期",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of official legal document folders stacked inside a government office archive, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "而且別再被「缺工喊到快倒閉」的劇本騙了！攤開勞動部統計，臺灣55歲後勞動參與率直接掉到62.2%，比50到54歲足足少了近2成！一邊嫌沒人做、一邊把熟齡戰力往外推，這算哪門子缺工？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "55歲後就業獎勵變多！兼職可領？2026勞動部就業促進新制整理",
+        "document_paragraphs": [],
+        "red_underline_quote": "臺灣55歲後勞動參與率下降至62.2%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of a seasoned older worker walking past a quiet industrial factory floor at dusk, moody natural lighting, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "就算明年最低工資真突破3萬元，就能解開低薪迴圈嗎？看看前9月電子零元件製造業總薪資平均年增11.35%，9月實質月薪中位數卻只增0.47%，2025年更有68.11%低於平均！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "薪資中位數創新高！主計總處：2025年全時員工年薪中位數60.2萬元 近7成低於平均",
+        "document_paragraphs": [
+          "行政院主計總處於臺灣時間11月30日下午4時發布2025年（民國114年）工業及服務業受僱員工全年總薪資中位數及分佈統計，本國籍全時受僱員工全年總薪資中位數為60.2萬元，年增2.80%；平均數為80.6萬元，年增3.88%，兩項數字都是2019年（108年）編布以來最高。不過，全年總薪資低於平均數的員工比率升至68.11%，顯示多數上班族的年薪仍落在平均線之下。"
+        ],
+        "red_underline_quote": "總薪資低於平均數的員工比率升至68.11%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a modern semiconductor cleanroom exterior contrasted with a busy urban service street, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L51",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "最後留一個問題給所有人：當守護勞工的法條越寫越滿，實質薪資中位數卻幾乎停在原地；如果守法底線永遠要靠勞工自己逐條核對、甚至上街才換得到，這套制度到底在替誰寫免責宣告？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "【保薪資、顧家庭、助勞權、防職災、解缺工】 2026年勞動新制上路，守護勞工不停歇！",
+        "document_paragraphs": [],
+        "red_underline_quote": "2026年勞動新制上路，守護勞工不停歇！",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary wide shot of evening commuters waiting at a dimly lit urban transit platform after work, cool atmospheric tone, no text, no letters",
+        "wikimedia_query": "workers"
+      },
+      {
+        "scene_id": "L52",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "別以為新制紅利人人都領得到！截至9月30日，舊制合意結算僅666名勞工完成，總金額近21億元、平均約315萬元；對照全臺753萬9千名全時員工，一般受僱者還是得親自逐筆核對專戶提繳與假別才算數！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看",
+        "document_paragraphs": [],
+        "red_underline_quote": "已有666名勞工完成合意結算，總金額近21億元",
+        "kinetic_lines": [
+          {
+            "text": "舊制合意結算 = 666人｜總金額近21億｜均移入315萬",
+            "highlight": "666人",
+            "highlight_color": "red"
+          },
+          {
+            "text": "9月全時受僱 = 753萬9千人｜勞退專戶至少提繳 6%",
+            "highlight": "753萬9千人",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a neatly organized pension statement ledger and metal pen on a dark slate desk, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "accounting"
+      },
+      {
+        "scene_id": "L53",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "婚假從8天延到14天並適用外國籍勞工，2027年產假也從8週加到14週、軍公教與勞工一體適用；可2025年平均年薪增3.88%，中位數卻只增2.80%，若查核與分配不改，給再多假誰敢放心請？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "2027育兒新制》產假14週、陪產假14天、育兒假60天、育兒留停津貼6+3，申請資格、軍公教也有嗎？補助完整指南",
+        "document_paragraphs": [],
+        "red_underline_quote": "勞動部與行政院目標2027年1月1日上路",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary wide shot of tired office workers and construction staff passing an illuminated urban crosswalk at night, cool natural lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "construction"
+      }
+    ],
+    "thumbnail_line1": "開底薪哭喊請不到人?",
+    "thumbnail_line2": "亂說! 缺的是錢不是工!",
+    "thumbnail_image_prompt": "Cool 6000K fluorescent close-up of empty brushed stainless-steel commercial kitchen service pass counter with silver call bell, stacked metal prep bowls, folded black apron and small thin stack of crisp red banknotes and coins, empty unmanned kitchen background",
+    "thumbnail_style": "cool_retail_shelf",
+    "thumbnail_color_polarity": "yellow_top"
+  },
+  "short_video": {
+    "title": "2026勞動新制守護勞工不停歇？那怎麼一邊喊缺工一邊只開底薪？ #勞動新制 #缺工 #刺蝟不買單",
+    "top_hook_line1": "喊守護勞工不停歇？",
+    "top_hook_line2": "開底薪還敢喊缺工！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "大禮包",
+      "0.47%"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些整天喊著「2026勞動新制守護勞工不停歇」的人，你回答我！口號喊得震天響，婚假變14天、育兒假也加碼，那為什麼基層還是一邊嫌薪水薄、老闆一邊喊缺工請不到人？誰在跟你大禮包？只看資料！",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我只是把2026年的時間線排出來，怎麼越排越怪？前腳才端出保薪資顧家庭口號，結果8月外送專法上路才2週工會就抗議，10月移工在勞動部前控訴月薪4萬8變成時薪143元，11月統計直接掀底牌！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "實際支付時薪143元，呼籲勞動部介入調查",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "我們直接看主計總處算術。9月全時員工月薪平均5萬2522元，中位數只有4萬1356元，扣除物價後實質中位數年增只剩0.47%，今年最低！2025年更有68.11%的上班族年薪低於平均線！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看",
+        "document_paragraphs": [
+          "勞退舊制勞工注意了！過去，適用純舊制的勞工，退休金主要由僱主負責給付，如今有了新的選擇。 自2026年7月17日起，符合條件的純舊制勞工可以在不變更舊制身分的情況下，自願提繳退休金；若已符合退休要件，還能經勞僱雙方合意，將舊制退休金提前結算並全數移入勞退新制個人專戶。 勞動部統計，截至9月30日，已有666名勞工完成合意結算，總金額近21億元，平均每人移入約315萬元。 不過，提前結算並非所有人都能單方面要求，是否適合辦理，也與年資、平均工資、未來留任規劃及退休金運用方式有關。以下整理勞退新舊制差異、請領門檻、自提6％的節稅效果，以及純舊制勞工2026年新增的退休金選擇。",
+          "臺灣勞工退休金制度主要分為勞退新制與舊制。 新制自2005年7月1日起實施，由僱主每月至少提繳工資的6％至勞工個人專戶 ；勞工也可依自身能力，額外自願提繳最高6％。舊制則依《勞動基準法》計算，退休金由僱主負責給付，年資原則上以同一事業單位為限。",
+          "2026年7月17日起， 純舊制勞工新增自願提繳的選擇，不必因此改變原有的舊制身分。此外，已符合舊制退休要件者，若與僱主達成共識，也可提前結算舊制退休金，將款項全數移入勞退新制個人專戶，後續參與勞退基金收益分配。",
+          "這項措施的重點在於， 勞工不必等到正式離職退休 ，才開始規劃這筆退休金。不過，提前結算須經勞僱雙方合意，不能由任何一方強迫另一方接受；勞工也可以先辦理自願提繳，再評估是否與僱主協商提前結算。"
+        ],
+        "red_underline_quote": "勞退舊制勞工注意了！過去，適用純舊制的勞",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些說勞動保障全面升級的人，你看看這張對照表！婚假、育兒假寫得天花亂墜，結果離岸風電現場爆出移工控訴時薪只剩143元、連加班費都沒有！這到底是契約漏洞還是管理失靈，勞動部得查清楚！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "護航仔最愛說臺灣人不夠努力，拜託，看看你們自己的數字好嗎！55歲後勞動參與率直接掉到62.2%，比50到54歲低了快兩成，外送專法上路兩週工會就喊血汗錢被偷走，連底下留言區都直接炸鍋！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "別再拿照顧勞工當無敵星星，畫滿桌豪華選單卻叫你自備白飯！當你吞下0.47%實質成長、看著近七成人領不到平均數，到底誰拿你吃苦的成果去吃香喝辣？這塊遮羞布，今天直接撕下來放到檯面上講！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "當你吞下0.47%實質成長、看著近七成人領不到平",
+            "highlight": "0.47%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "S07",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把數字往下拆才刺眼！9月總薪資平均6萬3869元，光獎金等非經常性薪資就佔1萬1347元，電子零元件製造業年增11.35%！753萬9千人前九月中位數實質才長1.40%，你拿高薪產業拉高平均，到底想幫誰遮羞？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "電子零元件製造業增11.35%最為突出",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S08",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更諷刺的是，1310多萬人的勞退專戶才剛喊著僱主不得拒絕自提、舊制結算要勞僱合意，現場卻有人以履約名義每天做8到10小時還沒加班費，反映還被嗆不想做就回家！你以為的福利升級，到底肥了誰的口袋？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "construction"
+      }
+    ]
+  },
+  "long_description": "2026勞動新制喊守護勞工不停歇，是在保護誰？一邊喊缺工快倒閉，一邊開底薪請不到人？缺的到底是工還是錢？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「2026年勞動新制上路，守護勞工不停歇？一邊喊缺工倒閉、一邊開底薪請不到人？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「假」、「縮水」、「護航」、「割韭菜」、「話術」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片引用之「總薪資」「經常性薪資」「中位數」「實質薪資」及「低薪人數／比例」，分別對應行政院主計總處、勞動部及國際組織（如 OECD）之不同統計期間與調查口徑。不同數據結果旨在呈現統計定義、母體範圍與加權方式之制度差異，並非宣稱同一統計標準下同時存在相互矛盾之官方數據。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] 天下雜誌（2026-09-29）：2026勞工婚假新制14天10月上路，過渡期天數怎麼算？僱主補助怎麼申請？ accessed:20261204\n  https://www.cw.com.tw/article/5143106\n• [S2] 天下雜誌（2026-11-19）：2027育兒新制》產假14週、陪產假14天、育兒假60天、育兒留停津貼6+3，申請資格、軍公教也有嗎？補助完整指南 accessed:20261204\n  https://www.cw.com.tw/article/5143795\n• [S3] 風傳媒（2026-10-25）：勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看 accessed:20261204\n  https://www.storm.mg/lifestyle/11173041\n• [S4] Yahoo奇摩新聞（2026-10-15）：控綠能公司剝削移工 勞團TIWA籲勞動部調查 accessed:20261204\n  https://tw.news.yahoo.com/%E6%8E%A7%E7%B6%A0%E8%83%BD%E5%85%AC%E5%8F%B8%E5%89%9D%E5%89%8A%E7%A7%BB%E5%B7%A5-%E5%8B%9E%E5%9C%98tiwa%E7%B1%B2%E5%8B%9E%E5%8B%95%E9%83%A8%E8%AA%BF%E6%9F%A5-051559559.html\n• [S5] 遠見雜誌（2026-04-15）：55歲後就業獎勵變多！兼職可領？2026勞動部就業促進新制整理 accessed:20261204\n  https://www.gvm.com.tw/article/129407\n• [S6] ctee.com.tw（2026-07-31）：2026勞退新制5大變革！30天猶豫期是什麼？退休金會變少嗎？ accessed:20261204\n  https://www.ctee.com.tw/news/20260731700663-430104\n• [S7] yam（2026-11-14）：主計總處9月薪資統計 全時員工經常性薪資中位數41,356元、年增3.22% accessed:20261204\n  https://n.yam.com/Article/20261114478661\n• [S8] mknews（2026-11-30）：薪資中位數創新高！主計總處：2025年全時員工年薪中位數60.2萬元 近7成低於平均 accessed:20261204\n  https://mknews.com.tw/2026/12/1026869/\n• [S9] 勞動部全球資訊網（2025-12-26）：【保薪資、顧家庭、助勞權、防職災、解缺工】 2026年勞動新制上路，守護勞工不停歇！ accessed:20261204\n  https://www.mol.gov.tw\n• [S10] Yahoo新聞（2026-04-30）：勞動節辛苦了！盤點2026年8個勞動新制 別讓你的權益睡著 accessed:20261204\n  https://tw.news.yahoo.com\n• [S11] 桃園電子報（2025-12-27）：2026年多項勞工新制上路 最低工資、育嬰留停全面升級 accessed:20261204\n  https://tyenews.com\n• [S12] Storm.mg（2026-05-18）：2026勞保局重大新制上路！勞工退休金規定「這類人有大改動」， 年資給付休假一文看 accessed:20261204\n  https://www.storm.mg\n• [S13] Storm.mg（2026-04-08）：勞動部宣佈重大新制！勞工退休金新規4月上路，「全臺這類人」 規定有大變動 accessed:20261204\n  https://www.storm.mg\n• [S14] 風傳媒（2026-08-06）：外送專法上路僅2周 工會控「血汗錢被​偷走​」 Uber Eats回應了 | 蕭宥宸 | 新聞 accessed:20261204\n  https://www.storm.mg\n• [S15] 經濟日報（2026-08-16）：若明年最低工資突破3萬元 「這些」本國服務業勞工有望受惠 accessed:20261204\n  https://money.udn.com\n\n#2026勞動新制 #守護勞工 #缺工 #底薪 #勞動權益 #刺蝟不買單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《2026勞動新制喊守護勞工不停歇，是在保護誰？一邊喊缺工快倒閉，一邊開底薪請不到人？缺的到底是工還是錢？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] 天下雜誌（2026-09-29）：2026勞工婚假新制14天10月上路，過渡期天數怎麼算？僱主補助怎麼申請？ accessed:20261204\n  https://www.cw.com.tw/article/5143106\n• [S2] 天下雜誌（2026-11-19）：2027育兒新制》產假14週、陪產假14天、育兒假60天、育兒留停津貼6+3，申請資格、軍公教也有嗎？補助完整指南 accessed:20261204\n  https://www.cw.com.tw/article/5143795\n• [S3] 風傳媒（2026-10-25）：勞保局重大新制上路！全臺同步實施「退休金請領方式大變動」，最新規定一次看 accessed:20261204\n  https://www.storm.mg/lifestyle/11173041\n• [S4] Yahoo奇摩新聞（2026-10-15）：控綠能公司剝削移工 勞團TIWA籲勞動部調查 accessed:20261204\n  https://tw.news.yahoo.com/%E6%8E%A7%E7%B6%A0%E8%83%BD%E5%85%AC%E5%8F%B8%E5%89%9D%E5%89%8A%E7%A7%BB%E5%B7%A5-%E5%8B%9E%E5%9C%98tiwa%E7%B1%B2%E5%8B%9E%E5%8B%95%E9%83%A8%E8%AA%BF%E6%9F%A5-051559559.html\n• [S5] 遠見雜誌（2026-04-15）：55歲後就業獎勵變多！兼職可領？2026勞動部就業促進新制整理 accessed:20261204\n  https://www.gvm.com.tw/article/129407\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

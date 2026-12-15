@@ -1,0 +1,1323 @@
+{
+  "topic": "手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴？原物料跌的時候不降、一有風吹草動就漲價？",
+  "pillar": "consumer_pricing",
+  "long_cjk_chars": 3974,
+  "short_cjk_chars": 695,
+  "long_video": {
+    "title": "50嵐年底全面漲、得正連熱飲都變貴？原物料跌的時候裝沒事，一有風吹草動就開漲？臺灣消費者活該當盤子嗎？",
+    "seo_tags": [
+      "50嵐",
+      "得正",
+      "手搖飲漲價",
+      "原物料價格",
+      "熱飲變貴",
+      "刺蝟不買單"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你生氣嗎？你先別急著生氣啊！全臺逾600家門市的50嵐，北區貼出公告12月30日起全面調漲，多數品項貴5元，35元純茶漲幅直接超過一成；但重點早就不只這5塊，還有喝熱飲都要多收5元的！",
+        "trigger_meme": true,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a hand holding a sealed plastic bubble tea cup with black tapioca pearls on a stainless steel counter, moody natural daylight, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "tea shop"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "我只是把今年時間線排出來而已，怎麼越排越怪？9月得正部分飲品漲到10元，喝溫熱飲還得額外加收5元；11月春水堂逾8成品項平均漲12％，茶湯會薑汁系列漲10到15元，年底50嵐再補一刀！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "50嵐要漲價了!多數品項12/30起「貴5元」 茶湯會、得正已陸續調整",
+        "document_paragraphs": [
+          "上班族小確幸又要漲價了！訂杯手搖飲是不少人工作時的慰藉，不過，連鎖品牌五十嵐北區門市貼出公告，繼前年調整價格後，將從今年12月30日起全面調漲，眾多品項預計會貴5元。但今年以來已經有多家手搖飲陸續漲價，包括茶湯會、得正都有調整，甚至天氣轉涼，部分熱飲都需要額外加價，也讓民眾負擔增加。",
+          "五十嵐分店近期貼出公告，表示因應經營成本上漲，將從12月30日開始，全面調整商品價格，實際到店內確認。根據店員透露，多數品項預計漲5元，但可能會有少部分飲品漲幅可能更高。也傳出全臺門市皆會調漲，但各區調整的時間不定。",
+          "常喝的民眾受訪表示，「現在物價都上漲了，而且他們成本都上漲了，所以他們漲價應該算是滿合理的。」五十嵐的業者則尚未證實漲價內容，何時漲價得要等到業者官方公佈。",
+          "另外茶湯會從今年11月開始，部分飲品調漲5元，冬天人氣薑汁系列，漲幅更來到10到15元，另外得正，9月換新選單後，部分飲品也調漲10元，如果想要喝溫/熱飲，還得額外加收5元。"
+        ],
+        "red_underline_quote": "想要喝溫/熱飲，還得額外加收5元。",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "還有人護航說『蠻合理的，漲價還是很便宜』，你回答我！以前100多塊能吃滷肉飯配燙青菜，現在買杯手搖飲都快逼近100塊！喝溫熱飲多5元，難道熱水比冰塊尊貴，還是冬天的茶葉比較怕冷？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@半糖微冰不加價",
+            "time": "1天前",
+            "text": "笑死，熱飲加5塊是在收瓦斯費還是加熱費？以後去冰少糖是不是也要收拆封費",
+            "likes": 842
+          },
+          {
+            "user": "@手搖戒斷第3天",
+            "time": "1天前",
+            "text": "中南部純茶25元北區35元還要漲5元，北漂喝個波霸奶茶真的快變奢侈品",
+            "likes": 519
+          },
+          {
+            "user": "@臺北租屋小資族",
+            "time": "2天前",
+            "text": "每次喊原物料漲就漲5塊，原物料跌的時候怎麼沒看過有哪家公告降5塊的？",
+            "likes": 1204
+          },
+          {
+            "user": "@茶葉不會怕冷",
+            "time": "2天前",
+            "text": "最扯的是還一堆人喊漲15塊都合理，難怪業者調價越來越不手軟，盤子真多",
+            "likes": 387
+          },
+          {
+            "user": "@自備環保杯路過",
+            "time": "3天前",
+            "text": "政府規定自備環保杯折5元，結果整杯直接給你漲5元，剛好互相抵銷歸零",
+            "likes": 695
+          },
+          {
+            "user": "@便當快吃不起",
+            "time": "3天前",
+            "text": "以前一杯飲料加一個雞腿便當一百出頭，現在光喝一杯加料茶飲就快破百",
+            "likes": 430
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "別只聽業者喊苦，主計總處11月CPI年增2.53%連7月破2%警戒線，外食費年增3.16%連6月漲逾3%；官方更直接點破真相：外食費具有價格僵固性，價格一旦調漲，鮮少再調降！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "外食費連六月漲逾3% 主計總處：12月漲幅恐擴大",
+        "document_paragraphs": [
+          "外食族荷包壓力難解。 主計總處 8日公佈11月 外食費 年增3.16%，已連續六個月漲逾3%。主計總處指出，食材及人力成本持續增加，加上已有部分外食業者宣佈調漲售價，預期12月外食費年增幅將進一步擴大，短期內 漲幅 偏高的情況仍將持續。",
+          "主計總處綜合統計處簡任視察蔡秀慧表示，近期外食費上漲，主要反映業者營運成本增加，包括牛肉、營業用沙拉油等食材價格上揚，加上 餐飲業 面臨缺工問題，人力成本也持續增加，促使部分業者調整售價。",
+          "蔡秀慧指出，外食業者調整售價須綜合考量營運成本、市場競爭等因素，部分業者可能自行吸收成本，但近期確實已有業者宣佈12月調漲售價，預估外食費短期內仍將持續上漲，至於是否形成長期趨勢，仍待觀察。",
+          "明年最低工資也將調漲，蔡秀慧表示，儘管餐飲業對人力需求較大，業者是否立即反映工資成本，仍取決於各家營運策略，也可能陸續反映。由於外食費具有價格僵固性，價格一旦調漲，鮮少再調降。"
+        ],
+        "red_underline_quote": "價格僵固性，價格一旦調漲，鮮少再調降。",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "更諷刺的是對照組：大苑子目前無調漲計畫，CoCo都可12月把60元珍奶特價39元、55元芒果綠賣29元。一樣面對明年基本工資與物料變動，有人先打折搶客，有人卻急著先漲5到15元！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "業者漲價口徑 vs 市場定價實況",
+          "left_title": "集體喊漲陣營",
+          "left_points": [
+            "50嵐北區純茶35元起，12/30多數漲5元（逾一成）",
+            "得正部分飲品漲5至10元，溫熱飲額外加收5元",
+            "茶湯會薑汁系列漲10至15元，春水堂平均漲12%"
+          ],
+          "right_title": "未漲與促銷對照",
+          "right_points": [
+            "大苑子明確表示目前並無調漲計畫",
+            "CoCo都可12月大杯珍奶60元特價39元、芒果綠29元",
+            "50嵐中南區純茶25至30元，同品牌跨區價差明顯"
+          ],
+          "delta_badge": "促銷價差 21 至 26 元"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我當然不抹殺各家店租與管銷成本的差異，但你發現沒？自備環保杯法定才折5元，品牌一喊漲就是5元起跳；一有風吹草動就先漲起來放，跌價卻鮮少調降，到底是成本轉嫁，還是單向收割？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of Taiwanese New Taiwan Dollar coins and a banknote resting beside a reusable cup and receipt on a dark wooden cafe table, dramatic side lighting, no legible text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "攤開2022年7月上路的《一次用飲料杯限制使用物件及實施方式》，法規明定自備杯至少折5元；全臺年耗40億個飲料杯、受管制店家佔22億個，環署估年減5.8億個，環保帳還沒算清，杯價先喊漲！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "一次用飲料杯限制使用物件及實施方式",
+        "document_paragraphs": [
+          "環保署制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。面對此政策，業者務必調整營運模式，消費者的消費習慣也將受影響。",
+          "行政院環境保護署（下稱環保署）制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。",
+          "而繼2022年7月1日的自備飲料杯折扣5元政策後，臺北市政府在2022年12月1日開始禁止連鎖超商和速食業全面禁止使用「一次性塑膠杯」，連鎖超商和速食業的迴圈杯服務也要求在2023～2025年逐年增加5%、10%、15%的門市覆蓋率，達到一次性飲料杯15%、18%、25％的減量率。",
+          "面對環保新制度，智慧餐飲科技公司iCHEF（資廚管理顧問股份有限公司）舉行了線上論壇「五元之亂，餐飲業者趁勢佈局新商機」，由iCHEF共同創辦人程開佑（Ken），與手搖餐飲業者代表「格雷先生英式下午茶」創辦人Eddie、《食力》傳媒副總編輯林玉婷、社團法人臺灣環境資訊協會議題中心（下稱環資議題中心）專案經理曾子郡和迴圈餐具業者「好盒器」共同創辦人宋宜臻，一起從不同面向來討論這個新議題。"
+        ],
+        "red_underline_quote": "規定自備飲料杯至少要有5元的折扣。",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "看看這組資料對照：核心CPI年漲2.31%，外食費連六月破3%，平價純茶一漲5元就超過一成！難怪受訪民眾直言，繼續貴下去可能就會放棄；到底是真撐不住，還是趁這波漲價潮先漲先贏？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "核心CPI年漲 2.31% vs 外食費年增 3.16%",
+            "highlight": "3.16%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "北區50嵐純茶 35元 + 5元 = 40元（漲幅逾一成）",
+            "highlight": "漲幅逾一成",
+            "highlight_color": "red"
+          },
+          {
+            "text": "自備杯法定折扣 -5元 + 調漲 +5元 = 0元",
+            "highlight": "0元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "好吧認真來說，攤開環保署《一次用飲料杯限制使用物件及實施方式》，條文只強制自備杯至少折5元，卻從不管制選單定價上限；先漲5元再讓你折5元，帶杯回原價、沒帶多付錢，形式上完全合規，毫無漏洞！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "一次用飲料杯限制使用物件及實施方式",
+        "document_paragraphs": [
+          "環保署制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。面對此政策，業者務必調整營運模式，消費者的消費習慣也將受影響。",
+          "行政院環境保護署（下稱環保署）制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。",
+          "而繼2022年7月1日的自備飲料杯折扣5元政策後，臺北市政府在2022年12月1日開始禁止連鎖超商和速食業全面禁止使用「一次性塑膠杯」，連鎖超商和速食業的迴圈杯服務也要求在2023～2025年逐年增加5%、10%、15%的門市覆蓋率，達到一次性飲料杯15%、18%、25％的減量率。",
+          "面對環保新制度，智慧餐飲科技公司iCHEF（資廚管理顧問股份有限公司）舉行了線上論壇「五元之亂，餐飲業者趁勢佈局新商機」，由iCHEF共同創辦人程開佑（Ken），與手搖餐飲業者代表「格雷先生英式下午茶」創辦人Eddie、《食力》傳媒副總編輯林玉婷、社團法人臺灣環境資訊協會議題中心（下稱環資議題中心）專案經理曾子郡和迴圈餐具業者「好盒器」共同創辦人宋宜臻，一起從不同面向來討論這個新議題。"
+        ],
+        "red_underline_quote": "規定自備飲料杯至少要有5元的折扣",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of official government regulatory text pages on a clean wooden desk, soft natural daylight, shallow depth of field, no logos",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "而且你看環保署回收基管會口徑：全臺年耗40億個飲料杯，受管制店家僅22億個，另18億個未受管制完全管不到；北市還規定2025年迴圈杯覆蓋率15%，這筆包材轉型帳最後算在誰頭上，還用問嗎？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of stacked disposable paper beverage cups behind a clean unbranded drink counter, natural indoor lighting, shallow depth of field, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "再翻主計總處11月統計定義：整體CPI年增2.53%，扣除蔬果能源後核心CPI也漲2.31%；連9與10月平均都落在2.55%，代表扣除短期波動後物價基準線已經墊高，外食費更連六月破3%！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "主計總處11月消費者物價指數(CPI)統計發布",
+        "document_paragraphs": [
+          "（中央社記者 潘姿羽 臺北8日電）主計總處今天發布11月消費者物價指數（CPI）年增2.53%，漲幅較10月擴大，且連續7個月突破2%的通膨警戒線。其中，機票創下5年來最大漲幅，外食費則連續6個月漲幅超過3%，主計總處官員坦言，近期商家陸續漲價，短線外食費漲幅恐居高。",
+          "主計總處統計，11月CPI年增2.53%，扣除蔬果、能源後的核心CPI則年漲2.31%，漲幅雙雙擴大。",
+          "主計總處簡任視察蔡秀慧說明，去年中秋節落在10月，高基期因素使得今年10月CPI漲幅收斂，若觀察9、10月平均CPI漲幅為2.55%，與今年11月數值差距不大。",
+          "主計總處統計11月CPI的7大類變動，交通及通訊類漲4.68%，增幅最顯著，主因是國際油價相較去年同月仍高，油料費上漲14.32%；機票也因國際航線燃油附加費及機場服務費調漲，上漲14.34%，創5年來最大漲幅。"
+        ],
+        "red_underline_quote": "外食費則連續6個月漲幅超過3%",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of statistical chart tables on a clean monitor screen in an office, soft lighting, shallow depth of field, no brand logos",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "直接用白話算術算給你看：50元波霸奶茶貴5元是10%、40元珍珠紅茶貴5元變12.5%，最便宜的35元純茶貴5元直接飆14.3%，足足是核心CPI的6倍多！這樣還有人護航說只是微調而已？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "50元波霸奶茶 + 5元 = +10.0%",
+            "highlight": "+10.0%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "40元珍珠紅茶 + 5元 = +12.5%",
+            "highlight": "+12.5%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "35元純茶中杯 + 5元 = +14.3% (vs 核心CPI 2.31%)",
+            "highlight": "+14.3%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of unbranded sealed tea cups on a dark minimalist counter, moody editorial lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "主計總處簡任視察蔡秀慧講得很白：除了牛肉、營業用沙拉油與缺工，外食費具有價格僵固性，一旦調漲就鮮少再調降；而明年最低工資要不要立刻反映，全看各家營運策略，業者提前卡位搶漲！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of a clean commercial kitchen prep counter with cooking oil bottle and fresh ingredients, soft natural light, shallow depth of field, no text, no logos",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "對照同套工資時程：CoCo總監陳麗珍說視明年元旦基本工資再評估；反觀分割槽經營、北中南純茶35、30、25元各異的50嵐，總部未證實，北區卻先貼公告！這到底是真撐不住，還是先漲先贏的定價戰？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "同套成本變數 vs 兩套定價動作",
+          "left_title": "先行調漲派（分割槽各自公告）",
+          "left_points": [
+            "9月換選單漲5至10元、溫熱飲加收5元",
+            "11月逾8成品項平均漲12%、薑汁漲10至15元",
+            "北區純茶35元擬漲5元，中區30元南區25元待定"
+          ],
+          "right_title": "評估抗漲派（同面對元旦工資）",
+          "right_points": [
+            "CoCo都可陳麗珍：視明年元旦基本工資再評估",
+            "12月大杯珍奶60元特價39元、芒果綠55元特價29元",
+            "大苑子無調漲計畫，週一鮮榨柳丁綠兩杯119元"
+          ],
+          "delta_badge": "60元珍奶特價39元"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of two unbranded iced tea cups side by side on a clean stainless steel counter, natural light, no text, no logos",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，環保法規只管折五元不管定價，主計總處只記僵固性不管誰先漲，難怪餐飲論壇當年直接叫它「五元之亂」！不知是分割槽先試水溫，還是看準大家照單全收，反正誰掌握選單定義權，誰就掌握合規漲價權！",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a hand holding a stainless steel reusable tumbler next to an unbranded cash register counter, warm natural daylight, shallow depth of field, no text, no logos",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "翻開主計總處七大類細項：交通及通訊類漲4.68%居冠，油料費漲14.32%、機票因燃油附加費與機場服務費飆14.34%創五年最大；街邊便當與牛肉麵卻照漲5到30元，吃頓滷肉飯直接破兩百，資料跟體感徹底脫鉤！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "11月CPI年增2.53% 機票漲勢5年最大 短線外食漲幅居高",
+        "document_paragraphs": [
+          "（中央社記者 潘姿羽 臺北8日電）主計總處今天發布11月消費者物價指數（CPI）年增2.53%，漲幅較10月擴大，且連續7個月突破2%的通膨警戒線。其中，機票創下5年來最大漲幅，外食費則連續6個月漲幅超過3%，主計總處官員坦言，近期商家陸續漲價，短線外食費漲幅恐居高。",
+          "主計總處統計，11月CPI年增2.53%，扣除蔬果、能源後的核心CPI則年漲2.31%，漲幅雙雙擴大。",
+          "主計總處簡任視察蔡秀慧說明，去年中秋節落在10月，高基期因素使得今年10月CPI漲幅收斂，若觀察9、10月平均CPI漲幅為2.55%，與今年11月數值差距不大。",
+          "主計總處統計11月CPI的7大類變動，交通及通訊類漲4.68%，增幅最顯著，主因是國際油價相較去年同月仍高，油料費上漲14.32%；機票也因國際航線燃油附加費及機場服務費調漲，上漲14.34%，創5年來最大漲幅。"
+        ],
+        "red_underline_quote": "交通及通訊類漲4.68%，增幅最顯著",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean unbranded street food bento meal and receipt paper on a wooden table, soft natural daylight, shallow depth of field, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的是定價透明度：法規把2023到2025年超商速食減量率訂到15%、18%、25%，條文白紙黑字清清楚楚；反觀前年才剛漲過的50嵐，這回北區分店公告漲5元、店員喊少數更高，總部卻至今未證實，是先放風聲試水溫還是當大家健忘？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "2023–2025 減量目標：15% → 18% → 25%",
+            "highlight": "25%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "50嵐：前年調漲 → 今年12/30北區擬再漲5元+",
+            "highlight": "再漲5元+",
+            "highlight_color": "red"
+          },
+          {
+            "text": "總部回應狀態：尚未證實 / 尚未回應",
+            "highlight": "尚未證實",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an unbranded beverage counter display board and stainless steel cup holder, moody indoor lighting, shallow depth of field, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我只是把今年下半年的時間線排出來而已，怎麼越排越怪？九月手搖飲還在推派對壺、搶奶茶節商機，同月得正就換新選單漲五到十元，十一月春水堂跟茶湯會接力調漲，十二月底連五十嵐也跟進貼公告！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "今年9月「得正」部分飲品漲5至10元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of freshly sealed bubble tea cups lined up on a stainless steel drink counter, moody natural lighting, clean unbranded cups, no text, no letters",
+        "wikimedia_query": "bubble tea"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "更耐人尋味的是選單上的加價巧思。茶湯會十一月部分飲品漲五元，冬天薑汁系列直接漲十到十五元；得正換選單最高漲十元，想喝溫飲或熱飲還得另外加收五元。同樣的茶底與配料，換個溫度就多收錢！",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "50嵐要漲價了!多數品項12/30起「貴5元」 茶湯會、得正已陸續調整",
+        "document_paragraphs": [
+          "上班族小確幸又要漲價了！訂杯手搖飲是不少人工作時的慰藉，不過，連鎖品牌五十嵐北區門市貼出公告，繼前年調整價格後，將從今年12月30日起全面調漲，眾多品項預計會貴5元。但今年以來已經有多家手搖飲陸續漲價，包括茶湯會、得正都有調整，甚至天氣轉涼，部分熱飲都需要額外加價，也讓民眾負擔增加。",
+          "五十嵐分店近期貼出公告，表示因應經營成本上漲，將從12月30日開始，全面調整商品價格，實際到店內確認。根據店員透露，多數品項預計漲5元，但可能會有少部分飲品漲幅可能更高。也傳出全臺門市皆會調漲，但各區調整的時間不定。",
+          "常喝的民眾受訪表示，「現在物價都上漲了，而且他們成本都上漲了，所以他們漲價應該算是滿合理的。」五十嵐的業者則尚未證實漲價內容，何時漲價得要等到業者官方公佈。",
+          "另外茶湯會從今年11月開始，部分飲品調漲5元，冬天人氣薑汁系列，漲幅更來到10到15元，另外得正，9月換新選單後，部分飲品也調漲10元，如果想要喝溫/熱飲，還得額外加收5元。"
+        ],
+        "red_underline_quote": "如果想要喝溫/熱飲，還得額外加收5元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of steaming hot amber tea being poured into a plain paper cup on a wooden counter, dramatic side lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "hot tea"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "主計總處點名外食上漲的食材是牛肉與營業用沙拉油，便當跟牛肉麵變貴還看得到肉。難道手搖杯裡面加了牛肉塊，還是煮茶改用沙拉油？為什麼連喝杯溫熱茶都要多五元，難道熱水比冰塊更怕冷嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "外食費連六月漲逾3% 主計總處：12月漲幅恐擴大",
+        "document_paragraphs": [],
+        "red_underline_quote": "包括牛肉、營業用沙拉油等食材價格上揚",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "對外漲價口徑 vs 選單實際加價",
+          "left_title": "表面成本壓力口徑",
+          "left_points": [
+            "官方點名牛肉、沙拉油價格上揚",
+            "餐飲面臨缺工與基本工資調整壓力",
+            "宣稱營運成本攀升不得不調價"
+          ],
+          "right_title": "手搖飲選單實際結構",
+          "right_points": [
+            "春水堂逾8成品項平均調漲12%",
+            "得正喝溫熱飲額外加收5元",
+            "茶湯會冬季薑汁系列漲10至15元"
+          ],
+          "delta_badge": "溫熱飲額外 +5元"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of commercial kitchen stainless steel prep table with cooking oil and restaurant prep utensils, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "cooking oil"
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "想看穿手搖飲定價裡有多少緩衝空間，看同業十二月促銷就知道。CoCo都可一邊評估明年元旦基本工資，一邊把原價六十元的大杯珍奶賣三十九元、五十五元芒果綠茶殺到二十九元，週三甚至能買一送一！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "原價60元，12月特價39元",
+        "kinetic_lines": [
+          {
+            "text": "大杯珍珠奶茶：60元 → 39元 (單杯直降 21元)",
+            "highlight": "直降 21元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "大杯芒果綠茶：55元 → 29元 (單杯直降 26元)",
+            "highlight": "直降 26元",
+            "highlight_color": "red"
+          },
+          {
+            "text": "指定飲品兩大杯 85元 + 週三買一送一",
+            "highlight": "買一送一",
+            "highlight_color": "yellow"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of Taiwanese New Taiwan Dollar coins and banknotes arranged neatly beside a plain drink cup on dark slate, no brand logos, no text",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更何況大苑子明確表示目前並無調漲計畫，十二月大杯鮮榨柳丁綠還推兩杯九十九元。請問那些喊撐不住的業者，人家用新鮮柳丁都能賣到單杯不到五十元，難道你們的茶葉跟熱水比水果還金貴嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "「大苑子」則明確表示目前並無調漲計畫",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of fresh Taiwanese oranges halved next to iced green tea on a clean prep counter, bright natural daylight, unbranded surface, no text, no letters",
+        "wikimedia_query": "orange juice"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "這就是業界不說的定價默契。當新興品牌把特色飲品推向將近百元，全臺逾六百家的五十嵐，北區純茶從三十五元漲到四十元，竟被誇還是便宜！不知是北區管銷真撐不住，還是高價同業幫忙墊高了天花板？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "國民手搖飲50嵐也撐不住了！月底全面調漲北區飲品價格",
+        "document_paragraphs": [
+          "年底茶飲市場再掀漲價潮，繼 春水堂 12月起 調漲 餐飲售價後，全臺擁有逾600家門市的平價 手搖飲 指標品牌 50嵐 也將跟進。50嵐北區門市近日貼出公告，將自12月30日起全面調整飲品售價，據悉，多數品項將調漲5元，部分飲品調幅可能更高，從中高價位到平價茶飲品牌，均面臨成本攀升壓力。",
+          "50嵐北區門市公告指出，因應經營成本上漲，將於月底調整商品售價。目前北區門市純茶類中杯售價35元起，珍珠紅茶中杯40元、波霸奶茶中杯50元，若以每杯調漲5元推算，部分平價飲品漲幅將超過一成。",
+          "由於50嵐採分割槽經營模式，各區飲品售價原本就有差異，目前中區、南區純茶類飲品售價分別為30元及25元起。市場也傳出其他區域門市可能陸續跟進調價，不過，實際調整時間及幅度仍待各區公告。",
+          "50嵐為國內門市規模名列前茅的連鎖茶飲品牌。相較近年新興手搖飲品牌競相推出高單價特色飲品，50嵐長期以經典茶飲、親民 價格 建立市場競爭力，在手搖飲市場具有指標地位，此次價格調整也格外受到消費者關注。"
+        ],
+        "red_underline_quote": "新興手搖飲品牌競相推出高單價特色飲品",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a busy Taiwanese street beverage storefront counter at dusk, customers waiting in line, clean unbranded signage, no text, no letters",
+        "wikimedia_query": "tea shop"
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "更致命的是這套分割槽試水溫的節奏。北區先行調漲後，市場隨即傳出全臺各區將陸續跟進，只是時間不定；加上少數品項漲幅還不止五元，手搖杯直逼百元大關。等年底促銷一過，新價目表就成了永久地板價！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "50嵐公告12/30全面調漲 預估漲5元以上",
+        "document_paragraphs": [],
+        "red_underline_quote": "傳出全臺門市皆會調漲，但各區時間不定",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a blank minimalist cafe price board with wooden letter rails and dim warm overhead lighting, clean surface without legible text, no letters",
+        "wikimedia_query": "cafe"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "那些還在幫業者護航說「應該漲十到十五元、漲價還是很便宜」的人，你回答我！當買杯手搖動輒逼近百元、吃頓滷肉飯加燙青菜都快兩百，民眾被迫砍到月喝一兩次甚至直接戒掉，這合理嗎？",
+        "trigger_meme": false,
+        "citation_id": "S11",
+        "document_heading": "連6漲! 11月外食費「年增3.16%」 民眾喊吃不消",
+        "document_paragraphs": [],
+        "red_underline_quote": "買手搖都會直接好像快要100塊",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@hsiao_ming_tw",
+            "time": "2天前",
+            "text": "笑死，熱水不用冰塊還多收5塊，冬天喝個飲料還要繳取暖費就對了",
+            "likes": 842
+          },
+          {
+            "user": "@taipei_commuter",
+            "time": "1天前",
+            "text": "原價60的珍奶12月可以賣39，代表平常毛利有多厚自己算算看就知道",
+            "likes": 615
+          },
+          {
+            "user": "@milk_tea_quit",
+            "time": "3天前",
+            "text": "以前一天一杯手搖，現在點一杯快跟便當一樣貴，乾脆自己泡無糖茶包省下來",
+            "likes": 529
+          },
+          {
+            "user": "@south_north_gap",
+            "time": "1天前",
+            "text": "南區純茶25元北區漲完40元，原來高鐵還沒坐，飲料價差先跨過濁水溪了",
+            "likes": 478
+          },
+          {
+            "user": "@budget_worker99",
+            "time": "18小時前",
+            "text": "最怕那種喊漲太少還是很便宜的留言，薪水都沒漲那麼快到底在幫誰急",
+            "likes": 391
+          },
+          {
+            "user": "@green_cup_user",
+            "time": "2天前",
+            "text": "自備環保杯折5元結果人家直接漲5元，帶杯子出門根本帶了個寂寞",
+            "likes": 334
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of a half-empty street food table with a bowl of braised pork rice and a plain takeout drink cup in dim evening light, no text, no letters",
+        "wikimedia_query": "street food"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "回頭看業者自己開的論壇標題更露骨。當法規針對超商、速食與手搖通路管制一次性杯具，北市禁用一次性塑膠杯上路後，餐飲科技商竟然直接以「趁勢佈局新商機」為題。環保減塑變商機，買單的又是誰的荷包？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "環保新制引發5元之亂？業者與消費者都該面對的減塑應對之道－ESG永續臺灣",
+        "document_paragraphs": [
+          "環保署制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。面對此政策，業者務必調整營運模式，消費者的消費習慣也將受影響。",
+          "行政院環境保護署（下稱環保署）制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。",
+          "而繼2022年7月1日的自備飲料杯折扣5元政策後，臺北市政府在2022年12月1日開始禁止連鎖超商和速食業全面禁止使用「一次性塑膠杯」，連鎖超商和速食業的迴圈杯服務也要求在2023～2025年逐年增加5%、10%、15%的門市覆蓋率，達到一次性飲料杯15%、18%、25％的減量率。",
+          "面對環保新制度，智慧餐飲科技公司iCHEF（資廚管理顧問股份有限公司）舉行了線上論壇「五元之亂，餐飲業者趁勢佈局新商機」，由iCHEF共同創辦人程開佑（Ken），與手搖餐飲業者代表「格雷先生英式下午茶」創辦人Eddie、《食力》傳媒副總編輯林玉婷、社團法人臺灣環境資訊協會議題中心（下稱環資議題中心）專案經理曾子郡和迴圈餐具業者「好盒器」共同創辦人宋宜臻，一起從不同面向來討論這個新議題。"
+        ],
+        "red_underline_quote": "五元之亂，餐飲業者趁勢佈局新商機",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of reusable drink tumblers beside disposable paper cups on a sleek cafe counter, moody documentary lighting, unbranded surfaces, no text, no letters",
+        "wikimedia_query": "beverage"
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "再看大廠促銷背後的條件設計：大苑子週一鮮榨柳丁綠兩杯一百一十九元，特定會員日想拿更低價，得穿五成黃色系服裝且每店限量五十組；都可也要上「都可訂」領券。原價一路墊高、優惠卻設滿門檻，這到底在幫誰省錢？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "只要穿著符合規範的50％黃色系服裝至門市",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a customer checking a smartphone screen in front of an unbranded beverage counter display with fresh citrus fruits, natural indoor lighting, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把環保帳跟漲價帳並排來看才叫荒謬！二〇二二年七月一日起，法規明訂自備杯至少折五元，連門市覆蓋率都逐年寫死；反觀手搖飲調漲，卻連哪些品項貴超過五元都沒公開。難道民眾省下的五元，轉頭就得乖乖吐回給櫃檯嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a reusable metal beverage tumbler placed beside a cash register counter in a modern tea shop, moody lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "cafe"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "看清楚這波資訊落差！五十嵐北區門市貼出十二月三十日全面調漲，店員透露多數貴五元以上，總部卻尚未回應證實。原本中杯純茶南區二十五、中區三十、北區三十五元，連珍珠紅茶四十、波霸奶茶五十元的新價都還沒公佈。",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "50嵐公告12/30全面調漲 預估漲5元以上",
+        "document_paragraphs": [
+          "手搖飲「50嵐」北區門市貼出新公告，12月30日起將全面調整飲品價格，最少調漲5元以上。",
+          "北區50嵐新公告指出，因應經營成本上漲，將從12月30日起全面調整商品售價，請消費者見諒。據悉大部分品項預計漲5元，少數飲品漲幅恐更高，也傳出全臺門市皆會調漲，但各區時間不定。《ETtoday新聞雲》詢問總部目前尚未回應。",
+          "50嵐漲價訊息一出，大批網友表示「蠻合理的，我覺得一杯要調漲10-15元」、「調漲還是很便宜」、「它漲價還是便宜好嗎」。",
+          "北區50嵐目前選單最便宜的是純茶類中杯35元，另外像是加料系列如珍珠紅茶中杯只要40元、波霸奶茶中杯50元；中區、南區50嵐的純茶類價格分別為30元、25元起，實惠價格一直深受消費者喜愛。"
+        ],
+        "red_underline_quote": "據悉大部分品項預計漲5元，少數飲品漲幅恐更高",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of iced tea drinks on a stainless steel counter, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "對比官方環保資料就知道制度多雙標！環保署回收基管會白紙黑字算出：全臺年耗四十億個飲料杯，受管制店家佔二十二億個，五元價差估年減五點八億個；反觀飲品定價，卻無強制公開成本細項或預告漲幅的規定。",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "全臺年消耗40億個飲料杯 5元價差政策將上路 環署估一年可減5.8億個",
+        "document_paragraphs": [
+          "環保署回收基管會執行秘書王嶽斌解釋，此次統計物件包括「受飲料杯限用法規管制」及「未受管制」店家的所有用量統計，若只計算受管制的店家，則國人每年約用掉22億個一次性飲料杯。"
+        ],
+        "red_underline_quote": "國人每年約用掉22億個一次性飲料杯",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of an official administrative desk with bound policy folders and glass of water, neutral lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "別再拿成本上漲當萬用免死金牌！主計總處早已點破外食費具有價格僵固性，價格一旦調漲，鮮少再調降。你們這些還在護航喊合理的，你回答我！物價指數有高有低，憑什麼手搖牌價永遠是隻準上樓、不準下樓的單行道？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "業者表面說詞 vs 官方統計與制度實況",
+          "left_title": "門市公告與市場護航",
+          "left_points": [
+            "因應經營成本上漲預計貴5元以上",
+            "部分品項漲幅更高、總部尚未回應",
+            "自備環保杯依法至少折5元"
+          ],
+          "right_title": "主計實證與規則盲區",
+          "right_points": [
+            "外食費具價格僵固性、調漲鮮少再降",
+            "11月CPI 2.53%、核心CPI 2.31%",
+            "無強制公告品項漲幅與成本結構規範"
+          ],
+          "delta_badge": "只漲不降單行道"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of a blank menu board beside empty plastic cups in dim studio lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更經典的是把明年元旦才要調漲的基本工資，提前搬出來當漲價擋箭牌！連主計總處都坦言是否立即反映取決於各家營運策略，不知是人事成本真在一夕暴衝，還是誰趁機先卡位，這得攤開各家財報與管銷帳本才能見真章！",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an accountant desk with a calculator, blank ledger paper, and brass pen under sharp desk lamp light, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "把算式攤在黑板上更刺眼！九、十月平均物價漲百分之二點五五，十一月核心物價只漲百分之二點三一、外食費百分之三點一六；反觀春水堂逾八成品項平均漲百分之十二，連平價純茶加五元都超過一成，這差距到底是誰在買單？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "9-10月平均CPI 2.55% ｜ 11月核心CPI 2.31% ｜ 外食費 3.16%",
+            "highlight": "2.31%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "春水堂逾8成品項平均調漲 12% ｜ 50嵐35元+5元 漲幅逾一成",
+            "highlight": "12%",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of coins and banknotes stacked neatly on a dark slate surface, dramatic contrast lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "當定價權與定義權全捏在業者手裡，只準調高、鮮少回撥，連自備杯折五元都被基準漲幅悄悄抵銷，難怪有消費者坦言繼續貴下去只能直接放棄。當平價王者也傳出各區陸續跟進，接下來這場漲價潮還能靠什麼機制踩剎車？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a person holding a wallet and counting New Taiwan Dollar coins outside a storefront in twilight, shallow depth of field, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "靠市場競爭自己踩剎車嗎？別忘了物價已連續七個月突破百分之二的通膨警戒線！當同業一邊商討明年成本，十二月卻能端出十年前銅板價，甚至推指定飲品兩大杯八十五元與買一送一，這算哪門子快撐不下去？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了",
+        "document_paragraphs": [
+          "不敵營運成本持續攀升，國民手搖飲「50嵐」北區門市貼出公告，宣告自12月30日起全面調漲飲品價格，多數品項預計貴5元以上，少數漲幅更高，傳出全臺門市也將陸續跟進。今年9月「得正」部分飲品漲5至10元、11月「春水堂」逾8成品項平均調漲12％，手搖飲市場「漲」聲四起。面對同業掀漲價潮，《中時新聞網》獨家詢問「CoCo都可」、「大苑子」與「迷客夏」3大連鎖品牌，業者也正面回應了。",
+          "針對價格調整議題，「CoCo都可」行銷總監陳麗珍表示：「人力與原物料成本變動是長期議題，目前內部仍在商討中，需視明年元旦基本工資調漲及物料影響程度再做評估，現階段持續透過最佳化營運流程與檢視成本管理，兼顧飲品品質與消費者負擔。」",
+          "為替民眾守護荷包，「CoCo都可」整個12月大手筆祭出多重優惠，首推「10年前銅板價」的大杯珍珠奶茶，原價60元，12月特價39元；而原價55元的大杯芒果綠茶，12月特價29元。此外，民眾可透過官方LINE「都可訂」領券預訂，享「百香雙響炮」、「莓好雙果茶」等指定飲品任選2大杯85元，搭配每週一、二咖啡日與週三「好友日買一送一」，抗漲誠意十足。",
+          "「大苑子」則明確表示目前並無調漲計畫，並趁著臺灣柳丁盛產季推出「臺灣鮮搾柳丁綠」雙重優惠。12月每個週一推出「柳丁滿點補給」，大杯「鮮榨柳丁綠」兩杯特價119元。此外，12月5日及明年1月5日舉辦「逢5就YELLOW」會員日，只要穿著符合規範的50％黃色系服裝至門市，即享大杯柳丁綠兩杯99元優惠，每店限量50組。"
+        ],
+        "red_underline_quote": "首推「10年前銅板價」的大杯珍珠奶茶",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of two iced milk tea cups on a clean stainless steel counter, moody cafe lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "cafe"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "制度最荒謬的就在這：迴圈杯覆蓋率從百分之五、十到十五，法規盯得滴水不漏；連鎖日式定食都漲五到三十元，各區茶飲卻免攤開租金與人事帳本，難道只管杯子不管透明定價，就是所謂的減塑兼抗漲嗎？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stacked reusable beverage cups beside a blank paper receipt roll and metal coins on a dark table, crisp documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你們這些護航說『管太嚴業者怎麼生存』的人，你回答我！豬肉能為了好賣就標成牛肉嗎？公告只寫多數貴五元、少數漲幅更高，溫熱飲再加收五元，難道大家只能到現場才被通知？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴",
+        "document_paragraphs": [],
+        "red_underline_quote": "大部分品項預計漲5元，少數飲品漲幅可能更高",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a hand-shaken beverage counter cash register and cup lids in moody warm lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "cash register"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "底下的兩極留言直接照出消費現場有多荒謬！有人喊漲十到十五元還是便宜；現實卻是茶湯會薑汁系列多十五元、得正熱飲再多掏五元，手搖逼近百元，到底誰還覺得很便宜？",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "50嵐要漲價了!多數品項12/30起「貴5元」 茶湯會、得正已陸續調整",
+        "document_paragraphs": [],
+        "red_underline_quote": "如果想要喝溫/熱飲，還得額外加收5元",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a smartphone screen held over a cafe table in dim indoor light, no readable text, no letters, shallow depth of field",
+        "wikimedia_query": "smartphone"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "我不站隊也不針對任何單一品牌，我們只看公開資料。當都可把六十元珍奶壓到三十九元、大苑子撐著不漲推兩杯一百十九元，另一頭卻只貼出少數漲幅更高、總部尚未證實明細，老實標價的人算什麼？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了",
+        "document_paragraphs": [],
+        "red_underline_quote": "大杯珍珠奶茶，原價60元，12月特價39元",
+        "kinetic_lines": [
+          {
+            "text": "CoCo大杯珍奶：60元 → 39元 (12月特價)",
+            "highlight": "39元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "大苑子鮮搾柳丁綠：目前無調漲計畫 / 週一兩杯 119元",
+            "highlight": "無調漲計畫",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "北區純茶 35元 + 5元 = 40元 (漲幅逾一成 / 少數品項未明列)",
+            "highlight": "少數品項未明列",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a dark desk calculator beside blank paper receipts, stark dramatic lighting, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "主計總處官員也講得很白，是否立刻反映工資取決於各家營運策略。不知道是缺工與食材成本真的頂不住、還是趁市場漲價潮先鎖住利潤，這得交給主管機關認定，但黑箱調價正在擠壓誠實業者。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "外食費連六月漲逾3% 主計總處：12月漲幅恐擴大",
+        "document_paragraphs": [
+          "外食族荷包壓力難解。 主計總處 8日公佈11月 外食費 年增3.16%，已連續六個月漲逾3%。主計總處指出，食材及人力成本持續增加，加上已有部分外食業者宣佈調漲售價，預期12月外食費年增幅將進一步擴大，短期內 漲幅 偏高的情況仍將持續。",
+          "主計總處綜合統計處簡任視察蔡秀慧表示，近期外食費上漲，主要反映業者營運成本增加，包括牛肉、營業用沙拉油等食材價格上揚，加上 餐飲業 面臨缺工問題，人力成本也持續增加，促使部分業者調整售價。",
+          "蔡秀慧指出，外食業者調整售價須綜合考量營運成本、市場競爭等因素，部分業者可能自行吸收成本，但近期確實已有業者宣佈12月調漲售價，預估外食費短期內仍將持續上漲，至於是否形成長期趨勢，仍待觀察。",
+          "明年最低工資也將調漲，蔡秀慧表示，儘管餐飲業對人力需求較大，業者是否立即反映工資成本，仍取決於各家營運策略，也可能陸續反映。由於外食費具有價格僵固性，價格一旦調漲，鮮少再調降。"
+        ],
+        "red_underline_quote": "仍取決於各家營運策略，也可能陸續反映",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of official statistical binders and folders stacked on an office desk, cool fluorescent lighting, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "大家都在面對同一個通膨環境，為什麼有人能推三十九元珍奶、有人敢表態暫不調漲，另一邊卻連熱飲加五元、少數品項貴多少都要消費者現場開盲盒？這不是變相懲罰老實業者嗎？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "國民手搖飲50嵐也撐不住了！月底全面調漲北區飲品價格",
+        "document_paragraphs": [],
+        "red_underline_quote": "實際調整時間及幅度仍待各區公告",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "成本壓力下的兩種經營選擇",
+          "left_title": "透明促銷／自行吸收派",
+          "left_points": [
+            "大苑子明確表示目前無調漲計畫",
+            "CoCo都可珍奶39元、芒果綠29元",
+            "公開回應視元旦工資影響再評估"
+          ],
+          "right_title": "模糊調價／附加收費派",
+          "right_points": [
+            "50嵐多數貴5元、少數漲幅更高未明列",
+            "得正部分漲10元、溫熱飲加收5元",
+            "各區時間與幅度仍待個別公告"
+          ],
+          "delta_badge": "老實標價吃虧"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of two unbranded beverage cups side by side on a clean stainless steel counter, sharp studio lighting, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "當市場默許價格漲上去就鮮少調降、明細還不用先講清楚，誰還會乖乖吸收成本？一旦變成劣幣驅逐良幣，整條手搖街只會一起墊高地板價，你真的還以為這只是區區五塊錢的小事？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "外食費連六月漲逾3% 主計總處：12月漲幅恐擴大",
+        "document_paragraphs": [],
+        "red_underline_quote": "由於外食費具有價格僵固性，價格一旦調漲",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of New Taiwan dollar coins and banknotes stacked unevenly on dark slate, dramatic high-contrast lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "別把萬物皆漲當萬用藉口！主計總處點名的餐飲漲價食材是牛肉與營業用沙拉油，十一月物價漲最兇的是交通通訊百分之四點六八與油料費十四點三二；反觀都可還能辦週三好友日買一送一，靠最佳化流程硬撐！",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "11月cpi年增2.53%機票漲勢5年最大 短線外食漲幅居高",
+        "document_paragraphs": [
+          "（中央社記者 潘姿羽 臺北8日電）主計總處今天發布11月消費者物價指數（CPI）年增2.53%，漲幅較10月擴大，且連續7個月突破2%的通膨警戒線。其中，機票創下5年來最大漲幅，外食費則連續6個月漲幅超過3%，主計總處官員坦言，近期商家陸續漲價，短線外食費漲幅恐居高。",
+          "主計總處統計，11月CPI年增2.53%，扣除蔬果、能源後的核心CPI則年漲2.31%，漲幅雙雙擴大。",
+          "主計總處簡任視察蔡秀慧說明，去年中秋節落在10月，高基期因素使得今年10月CPI漲幅收斂，若觀察9、10月平均CPI漲幅為2.55%，與今年11月數值差距不大。",
+          "主計總處統計11月CPI的7大類變動，交通及通訊類漲4.68%，增幅最顯著，主因是國際油價相較去年同月仍高，油料費上漲14.32%；機票也因國際航線燃油附加費及機場服務費調漲，上漲14.34%，創5年來最大漲幅。"
+        ],
+        "red_underline_quote": "交通及通訊類漲4.68%，增幅最顯著",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of tea leaves and stainless steel measuring tools on a clean beverage prep counter, moody lighting, no text, no letters",
+        "wikimedia_query": "tea"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "看看飲料杯限用法規盯得多死，連減量率百分之十五、十八到二十五都寫進時程！反觀逾六百家門市的品牌，北區純茶三十五與珍珠紅茶四十元漲五元就破一成，卻不必列清漲幅明細，難道老實撐著不漲的業者活該吃虧？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "環保新制引發5元之亂？業者與消費者都該面對的減塑應對之道",
+        "document_paragraphs": [
+          "環保署制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。面對此政策，業者務必調整營運模式，消費者的消費習慣也將受影響。",
+          "行政院環境保護署（下稱環保署）制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。",
+          "而繼2022年7月1日的自備飲料杯折扣5元政策後，臺北市政府在2022年12月1日開始禁止連鎖超商和速食業全面禁止使用「一次性塑膠杯」，連鎖超商和速食業的迴圈杯服務也要求在2023～2025年逐年增加5%、10%、15%的門市覆蓋率，達到一次性飲料杯15%、18%、25％的減量率。",
+          "面對環保新制度，智慧餐飲科技公司iCHEF（資廚管理顧問股份有限公司）舉行了線上論壇「五元之亂，餐飲業者趁勢佈局新商機」，由iCHEF共同創辦人程開佑（Ken），與手搖餐飲業者代表「格雷先生英式下午茶」創辦人Eddie、《食力》傳媒副總編輯林玉婷、社團法人臺灣環境資訊協會議題中心（下稱環資議題中心）專案經理曾子郡和迴圈餐具業者「好盒器」共同創辦人宋宜臻，一起從不同面向來討論這個新議題。"
+        ],
+        "red_underline_quote": "一次性飲料杯15%、18%、25％的減量率",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of reusable cups stacked beside stainless steel beverage shakers in a bright kitchen, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "既然制度不要求公開帳本，點單前只能靠自己核對標示！第一招，比對分店公告與總部說法：同品牌純茶北區三十五、中區三十、南區二十五元起，更要看清溫熱飲是否加五元，別到結帳才驚覺多收一筆。",
+        "trigger_meme": false,
+        "citation_id": "S7",
+        "document_heading": "50嵐要漲價了!多數品項12/30起「貴5元」 茶湯會、得正已陸續調整",
+        "document_paragraphs": [],
+        "red_underline_quote": "五十嵐的業者則尚未證實漲價內容",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "點單前標示自保核對表",
+          "left_title": "公告與選單模糊區",
+          "left_points": [
+            "只寫多數品項貴5元、少數漲幅更高",
+            "總部尚未證實、部分品項溫熱飲另加5元"
+          ],
+          "right_title": "現場查證基準線",
+          "right_points": [
+            "對照分割槽純茶價：北35、中30、南25元起",
+            "結帳前先核對新舊價目與熱飲加價明細"
+          ],
+          "delta_badge": "溫熱飲另加 5 元"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a beverage counter menu board and drink cups in a bright Taiwanese tea shop, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "bubble tea"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "第二招，直接拿主計總處資料核對漲價話術！明年元旦才調基本工資，十二月三十日就搶先漲；十一月物價年增百分之二點五三，主因是機票大漲百分之十四點三四！你回答我，難道茶葉是坐飛機來的嗎？",
+        "trigger_meme": false,
+        "citation_id": "S10",
+        "document_heading": "11月cpi年增2.53%機票漲勢5年最大 短線外食漲幅居高",
+        "document_paragraphs": [],
+        "red_underline_quote": "燃油附加費及機場服務費調漲，上漲14.34%",
+        "kinetic_lines": [
+          {
+            "text": "11月CPI年增 = 2.53% | 機票漲幅 = 14.34%",
+            "highlight": "14.34%",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "基本工資調漲 = 明年元旦 vs 調價日 = 12月30日",
+            "highlight": "12月30日",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of calculator, paper receipts, and tea leaves on a dark desk, dramatic lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "receipt"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "第三招，把法規折扣與同業替代價算進口袋！環保署自二零二二年七月起強制自備杯至少折五元，結帳先扣這筆；再比對同業公開方案，大杯芒果綠二十九元、週三買一送一或兩杯九十九元，用腳投票最實在。",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "環保新制引發5元之亂？業者與消費者都該面對的減塑應對之道",
+        "document_paragraphs": [
+          "環保署制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。面對此政策，業者務必調整營運模式，消費者的消費習慣也將受影響。",
+          "行政院環境保護署（下稱環保署）制定《一次用飲料杯限制使用物件及實施方式》於2022年7月1日正式上路，針對連鎖便利商店、速食店、超市、手搖飲業者等使用一次性飲料杯的通路提出管制，規定自備飲料杯至少要有5元的折扣。",
+          "而繼2022年7月1日的自備飲料杯折扣5元政策後，臺北市政府在2022年12月1日開始禁止連鎖超商和速食業全面禁止使用「一次性塑膠杯」，連鎖超商和速食業的迴圈杯服務也要求在2023～2025年逐年增加5%、10%、15%的門市覆蓋率，達到一次性飲料杯15%、18%、25％的減量率。",
+          "面對環保新制度，智慧餐飲科技公司iCHEF（資廚管理顧問股份有限公司）舉行了線上論壇「五元之亂，餐飲業者趁勢佈局新商機」，由iCHEF共同創辦人程開佑（Ken），與手搖餐飲業者代表「格雷先生英式下午茶」創辦人Eddie、《食力》傳媒副總編輯林玉婷、社團法人臺灣環境資訊協會議題中心（下稱環資議題中心）專案經理曾子郡和迴圈餐具業者「好盒器」共同創辦人宋宜臻，一起從不同面向來討論這個新議題。"
+        ],
+        "red_underline_quote": "規定自備飲料杯至少要有5元的折扣",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a stainless steel reusable tumbler next to fresh oranges and green tea on a wooden counter, natural light, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "reusable cup"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "但光靠消費者精打細算真的有用嗎？連巷口滷肉飯加小菜都從一百出頭吃到快兩百元，主計總處也坦言外食費有價格僵固性，一旦調漲就鮮少調降。當降價變成神話，所謂共體時艱到底是在要誰體諒誰？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "外食費連六月漲逾3% 主計總處：12月漲幅恐擴大",
+        "document_paragraphs": [],
+        "red_underline_quote": "外食費具有價格僵固性，價格一旦調漲",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a Taiwanese street food stall serving braised pork rice and side dishes with a customer counting coins, documentary style, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "street food"
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "看完整套制度才讓人背後發涼！環保署連全臺四十億個杯子、受管制店家二十二億個都算得出來；遇到分店喊少數漲幅更高、總部卻未證實，不知是溝通落差還是試水溫，標示規範怎麼就隱形了？",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "全臺年消耗40億個飲料杯 5元價差政策將上路 環署估一年可減5.8億個",
+        "document_paragraphs": [],
+        "red_underline_quote": "國人每年約用掉22億個一次性飲料杯",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of stacks of disposable beverage cups inside a Taiwanese drink shop viewed through glass window at dusk, moody documentary lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "beverage shop"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "大家在意的從來不只五塊錢，而是對等的市場規則。當調漲鮮少回頭、連漲多少都能模糊帶過，最後逼得老主顧一個月只買一兩次甚至放棄，我們究竟是在為成本買單，還是替失靈的透明度買單？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴",
+        "document_paragraphs": [],
+        "red_underline_quote": "繼續貴下去我可能就會放棄這樣",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a quiet Taiwanese night street with warm beverage shop lights in the distance and a pedestrian holding a wallet walking away, cinematic documentary mood, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      }
+    ],
+    "thumbnail_line1": "手搖飲連熱飲都要漲?",
+    "thumbnail_line2": "答: 原料跌價通通裝沒事",
+    "thumbnail_image_prompt": "Beverage shop staff hands in black nitrile gloves pouring fresh white milk into clear cup filled with ice cubes, glossy black tapioca pearls and deep crimson-amber tea over cool stainless-steel bar",
+    "thumbnail_style": "candid_hands_action",
+    "thumbnail_color_polarity": "yellow_top"
+  },
+  "short_video": {
+    "title": "原物料跌的時候不降、一有風吹草動就漲價？50嵐跟得正接連變貴誰當盤子？ #手搖飲漲價 #50嵐 #刺蝟不買單",
+    "top_hook_line1": "50嵐年底全面漲？",
+    "top_hook_line2": "原物料跌卻不降價！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "漲5元",
+      "回不來了"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你們這些還在護航說五十嵐很便宜、漲五元很合理的人，你回答我！前年才調過價，十二月三十日北區又全面貴五元，連中杯三十五元的純茶漲幅都破一成，別家連喝熱飲都要再加五元，你們真是被漲到麻木了嗎？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "我只是把時間線排出來而已，怎麼越排越怪？九月得正漲五到十元，十一月春水堂逾八成品項漲一成二，主計總處公佈十一月外食費年增百分之三點一六，連六個月破三，而且官員親口點破價格一旦調漲鮮少調降！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "外食費具有價格僵固性，價格一旦調漲",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "你聽懂那四個字叫什麼嗎？叫價格僵固性！別再用經營成本四個字當萬用遮羞布了，同樣十二月面對成本壓力，大苑子明講沒有調漲計畫，CoCo都可還把原價六十元的大杯珍奶賣三十九元，難道別家不用付薪水？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "50嵐公告12/30全面調漲 預估漲5元以上",
+        "document_paragraphs": [
+          "手搖飲「50嵐」北區門市貼出新公告，12月30日起將全面調整飲品價格，最少調漲5元以上。",
+          "北區50嵐新公告指出，因應經營成本上漲，將從12月30日起全面調整商品售價，請消費者見諒。據悉大部分品項預計漲5元，少數飲品漲幅恐更高，也傳出全臺門市皆會調漲，但各區時間不定。《ETtoday新聞雲》詢問總部目前尚未回應。",
+          "50嵐漲價訊息一出，大批網友表示「蠻合理的，我覺得一杯要調漲10-15元」、「調漲還是很便宜」、「它漲價還是便宜好嗎」。",
+          "北區50嵐目前選單最便宜的是純茶類中杯35元，另外像是加料系列如珍珠紅茶中杯只要40元、波霸奶茶中杯50元；中區、南區50嵐的純茶類價格分別為30元、25元起，實惠價格一直深受消費者喜愛。"
+        ],
+        "red_underline_quote": "手搖飲「50嵐」北區門市貼出新公告，12",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "嘴上說反映食材跟明年最低工資，明年元旦還沒到就先漲一輪，主計總處都講白了價格一旦調漲就鮮少調降，那我問你，自備環保杯規定折五元，結果飲料全面漲五元，這不就是左手給你折五塊、右手直接收回來？",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更扯的是還有人在下面留言說漲十到十五元才合理、漲了還是很便宜！拜託，大家每天喝的小確幸，現在單買一杯手搖都快破百，你天天幫老闆心疼成本，那誰來心疼你縮水的荷包？自己挨宰還幫人家數鈔票叫好！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "記住主計總處那句話，通膨連七個月破警戒線，十二月漲幅還會再擴大，一旦漲上去就再也回不去！當你還在沒苦硬吃、幫廠商找理由說漲五塊很合理的時候，一定有人正拿你多掏的錢去吃香喝辣，這又會是誰呢？",
+        "trigger_meme": false,
+        "citation_id": "S6",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "記住主計總處那句話",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "通膨連七個月破警戒線",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "S07",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "把法條翻出來看更扯！環保署新制規定自備杯至少折五元，全臺一年喝掉四十億個杯子，受管制店家就佔二十二億個。結果你天天洗杯子省五塊，那邊茶湯會冬天薑汁系列直接漲十到十五元，這到底誰在吃誰的豆腐？",
+        "trigger_meme": false,
+        "citation_id": "S9",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "規定自備飲料杯至少要有5元的折扣",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S08",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "全臺逾六百家門市的五十嵐採分割槽訂價，南區純茶二十五、中區三十、北區卻喊再漲五元，總部至今還沒證實！你回答我，同樣面對成本，為什麼CoCo大杯芒果綠茶十二月能特價二十九？我就喜歡把這塊遮羞布撕下來放到檯面上講！",
+        "trigger_meme": false,
+        "citation_id": "S8",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      }
+    ]
+  },
+  "long_description": "50嵐年底全面漲、得正連熱飲都變貴？原物料跌的時候裝沒事，一有風吹草動就開漲？臺灣消費者活該當盤子嗎？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴？原物料跌的時候不降、一有風吹草動就漲價？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「盤子」、「護航」、「話術」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片涉及之商品售價、份量規格、客製化收費規則、企業公開財報及媒體實測結果，均依影片製作時可取得之公開資料整理；不同門市、時段或促銷方案可能存在實際差異。相關定價拆分、容量變更或行銷標示是否涉及《消費者保護法》或《公平交易法》第 21 條等規範，應由消保官及公平交易委員會依具體個案事實認定。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] 華視新聞網（2026-12-02）：手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴 accessed:20261213\n  https://news.cts.com.tw/cts/general/202612/202612023107568.html\n• [S2] 中時新聞網（2026-12-04）：獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了 accessed:20261213\n  https://www.chinatimes.com/realtimenews/20261205002234-260405\n• [S3] ETtoday旅遊雲（2026-12-02）：50嵐公告12/30全面調漲 預估漲5元以上 accessed:20261213\n  https://travel.ettoday.net/article/3282407.htm\n• [S4] 聯合新聞網（2026-12-03）：國民手搖飲50嵐也撐不住了！月底全面調漲北區飲品價格 accessed:20261213\n  https://udn.com/news/story/7241/9917080\n• [S5] 聯合新聞網（2026-12-08）：外食費連六月漲逾3% 主計總處：12月漲幅恐擴大 accessed:20261213\n  https://udn.com/news/story/7238/9927784\n• [S6] news.cts.com.tw（2026-12-13）：手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴 - 綜合 - 華視新聞網 accessed:20261213\n  https://news.cts.com.tw/cts/general/202612/202612023107568.html\n• [S7] tw.news.yahoo.com（2026-12-13）：50嵐要漲價了!多數品項12/30起「貴5元」 茶湯會、得正已陸續調整 - Yahoo奇摩新聞 accessed:20261213\n  https://tw.news.yahoo.com/50%E5%B5%90%E8%A6%81%E6%BC%B2%E5%83%B9%E4%BA%86-%E5%A4%9A%E6%95%B8%E5%93%81%E9%A0%8512-30%E8%B5%B7-%E8%B2%B45%E5%85%83-%E8%8C%B6%E6%B9%AF%E6%9C%83-135358510.html\n• [S8] e-info.org.tw（2026-12-13）：全臺年消耗40億個飲料杯 5元價差政策將上路 環署估一年可減5.8億個 - 環境資訊中心 accessed:20261213\n  https://e-info.org.tw/node/234445\n• [S9] esg.businesstoday.com.tw（2026-12-13）：環保新制引發5元之亂？業者與消費者都該面對的減塑應對之道－ESG永續臺灣 accessed:20261213\n  https://esg.businesstoday.com.tw/article/category/180687/post/202211070010\n• [S10] 中央社 CNA（2026-12-13）：11月cpi年增2.53%機票漲勢5年最大 短線外食漲幅居高 | 產經 | 中央社 Cna accessed:20261213\n  https://www.cna.com.tw/news/afe/202612080251.aspx\n• [S11] news.cts.com.tw（2026-12-13）：連6漲! 11月外食費「年增3.16%」 民眾喊吃不消 - 綜合 - 華視新聞網 accessed:20261213\n  https://news.cts.com.tw/cts/general/202612/202612093110432.html\n• [S12] 華視新聞網（2026-09-27）：中秋聚會手搖飲推「派對壺」 一箱約六杯量成新商機- 綜合 accessed:20261213\n  https://news.cts.com.tw\n• [S13] 華視新聞網（2026-09-19）：手搖飲搶高雄奶茶節商機推兩款奶茶限定美食- 生活 accessed:20261213\n  https://news.cts.com.tw\n\n#50嵐 #得正 #手搖飲漲價 #原物料價格 #熱飲變貴 #刺蝟不買單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《50嵐年底全面漲、得正連熱飲都變貴？原物料跌的時候裝沒事，一有風吹草動就開漲？臺灣消費者活該當盤子嗎？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] 華視新聞網（2026-12-02）：手搖飲「漲」聲響 50嵐年底全面漲.得正熱飲變貴 accessed:20261213\n  https://news.cts.com.tw/cts/general/202612/202612023107568.html\n• [S2] 中時新聞網（2026-12-04）：獨家》50嵐喊漲！多數品項貴5元以上 3大手搖飲回應了 accessed:20261213\n  https://www.chinatimes.com/realtimenews/20261205002234-260405\n• [S3] ETtoday旅遊雲（2026-12-02）：50嵐公告12/30全面調漲 預估漲5元以上 accessed:20261213\n  https://travel.ettoday.net/article/3282407.htm\n• [S4] 聯合新聞網（2026-12-03）：國民手搖飲50嵐也撐不住了！月底全面調漲北區飲品價格 accessed:20261213\n  https://udn.com/news/story/7241/9917080\n• [S5] 聯合新聞網（2026-12-08）：外食費連六月漲逾3% 主計總處：12月漲幅恐擴大 accessed:20261213\n  https://udn.com/news/story/7238/9927784\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

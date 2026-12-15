@@ -1,0 +1,70 @@
+{
+  "ok": true,
+  "brand": "hedgehog_audit",
+  "channel_name": "刺蝟不買單",
+  "channel_handle": "@hedgehog-audit",
+  "run_id": "hh_ep04",
+  "run_dir": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep04",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "wage_labor_stats",
+    "proposed_title": "2026年勞動新制上路，守護勞工不停歇？一邊喊缺工倒閉、一邊開底薪請不到人？",
+    "short_hook_question": "2026年勞動新制上路？背後的制度真相 回答我！",
+    "core_contradiction": "從近期台灣公開新聞事件「2026年勞動新制上路，守護勞工不停歇！」切入，交叉比對官方統計、法規條文與市場實況背後的結構性落差",
+    "search_queries": [
+      "2026年勞動新制上路，守護勞工不停歇！",
+      "2026年勞動新制上路，守護 台灣 法規 統計 回應",
+      "勞動部 職類別薪資調查 缺工 最低工資 移工 台灣"
+    ],
+    "seed_headlines": [
+      "【保薪資、顧家庭、助勞權、防職災、解缺工】 2026年勞動新制上路，守護勞工不停歇！",
+      "【新聞稿】低薪、缺工惡性迴圈誰來解？ 多國調高最低工資 臺灣應加速跟進保障勞工生活",
+      "蔡明芳觀點》大企業也敢低於最低工資？ 違法低薪恐拖累臺灣產業！",
+      "餐飲超商缺工嚴重籲開放移工 王令麟：臺北先試辦"
+    ],
+    "anchor_entities": [],
+    "is_live_event": true,
+    "score": 88.2
+  },
+  "citations_count": 15,
+  "long_cjk_chars": 3866,
+  "short_cjk_chars": 599,
+  "long_scene_count": 53,
+  "short_scene_count": 8,
+  "long_title": "2026勞動新制喊守護勞工不停歇，是在保護誰？一邊喊缺工快倒閉，一邊開底薪請不到人？缺的到底是工還是錢？",
+  "short_title": "2026勞動新制守護勞工不停歇？那怎麼一邊喊缺工一邊只開底薪？ #勞動新制 #缺工 #刺蝟不買單",
+  "outputs": {
+    "long_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep04/output/long_episode_1080p.mp4",
+    "long_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep04/output/long_episode.zh-TW.srt",
+    "long_duration_sec": 859.44,
+    "short_video_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep04/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/Users/alan_dingchaoliao/Downloads/獨角獸那麼叫/runs/hedgehog_audit/hh_ep04/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 132.05
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 859.44,
+      "duration_min": 14.32,
+      "size_mb": 697.8
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 132.05,
+      "duration_min": 2.2,
+      "size_mb": 101.65
+    }
+  },
+  "thumbnail_line1": "一邊喊缺工倒閉 一邊開底薪",
+  "thumbnail_line2": "請不到人 缺的是工還是錢?"
+}

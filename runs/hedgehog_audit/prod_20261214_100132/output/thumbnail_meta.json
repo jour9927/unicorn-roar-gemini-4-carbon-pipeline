@@ -1,0 +1,15 @@
+{
+  "run_id": "prod_20261214_100132",
+  "pillar": "consumer_pricing",
+  "archetype": "vivid_street_market",
+  "subject_key": "scooter_delivery_box_rain_night",
+  "color_grade": "street_vivid",
+  "text_band": "upper",
+  "color_polarity": "yellow_top",
+  "font_size": 116,
+  "y1_top": 52,
+  "y2_top": 195,
+  "line1": "買外送免運菜單貴30%",
+  "line2": "這叫免運還是剝兩層皮?",
+  "hero_prompt": "High-angle street close-up looking into an open magenta-pink and teal-green insulated thermal delivery cube bag on a scooter rack over dark rain-wet asphalt, packed inside with steaming Taiwanese takeout braised-pork bento boxes and soup bowls, dark blurred street asphalt background, candid high-angle Taiwanese street documentary close-up with bold primary color contrast, dark wet asphalt reflections and vivid cyan magenta emerald accents, 35mm f/4 crisp street focus"
+}

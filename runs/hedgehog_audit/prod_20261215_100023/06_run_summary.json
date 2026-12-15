@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "brand": "hedgehog_audit",
+  "channel_name": "刺蝟不買單",
+  "channel_handle": "@hedgehog-audit",
+  "run_id": "prod_20261215_100023",
+  "run_dir": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/prod_20261215_100023",
+  "selected_topic": {
+    "rank": 1,
+    "pillar": "macro_housing_policy",
+    "proposed_title": "人均GDP超車日韓，台灣人薪水購買力卻原地踏步？從《經濟學人》點名「台灣病」看壓低匯率、低薪高房價的財富轉移真相！",
+    "short_hook_question": "人均GDP超車日韓為何你還是買不起房？一張表看懂匯率與台灣病！",
+    "core_contradiction": "出口導向長期維持弱勢匯率與超額儲蓄，推高外匯存底與游資湧入不動產，導致企業出口獲利創高但受薪階級進口購買力與勞動分配率受壓抑",
+    "search_queries": [
+      "經濟學人 台灣病 台幣 匯率 央行 回應 大麥克指數",
+      "台灣 人均GDP 勞動分配率 房價所得比 主計總處",
+      "台灣 經常帳順差 超額儲蓄 不動產 放款 央行"
+    ],
+    "seed_headlines": [
+      "全民納稅補貼富人與企業？央行理事陳旭昇戳破低匯率迷思：低物價不是免費午餐，凍漲油電代價更大",
+      "臺灣病是什麼？《經濟學人》點名4大失衡：臺幣被低估、薪資停滯、房價高漲、金融系統性風險",
+      "「臺灣病」是什麼？《經濟學人》點名四大失衡，央行回應一次看懂",
+      "有批臺幣好便宜你要不要？《經濟學人》警告的「臺灣病」是否有理"
+    ],
+    "anchor_entities": [
+      "央行",
+      "臺灣病",
+      "55%"
+    ],
+    "is_live_event": false,
+    "score": 89.91
+  },
+  "citations_count": 15,
+  "long_cjk_chars": 3850,
+  "short_cjk_chars": 627,
+  "long_scene_count": 53,
+  "short_scene_count": 8,
+  "long_title": "人均GDP超車日韓，薪水購買力卻原地踏步？壓低匯率衝高出口獲利，為何代價是低薪高房價？經濟學人點名的臺灣病誰買單？",
+  "short_title": "人均超車日韓，為何薪水卻買不起房？ #臺灣病 #經濟學人 #刺蝟不買單",
+  "outputs": {
+    "long_video_path": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/prod_20261215_100023/output/long_episode_1080p.mp4",
+    "long_srt_path": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/prod_20261215_100023/output/long_episode.zh-TW.srt",
+    "long_thumbnail_path": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/prod_20261215_100023/output/long_thumbnail_1280x720.jpg",
+    "long_duration_sec": 939.24,
+    "short_video_path": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/prod_20261215_100023/output/short_promo_1080x1920.mp4",
+    "short_srt_path": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/prod_20261215_100023/output/short_promo.zh-TW.srt",
+    "short_duration_sec": 135.34
+  },
+  "verification": {
+    "long_probe": {
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 939.24,
+      "duration_min": 15.65,
+      "size_mb": 839.38
+    },
+    "short_probe": {
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "sample_rate": "44100",
+      "duration_sec": 135.34,
+      "duration_min": 2.26,
+      "size_mb": 133.25
+    }
+  }
+}

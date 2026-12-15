@@ -1,0 +1,1294 @@
+{
+  "topic": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己？原物料跌的時候不降、一有風吹草動就漲價？",
+  "pillar": "consumer_pricing",
+  "long_cjk_chars": 3921,
+  "short_cjk_chars": 507,
+  "long_video": {
+    "title": "鐵板麵加肉賣到95元？嫌早餐太貴竟反過來要消費者檢討自己？原物料跌不降、風吹草動就漲價，臺灣人就活該被當盤子嗎？",
+    "seo_tags": [
+      "早餐漲價",
+      "鐵板麵95元",
+      "原物料價格",
+      "物價通膨",
+      "臺灣早餐",
+      "刺蝟不買單"
+    ],
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "鐵板麵加肉要95元，你生氣嗎？你先別急著生氣啊！從早餐店一路漲到50嵐12月30日北區調漲5到10元，現在重點早就不是單一漲價，而是你花95元買到的，到底是蛋白質還是糖衣？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of sizzling teppanyaki noodles with black pepper sauce and a thin slice of grilled meat on a clean unbranded breakfast plate, stainless steel fork beside it, natural morning diner lighting, no text, no letters",
+        "wikimedia_query": "noodles"
+      },
+      {
+        "scene_id": "L02",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "你沒聽錯！消費者抱怨鐵板麵加肉95元，底下竟然還有人回一句要檢討自己。你們這些動不動叫消費者檢討自己的人，你回答我！薪水沒跟上百元早餐，難道連點一份配餐麵條都要先自我反省嗎？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己",
+        "document_paragraphs": [
+          "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己"
+        ],
+        "red_underline_quote": "他怒「早餐是在貴幾點」 網：要檢討自己",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L03",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "整排留言區直接炸鍋！把95元早餐跟飲料連環漲擺在一起看，怎麼每次一有風吹草動就喊漲，沒風沒雨時也照樣不降？把物價壓力全推給消費者檢討自己，這套擋箭牌早就讓人看破手腳！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@阿凱-x7k",
+            "time": "1天前",
+            "text": "點個鐵板麵加肉快破百，還要我檢討自己，那老闆要不要檢討一下麵跟醬成本多少",
+            "likes": 842
+          },
+          {
+            "user": "@臺北社畜日常",
+            "time": "1天前",
+            "text": "早餐95元加個大冰奶直接破百二，連12月30日北區飲料也要貴5到10元，薪水到底漲去哪",
+            "likes": 619
+          },
+          {
+            "user": "@早餐只喝大冰奶",
+            "time": "22小時前",
+            "text": "原物料跌的時候全部裝死沒降過半毛，一有風吹草動就全面調漲，這劇本演幾年了",
+            "likes": 534
+          },
+          {
+            "user": "@月底吃土小資",
+            "time": "19小時前",
+            "text": "說什麼要檢討自己的人，大概早餐都吃不用看價目表的吧，普通上班族真的吞不下去",
+            "likes": 411
+          },
+          {
+            "user": "@路過拆穿真相",
+            "time": "15小時前",
+            "text": "以前吃鐵板麵是圖便宜吃粗飽，現在95元還要另外加蛋才夠營養，不如直接吃便當",
+            "likes": 367
+          },
+          {
+            "user": "@便當漲到懷疑人生",
+            "time": "9小時前",
+            "text": "最怕這種漲完就回不去的價格，最後只剩消費者自己摸摸鼻子少吃一餐",
+            "likes": 295
+          }
+        ],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L04",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "把焦點從價格拉回內容物，營養師蕭瑋霖直接點名，早餐店常見的鐵板麵就是地雷級的血糖殺手！不想一早吃完就血糖震盪、頭腦昏沉，還得另行加點一顆蛋來補蛋白質，成本又再往上疊。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [
+          "經過一整晚的未進食，多數人一早就飢腸轆轆，身體也亟需早餐來補充能量，對此，營養師蕭瑋霖表示，若不想吃早餐後就血糖震盪，出現暈碳、頭袋昏沉，建議不管吃什麼早餐，一律加1顆蛋，以補充蛋白質，而早餐店常見的鐵板麵，其實是地雷級的血糖殺手。",
+          "蕭瑋霖在臉書粉專 「營養初 Nutrue - 營養師杯蓋」 發文指出，依據早餐店常見份量整理出「7種品項的血糖友善度排序」，但也強調這是依常見份量進行估算，每一家店略有不同，真正要比的是碳水化合物和蛋白質這兩欄。",
+          "雞肉沙拉熱量約250大卡，碳水化合物只有12公克、蛋白質22公克。",
+          "蛋餅（原味）熱量約230大卡，碳水化合物約28公克，份量小是它的優點。"
+        ],
+        "red_underline_quote": "早餐店常見的鐵板麵，其實是地雷級的血糖殺手",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L05",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "攤開營養數值比一比更諷刺！雞肉沙拉約250大卡，碳水只有12公克、蛋白質22公克；原味蛋餅也約230大卡、碳水28公克。反觀被當成95元主角賣的鐵板麵，本質卻是血糖殺手配餐！",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "早餐店價格體感 vs 營養與定位實況",
+          "left_title": "表面賣相與售價",
+          "left_points": [
+            "鐵板麵＋肉賣到 95 元",
+            "常被當作牛排或肉排餐配餐"
+          ],
+          "right_title": "營養師實測對照",
+          "right_points": [
+            "鐵板麵屬地雷級血糖殺手，需另加 1 顆蛋",
+            "雞肉沙拉約 250 大卡（碳水 12 克、蛋白 22 克）"
+          ],
+          "delta_badge": "蛋餅僅約 230 大卡"
+        },
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L06",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "更荒謬的是，鐵板麵本來常只是牛排排餐旁的配餐麵條，過去日本鐵板粉漿小吃甚至低價到叫一錢洋食。怎麼換到臺灣早餐店就賣到95元？這到底是成本全線飆升，還是定價權早就失衡？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial wide shot of a flat iron griddle in a commercial kitchen with steam rising over plain cooked noodles and onions, dramatic contrast lighting, clean unbranded cookware, no text, no letters",
+        "wikimedia_query": "street food"
+      },
+      {
+        "scene_id": "L07",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "更別提早餐店還必配大冰奶，醫師認證有4大關鍵能潤便！鐵板麵靠黑胡椒醬或蘑菇醬與洋蔥絲撐場面，營養師更整理出7種品項血糖友善度排序，真正要比的是碳水化合物與蛋白質兩欄，單點麵條只會讓你越吃越暈碳！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "document_paragraphs": [
+          "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便"
+        ],
+        "red_underline_quote": "醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L08",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "日本一錢洋食在1910年代只要約0.01日圓，戰後才加肉與炒麵變豪華；連2012年造價25萬歐元的試管肉漢堡，2023年投產成本都能降至每公斤100美元。反觀臺灣95元鐵板麵與北區手搖飲全面調價，到底誰給了他們只漲不跌的定價權？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "1910年代 一錢洋食 ≈ 0.01日圓",
+            "highlight": "0.01日圓",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "2012年 試管肉漢堡 = 25萬歐元 → 2023年 每公斤100美元",
+            "highlight": "每公斤100美元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "臺灣早餐 鐵板麵＋肉 = 95元（北區飲品全面調漲 5～10元）",
+            "highlight": "95元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "L09",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "narrative_explain",
+        "narration": "好吧認真來說，攤開鐵板麵公開定義條文，只寫在加熱鐵板或平底鍋炒制，常當牛排配餐搭洋蔥絲、雞蛋與黑胡椒或蘑菇醬。條文從頭到尾沒訂麵量跟肉重門檻，難怪端出鐵板麵加肉95元，依舊合乎字面定義。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "鐵板麵公開定義與條目說明",
+        "document_paragraphs": [
+          "鐵板麵是一種在加熱的鐵板（或平底鍋）上炒制的麵條料理。在臺灣常搭配黑胡椒醬或蘑菇醬食用，除作為早餐外，常作為牛排或其他肉排餐的配餐之一。其中一種做法是與爆香的洋蔥絲和煎熟的雞蛋搭配，輔以適量蘑菇醬。"
+        ],
+        "red_underline_quote": "常作為牛排或其他肉排餐的配餐之一",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of freshly cooked noodles on a hot iron griddle in a clean diner kitchen, no text, no letters",
+        "wikimedia_query": "noodles"
+      },
+      {
+        "scene_id": "L10",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "再看營養初粉專公佈的7種品項血糖友善度排序，開宗明義就寫這是依常見份量進行估算，每一家店略有不同。換句話說，早餐市場根本沒有統一的份量標示基準，消費者掏出高價買單，卻只能靠運氣猜實際份量。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "7種品項血糖友善度排序說明",
+        "document_paragraphs": [
+          "經過一整晚的未進食，多數人一早就飢腸轆轆，身體也亟需早餐來補充能量，對此，營養師蕭瑋霖表示，若不想吃早餐後就血糖震盪，出現暈碳、頭袋昏沉，建議不管吃什麼早餐，一律加1顆蛋，以補充蛋白質，而早餐店常見的鐵板麵，其實是地雷級的血糖殺手。",
+          "蕭瑋霖在臉書粉專 「營養初 Nutrue - 營養師杯蓋」 發文指出，依據早餐店常見份量整理出「7種品項的血糖友善度排序」，但也強調這是依常見份量進行估算，每一家店略有不同，真正要比的是碳水化合物和蛋白質這兩欄。",
+          "雞肉沙拉熱量約250大卡，碳水化合物只有12公克、蛋白質22公克。",
+          "蛋餅（原味）熱量約230大卡，碳水化合物約28公克，份量小是它的優點。"
+        ],
+        "red_underline_quote": "依常見份量進行估算，每一家店略有不同",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a restaurant menu board and breakfast plates without readable text, clean natural lighting",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L11",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "用算術直接拆開比！雞肉沙拉約250大卡、碳水12公克、蛋白質22公克；原味蛋餅約230大卡、碳水約28公克。熱量僅差20大卡，碳水卻多16公克超過兩倍，真正該比的是碳水跟蛋白質兩欄。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "雞肉沙拉 約250大卡 ｜ 碳水 12g ｜ 蛋白質 22g",
+            "highlight": "蛋白質 22g",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "原味蛋餅 約230大卡 ｜ 碳水 約28g（碳水差 +16g）",
+            "highlight": "碳水 約28g",
+            "highlight_color": "red"
+          },
+          {
+            "text": "熱量差 20大卡 vs 碳水暴增逾 2 倍（28g ÷ 12g）",
+            "highlight": "逾 2 倍",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a chicken salad bowl next to a plain egg crepe on a clean table, no text, no letters",
+        "wikimedia_query": "food"
+      },
+      {
+        "scene_id": "L12",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "結果你花95元點鐵板麵加肉，端上來卻是地雷級血糖殺手，吃完怕血糖震盪又暈碳昏沉，還得照營養師提醒一律加1顆蛋補蛋白質，配大冰奶靠4大關鍵潤便！花95元還要自費加蛋補救，到底誰該檢討？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a plate of stir-fried breakfast noodles with a fried egg and an iced milk tea cup, no text, no letters",
+        "wikimedia_query": "breakfast"
+      },
+      {
+        "scene_id": "L13",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "誰掌握定義權，誰就掌握定價權！御好燒只是水混小麥粉加料在鐵板煎成餅，廣島當地甚至並不叫廣島燒；培植肉更掛出人造肉、清潔肉、乾淨肉與健康肉等異名，難道換個稱呼就能重新包裝把定價墊高嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "名詞定義包裝 vs 公開實質內涵",
+          "left_title": "表面名稱與定價話術",
+          "left_points": [
+            "鐵板麵加肉從配餐變95元主餐",
+            "廣島風御好燒被外地稱為廣島燒",
+            "培植肉擁清潔肉、健康肉等異名"
+          ],
+          "right_title": "公開條目實質定義",
+          "right_points": [
+            "加熱鐵板炒麵原常作牛排配餐",
+            "水混小麥粉加料煎餅在廣島當地不稱廣島燒",
+            "幹細胞在培養皿分裂生長之肌肉組織"
+          ],
+          "delta_badge": "定義權決定定價"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a laboratory petri dish and raw meat preparation on a stainless steel table, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L14",
+        "scene_mode": "kinetic_black",
+        "voice_style": "hook_question",
+        "narration": "把成本時間軸排開更荒謬！牛肉成本最高，2012年試管肉漢堡要25萬歐元，2023年投產可降至每公斤100美元。生物工程都在降本，為何鐵板麵加肉95元、50嵐12/30北區還漲5到10元？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "2012年 試管肉漢堡成本 ＝ 25萬歐元",
+            "highlight": "25萬歐元",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "2023年 試管肉投產成本 ＝ 每公斤 100美元",
+            "highlight": "100美元",
+            "highlight_color": "green"
+          },
+          {
+            "text": "鐵板麵＋肉 95元 ｜ 50嵐 12/30 北區調漲 5～10元",
+            "highlight": "調漲 5～10元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of Taiwan banknotes and coins on a dark wooden counter, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L15",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "我們不針對早餐店或手搖飲基層店員，也不知道是進貨成本真沒降，還是順著調漲風向墊高售價，這交給主管機關查核認定！但少拿「要檢討自己」當無敵星星，把消費者當成接盤俠，這口氣誰吞得下去？",
+        "trigger_meme": true,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a busy street beverage shop counter and morning commuters in warm lighting, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L16",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "對照鐵板小吃演變史，明治時代東京「鼕鼕燒」只用醬油簡單調味，引進辣醬油加蔥、豆芽變一錢洋食；關西風再把高麗菜改綠蔥加牛蹄筋成蔥燒，戰後加洋白菜與肉蛋才豪華。漲價卻沒標準，到底升了什麼？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [
+          "御好燒（日語：お好み焼き／おこのみやき，羅馬化：okonomiyaki），又稱為什錦燒或隨意燒，是源自日本的一種鐵板燒小吃。製作方法是將水加入小麥粉攪拌形成粉漿，再加上蔬菜、肉類、魚類和貝類等材料，於鐵板上燒成煎餅，最後加上調味料進食。不同地方的御好燒在做法和材料上皆各具特色，其中最具代表性的有兩大派系，即關西風御好燒（大阪燒）和廣島風御好燒（廣島燒），實際上兩者發展的起源也不同。在關西風御好燒的基礎上，將高麗菜改為綠蔥，加上牛蹄筋，改為醬油味的蔥燒現在也大受歡迎。",
+          "又稱廣島燒（広島焼き／ひろしまやき），是御好燒的一個種類，主要流行於日本廣島地區。但在廣島當地並沒有將其稱呼為「廣島燒」。",
+          "明治時代在東京，有了叫做「鼕鼕燒」的醬油簡單調味煎餅，這可能和目前的文字燒（もんじゃ焼き）也有著發源關係。1910年代，日本引進的辣醬油開始普及，也應用到鼕鼕燒，改稱為「一錢洋食」。這是水混和麵粉，放在平面鐵板上烤，加上蔥、豆芽等少量蔬菜的，類似天津煎餅的食品。因為價錢廉宜，一錢（約0.01日圓）就可以吃到的洋味食品，故稱為之。",
+          "到二戰後，日本的食生活也開始平穩，在原來的一錢洋食上，增加洋白菜等蔬菜、加上肉類、煎雞蛋等，或還加上炒麵，按照客戶的「御好」（嗜好）調製的豪華食品也有了。這就是廣島風御好燒。"
+        ],
+        "red_underline_quote": "水混和麵粉，放在平面鐵板上烤，加上蔥、豆芽",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of sizzling savory batter with green onions and vegetables on a flat iron griddle, no text, no letters",
+        "wikimedia_query": "cooking"
+      },
+      {
+        "scene_id": "L17",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "經過一整晚未進食，多數人一早急需補充能量，營養師杯蓋點出原味蛋餅份量小才是優點。可50嵐店員都曝12/30北區最快全面調價，早餐配飲料越買越貴，份量標準卻全空白，這筆帳怎麼算？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [
+          "經過一整晚的未進食，多數人一早就飢腸轆轆，身體也亟需早餐來補充能量，對此，營養師蕭瑋霖表示，若不想吃早餐後就血糖震盪，出現暈碳、頭袋昏沉，建議不管吃什麼早餐，一律加1顆蛋，以補充蛋白質，而早餐店常見的鐵板麵，其實是地雷級的血糖殺手。",
+          "蕭瑋霖在臉書粉專 「營養初 Nutrue - 營養師杯蓋」 發文指出，依據早餐店常見份量整理出「7種品項的血糖友善度排序」，但也強調這是依常見份量進行估算，每一家店略有不同，真正要比的是碳水化合物和蛋白質這兩欄。",
+          "雞肉沙拉熱量約250大卡，碳水化合物只有12公克、蛋白質22公克。",
+          "蛋餅（原味）熱量約230大卡，碳水化合物約28公克，份量小是它的優點。"
+        ],
+        "red_underline_quote": "經過一整晚的未進食，多數人一早就飢腸轆轆",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a rolled egg crepe plate next to an iced tea cup on a clean diner counter, no text, no letters",
+        "wikimedia_query": "tea"
+      },
+      {
+        "scene_id": "L18",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "50嵐店員才曝12/30北區最快全面調價5到10元，回頭看鐵板麵加肉賣95元，竟有人叫消費者要檢討自己？從上游原料到零售選單，價格說漲就漲卻從不攤開成本，這門「約定俗成」生意到底怎麼算？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己",
+        "document_paragraphs": [],
+        "red_underline_quote": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a restaurant receipt next to coins on a wooden counter, moody natural lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L19",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "先拆解鐵板麵的真實構成！它原本常當牛排或其他肉排餐的配餐，在加熱鐵板或平底鍋炒制，靠爆香洋蔥絲、煎蛋配黑胡椒或蘑菇醬撐起整盤賣相。問題在於，麵條與肉排克重毫無標示，醬料就能掩蓋成本！",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "鐵板麵（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "常作為牛排或其他肉排餐的配餐之一",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of noodles sizzling on a dark cast iron griddle with sautéed onion strips and dark pepper sauce in a commercial kitchen, unbranded, no text, no letters",
+        "wikimedia_query": "kitchen"
+      },
+      {
+        "scene_id": "L20",
+        "scene_mode": "product_comparison",
+        "voice_style": "satire_punch",
+        "narration": "這招在鐵板小吃史上早就演過！御好燒骨子裡只是水混小麥粉，加辣醬油、蔥跟豆芽曾叫一錢洋食；把高麗菜換綠蔥加牛蹄筋就叫蔥燒，再添洋白菜肉蛋竟成豪華食品。底層都是廉價粉漿，換個名字就想收溢價？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "按照客戶的「御好」（嗜好）調製的豪華食品也有了",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "一錢洋食 vs 御好燒命名升級術",
+          "left_title": "戰前廉價原型",
+          "left_points": [
+            "一錢洋食僅約0.01日圓",
+            "水混麵粉加蔥、豆芽與辣醬油"
+          ],
+          "right_title": "戰後包裝改名",
+          "right_points": [
+            "換綠蔥牛蹄筋變「蔥燒」",
+            "加肉蛋炒麵改稱豪華「御好燒」"
+          ],
+          "delta_badge": "同基底換名賣高價"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of wheat flour batter poured onto a heated flat iron plate with chopped scallions and cabbage, warm documentary lighting, no text, no letters",
+        "wikimedia_query": "street food"
+      },
+      {
+        "scene_id": "L21",
+        "scene_mode": "ai_scene",
+        "voice_style": "narrative_explain",
+        "narration": "再看上游供應鏈怎麼用詞彙重塑價值！因牛肉生產成本最高，培植肉放試管或培養皿培養肌肉組織，靠組織工程解決免疫攻擊與成長因子。明明同是肌肉組織，產品名卻叫清潔肉、乾淨肉、合成肉或健康肉！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "培植肉（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "透過生物工程培養動物的肌肉細胞而成",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up inside a biomedical food laboratory showing sterile petri dishes under microscope light, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L22",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把價效比算式擺上黑板更殘酷！蕭瑋霖直言真正要比的是碳水與蛋白質兩欄：雞肉沙拉碳水僅12公克、蛋白22公克；原味蛋餅碳水卻飆到28公克。反觀95元鐵板麵加肉，高碳水還要你花錢再買蛋白質！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [],
+        "red_underline_quote": "真正要比的是碳水化合物和蛋白質這兩欄",
+        "kinetic_lines": [
+          {
+            "text": "雞肉沙拉 = 250大卡｜碳水 12g｜蛋白 22g",
+            "highlight": "蛋白 22g",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "原味蛋餅 = 230大卡｜碳水 28g (逾 2 倍)",
+            "highlight": "碳水 28g",
+            "highlight_color": "red"
+          },
+          {
+            "text": "試管肉成本: 25萬歐元(2012) → 100美元/kg(2023)",
+            "highlight": "100美元/kg",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "鐵板麵＋肉 95元 + 一律加1顆蛋 = 破百元",
+            "highlight": "95元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a minimalist dark slate desk with a mechanical calculator and fresh chicken salad bowl, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "calculator"
+      },
+      {
+        "scene_id": "L23",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "連營養師整理7種品項排序，都得強調依常見份量估算、每一家店略有不同，這意味什麼？你花95元買單，從麵條、醬料到肉量全靠業界默契與自由心證！連統一基準都沒有，偷工減料還是真漲價誰看得出？",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [
+          "經過一整晚的未進食，多數人一早就飢腸轆轆，身體也亟需早餐來補充能量，對此，營養師蕭瑋霖表示，若不想吃早餐後就血糖震盪，出現暈碳、頭袋昏沉，建議不管吃什麼早餐，一律加1顆蛋，以補充蛋白質，而早餐店常見的鐵板麵，其實是地雷級的血糖殺手。",
+          "蕭瑋霖在臉書粉專 「營養初 Nutrue - 營養師杯蓋」 發文指出，依據早餐店常見份量整理出「7種品項的血糖友善度排序」，但也強調這是依常見份量進行估算，每一家店略有不同，真正要比的是碳水化合物和蛋白質這兩欄。",
+          "雞肉沙拉熱量約250大卡，碳水化合物只有12公克、蛋白質22公克。",
+          "蛋餅（原味）熱量約230大卡，碳水化合物約28公克，份量小是它的優點。"
+        ],
+        "red_underline_quote": "依常見份量進行估算，每一家店略有不同",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of an unbranded stainless steel kitchen scale measuring raw noodles in a bright prep room, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L24",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更荒謬的是早餐選單加購邏輯！95元鐵板麵加肉吃完容易血糖震盪暈碳，為補蛋白質還得照建議一律加1顆蛋，再配醫認證4大關鍵潤便的大冰奶。用高碳水主食引流，加蛋配飲料剛好再賺你一手推破百元！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "document_paragraphs": [],
+        "red_underline_quote": "醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a breakfast plate with stir-fried noodles, a fried egg, and a sweating glass of iced milk tea on a diner table, clean unbranded cup, no text, no letters",
+        "wikimedia_query": "breakfast"
+      },
+      {
+        "scene_id": "L25",
+        "scene_mode": "netizen_comments",
+        "voice_style": "satire_punch",
+        "narration": "我們不知道這是上游報價沒回落，還是末端趁漲風順勢拉高毛利，這得交給主管機關查核認定！但把低成本粉漿、配餐與改名包裝當成「約定俗成」，再叫嫌95元貴的民眾「檢討自己」，這套遮羞布我們不買單！",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己",
+        "document_paragraphs": [],
+        "red_underline_quote": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [
+          {
+            "user": "@breakfast_watcher",
+            "time": "1天前",
+            "text": "麵條配黑胡椒醬賣95元，還要我檢討自己不夠努力？",
+            "likes": 842
+          },
+          {
+            "user": "@milk_tea_no_ice",
+            "time": "1天前",
+            "text": "50嵐12/30北區貴5到10元，早餐加飲料直接變吃便當價",
+            "likes": 619
+          },
+          {
+            "user": "@taipei_commuter",
+            "time": "22小時前",
+            "text": "以前配牛排的麵現在變主角，份量沒變價格直接起飛",
+            "likes": 530
+          },
+          {
+            "user": "@carb_sleepy",
+            "time": "18小時前",
+            "text": "吃完鐵板麵暈碳還要加蛋配大冰奶，通腸順便通錢包",
+            "likes": 475
+          },
+          {
+            "user": "@audit_hedgehog_fan",
+            "time": "12小時前",
+            "text": "改個名字就變豪華料理，一錢洋食看到都要哭了",
+            "likes": 388
+          },
+          {
+            "user": "@plain_egg_roll",
+            "time": "6小時前",
+            "text": "原物料跌不降、一有風聲就調價，到底誰該檢討？",
+            "likes": 294
+          }
+        ],
+        "image_prompt": "Photorealistic editorial close-up of a busy morning street food stall counter from behind, steam rising over an iron griddle, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L26",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "對照產業端更諷刺：組織工程學本在解決移植器官後的細胞反應，俄羅斯用安格斯牛組織做的試管肉，投產都能降至每公斤100美元想解糧食危機；反觀手搖飲才傳北區恐貴5元，店員直接曝貴5到10元全面調價！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "培植肉（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "在2023年投產時可降至每公斤100美元",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "生技降本實況 vs 零售調價彈性",
+          "left_title": "生物工程降本軌跡",
+          "left_points": [
+            "研究移植器官後細胞免疫反應",
+            "2023投產降至每公斤100美元"
+          ],
+          "right_title": "連鎖飲品喊漲區間",
+          "right_points": [
+            "12/30北區傳飲品恐貴5元",
+            "店員曝貴5～10元全面調價"
+          ],
+          "delta_badge": "科技降本零售照漲"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of stainless steel industrial food processing equipment in a clean modern facility, cool documentary lighting, unbranded surface, no text, no letters",
+        "wikimedia_query": "factory"
+      },
+      {
+        "scene_id": "L27",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "就像關西風與廣島風起源本就不同，加魚類貝類或蔬菜就能換套說法定價；當飢腸轆轆的你走進店裡，從鐵板麵份量到飲料貴5到10元全靠默契說了算，到底誰給了業者把黑箱漲價當理所當然的權力？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "實際上兩者發展的起源也不同",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a diner table in morning light with an empty ceramic plate and condensation glass, unbranded clean surface, shallow depth of field, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L28",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "先把時間線排出來，怎麼越對比越荒謬？試管肉在2012年造一顆漢堡成本高達25萬歐元，照樣攤開寫明非動物取得與肌肉組織來源；反觀臺灣早餐店鐵板麵加肉賣到95元，嫌貴居然還要買單民眾檢討自己？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己",
+        "document_paragraphs": [],
+        "red_underline_quote": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of a hot iron griddle cooking noodles with steam rising in a busy morning breakfast stall, warm tungsten lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "noodles"
+      },
+      {
+        "scene_id": "L29",
+        "scene_mode": "gov_web_portal",
+        "voice_style": "narrative_explain",
+        "narration": "對照日本對鐵板粉漿小吃的界定就非常清楚！御好燒又稱什錦燒或隨意燒，關西大阪燒與廣島燒起源不同，廣島當地甚至不叫廣島燒；1910年代一錢洋食約0.01日圓，明明白白把廉宜價格標進產品名字裡。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [
+          "御好燒（日語：お好み焼き／おこのみやき，羅馬化：okonomiyaki），又稱為什錦燒或隨意燒，是源自日本的一種鐵板燒小吃。製作方法是將水加入小麥粉攪拌形成粉漿，再加上蔬菜、肉類、魚類和貝類等材料，於鐵板上燒成煎餅，最後加上調味料進食。不同地方的御好燒在做法和材料上皆各具特色，其中最具代表性的有兩大派系，即關西風御好燒（大阪燒）和廣島風御好燒（廣島燒），實際上兩者發展的起源也不同。在關西風御好燒的基礎上，將高麗菜改為綠蔥，加上牛蹄筋，改為醬油味的蔥燒現在也大受歡迎。",
+          "又稱廣島燒（広島焼き／ひろしまやき），是御好燒的一個種類，主要流行於日本廣島地區。但在廣島當地並沒有將其稱呼為「廣島燒」。",
+          "明治時代在東京，有了叫做「鼕鼕燒」的醬油簡單調味煎餅，這可能和目前的文字燒（もんじゃ焼き）也有著發源關係。1910年代，日本引進的辣醬油開始普及，也應用到鼕鼕燒，改稱為「一錢洋食」。這是水混和麵粉，放在平面鐵板上烤，加上蔥、豆芽等少量蔬菜的，類似天津煎餅的食品。因為價錢廉宜，一錢（約0.01日圓）就可以吃到的洋味食品，故稱為之。",
+          "到二戰後，日本的食生活也開始平穩，在原來的一錢洋食上，增加洋白菜等蔬菜、加上肉類、煎雞蛋等，或還加上炒麵，按照客戶的「御好」（嗜好）調製的豪華食品也有了。這就是廣島風御好燒。"
+        ],
+        "red_underline_quote": "但在廣島當地並沒有將其稱呼為「廣島燒」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of a flat steel teppanyaki plate with sizzling batter and chopped cabbage in a clean Japanese diner kitchen, natural side lighting, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L30",
+        "scene_mode": "news_portal",
+        "voice_style": "satire_punch",
+        "narration": "連培植肉都要老實標成人工肉、工程肉、試管肉或合成肉，明講非動物取得。你回答我！怎麼一換成臺灣桌上那盤95元鐵板麵加肉、北區50嵐12月30日喊貴5到10元，成分比例卻全靠消費者帶放大鏡猜？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己",
+        "document_paragraphs": [
+          "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己"
+        ],
+        "red_underline_quote": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a beverage cup beside a breakfast plate on a wooden counter, shallow depth of field, neutral daylight, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L31",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "把熱量跟營養數字攤開對照更刺眼！雞肉沙拉250大卡，碳水僅12公克、蛋白22公克；原味蛋餅230大卡，碳水已達28公克。吃錯高碳水早餐害人血糖震盪暈碳，關鍵就在碳水跟蛋白這兩欄選單沒明寫。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [],
+        "red_underline_quote": "真正要比的是碳水化合物和蛋白質這兩欄",
+        "kinetic_lines": [
+          {
+            "text": "雞肉沙拉 約250大卡：碳水 12公克 / 蛋白 22公克",
+            "highlight": "蛋白 22公克",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "原味蛋餅 約230大卡：碳水 約28公克",
+            "highlight": "碳水 約28公克",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of a fresh bowl of chicken salad with leafy greens on a clean kitchen counter beside measuring scales, crisp studio daylight, no text, no letters",
+        "wikimedia_query": "breakfast"
+      },
+      {
+        "scene_id": "L32",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "把公開對照表攤開更驚人！一邊連0.01日圓一錢洋食、2023年每公斤100美元試管肉都講明材料與降本路徑；另一邊卻把當牛排配餐的炒麵搭洋蔥絲跟蘑菇醬賣95元，份量規格卻變成每一家店略有不同。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "鐵板麵（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "常作為牛排或其他肉排餐的配餐之一",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "國際成本公開追蹤 vs 臺灣早餐份量黑盒",
+          "left_title": "國際與歷史公開基準",
+          "left_points": [
+            "1910年代一錢洋食約0.01日圓明碼定位",
+            "2023年俄羅斯試管肉降至每公斤100美元"
+          ],
+          "right_title": "臺灣鐵板麵＋肉實況",
+          "right_points": [
+            "原為肉排配餐炒麵搭黑胡椒或蘑菇醬",
+            "常見份量估算每一家店略有不同"
+          ],
+          "delta_badge": "份量無統一基準"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic documentary photograph of laboratory glassware and stainless steel food testing equipment in a clean bright lab, shallow depth of field, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L33",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "別拿「各家不同」當無敵星星！一錢洋食都標得出定位，難道炒盤鐵板麵會比試管肉更難寫清份量與碳水嗎？誰掌握定義權，誰就握有割韭菜的籌碼；至於背後是成本反映或順勢墊高，就得交給主管機關查核認定！",
+        "trigger_meme": true,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "一錢（約0.01日圓）就可以吃到的洋味食品",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial shot of printed price menus and receipts spread across an office inspection desk under cool overhead lighting, clean unbranded props, no legible text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L34",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "更荒唐的是，95元鐵板麵加肉被嫌貴，竟還有人反嗆「要檢討自己」？照營養師建議加1顆蛋配4大關鍵潤便大冰奶，再碰上50嵐北區貴5到10元，留言區當然直接炸鍋！下一幕直接教你怎麼抓出明細自保。",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "document_paragraphs": [],
+        "red_underline_quote": "醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary shot of commuters waiting in line at an urban Taiwanese street corner takeaway counter in morning light, candid atmosphere, clean unbranded signage, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L35",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "先看歷史與科技端怎麼對待規格！二戰後日本在一錢洋食上添洋白菜、肉類、煎蛋甚至加炒麵，才算按嗜好調製的豪華廣島風御好燒；反觀培植肉就算取名清潔肉或健康肉，也得先講明是從動物抽取幹細胞培養。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "加上肉類、煎雞蛋等，或還加上炒麵",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "規格演化透明化 vs 現代命名規範",
+          "left_title": "日本御好燒演化",
+          "left_points": [
+            "一錢洋食加洋白菜肉蛋與炒麵",
+            "按客戶嗜好調製定位明確"
+          ],
+          "right_title": "培植肉命名界定",
+          "right_points": [
+            "可用清潔肉乾淨肉或健康肉",
+            "須明確屬於幹細胞培養肌肉組織"
+          ],
+          "delta_badge": "加料與來源皆明示"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of chopped cabbage, noodles, and egg sizzling on a flat steel griddle in a quiet diner kitchen, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "kitchen"
+      },
+      {
+        "scene_id": "L36",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "你回答我！一早飢腸轆轆急需補充能量，花95元買地雷級血糖殺手，搭50嵐全面調整商品價格的飲料，7種品項排序卻全靠自己拿放大鏡猜？是成本真漲到頂，還是趁亂收割？進下一幕直接算清楚！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [],
+        "red_underline_quote": "鐵板麵，其實是地雷級的血糖殺手",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic documentary close-up of a steaming breakfast plate and iced tea cup on a stainless steel counter in morning daylight, shallow depth of field, no text, no letters",
+        "wikimedia_query": "breakfast"
+      },
+      {
+        "scene_id": "L37",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "一定有人跳出來護航說：『大家都知道那是行銷名稱，各家份量本來就不同，管太嚴店家怎麼活？』你回答我！豬肉能為了好賣改標成牛肉嗎？把牛排配餐賣到95元，這究竟叫行銷慣例，還是把模糊定義當成無敵星星？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己",
+        "document_paragraphs": [],
+        "red_underline_quote": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of pan-fried noodles sizzling on an iron griddle in a busy morning diner, steam rising, clean unbranded plates, no text, no letters",
+        "wikimedia_query": "noodles"
+      },
+      {
+        "scene_id": "L38",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "hook_question",
+        "narration": "別拿難界定當藉口！看公開飲食定義：高麗菜改綠蔥加牛蹄筋就得叫蔥燒；一錢洋食約0.01日圓，添肉蛋炒麵才叫廣島風。反觀95元鐵板麵搭50嵐12月30日北區傳貴5到10元，為何連基準線都不用講清楚？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "公開飲食制度條目：御好燒分類與命名沿革",
+        "document_paragraphs": [
+          "御好燒（日語：お好み焼き／おこのみやき，羅馬化：okonomiyaki），又稱為什錦燒或隨意燒，是源自日本的一種鐵板燒小吃。製作方法是將水加入小麥粉攪拌形成粉漿，再加上蔬菜、肉類、魚類和貝類等材料，於鐵板上燒成煎餅，最後加上調味料進食。不同地方的御好燒在做法和材料上皆各具特色，其中最具代表性的有兩大派系，即關西風御好燒（大阪燒）和廣島風御好燒（廣島燒），實際上兩者發展的起源也不同。在關西風御好燒的基礎上，將高麗菜改為綠蔥，加上牛蹄筋，改為醬油味的蔥燒現在也大受歡迎。",
+          "又稱廣島燒（広島焼き／ひろしまやき），是御好燒的一個種類，主要流行於日本廣島地區。但在廣島當地並沒有將其稱呼為「廣島燒」。",
+          "明治時代在東京，有了叫做「鼕鼕燒」的醬油簡單調味煎餅，這可能和目前的文字燒（もんじゃ焼き）也有著發源關係。1910年代，日本引進的辣醬油開始普及，也應用到鼕鼕燒，改稱為「一錢洋食」。這是水混和麵粉，放在平面鐵板上烤，加上蔥、豆芽等少量蔬菜的，類似天津煎餅的食品。因為價錢廉宜，一錢（約0.01日圓）就可以吃到的洋味食品，故稱為之。",
+          "到二戰後，日本的食生活也開始平穩，在原來的一錢洋食上，增加洋白菜等蔬菜、加上肉類、煎雞蛋等，或還加上炒麵，按照客戶的「御好」（嗜好）調製的豪華食品也有了。這就是廣島風御好燒。"
+        ],
+        "red_underline_quote": "將高麗菜改為綠蔥，加上牛蹄筋，改為醬油味的蔥燒",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of culinary reference documents and open notebook on a wooden desk, warm studio lighting, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "food"
+      },
+      {
+        "scene_id": "L39",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "這就是典型的劣幣驅逐良幣！老實公開雞肉沙拉250大卡、碳水12公克、蛋白22公克，或把蛋餅碳水28公克寫清的店家，成本全攤在陽光下；反觀靠黑箱份量賣95元的地雷組合，反而把老實標示的業者逼退市場！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [],
+        "red_underline_quote": "碳水化合物只有12公克、蛋白質22公克",
+        "kinetic_lines": [
+          {
+            "text": "雞肉沙拉：250大卡｜碳水 12g + 蛋白 22g",
+            "highlight": "蛋白 22g",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "原味蛋餅：230大卡｜碳水 28g（份量透明）",
+            "highlight": "碳水 28g",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "鐵板麵＋肉：95元｜血糖地雷＋規格黑箱",
+            "highlight": "95元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Minimalist high-contrast studio shot of fresh grilled chicken salad next to plain omelet on clean white ceramic plates, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L40",
+        "scene_mode": "product_comparison",
+        "voice_style": "hook_question",
+        "narration": "我不站隊也不針對特定業者，我們只看公開資料本身！當市場不要求寫清7種品項排序與碳水蛋白比，不知道是上游進貨規格就沒列明，還是末端順手簡化了標示又跟著喊漲，不知道是哪一種，這得交給主管機關查核認定！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "公開資訊透明度對照：嚴謹標示 vs 模糊慣例",
+        "document_paragraphs": [],
+        "red_underline_quote": "真正要比的是碳水化合物和蛋白質這兩欄",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "透明標示成本 vs 模糊定價優勢",
+          "left_title": "嚴謹公開規格端",
+          "left_points": [
+            "明確揭露熱量、碳水與蛋白質資料",
+            "材料變更即正名區分（如蔥燒、廣島風）",
+            "試管肉從25萬歐元降至100美元皆透明"
+          ],
+          "right_title": "模糊定價與話術端",
+          "right_points": [
+            "鐵板麵＋肉95元仍以各家份量不同帶過",
+            "50嵐12/30北區傳全面調整貴5～10元",
+            "消費者質疑高價卻被反嗆要檢討自己"
+          ],
+          "delta_badge": "資訊不對稱懲罰老實人"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial overhead shot of a clean balance scale with fresh ingredients on one side and blank price tags on the other, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L41",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "別怪消費者翻臉！一邊是95元鐵板麵加肉還要民眾『檢討自己』，另一邊連50嵐12月30日北區都傳出全面調漲5到10元；資訊不對稱又把責任推給買單的人，留言區誰吞得下這口氣，難怪網友直接炸鍋開酸！",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "document_paragraphs": [],
+        "red_underline_quote": "醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic close-up of an iced milk tea cup with condensation droplets beside a warm breakfast plate on a counter, clean unbranded surface, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L42",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "說穿了，誰掌握定義權，誰就握有割韭菜的籌碼！連試管肉都能寫明2012年25萬歐元降到2023年每公斤100美元，憑什麼早餐跟手搖飲反而越漲越模糊？面對這場資訊不對稱的遊戲，消費者到底該怎麼拆穿？",
+        "trigger_meme": true,
+        "citation_id": "S4",
+        "document_heading": "鐵板麵（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "除作為早餐外，常作為牛排或其他肉排餐的配餐之一",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of New Taiwan Dollar coins and banknotes stacked beside an empty ceramic plate on a dark table, dramatic moody lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L43",
+        "scene_mode": "news_portal",
+        "voice_style": "narrative_explain",
+        "narration": "營養師蕭瑋霖都提醒，經過一整晚未進食，吃錯會血糖震盪、頭袋昏沉，連原味蛋餅都得靠份量小當優點；反觀培植肉連牛肉成本最高都講清楚，一盤炒麵搭黑胡椒或蘑菇醬卻能含糊賣到95元！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [
+          "經過一整晚的未進食，多數人一早就飢腸轆轆，身體也亟需早餐來補充能量，對此，營養師蕭瑋霖表示，若不想吃早餐後就血糖震盪，出現暈碳、頭袋昏沉，建議不管吃什麼早餐，一律加1顆蛋，以補充蛋白質，而早餐店常見的鐵板麵，其實是地雷級的血糖殺手。",
+          "蕭瑋霖在臉書粉專 「營養初 Nutrue - 營養師杯蓋」 發文指出，依據早餐店常見份量整理出「7種品項的血糖友善度排序」，但也強調這是依常見份量進行估算，每一家店略有不同，真正要比的是碳水化合物和蛋白質這兩欄。",
+          "雞肉沙拉熱量約250大卡，碳水化合物只有12公克、蛋白質22公克。",
+          "蛋餅（原味）熱量約230大卡，碳水化合物約28公克，份量小是它的優點。"
+        ],
+        "red_underline_quote": "若不想吃早餐後就血糖震盪，出現暈碳",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of scientific nutrition measurement tools and clean ceramic breakfast dishes on a stainless steel table, no text, no letters",
+        "wikimedia_query": "laboratory"
+      },
+      {
+        "scene_id": "L44",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "明治時代東京連鼕鼕燒搭辣醬油都能正名一錢洋食，寫清麵粉混水配蔥與豆芽；反觀我們，鐵板炒麵搭爆香洋蔥絲與煎蛋卻只剩「各店略有不同」當遮羞布！老實標示反而變傻子，這套遊戲規則不改能行嗎？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "御好燒（制度定義與國際背景）",
+        "document_paragraphs": [],
+        "red_underline_quote": "引進的辣醬油開始普及，也應用到鼕鼕燒",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of sizzling onions, fried egg, and wheat batter cooking on a hot flat iron griddle, rising steam, clean unbranded cookware, no text, no letters",
+        "wikimedia_query": "cooking"
+      },
+      {
+        "scene_id": "L45",
+        "scene_mode": "product_comparison",
+        "voice_style": "narrative_explain",
+        "narration": "不想一早花冤枉錢又怕暈碳，第一招先學會看懂對照表！點餐別只看品名，真正要比的是碳水化合物和蛋白質這兩欄：雞肉沙拉碳水12公克、蛋白22公克，原味蛋餅碳水28公克，資料攤開才算透明。",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": {
+          "heading": "公開營養基準 vs 黑箱定價品項",
+          "left_title": "份量模糊又喊漲",
+          "left_points": [
+            "鐵板麵＋肉 95 元無固定克數標示",
+            "僅以各家份量不同帶過難比較"
+          ],
+          "right_title": "營養表實測基準",
+          "right_points": [
+            "雞肉沙拉 250 大卡｜碳水 12g｜蛋白 22g",
+            "原味蛋餅 230 大卡｜碳水 28g"
+          ],
+          "delta_badge": "先比碳水與蛋白"
+        },
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a clean white plate with grilled chicken salad and an unbranded plain egg pancake on a wooden table, soft morning window light, no text, no letters",
+        "wikimedia_query": "supermarket"
+      },
+      {
+        "scene_id": "L46",
+        "scene_mode": "kinetic_black",
+        "voice_style": "narrative_explain",
+        "narration": "算盤再打精一點！經過一整晚未進食，怕血糖震盪、暈碳昏沉，第二招就是不管吃什麼一律加1顆蛋補蛋白質；別花95元硬吞地雷澱粉配蘑菇醬，再搭北區恐貴5到10元的漲價飲品讓荷包失血。",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "雞肉沙拉: 250大卡 | 碳水12g | 蛋白22g",
+            "highlight": "蛋白22g",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "原味蛋餅: 230大卡 | 碳水28g + 加1顆蛋",
+            "highlight": "+ 加1顆蛋",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "鐵板麵＋肉 95元 + 50嵐北區 貴5～10元",
+            "highlight": "95元 + 貴5～10元",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a freshly fried egg beside coins on a dark slate counter, moody studio lighting, clean unbranded surfaces, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L47",
+        "scene_mode": "news_portal",
+        "voice_style": "hook_question",
+        "narration": "遇到品項喊漲卻連碳水和蛋白質這兩欄都查不清，第三招就是留存選單與標示截圖，直接把資料交給主管機關！不知是上游規格就沒列明，還是末端自己簡化標示，這就交由查核認定！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」",
+        "document_paragraphs": [
+          "經過一整晚的未進食，多數人一早就飢腸轆轆，身體也亟需早餐來補充能量，對此，營養師蕭瑋霖表示，若不想吃早餐後就血糖震盪，出現暈碳、頭袋昏沉，建議不管吃什麼早餐，一律加1顆蛋，以補充蛋白質，而早餐店常見的鐵板麵，其實是地雷級的血糖殺手。",
+          "蕭瑋霖在臉書粉專 「營養初 Nutrue - 營養師杯蓋」 發文指出，依據早餐店常見份量整理出「7種品項的血糖友善度排序」，但也強調這是依常見份量進行估算，每一家店略有不同，真正要比的是碳水化合物和蛋白質這兩欄。",
+          "雞肉沙拉熱量約250大卡，碳水化合物只有12公克、蛋白質22公克。",
+          "蛋餅（原味）熱量約230大卡，碳水化合物約28公克，份量小是它的優點。"
+        ],
+        "red_underline_quote": "真正要比的是碳水化合物和蛋白質這兩欄",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a person holding a smartphone taking a photo of a blank paper receipt on a cafe counter, shallow depth of field, no text, no letters",
+        "wikimedia_query": "office"
+      },
+      {
+        "scene_id": "L48",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "但最荒謬的是，早餐一漲價就有人反嗆要檢討自己！你回答我，鐵板麵加肉賣95元、50嵐北區全面貴5到10元，規格透明度在哪？憑什麼業者喊漲叫反映成本，消費者問句依據反而該檢討自己？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a steaming iron griddle with plain noodles and meat in a busy breakfast shop kitchen, dramatic sidelighting, no text, no logos",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "L49",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "當一項日常消費品，只有在成分跟份量模糊不清時，才能理直氣壯地一路調漲，這早就不是單純的市場波動，而是制度默許資訊落差變成定價護盾！寫清規格的被逐項檢視，沒標明的反而越漲越順手。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic editorial close-up of a sealed plain plastic drink cup with ice and milk tea next to stacked coins on a wet metal counter, stark documentary lighting, no text, no letters",
+        "wikimedia_query": "money"
+      },
+      {
+        "scene_id": "L50",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "如果主管機關對標示規範只管到這一步，那下一次早餐跟手搖飲再度調漲時，這個市場究竟是在教育消費者理解真正的成本結構，還是隻想測試民眾吞得下多少不透明，才會開口問一句：憑什麼？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Photorealistic wide documentary shot of an empty morning city street in Taiwan with shuttered storefronts and faint dawn mist, cool desaturated tones, no readable signs, no text",
+        "wikimedia_query": "street"
+      }
+    ],
+    "thumbnail_line1": "鐵板麵加肉賣95元?",
+    "thumbnail_line2": "嫌貴竟叫你檢討自己!",
+    "thumbnail_image_prompt": "Top-down 90-degree full-frame Taiwanese sizzling black-pepper iron-plate noodles with glossy runny sunny-side-up egg, seared pork chop slices and bright green scallions on black cast-iron platter over brushed stainless-steel counter",
+    "thumbnail_style": "overhead_macro_fullbleed",
+    "thumbnail_color_polarity": "yellow_top"
+  },
+  "short_video": {
+    "title": "鐵板麵加肉95元嫌貴還要檢討自己？原物料跌價怎不見你降價？ #早餐漲價 #物價通膨 #刺蝟不買單",
+    "top_hook_line1": "鐵板麵加肉95元？",
+    "top_hook_line2": "嫌貴竟要檢討自己！",
+    "hook_line2_color": "red",
+    "hook_highlight_words": [
+      "95元",
+      "檢討自己"
+    ],
+    "scenes": [
+      {
+        "scene_id": "S01",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "一份鐵板麵加肉賣到九十五元，你們這些在旁邊喊「要檢討自己」的人，你回答我！原本在牛排旁當配餐的麵條配醬汁，現在賣到這個價位，嫌貴還要被叫去檢討自己，到底誰給你的底氣反過來教訓消費者？",
+        "trigger_meme": true,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": "restaurant"
+      },
+      {
+        "scene_id": "S02",
+        "scene_mode": "ai_scene",
+        "voice_style": "satire_punch",
+        "narration": "二〇二三年二月這則貼文一出來，當事人怒問早餐是在貴幾點，底下竟然有人冷回一句要檢討自己？我問你，你是覺得吃早餐的人太嬌貴，還是覺得只要喊一聲成本漲價，大家就該閉嘴微笑吞下去才叫懂事？",
+        "trigger_meme": false,
+        "citation_id": "S2",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "鐵板麵＋肉95元！他怒「早餐是在貴幾點」",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S03",
+        "scene_mode": "official_gov_doc",
+        "voice_style": "satire_punch",
+        "narration": "別再拿成本當萬用擋箭牌了！每次價格一路往上跳，馬上有人跳出來要消費者檢討自己，這不就是把基本常識按在地上摩擦嗎？店租跟管銷固然有壓力，但你把麵條配肉賣到九十五元，憑什麼連我們嫌貴的資格都要沒收？",
+        "trigger_meme": false,
+        "citation_id": "S3",
+        "document_heading": "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便",
+        "document_paragraphs": [
+          "順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便"
+        ],
+        "red_underline_quote": "順暢傳說是真的！醫認證「早餐店大冰奶」4",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S04",
+        "scene_mode": "ai_scene",
+        "voice_style": "short_energetic",
+        "narration": "我們把公開資料攤開對照：鐵板麵原本常是牛排配餐，對照一九一〇年代約〇點〇一日圓的鐵板一錢洋食，本就是庶民澱粉；營養師蕭瑋霖更點名它是血糖殺手，吃完容易暈碳，不管吃什麼都建議再加一顆蛋。",
+        "trigger_meme": false,
+        "citation_id": "S4",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S05",
+        "scene_mode": "ai_scene",
+        "voice_style": "hook_question",
+        "narration": "你看看這個反差有多荒謬！連實驗室的培植肉，成本都能從二〇一二年一個漢堡二十五萬歐元，降到二〇二三年每公斤一百美元；反觀九十五元的鐵板麵加肉，蛋白質還得靠加蛋去補，你跟我說這是消費者的錯？",
+        "trigger_meme": false,
+        "citation_id": "S5",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "Documentary close-up photography inside a bright modern retail store, clean unbranded packaging, shallow depth of field, natural lighting, no text, no letters",
+        "wikimedia_query": ""
+      },
+      {
+        "scene_id": "S06",
+        "scene_mode": "kinetic_black",
+        "voice_style": "satire_punch",
+        "narration": "花九十五塊吃一盤血糖殺手，還要再加蛋補營養，順便靠大冰奶潤便清腸胃，回頭卻被嗆一句要檢討自己？在你每天沒苦硬吃的時候，到底是誰拿你吞下去的錢去吃香喝辣，這塊遮羞布不撕開放到檯面上講行嗎！",
+        "trigger_meme": false,
+        "citation_id": "S1",
+        "document_heading": "",
+        "document_paragraphs": [],
+        "red_underline_quote": "",
+        "kinetic_lines": [
+          {
+            "text": "花九十五塊吃一盤血糖殺手",
+            "highlight": "",
+            "highlight_color": "yellow"
+          },
+          {
+            "text": "還要再加蛋補營養",
+            "highlight": "",
+            "highlight_color": "red"
+          }
+        ],
+        "comparison": null,
+        "comments": [],
+        "image_prompt": "",
+        "wikimedia_query": "money"
+      }
+    ]
+  },
+  "long_description": "鐵板麵加肉賣到95元？嫌早餐太貴竟反過來要消費者檢討自己？原物料跌不降、風吹草動就漲價，臺灣人就活該被當盤子嗎？\n\n【內容性質、用語定義、資料口徑與評論範圍說明】\n\n一、公共議題討論定位\n本影片針對「鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己？原物料跌的時候不降、一有風吹草動就漲價？」相關之公開法規、官方統計、市場結構與消費者知情權等可受公評之公共議題，進行公開資料整理、跨國制度比較與獨立評論。\n\n二、評論修辭與主觀意圖邊界\n本片標題、縮圖及口播中使用之 「盤子」、「護航」、「割韭菜」 等強烈評論或反諷性語彙，係針對資訊不對稱、標示落差或制度現象所作之評論性表達；除片中已明確引述檢調起訴或主管機關裁罰公告之個案外，本片並非宣稱相關商品、企業或政策均已經司法或主管機關認定違法，亦非認定任何特定業者或個人具有故意詐欺、造假之主觀犯意。\n\n三、資料查證範圍與主管機關權限\n本片涉及之商品售價、份量規格、客製化收費規則、企業公開財報及媒體實測結果，均依影片製作時可取得之公開資料整理；不同門市、時段或促銷方案可能存在實際差異。相關定價拆分、容量變更或行銷標示是否涉及《消費者保護法》或《公平交易法》第 21 條等規範，應由消保官及公平交易委員會依具體個案事實認定。\n\n四、數據推算與輿論引用說明\n影片中呈現之價格結構換算、原料比例或預算／統計推算，旨在輔助理解公開數據與制度誘因；實際商業定價受物流冷鏈、包材、通路抽成、稅費與管銷成本等多重因素影響，相關價差不代表全數為特定業者之淨利。\n引用媒體報導與網路公開留言，旨在呈現事件脈絡與社會輿論反應；個別網友留言僅代表該留言者個人觀點，不代表本頻道將其視為已經證實之客觀事實。\n\n五、對事不對人與善意補充管道\n本片堅持對事不對人、不評論個人私領域，亦不作任何政黨選邊。本頻道以促進消費資訊透明與公共利益教育為目的；歡迎相關業者、公會或主管機關針對影片引用之公開資訊提出可供核對之具體補充資料，如日後有官方新制或來源更新，本頻道將視情況於說明欄補充說明。\n\n【主要公開資料與法規參考來源】：\n• [S1] 中時新聞網（2026-09-30）：早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」 accessed:20261203\n  https://www.chinatimes.com/realtimenews/20261001001407-260418\n• [S2] TVBS新聞（2023-02-11）：鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己 accessed:20261203\n  https://news.tvbs.com.tw\n• [S3] TVBS新聞（2023-02-22）：順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便 accessed:20261203\n  https://news.tvbs.com.tw\n• [S4] 維基百科公開條目（2026-12-03）：鐵板麵（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E9%90%B5%E6%9D%BF%E9%BA%B5\n• [S5] 維基百科公開條目（2026-12-03）：御好燒（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E5%BE%A1%E5%A5%BD%E7%87%92\n\n#早餐漲價 #鐵板麵95元 #原物料價格 #物價通膨 #臺灣早餐 #刺蝟不買單\n\nThis channel presents independent analysis based on publicly available information, including government statistics, academic research, international regulations, and credible industry data.\nOur content focuses on prices, wages, food labeling, industry structures, and transparency issues that affect everyday life. The goal is to provide clear, well-sourced insights for public understanding and educational purposes.\nAll content on this channel is informational in nature. Nothing here should be interpreted as legal, financial, medical, or professional advice.\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。",
+  "short_description": "▶ 完整數據與法規拆解正片：《鐵板麵加肉賣到95元？嫌早餐太貴竟反過來要消費者檢討自己？原物料跌不降、風吹草動就漲價，臺灣人就活該被當盤子嗎？》\n\n【評論範圍與來源說明】：本短片基於公開法規、官方統計與媒體報導進行公共利益評論；片中反諷修辭旨在凸顯制度與標示落差，並非對特定業者作違法或詐欺認定，個別個案仍以主管機關查核與正片說明欄完整來源為準。\n\n【主要公開資料與法規參考來源】：\n• [S1] 中時新聞網（2026-09-30）：早餐別點！鐵板麵成地雷 營養師：不管吃什麼「一律加蛋」 accessed:20261203\n  https://www.chinatimes.com/realtimenews/20261001001407-260418\n• [S2] TVBS新聞（2023-02-11）：鐵板麵＋肉95元！他怒「早餐是在貴幾點」 網：要檢討自己 accessed:20261203\n  https://news.tvbs.com.tw\n• [S3] TVBS新聞（2023-02-22）：順暢傳說是真的！醫認證「早餐店大冰奶」4大關鍵能潤便 accessed:20261203\n  https://news.tvbs.com.tw\n• [S4] 維基百科公開條目（2026-12-03）：鐵板麵（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E9%90%B5%E6%9D%BF%E9%BA%B5\n• [S5] 維基百科公開條目（2026-12-03）：御好燒（制度定義與國際背景） accessed:20261203\n  https://zh.wikipedia.org/zh-tw/%E5%BE%A1%E5%A5%BD%E7%87%92\n\n本頻道以公開資料、國際法規、政府統計、學術研究與可靠的產業資訊為基礎，進行跨領域的事實整理與分析。內容聚焦於物價、薪資、食品標示、產業結構與消費資訊透明化，旨在協助大眾理解影響日常生活的關鍵數據與制度。\n本頻道所有內容皆為基於公開資訊的評論與研究，不提供法律、投資或醫療建議。所有分析僅供公共利益與教育用途。"
+}

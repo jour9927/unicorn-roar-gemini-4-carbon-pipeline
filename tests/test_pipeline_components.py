@@ -1023,6 +1023,127 @@ def test_thumbnail_generator_and_quota_protected_upload_queue(tmp_path: Path) ->
             os.environ["UNICORN_YT_CONFIG_DIR"] = old_yt_dir
 
 
+def test_thumbnail_anti_homogenization_archetypes_and_grading(tmp_path: Path) -> None:
+    import json
+    from PIL import Image, ImageStat
+
+    from unicorn_roar.discovery.topic_radar import TopicCandidate
+    from unicorn_roar.discovery.web_crawler import ResearchDossier
+    from unicorn_roar.scriptwriter.distiller import load_distilled_playbook
+    from unicorn_roar.scriptwriter.generator import _build_six_act_passes
+    from unicorn_roar.visuals.thumbnail_gen import (
+        COVER_ARCHETYPES,
+        _build_fullbleed_photo_backdrop,
+        generate_episode_thumbnail,
+        select_episode_cover_plan,
+    )
+
+    assert len(COVER_ARCHETYPES) >= 6
+
+    # 1. Verify 3 consecutive episodes in the SAME pillar never collide on archetype or subject_key,
+    #    and legacy warm-wood-bokeh / wheel-cake prompts are automatically upgraded.
+    chosen_archetypes: list[str] = []
+    chosen_subjects: list[str] = []
+    chosen_polarities: list[str] = []
+    sample_specs = [
+        (
+            "ep_m1",
+            "macro_housing_policy",
+            "撒300億補貼租客，房租還創新高？租屋黑市沒透明，納稅錢進了誰口袋？",
+            "撒300億救租客",
+            "房租卻飆破歷史新高?",
+            "Real Taiwanese daytime urban architectural photo, lower-half concrete apartment buildings, wooden counter",
+        ),
+        (
+            "ep_m2",
+            "macro_housing_policy",
+            "人均GDP超車日韓，薪水購買力卻原地踏步？經濟學人點名的臺灣病誰買單？",
+            "人均產值超車日韓",
+            "薪水購買力卻倒退嚕?",
+            "Candid real-world Taiwanese close-up of concrete apartment buildings in lower 55 percent of frame",
+        ),
+        (
+            "ep_m3",
+            "wage_labor_stats",
+            "2026勞動新制喊守護勞工不停歇？一邊喊缺工快倒閉，一邊開底薪請不到人？",
+            "開底薪哭喊請不到人?",
+            "亂說! 缺的是錢不是工!",
+            "Real Taiwanese street food photo, lower-half close-up of wheel-cake pastries on wooden counter",
+        ),
+    ]
+    for run_name, pillar, title, l1, l2, legacy_prompt in sample_specs:
+        ep_dir = tmp_path / run_name
+        (ep_dir / "visuals").mkdir(parents=True)
+        (ep_dir / "output").mkdir(parents=True)
+        bg = Image.new("RGB", (1344, 768), (50, 110, 175))
+        for x in range(0, 1344, 32):
+            for y in range(0, 768, 32):
+                bg.putpixel((x, y), (210, 80, 60))
+        bg.save(ep_dir / "visuals" / "L01.png")
+        (ep_dir / "03_episode_blueprint.json").write_text(
+            json.dumps(
+                {
+                    "pillar": pillar,
+                    "long_video": {
+                        "title": title,
+                        "thumbnail_line1": l1,
+                        "thumbnail_line2": l2,
+                        "thumbnail_image_prompt": legacy_prompt,
+                    },
+                    "short_video": {"top_hook_line1": l1, "top_hook_line2": l2},
+                },
+                ensure_ascii=False,
+            ),
+            encoding="utf-8",
+        )
+        out_jpg = generate_episode_thumbnail(ep_dir, force=True)
+        assert out_jpg.is_file()
+        meta = json.loads((ep_dir / "output" / "thumbnail_meta.json").read_text(encoding="utf-8"))
+        assert "wheel-cake" not in meta["hero_prompt"].lower()
+        assert "wooden counter" not in meta["hero_prompt"].lower()
+        chosen_archetypes.append(meta["archetype"])
+        chosen_subjects.append(meta["subject_key"])
+        chosen_polarities.append(meta["color_polarity"])
+
+    assert len(set(chosen_archetypes)) == 3, f"Expected 3 distinct archetypes, got {chosen_archetypes}"
+    assert len(set(chosen_subjects)) == 3, f"Expected 3 distinct subjects, got {chosen_subjects}"
+    assert "white_top" in chosen_polarities and "yellow_top" in chosen_polarities
+
+    # 2. Verify dark_moody preserves dramatic dark shadow levels & cool_fluorescent shifts cool (B > R)
+    dark_src = Image.new("RGB", (1280, 720), (58, 62, 70))
+    graded_dark = _build_fullbleed_photo_backdrop(dark_src, color_grade="dark_moody").convert("RGB")
+    st_dark = ImageStat.Stat(graded_dark)
+    lum_dark = 0.299 * st_dark.mean[0] + 0.587 * st_dark.mean[1] + 0.114 * st_dark.mean[2]
+    assert lum_dark < 82.0, f"dark_moody should preserve dark ambience, got lum={lum_dark}"
+
+    gray_src = Image.new("RGB", (1280, 720), (140, 140, 140))
+    graded_cool = _build_fullbleed_photo_backdrop(gray_src, color_grade="cool_fluorescent").convert("RGB")
+    st_cool = ImageStat.Stat(graded_cool)
+    assert st_cool.mean[2] > st_cool.mean[0] + 12.0, f"cool_fluorescent must shift cool, got {st_cool.mean}"
+
+    # 3. Verify Pass 8 showrunner prompt injects rotated archetype & bans warm-wood-table monotony
+    cand = TopicCandidate(
+        pillar="macro_housing_policy",
+        proposed_title="人均GDP超車日韓，薪水購買力卻原地踏步？",
+        short_hook_question="人均超車日韓為何薪水原地踏步？",
+        core_contradiction="出口帳面產值創新高 vs 實質購買力與房價所得比惡化",
+        search_queries=["人均GDP 台灣病 購買力"],
+        novelty_score=95.0,
+    )
+    dossier = ResearchDossier(
+        topic=cand.proposed_title,
+        category=cand.pillar,
+        crawled_at="2026-12-15T00:00:00",
+        search_queries=cand.search_queries,
+        citations=[],
+    )
+    passes = _build_six_act_passes(cand, dossier, load_distilled_playbook())
+    critic_pass = next(p for p in passes if p["id"] == "showrunner_critic_pass")
+    assert "thumbnail_style" in critic_pass["user"]
+    assert "禁止暖黃木桌商業擺拍" in critic_pass["user"]
+
+
+
 
 
 

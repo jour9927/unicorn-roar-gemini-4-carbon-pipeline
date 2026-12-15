@@ -1,0 +1,28 @@
+{
+  "run_dir": "/home/alan-eagle/unicorn-roar-gemini4carbon/runs/hedgehog_audit/hh_ep02",
+  "long": {
+    "video_id": "I9yD1Z5nG1g",
+    "url": "https://youtu.be/I9yD1Z5nG1g",
+    "studio_url": "https://studio.youtube.com/video/I9yD1Z5nG1g/edit",
+    "title": "保護國產車60年，竟要政府出手救自製率？17.5%關稅疊加貨物稅連扒三層皮，車價貴一倍到底在保護組裝廠還是割韭菜？",
+    "privacy_status": "private",
+    "publish_at_taipei": "2026-12-15T19:00:00+08:00",
+    "publish_at_utc": "2026-12-15T11:00:00Z",
+    "uploaded_at": "2026-12-14T13:08:05+08:00",
+    "thumbnail_status": "failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=I9yD1Z5nG1g&alt=json&uploadType=media returned \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\". Details: \"[{'message': \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\", 'domain': 'youtube.thumbnail', 'reason': 'forbidden', 'location': 'Authorization', 'locationType': 'header'}]\">",
+    "caption_id": "AUieDabW2baqy5BZaVont2Q8h2TUfX_rdqM1fa6cCj2G1R5rW1hQO5cHfEAYfHC1toZUzQ",
+    "caption_status": "uploaded"
+  },
+  "short": {
+    "video_id": "ov6WFqDzvhY",
+    "url": "https://youtu.be/ov6WFqDzvhY",
+    "studio_url": "https://studio.youtube.com/video/ov6WFqDzvhY/edit",
+    "title": "保護國產車60年車價卻貴一倍，連扒三層皮到底在保護誰？ #國產車 #汽車關稅 #刺蝟不買單",
+    "privacy_status": "private",
+    "publish_at_taipei": "2026-12-15T21:00:00+08:00",
+    "publish_at_utc": "2026-12-15T13:00:00Z",
+    "uploaded_at": "2026-12-14T13:08:45+08:00",
+    "caption_id": "AUieDaYMFyg969E0ndHyiavK1HriDnI9IWWdRKQc5xwBU4WMwqYgqTlb0M-XsxwfNRIhtQ",
+    "caption_status": "uploaded"
+  }
+}
