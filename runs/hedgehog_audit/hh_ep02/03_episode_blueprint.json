@@ -1002,9 +1002,11 @@
         "wikimedia_query": "money"
       }
     ],
-    "thumbnail_line1": "保護國產車60年 車價貴一倍",
-    "thumbnail_line2": "關稅加貨物稅 連扒你三層皮?",
-    "thumbnail_image_prompt": "Real automotive showroom photo, lower-half close-up of gleaming white compact SUV and silver sedan front hood and LED headlights parked on polished floor, upper-half soft out-of-focus bright dealership ceiling lights bokeh, natural commercial lighting, Sony A7C 35mm f/2.8"
+    "thumbnail_line1": "保護國產車60年貴一倍",
+    "thumbnail_line2": "關稅貨物稅連扒三層皮?",
+    "thumbnail_image_prompt": "Dramatic dark showroom three-quarter close-up in lower two-thirds of frame showing gleaming metallic deep-blue SUV sculpted hood, unbadged front grille and sharp LED headlights reflecting cool cyan light strips",
+    "thumbnail_style": "dark_moody_contrast",
+    "thumbnail_color_polarity": "white_top"
   },
   "short_video": {
     "title": "保護國產車60年車價卻貴一倍，連扒三層皮到底在保護誰？ #國產車 #汽車關稅 #刺蝟不買單",

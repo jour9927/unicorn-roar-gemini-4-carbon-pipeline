@@ -1,0 +1,15 @@
+{
+  "run_id": "hh_ep01",
+  "pillar": "food_labeling",
+  "archetype": "cool_retail_shelf",
+  "subject_key": "retail_tumblers_cool_aisle",
+  "color_grade": "cool_fluorescent",
+  "text_band": "upper",
+  "color_polarity": "yellow_top",
+  "font_size": 116,
+  "y1_top": 52,
+  "y2_top": 197,
+  "line1": "全聯水杯炸雞盒都違規?",
+  "line2": "標示合規照樣讓你買錯!",
+  "hero_prompt": "Close-up on bright stainless counter in lower two-thirds showing colorful blank translucent blue and green reusable Tritan water bottles with lids next to crisp plain red-and-white folded paper takeout boxes, 35-degree oblique documentary shot under cool-white 6000K fluorescent light, clean unbranded surfaces, Ricoh GR III 28mm f/4, tack-sharp detail"
+}

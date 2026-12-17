@@ -1120,9 +1120,11 @@
         "wikimedia_query": "supermarket"
       }
     ],
-    "thumbnail_line1": "全聯水杯 連鎖炸雞盒都違規?",
-    "thumbnail_line2": "標示全合格 照樣讓你買錯!",
-    "thumbnail_image_prompt": "Real commercial product photo, lower-half close-up of clear unbranded Tritan plastic water tumbler cups and plain white paper takeout food boxes on bright wooden counter, upper-half soft out-of-focus supermarket aisle bokeh, bright natural daylight, Sony A7C 35mm f/2.8, sharp texture"
+    "thumbnail_line1": "全聯水杯炸雞盒都違規?",
+    "thumbnail_line2": "標示合規照樣讓你買錯!",
+    "thumbnail_image_prompt": "Close-up on bright stainless counter in lower two-thirds showing colorful blank translucent blue and green reusable Tritan water bottles with lids next to crisp plain red-and-white folded paper takeout boxes",
+    "thumbnail_style": "cool_retail_shelf",
+    "thumbnail_color_polarity": "yellow_top"
   },
   "short_video": {
     "title": "北市抽驗105件容器11項違規？為何照現行品名標準還是買錯？ #食用容器 #標示違規 #刺蝟不買單",

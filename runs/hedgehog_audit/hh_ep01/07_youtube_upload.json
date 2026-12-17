@@ -9,9 +9,10 @@
     "publish_at_taipei": "2026-12-14T19:00:00+08:00",
     "publish_at_utc": "2026-12-14T11:00:00Z",
     "uploaded_at": "2026-12-14T13:03:11+08:00",
-    "thumbnail_status": "failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=3qwT7VTnALQ&alt=json&uploadType=media returned \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\". Details: \"[{'message': \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\", 'domain': 'youtube.thumbnail', 'reason': 'forbidden', 'location': 'Authorization', 'locationType': 'header'}]\">",
+    "thumbnail_status": "uploaded",
     "caption_id": "AUieDabGE-BABj5rTlE0iWUzNmrmuOVuHoH8kx-1pZ5499MgRLI8Q3me2S31fMOzJ9-0uA",
-    "caption_status": "uploaded"
+    "caption_status": "uploaded",
+    "thumbnail_file": "long_thumbnail_1280x720.jpg"
   },
   "short": {
     "video_id": "C85JZkT21H4",

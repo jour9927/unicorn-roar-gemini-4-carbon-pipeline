@@ -253,33 +253,33 @@ _COVER_STYLE_BRIEFS: list[dict[str, str]] = [
     },
     {
         "style_id": "cool_retail_shelf",
-        "style_desc_zh": "冷白日光燈（6000K）台灣超商／賣場冷藏櫃或自助結帳機 35 度斜角紀實（鮮明紅藍綠包裝幾何色塊對比，拒絕暖黃色偏）",
-        "prompt_example_en": "35-degree oblique shot inside cool-white 6000K fluorescent Taiwanese supermarket refrigerator shelf stocked with colorful red blue green cartons and yellow price tag strips",
-        "prompt_template_en": "35-degree oblique documentary shot inside cool-white 6000K fluorescent Taiwanese store showing [topic retail display or counter] with vivid red blue green color blocks",
+        "style_desc_zh": "冷白日光燈（6000K）台灣現場 35 度斜角紀實（超商冷藏櫃／無標容器貨架／無人商用不鏽鋼廚房出餐檯，主體落於中下 2/3 避開上方標題區，拒絕暖黃色偏）",
+        "prompt_example_en": "35-degree oblique shot under cool-white 6000K fluorescent light in lower two-thirds of frame showing Taiwanese store shelf stocked with colorful unbranded cartons",
+        "prompt_template_en": "35-degree oblique documentary shot under cool-white 6000K fluorescent light in lower two-thirds of frame showing [unbranded Taiwanese topic display or counter]",
     },
     {
         "style_id": "wide_taiwan_cityscape",
-        "style_desc_zh": "24mm 超廣角深景深台灣城市地標／港口碼頭／山海天際線鳥瞰大景（晴空湛藍與翠綠山景，大字將壓在畫面中段露出上方藍天，嚴禁貼臉拍灰黃水泥窗格牆）",
-        "prompt_example_en": "Elevated aerial wide-angle panorama of Taipei urban skyline or container port gantry cranes under vivid blue sky, white clouds and emerald mountains, 24mm f/8 deep focus",
-        "prompt_template_en": "Elevated aerial wide-angle Taiwanese panorama of [topic urban skyline, port cranes, or infrastructure] under vivid blue sky and lush green hills, 24mm f/8 deep focus",
+        "style_desc_zh": "24mm 超廣角深景深台灣城市地標／港口碼頭貨輪與紅起重機／山海天際線鳥瞰大景（晴空湛藍與翠綠山景，嚴禁貼臉拍灰黃水泥窗格牆）",
+        "prompt_example_en": "Elevated wide-angle panorama of Taipei urban skyline or ocean container ship with red gantry cranes in sapphire harbor under vivid blue sky and emerald hills, 24mm f/8 deep focus",
+        "prompt_template_en": "Elevated wide-angle Taiwanese panorama of [topic urban skyline, ocean vessel with port cranes, or infrastructure] under vivid blue sky and lush green hills, 24mm f/8 deep focus",
     },
     {
         "style_id": "candid_hands_action",
-        "style_desc_zh": "現場手部動態抓拍（店員黑手套倒飲品／筷子夾起料理／收銀點鈔／產線作業中雙手動態，裁切於肩膀以下不露臉，充滿真實臨場感）",
-        "prompt_example_en": "Dynamic mid-action close-up of Taiwanese staff hands in black gloves pouring fresh milk over ice and dark pearls behind cool stainless-steel bar, cropped below shoulders",
-        "prompt_template_en": "Dynamic mid-action documentary close-up of hands [performing concrete Taiwanese topic action] over cool stainless-steel or glass counter, cropped below shoulders",
+        "style_desc_zh": "現場手部動態抓拍（雙手與關鍵動作置於畫面中下 2/3 處、上方 1/3 為深色乾淨散景不擋大字；使用無標籤素面不鏽鋼壺／透明玻璃杯，裁切於肩膀以下不露臉）",
+        "prompt_example_en": "Dynamic mid-action close-up in lower two-thirds of frame showing hands in black gloves pouring milk from unlabeled stainless-steel pitcher into plain clear glass cup of black pearls on stainless bar, dark clean upper background",
+        "prompt_template_en": "Dynamic mid-action close-up in lower two-thirds of frame showing hands [performing concrete Taiwanese topic action with unlabeled plain utensils] over stainless counter, dark uncluttered upper background",
     },
     {
         "style_id": "dark_moody_contrast",
-        "style_desc_zh": "暗場高反差冷峻紀實（深藍暮色高壓電塔與橘金萬家燈火／暗底炭火煙霧／夜間工業設備冷青光影，保留深邃暗部戲劇張力）",
+        "style_desc_zh": "暗場高反差冷峻紀實（深藍暮色高壓電塔與橘金萬家燈火／暗色展間無標車頭 LED 燈條／夜間工業設備冷青光影，保留深邃暗部戲劇張力）",
         "prompt_example_en": "Towering steel high-voltage transmission pylons silhouetted against deep cobalt-blue twilight sky above glowing amber Taiwanese city lights",
         "prompt_template_en": "Dramatic dark cobalt-blue twilight and glowing amber high-contrast documentary shot of [topic industrial, night-grid, or moody scene] with deep shadows",
     },
     {
         "style_id": "vivid_street_market",
-        "style_desc_zh": "高飽和台灣街頭／傳統市場／騎樓霓虹撞色紀實（鮮紅亮黃塑膠菜籃、桃紅亮綠機車外送箱、濕潤柏油反光，真實深景深街頭生命力）",
-        "prompt_example_en": "Candid Taiwanese evening street arcade scooter with vibrant magenta and neon-green insulated delivery box open with steaming meal bags, wet asphalt reflections",
-        "prompt_template_en": "Candid Taiwanese street or market documentary shot of [topic street scene] with bold red yellow cyan magenta primary color contrast and deep street focus",
+        "style_desc_zh": "高飽和台灣街頭／傳統市場／側面機車外送箱撞色紀實（主體置於中下 2/3、側面視角絕對不拍機車車牌！鮮紅亮黃菜籃或敞開的桃紅亮綠外送保溫箱露出熱騰騰便當、濕潤柏油反光）",
+        "prompt_example_en": "Side-angle street close-up in lower two-thirds of frame looking inside an open vibrant magenta and teal insulated delivery bag on scooter seat packed with steaming plain bento boxes over wet night asphalt, no license plate",
+        "prompt_template_en": "Side-angle Taiwanese street documentary close-up in lower two-thirds of frame showing [topic street scene without license plates or signboards] with bold primary color contrast over wet asphalt",
     },
 ]
 
@@ -549,10 +549,10 @@ def _build_six_act_passes(
 - 正片 16:9 封面雙行大字（`thumbnail_line1` + `thumbnail_line2`）：
   - 語意必須 **100% 完整不斷句**，問號／驚嘆號／冒號統一用半形 `?` / `!` / `:`，嚴禁逗號！
   - **嚴禁每集都寫成「6字 空格 6字」的等長對仗模板**！請嚴格依照上方【指定雙行大字節奏】寫出極短直球句（6～8字無空格）、上短下長階梯句，或 `亂說!` / `答:` / `不!` 反諷對話句！
-- 正片封面底圖英文攝影指令 `thumbnail_image_prompt`：
-  - 嚴格依照上方 `{cover_brief["style_id"]}` 的鏡位視角與色溫描寫與本集議題直接扣合的**具體台灣現場畫面**！
-  - **嚴禁千篇一律寫 `wooden counter / wooden dining table / warm soft blurred bokeh`（禁止暖黃木桌商業擺拍）**，也嚴禁把勞工題畫成甜點麵包、或把每集房市總經題都畫成同一面泛黃老公寓水泥窗牆！
-  - 嚴禁出現任何文字字母、招牌字、浮水印或正臉看鏡頭的人像！
+- 正片封面底圖英文攝影指令 `thumbnail_image_prompt`（控制在 32 個英文單字以內，精準俐落）：
+  - 嚴格依照上方 `{cover_brief["style_id"]}` 的鏡位視角與色溫描寫與本集議題直接扣合的**具體台灣現場畫面**，特寫與手部動作務必指定 `in lower two-thirds of frame` 以免被上方雙行大字遮擋！
+  - **嚴禁千篇一律寫 `wooden counter / wooden dining table / warm soft blurred bokeh`（禁止暖黃木桌商業擺拍）**，嚴禁把餐具鍋碗與硬幣鈔票混在同一句導致 AI 畫出「碗裝硬幣」，也嚴禁把勞工題畫成甜點麵包！
+  - 嚴禁出現任何文字字母、瓶罐貼紙標籤（務必寫 `unlabeled plain`）、機車車牌（拍車輛一律側面視角 `side-angle, no license plate`）、招牌字、浮水印或正臉看鏡頭的人像！
 - Short 頂部滿版雙行大字 `top_hook_line1`（8～12字，亮黃色）+ `top_hook_line2`（8～12字，鮮紅色震撼反轉句）。
 
 請只輸出合法 JSON：

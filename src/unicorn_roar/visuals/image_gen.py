@@ -128,6 +128,13 @@ def generate_episode_ai_images(
             }
         )
 
+    # Batch dedicated 16:9 thumbnail hero into the SAME Phase 5 RealVisXL V5.0 pass (zero duplicate 6.5GB reload)
+    hero_png = visuals_dir / "thumb_hero.png"
+    if not (hero_png.exists() and hero_png.stat().st_size > 25_000):
+        from unicorn_roar.visuals.thumbnail_gen import build_thumb_hero_sdxl_spec
+
+        sdxl_requests.append(build_thumb_hero_sdxl_spec(blueprint, run_dir))
+
     if not sdxl_requests:
         return out_map
 
@@ -176,7 +183,8 @@ def generate_episode_ai_images(
                 if res_json.exists():
                     res = json.loads(res_json.read_text(encoding="utf-8"))
                     for item in res["images"]:
-                        out_map[item["id"]] = visuals_dir / item["file"]
+                        if item["id"] != "thumb_hero":
+                            out_map[item["id"]] = visuals_dir / item["file"]
                     return out_map
             except Exception as local_exc:
                 print(f"[WARN] B850M local SDXL unavailable ({local_exc}); checking secondary fallback.", file=sys.stderr)
@@ -203,7 +211,8 @@ def generate_episode_ai_images(
             for item in res["images"]:
                 local_png = visuals_dir / item["file"]
                 client.download_file(f"{remote_job_dir}/out/{item['file']}", local_png)
-                out_map[item["id"]] = local_png
+                if item["id"] != "thumb_hero":
+                    out_map[item["id"]] = local_png
             client.exec_sync(f"rm -rf {remote_job_dir}")
             return out_map
         except Exception as exc:
@@ -215,6 +224,8 @@ def generate_episode_ai_images(
 
     fallback_clips = fetch_episode_video_broll_pool(blueprint.pillar, target_count=max(12, len(sdxl_requests)))
     for r_idx, req in enumerate(sdxl_requests):
+        if req["id"] == "thumb_hero":
+            continue
         p = visuals_dir / f"{req['id']}.png"
         extracted_ok = False
         if fallback_clips:

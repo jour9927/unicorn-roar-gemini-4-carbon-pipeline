@@ -1178,6 +1178,58 @@ def test_thumbnail_anti_homogenization_archetypes_and_grading(tmp_path: Path) ->
     critic_pass = next(p for p in passes if p["id"] == "showrunner_critic_pass")
     assert "thumbnail_style" in critic_pass["user"]
     assert "禁止暖黃木桌商業擺拍" in critic_pass["user"]
+    assert "no license plate" in critic_pass["user"]
+
+    # 4. Verify anti-gibberish negative prompts, pure camera suffix (no retail-store venue leak on kitchen),
+    #    bowl+coin semantic-bleed auto-upgrade, clause-aware trimming, and Phase 5 batch thumb_hero spec.
+    from unicorn_roar.scriptwriter.generator import EpisodeBlueprint, LongVideoSpec, SceneSpec, ShortVideoSpec
+    from unicorn_roar.visuals.thumbnail_gen import _trim_prompt_clauses, build_thumb_hero_sdxl_spec
+
+    for arch in COVER_ARCHETYPES.values():
+        assert "license plate" in arch.negative_prompt
+        assert "bottle label" in arch.negative_prompt
+        assert "jar sticker" in arch.negative_prompt
+    assert "Taiwanese store" not in COVER_ARCHETYPES["cool_retail_shelf"].camera_suffix
+
+    bleed_plan = select_episode_cover_plan(
+        None,
+        long_title="一邊喊缺工快倒閉，一邊開底薪請不到人？",
+        pillar="wage_labor_stats",
+        custom_prompt="Cool 6000K close-up of commercial kitchen counter with stacked metal prep bowls and coins",
+        preferred_style="cool_retail_shelf",
+    )
+    assert "coins" not in bleed_plan["prompt"].lower()
+
+    trimmed = _trim_prompt_clauses(
+        "Unmanned Taiwanese restaurant stainless-steel counter in lower two-thirds of frame, "
+        "silver call bell and folded black chef apron, idle stainless soup pots, "
+        "extra trailing clause beyond thirty eight words that should drop cleanly at comma boundary without cutting mid phrase",
+        max_words=26,
+    )
+    assert trimmed.endswith("soup pots")
+
+    bp_mock = EpisodeBlueprint(
+        topic="手搖飲漲價拆解",
+        pillar="consumer_pricing",
+        long_video=LongVideoSpec(
+            title="50嵐年底全面漲、得正連熱飲都變貴？原物料跌的時候裝沒事？",
+            thumbnail_style="candid_hands_action",
+            thumbnail_line1="手搖飲連熱飲都要漲?",
+            thumbnail_line2="答: 原料跌價通通裝沒事",
+            scenes=[SceneSpec(scene_id="L01", scene_mode="ai_scene", narration="測試", image_prompt="boba cup")],
+        ),
+        short_video=ShortVideoSpec(
+            title="手搖飲漲價？ #刺蝟不買單",
+            top_hook_line1="手搖飲全面漲？",
+            top_hook_line2="原料跌卻裝沒事！",
+            scenes=[],
+        ),
+    )
+    hero_spec = build_thumb_hero_sdxl_spec(bp_mock, tmp_path / "ep_hero_batch")
+    assert hero_spec["id"] == "thumb_hero"
+    assert (hero_spec["width"], hero_spec["height"]) == (1344, 768)
+    assert "bottle label" in hero_spec["negative_prompt"]
+    assert "lower two-thirds" in hero_spec["prompt"]
 
 
 

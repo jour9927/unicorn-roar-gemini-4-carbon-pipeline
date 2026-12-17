@@ -7,9 +7,9 @@
   "text_band": "center_sky",
   "color_polarity": "white_top",
   "font_size": 128,
-  "y1_top": 116,
-  "y2_top": 274,
+  "y1_top": 72,
+  "y2_top": 230,
   "line1": "人均產值超車日韓",
   "line2": "薪水購買力卻倒退嚕?",
-  "hero_prompt": "Aerial view of Taiwanese deep-water container port with massive crimson-red and turquoise gantry cranes loading colorful stacked cargo containers onto ocean vessel against deep sapphire-blue sea, elevated aerial wide-angle Taiwan urban panorama under vivid blue sky and white clouds with lush green mountains, 24mm f/8 deep focus across entire frame, crisp documentary architectural clarity"
+  "hero_prompt": "Elevated harbor view of massive crimson-red gantry cranes loading colorful stacked cargo containers onto large ocean container ship in deep sapphire-blue harbor water against lush green Taiwan coastal mountains, elevated wide-angle Taiwan panorama under vivid blue sky, white clouds and green mountains, 24mm f/8 deep focus, crisp documentary clarity"
 }

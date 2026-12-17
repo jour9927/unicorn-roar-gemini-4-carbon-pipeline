@@ -36,6 +36,7 @@ from unicorn_roar.config import (
     REPO_ROOT,
     get_active_brand,
     get_compute_priority,
+    get_runtime_endpoint_path,
     is_b850_host,
     resolve_brand_id,
 )
@@ -71,16 +72,21 @@ class CoverArchetype:
     crop_y_bias: float
 
 
+_ANTI_TEXT_NEGATIVE_BASE = (
+    "text, letters, chinese characters, numbers, bottle label, jar sticker, "
+    "packaging print, license plate, signboard, floor markings, watermark, logo"
+)
+
 COVER_ARCHETYPES: dict[str, CoverArchetype] = {
     "overhead_macro_fullbleed": CoverArchetype(
         archetype_id="overhead_macro_fullbleed",
         camera_suffix=(
-            ", 90-degree overhead flat-lay macro filling 100 percent of frame edge-to-edge, "
-            "crisp cool-white daylight, Nikon Z8 50mm f/5.6, glossy vivid red green textures, zero empty wall"
+            ", 90-degree overhead flat-lay macro filling frame edge-to-edge, "
+            "cool-white daylight, Nikon Z8 50mm f/5.6, vivid glossy textures, zero empty wall"
         ),
         negative_prompt=(
-            "text, letters, chinese characters, english words, watermark, logo, blurry background wall, "
-            "wooden table horizon, portrait face, cartoon, CGI, illustration, warm sepia filter, lowres"
+            f"{_ANTI_TEXT_NEGATIVE_BASE}, blurry wall, wooden table, "
+            "portrait face, cartoon, CGI, illustration, warm sepia, lowres"
         ),
         color_grade="crisp_neutral",
         text_band="mid_upper",
@@ -89,13 +95,12 @@ COVER_ARCHETYPES: dict[str, CoverArchetype] = {
     "cool_retail_shelf": CoverArchetype(
         archetype_id="cool_retail_shelf",
         camera_suffix=(
-            ", 35-degree oblique documentary shot inside bright cool-white 6000K fluorescent Taiwanese store, "
-            "colorful red blue green geometric retail display contrast, Ricoh GR III 28mm f/4, crisp detail"
+            ", 35-degree oblique documentary shot under cool-white 6000K fluorescent light, "
+            "clean unbranded surfaces, Ricoh GR III 28mm f/4, tack-sharp detail"
         ),
         negative_prompt=(
-            "text, letters, words, chinese characters, english letters, signboard, banner, gibberish writing, "
-            "watermark, logo, warm wooden table, golden hour amber cast, person, human body, portrait face, "
-            "cartoon, anime, CGI, 3d render, blurry, lowres"
+            f"{_ANTI_TEXT_NEGATIVE_BASE}, warm wooden table, amber cast, "
+            "person, portrait face, cartoon, CGI, 3d render, blurry, lowres"
         ),
         color_grade="cool_fluorescent",
         text_band="upper",
@@ -104,12 +109,12 @@ COVER_ARCHETYPES: dict[str, CoverArchetype] = {
     "wide_taiwan_cityscape": CoverArchetype(
         archetype_id="wide_taiwan_cityscape",
         camera_suffix=(
-            ", elevated aerial wide-angle Taiwan urban panorama under vivid blue sky and white clouds with lush "
-            "green mountains, 24mm f/8 deep focus across entire frame, crisp documentary architectural clarity"
+            ", elevated wide-angle Taiwan panorama under vivid blue sky, white clouds and "
+            "green mountains, 24mm f/8 deep focus, crisp documentary clarity"
         ),
         negative_prompt=(
-            "text, letters, watermark, logo, flat front-on beige wall, claustrophobic close-up window grid, "
-            "blurry bokeh, sepia, smoggy yellow dust, cartoon, CGI, 3d render, portrait face, lowres"
+            f"{_ANTI_TEXT_NEGATIVE_BASE}, flat beige wall, melted containers, "
+            "deformed geometry, blurry bokeh, smog, cartoon, CGI, portrait face, lowres"
         ),
         color_grade="skyline_clarity",
         text_band="center_sky",
@@ -118,26 +123,26 @@ COVER_ARCHETYPES: dict[str, CoverArchetype] = {
     "candid_hands_action": CoverArchetype(
         archetype_id="candid_hands_action",
         camera_suffix=(
-            ", dynamic mid-action documentary close-up showing real hands in motion, cropped below shoulders, "
-            "stainless-steel and cool glass textures, natural indoor lighting, 35mm f/2.8 shutter 1/500s"
+            ", mid-action documentary close-up in lower two-thirds, dark blurred upper background, "
+            "cropped below shoulders, unlabeled plain containers, 35mm f/2.8"
         ),
         negative_prompt=(
-            "text, letters, chinese characters, watermark, logo, face looking at camera, extra fingers, "
-            "deformed hands, melted limbs, static wooden table lineup, cartoon, CGI, illustration, lowres"
+            f"{_ANTI_TEXT_NEGATIVE_BASE}, face, extra fingers, deformed hands, "
+            "wooden table, cartoon, CGI, illustration, blurry, lowres"
         ),
         color_grade="candid_natural",
         text_band="upper",
-        crop_y_bias=0.56,
+        crop_y_bias=0.58,
     ),
     "dark_moody_contrast": CoverArchetype(
         archetype_id="dark_moody_contrast",
         camera_suffix=(
-            ", dramatic dark twilight blue and glowing amber high-contrast documentary photography, "
-            "deep rich shadows, crisp metallic and industrial silhouettes, 35mm f/2.8, cinematic clarity"
+            ", dramatic dark twilight blue and glowing amber high-contrast documentary photo, "
+            "deep shadows, crisp metallic silhouettes, 35mm f/2.8, cinematic clarity"
         ),
         negative_prompt=(
-            "text, letters, chinese characters, watermark, logo, bright beige wall, wooden table, "
-            "washed out overexposed background, cartoon, anime, CGI, illustration, portrait face, lowres"
+            f"{_ANTI_TEXT_NEGATIVE_BASE}, bright beige wall, wooden table, "
+            "overexposed background, cartoon, CGI, illustration, portrait face, lowres"
         ),
         color_grade="dark_moody",
         text_band="upper",
@@ -146,17 +151,16 @@ COVER_ARCHETYPES: dict[str, CoverArchetype] = {
     "vivid_street_market": CoverArchetype(
         archetype_id="vivid_street_market",
         camera_suffix=(
-            ", candid high-angle Taiwanese street documentary close-up with bold primary color contrast, "
-            "dark wet asphalt reflections and vivid cyan magenta emerald accents, 35mm f/4 crisp street focus"
+            ", candid Taiwanese street close-up in lower two-thirds, bold primary color contrast, "
+            "dark wet asphalt reflections, 35mm f/4 crisp street focus"
         ),
         negative_prompt=(
-            "text, letters, words, chinese characters, english letters, signboard, storefront sign, awning banner, "
-            "gibberish writing, watermark, logo, beige studio wooden table, portrait face, cartoon, anime, CGI, "
-            "3d render, soft dreamy blur, lowres"
+            f"{_ANTI_TEXT_NEGATIVE_BASE}, rear vehicle bumper, wooden table, "
+            "portrait face, cartoon, CGI, 3d render, blurry, lowres"
         ),
         color_grade="street_vivid",
         text_band="upper",
-        crop_y_bias=0.55,
+        crop_y_bias=0.56,
     ),
 }
 
@@ -196,13 +200,14 @@ _TOPIC_SUBJECT_VARIANTS: list[tuple[tuple[str, ...], list[tuple[str, str, str]]]
             (
                 "barista_pouring_boba_action",
                 "candid_hands_action",
-                "Beverage shop staff hands in black nitrile gloves pouring fresh white milk into clear cup filled "
-                "with ice cubes, glossy black tapioca pearls and deep crimson-amber tea over cool stainless-steel bar",
+                "Beverage staff hands in black nitrile gloves in lower two-thirds of frame pouring white fresh milk "
+                "from sleek unlabeled stainless-steel pitcher into plain clear glass cup of glossy black tapioca "
+                "pearls, ice cubes and amber tea on stainless bar",
             ),
             (
                 "boba_ice_topdown_grid",
                 "overhead_macro_fullbleed",
-                "Overhead 90-degree full-frame close-up of colorful sealed Taiwanese fruit tea, matcha latte and "
+                "Overhead 90-degree full-frame close-up of colorful unbranded Taiwanese fruit tea, matcha latte and "
                 "pearl milk tea cups packed tightly in a bright blue plastic delivery crate with condensation droplets",
             ),
         ],
@@ -213,15 +218,15 @@ _TOPIC_SUBJECT_VARIANTS: list[tuple[tuple[str, ...], list[tuple[str, str, str]]]
             (
                 "scooter_delivery_box_rain_night",
                 "vivid_street_market",
-                "High-angle street close-up looking into an open magenta-pink and teal-green insulated thermal "
-                "delivery bag on a scooter rack over dark wet asphalt, packed inside with steaming Taiwanese "
-                "takeout braised-pork bento boxes and sealed soup bowls, night street reflections",
+                "Side-angle street close-up in lower two-thirds of frame looking inside an open bright magenta and "
+                "teal insulated thermal delivery cube bag on scooter seat, packed with steaming unbranded Taiwanese "
+                "braised-pork bento boxes and sealed soup bowls over wet night asphalt",
             ),
             (
                 "takeout_feast_overhead",
                 "overhead_macro_fullbleed",
                 "Overhead 90-degree flat-lay of opened Taiwanese braised pork bento, crispy fried chicken cutlets "
-                "in red paper bag, soup bowls and disposable chopsticks filling cool white tile table",
+                "in plain red paper bag, soup bowls and chopsticks filling cool white tile table",
             ),
         ],
     ),
@@ -231,14 +236,15 @@ _TOPIC_SUBJECT_VARIANTS: list[tuple[tuple[str, ...], list[tuple[str, str, str]]]
             (
                 "retail_tumblers_cool_aisle",
                 "cool_retail_shelf",
-                "Taiwanese supermarket housewares shelf stocked with colorful blue, green and clear reusable Tritan "
-                "water bottles beside red-and-white paper fried chicken takeout boxes under cool white fluorescent light",
+                "Taiwanese supermarket housewares shelf in lower two-thirds of frame stocked with colorful unbranded "
+                "translucent blue, emerald and clear Tritan water tumblers beside plain red-and-white fried chicken "
+                "paper takeout boxes",
             ),
             (
                 "food_containers_overhead",
                 "overhead_macro_fullbleed",
-                "90-degree top-down macro of assorted clear plastic water tumblers, red paper fried-chicken boxes "
-                "and stainless steel Bento containers arranged across cool gray stone counter",
+                "90-degree top-down macro of assorted plain clear Tritan water tumblers, unbranded red paper "
+                "fried-chicken boxes and stainless steel bento containers across cool gray stone counter",
             ),
         ],
     ),
@@ -249,13 +255,13 @@ _TOPIC_SUBJECT_VARIANTS: list[tuple[tuple[str, ...], list[tuple[str, str, str]]]
                 "car_import_port_rows",
                 "wide_taiwan_cityscape",
                 "Elevated wide-angle harbor dockyard filled with hundreds of gleaming new white, red and blue "
-                "sedans and SUVs lined up beside giant ocean car-carrier ship and blue sea",
+                "sedans and SUVs lined up beside giant ocean car-carrier ship and sapphire-blue sea",
             ),
             (
                 "dark_showroom_headlight",
                 "dark_moody_contrast",
-                "Dramatic dark showroom close-up of metallic deep-blue SUV front grille and sharp LED headlights "
-                "reflecting cool cyan studio light strips",
+                "Dramatic dark showroom three-quarter close-up in lower two-thirds of frame showing metallic "
+                "deep-blue SUV sculpted hood, unbadged front grille and sharp LED headlights reflecting cyan light strips",
             ),
         ],
     ),
@@ -265,8 +271,8 @@ _TOPIC_SUBJECT_VARIANTS: list[tuple[tuple[str, ...], list[tuple[str, str, str]]]
             (
                 "container_port_export_cranes",
                 "wide_taiwan_cityscape",
-                "Aerial view of Taiwanese deep-water container port with massive red and turquoise gantry cranes "
-                "loading colorful stacked cargo containers onto ocean vessel against deep blue sea and green hills",
+                "Elevated harbor view of massive crimson-red gantry cranes loading colorful stacked cargo containers "
+                "onto large ocean container ship in deep sapphire-blue harbor water against lush green coastal hills",
             ),
             (
                 "taipei_financial_dusk_towers",
@@ -320,17 +326,17 @@ _TOPIC_SUBJECT_VARIANTS: list[tuple[tuple[str, ...], list[tuple[str, str, str]]]
         ("缺工", "底薪", "勞工", "勞動", "低薪", "薪資"),
         [
             (
-                "empty_steel_kitchen_cash_tray",
+                "empty_steel_kitchen_pass",
                 "cool_retail_shelf",
-                "Cool 6000K fluorescent close-up of empty brushed stainless-steel commercial kitchen service pass "
-                "counter with silver call bell, stacked metal prep bowls, empty folded black apron and small "
-                "meagre stack of red banknotes and coins, nobody in kitchen",
+                "Unmanned Taiwanese commercial restaurant brushed stainless-steel service pass counter in lower "
+                "two-thirds of frame with silver call bell, neatly folded black chef apron and idle stainless "
+                "soup pots, empty dark kitchen stoves behind",
             ),
             (
                 "gloved_hands_serving_hotpot_meat",
                 "candid_hands_action",
-                "Restaurant worker hands in black gloves carrying platter of marbled pink sliced beef beside "
-                "steaming stainless-steel hotpot broth in busy Taiwanese dining room",
+                "Restaurant worker hands in black gloves in lower two-thirds of frame carrying platter of marbled "
+                "pink sliced beef beside steaming stainless-steel hotpot broth in busy Taiwanese dining room",
             ),
             (
                 "factory_production_line_cool",
@@ -401,15 +407,16 @@ _PILLAR_SUBJECT_VARIANTS: dict[str, list[tuple[str, str, str]]] = {
     ],
     "wage_labor_stats": [
         (
-            "empty_steel_kitchen_cash_tray",
+            "empty_steel_kitchen_pass",
             "cool_retail_shelf",
-            "Cool fluorescent documentary shot of empty stainless-steel restaurant pass counter with folded apron, "
-            "service bell and open cash register drawer",
+            "Unmanned Taiwanese restaurant stainless-steel service pass counter in lower two-thirds of frame "
+            "with silver call bell, folded black chef apron and idle stainless pots, empty kitchen behind",
         ),
         (
             "gloved_hands_serving_hotpot",
             "candid_hands_action",
-            " Catering staff hands in black gloves plating fresh sliced meat and hotpot dishes over stainless counter",
+            "Catering staff hands in black gloves in lower two-thirds of frame plating fresh sliced meat and "
+            "hotpot dishes over brushed stainless counter",
         ),
         (
             "office_towers_night_overtime",
@@ -646,7 +653,35 @@ def _is_legacy_homogeneous_prompt(prompt: str) -> bool:
     if not low:
         return False
     hits = sum(1 for m in _LEGACY_HOMOGENEOUS_MARKERS if m in low)
-    return hits >= 2 or "wheel-cake" in low
+    if hits >= 2 or "wheel-cake" in low:
+        return True
+    # Guard against semantic concept bleeding (e.g. mixing prep bowls + coins into bowls of coins)
+    if "bowls" in low and "coins" in low:
+        return True
+    return False
+
+
+def _trim_prompt_clauses(prompt: str, max_words: int = 31) -> str:
+    """Trim core prompt cleanly on comma/clause boundaries without dropping main subject nouns."""
+    cleaned = re.sub(r"\s+", " ", (prompt or "").strip()).rstrip(",. ")
+    words = cleaned.split()
+    if len(words) <= max_words:
+        return cleaned
+    clauses = [c.strip() for c in cleaned.split(",") if c.strip()]
+    kept: list[str] = []
+    count = 0
+    for cl in clauses:
+        cl_words = cl.split()
+        if count + len(cl_words) <= max_words:
+            kept.append(cl)
+            count += len(cl_words)
+        else:
+            # If we have fewer than 20 words so far (e.g. comma inside adjective list), fill up to max_words
+            if count < 20:
+                rem = max_words - count
+                kept.append(" ".join(cl_words[:rem]))
+            break
+    return ", ".join(kept)
 
 
 def select_episode_cover_plan(
@@ -711,22 +746,16 @@ def select_episode_cover_plan(
     use_custom = bool(
         custom_prompt
         and len(custom_prompt.strip()) >= 20
-        and (explicit_arch or not _is_legacy_homogeneous_prompt(custom_prompt))
+        and not _is_legacy_homogeneous_prompt(custom_prompt)
     )
     if use_custom:
-        base = custom_prompt.strip().rstrip(",. ")
-        # Keep core + camera_suffix under 75 CLIP BPE tokens (zero 77-token truncation)
-        words = base.split()
-        if len(words) > 34:
-            base = " ".join(words[:34])
+        base = _trim_prompt_clauses(custom_prompt, max_words=31)
         final_prompt = base + arch.camera_suffix
         if not explicit_arch:
             subj_key = f"custom_{hashlib.sha256(base.encode('utf-8')).hexdigest()[:8]}"
     else:
-        words = variant_core_prompt.strip().rstrip(",. ").split()
-        if len(words) > 34:
-            variant_core_prompt = " ".join(words[:34])
-        final_prompt = variant_core_prompt + arch.camera_suffix
+        base_variant = _trim_prompt_clauses(variant_core_prompt, max_words=31)
+        final_prompt = base_variant + arch.camera_suffix
 
     if preferred_polarity in ("yellow_top", "white_top"):
         polarity = preferred_polarity
@@ -770,6 +799,32 @@ def build_hero_photo_prompt(
     return str(plan["prompt"])
 
 
+def build_thumb_hero_sdxl_spec(blueprint: Any, run_dir: Path) -> dict[str, Any]:
+    """Build a deterministic 1344x768 RealVisXL V5.0 request spec for Phase 5 batch image generation."""
+    bp_dict = blueprint.model_dump() if hasattr(blueprint, "model_dump") else dict(blueprint)
+    long_spec = bp_dict.get("long_video") or {}
+    long_title = str(long_spec.get("title") or bp_dict.get("topic") or run_dir.name)
+    pillar = str(bp_dict.get("pillar") or "")
+    plan = select_episode_cover_plan(
+        run_dir.resolve(),
+        long_title=long_title,
+        pillar=pillar,
+        custom_prompt=str(long_spec.get("thumbnail_image_prompt") or "").strip(),
+        preferred_style=str(long_spec.get("thumbnail_style") or "").strip(),
+        preferred_polarity=str(long_spec.get("thumbnail_color_polarity") or "").strip(),
+    )
+    prompt = str(plan["prompt"])
+    seed = int(hashlib.sha256(f"{run_dir.name}:{prompt}".encode("utf-8")).hexdigest()[:8], 16) % (2**31 - 1)
+    return {
+        "id": "thumb_hero",
+        "prompt": prompt,
+        "negative_prompt": str(plan["negative_prompt"]),
+        "width": 1344,
+        "height": 768,
+        "seed": seed,
+    }
+
+
 def _generate_dedicated_hero_on_b850(
     run_dir: Path,
     prompt: str,
@@ -777,32 +832,16 @@ def _generate_dedicated_hero_on_b850(
     negative_prompt: str = "",
     force: bool = False,
 ) -> Path | None:
-    """Render a dedicated 1344x768 RealVisXL V5.0 hero background photo on B850M when CUDA is available."""
+    """Render a dedicated 1344x768 RealVisXL V5.0 hero background photo (B850M CUDA primary, Colab RTX6000 fallback)."""
     vis_dir = run_dir / "visuals"
     hero_png = vis_dir / "thumb_hero.png"
     if hero_png.is_file() and hero_png.stat().st_size > 25_000 and not force:
         return hero_png
 
-    if str(run_dir).startswith("/tmp/") and vis_dir.is_dir() and any(vis_dir.glob("*.png")) and not force:
+    if str(run_dir).startswith("/tmp/") and not force:
         return None
 
-    if not is_b850_host() or get_compute_priority() not in ("b850_first", "local_only"):
-        return hero_png if (hero_png.is_file() and hero_png.stat().st_size > 25_000) else None
-
-    try:
-        free_out = subprocess.check_output(
-            ["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"],
-            text=True,
-            stderr=subprocess.DEVNULL,
-            timeout=5,
-        ).strip()
-        free_gib = float(free_out.splitlines()[0].strip()) / 1024.0
-    except Exception:
-        free_gib = 0.0
-
-    if free_gib < 2.2:
-        return hero_png if hero_png.is_file() else None
-
+    priority = get_compute_priority()
     vis_dir.mkdir(parents=True, exist_ok=True)
     req_file = run_dir / "temp" / "thumb_hero_req.json"
     req_file.parent.mkdir(parents=True, exist_ok=True)
@@ -822,21 +861,64 @@ def _generate_dedicated_hero_on_b850(
         encoding="utf-8",
     )
     try:
-        subprocess.run(
-            [
-                sys.executable,
-                str(REPO_ROOT / "scripts/rtx6000_gpu_engine.py"),
-                "--task",
-                "generate_images",
-                "--req",
-                str(req_file),
-                "--out",
-                str(vis_dir),
-            ],
-            check=True,
-        )
-    except Exception as exc:
-        print(f"[WARN] Dedicated thumbnail hero render skipped ({exc})", file=sys.stderr)
+        # Priority 1: B850M local CUDA RealVisXL V5.0
+        if is_b850_host() and priority in ("b850_first", "local_only"):
+            try:
+                free_out = subprocess.check_output(
+                    ["nvidia-smi", "--query-gpu=memory.free", "--format=csv,noheader,nounits"],
+                    text=True,
+                    stderr=subprocess.DEVNULL,
+                    timeout=5,
+                ).strip()
+                free_gib = float(free_out.splitlines()[0].strip()) / 1024.0
+            except Exception:
+                free_gib = 0.0
+
+            if free_gib >= 2.2:
+                try:
+                    subprocess.run(
+                        [
+                            sys.executable,
+                            str(REPO_ROOT / "scripts/rtx6000_gpu_engine.py"),
+                            "--task",
+                            "generate_images",
+                            "--req",
+                            str(req_file),
+                            "--out",
+                            str(vis_dir),
+                        ],
+                        check=True,
+                    )
+                    if hero_png.is_file() and hero_png.stat().st_size > 25_000:
+                        return hero_png
+                except Exception as exc:
+                    print(f"[WARN] B850M local thumbnail hero render failed ({exc}); checking fallback.", file=sys.stderr)
+
+        # Priority 2: Secondary Colab RTX PRO 6000 worker when configured
+        if priority != "local_only" and not str(run_dir).startswith("/tmp/"):
+            from unicorn_roar.remote.rtx6000_client import (
+                RTX6000WorkerClient,
+                RemoteWorkerEndpoint,
+            )
+
+            ep = RemoteWorkerEndpoint.from_file(get_runtime_endpoint_path())
+            if ep is not None:
+                try:
+                    client = RTX6000WorkerClient(ep)
+                    remote_job_dir = f"runs/{run_dir.name}/thumb_hero"
+                    client.upload_file(REPO_ROOT / "scripts/rtx6000_gpu_engine.py", "scripts/rtx6000_gpu_engine.py")
+                    client.upload_file(req_file, f"{remote_job_dir}/thumb_hero_req.json")
+                    jid = client.submit_job(
+                        f".venv/bin/python scripts/rtx6000_gpu_engine.py --task generate_images "
+                        f"--req {remote_job_dir}/thumb_hero_req.json --out {remote_job_dir}/out",
+                        job_id=f"thumb_hero_{run_dir.name}",
+                    )
+                    info = client.wait_job(jid, poll_interval=3.0, timeout=420.0)
+                    if info.get("rc") == 0:
+                        client.download_file(f"{remote_job_dir}/out/thumb_hero.png", hero_png)
+                    client.exec_sync(f"rm -rf {remote_job_dir}")
+                except Exception as exc:
+                    print(f"[WARN] Remote RTX6000 thumbnail hero fallback skipped ({exc})", file=sys.stderr)
     finally:
         req_file.unlink(missing_ok=True)
 
@@ -1098,13 +1180,21 @@ def _resolve_vertical_anchor(
 ) -> int:
     """Choose top Y coordinate (`upper`, `mid_upper`, or `center_sky` exposing upper sky/landmarks)."""
     if text_band == "center_sky":
-        # Verify upper 20% actually has open sky/light horizon; if so anchor at ~132px like ref_31
-        top_strip = canvas.convert("RGB").crop((0, 0, THUMB_WIDTH, int(THUMB_HEIGHT * 0.20)))
-        st = ImageStat.Stat(top_strip)
-        top_lum = 0.299 * st.mean[0] + 0.587 * st.mean[1] + 0.114 * st.mean[2]
-        if top_lum >= 95.0 or st.mean[2] > st.mean[0] + 6.0:
+        rgb = canvas.convert("RGB")
+        top_strip = rgb.crop((0, 0, THUMB_WIDTH, int(THUMB_HEIGHT * 0.20)))
+        mid_strip = rgb.crop((0, int(THUMB_HEIGHT * 0.20), THUMB_WIDTH, int(THUMB_HEIGHT * 0.38)))
+        st_top = ImageStat.Stat(top_strip)
+        st_mid = ImageStat.Stat(mid_strip)
+        top_lum = 0.299 * st_top.mean[0] + 0.587 * st_top.mean[1] + 0.114 * st_top.mean[2]
+        mid_lum = 0.299 * st_mid.mean[0] + 0.587 * st_mid.mean[1] + 0.114 * st_mid.mean[2]
+        has_open_top_sky = top_lum >= 95.0 or st_top.mean[2] > st_top.mean[0] + 6.0
+        if has_open_top_sky and mid_lum >= 112.0:
+            # Deep open sky down to ~38% (e.g. Taipei skyline) -> anchor at ~116-132px like ref_31
             return 132 if font_size <= 118 else 116
-        return 104
+        if has_open_top_sky:
+            # High horizon (e.g. harbor ship/cranes starting around 20-25%) -> lift text so hero isn't covered
+            return 84 if font_size <= 118 else 72
+        return 68
     if text_band == "mid_upper":
         return 84 if font_size <= 122 else 72
     return 52

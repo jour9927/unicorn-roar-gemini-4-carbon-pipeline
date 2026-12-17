@@ -374,24 +374,29 @@ def main() -> None:
                 youtube, _ = _load_youtube_service_and_verify(settings)
                 th_resp = _upload_video_thumbnail(youtube, video_id=vid, thumbnail_path=out_p)
                 q_state = record_quota_usage(settings, QUOTA_THUMBNAIL_SET, f"thumbnails.set:{run_path.name}")
-                items = th_resp.get("items") or [{}]
-                best = (items[0].get("maxres") or items[0].get("high") or items[0].get("default") or {})
+                thumb_url = str(th_resp.get("thumbnail_url") or "")
+                if not thumb_url:
+                    items = th_resp.get("items") or [{}]
+                    thumb_url = str(
+                        ((items[0].get("maxres") or items[0].get("high") or items[0].get("default") or {}).get("url"))
+                        or ""
+                    )
                 if isinstance(ep_rec.get("long"), dict):
                     ep_rec["long"]["thumbnail_status"] = "uploaded"
                     ep_rec["long"]["thumbnail_file"] = out_p.name
-                    if best.get("url"):
-                        ep_rec["long"]["thumbnail_url"] = best["url"]
+                    if thumb_url:
+                        ep_rec["long"]["thumbnail_url"] = thumb_url
                     save_schedule_ledger(settings, ledger)
                 if yt_rec_file.is_file() and isinstance(yt_rec.get("long"), dict):
                     yt_rec["long"]["thumbnail_status"] = "uploaded"
                     yt_rec["long"]["thumbnail_file"] = out_p.name
-                    if best.get("url"):
-                        yt_rec["long"]["thumbnail_url"] = best["url"]
+                    if thumb_url:
+                        yt_rec["long"]["thumbnail_url"] = thumb_url
                     yt_rec_file.write_text(json.dumps(yt_rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
                 yt_set_info = {
                     "ok": True,
                     "video_id": vid,
-                    "thumbnail_url": best.get("url"),
+                    "thumbnail_url": thumb_url or None,
                     "quota_used": q_state["used_units"],
                     "quota_remaining": q_state["remaining_units"],
                 }
